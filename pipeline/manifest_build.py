@@ -205,6 +205,17 @@ def build(proj, workspace, dry=False, overrides=None, reuse_id=True, experiment=
         })
     cuts_per_min = round(len(scenes) / (total_dur / 60.0), 2) if total_dur else 0
     total_screen = sum(screen_chars(proj, s["scene_id"]) for s in scenes)
+    # 本指标 = 字幕产出速率（字/秒），不是「平均同屏字数」。
+    # 阈值 5.5/3.0 按前者标定（5.5 字/秒 ≈ 每分钟 330 字，偏密）。
+    #
+    # 已验证（2026-12）：全场景字符级交集 = 0，无全局元素重复计数。
+    # 机制：kicker/chap 每场景内容不同，且 <style>/<title> 在 <body> 之外。
+    #
+    # 风险：若在模板里新增静态全局元素（水印/栏目名），会被重复计数 N 次
+    # （N=场景数）。11 字即可让档位从「中」翻「高」。此类元素必须 JS 注入
+    # 或置于 <script> 之后。
+    #
+    # 若改为时间加权平均同屏字数，阈值必须重新标定，且需两边同时改。
     rate = total_screen / total_dur if total_dur else 0
     density = "高" if rate >= 5.5 else ("中" if rate >= 3.0 else "低")
 
