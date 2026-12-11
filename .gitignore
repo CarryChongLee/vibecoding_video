@@ -11,9 +11,9 @@ __pycache__/
 render/
 render_169_backup/
 # frames/ 下的逐帧图（22 GB）同样是产物，可由 tools/frame.mjs、render-s01.mjs 等重建。
-# 注意：只排 output/*/frames/ 与根 frames/ 下的逐帧图，
+# 注意：只排 output/ 任意层级的 frames/ 与根 frames/ 下的逐帧图，
 # 不排 breadth_*/frames/*.html（那是看板 density 计算读的一手材料，只有几 KB）。
-output/*/frames/
+output/**/frames/
 /frames/
 
 # ── 构建产物 ───────────────────────────────────────────────────────────
