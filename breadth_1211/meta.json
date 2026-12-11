@@ -1,0 +1,14 @@
+{
+  "topic": {
+    "label": "A股宽度 · 收盘复盘",
+    "source": "series",
+    "core_fit": "core"
+  },
+  "published_title": "12/11 钱在跑，人气没跑：指数全线跌，宽度反创新高",
+  "title_style": "陈述",
+  "hook_type": "反常识",
+  "cta_type": "其他",
+  "series_id": "breadth_daily",
+  "parent_video_id": null,
+  "_note": "写稿/选题阶段产出：topic.* / published_title / title_style / hook_type / cta_type / lineage.* 随稿一起给出，不做事后规则推断。"
+}

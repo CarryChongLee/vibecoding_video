@@ -1,0 +1,161 @@
+{
+  "theme": {
+    "backgroundColor": "#000000",
+    "textColor": "#FFFFFF",
+    "accentColor": "#39FF14",
+    "positiveColor": "#00E676",
+    "negativeColor": "#FF5252",
+    "fontFamily": "sans-serif",
+    "cardStyle": "flat",
+    "titleSize": 72,
+    "bodySize": 36
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "type": "hook",
+      "audioSrc": "audio/s01.mp3",
+      "captions": [
+        {
+          "text": "今天",
+          "startMs": 0,
+          "endMs": 425
+        },
+        {
+          "text": "市场",
+          "startMs": 500,
+          "endMs": 925
+        },
+        {
+          "text": "宽度",
+          "startMs": 1000,
+          "endMs": 1425
+        },
+        {
+          "text": "明显",
+          "startMs": 1500,
+          "endMs": 1925
+        },
+        {
+          "text": "收窄",
+          "startMs": 2000,
+          "endMs": 2425
+        }
+      ],
+      "durationMs": 3000,
+      "visual": {
+        "kicker": "市场观察",
+        "headline": "宽度收窄的信号",
+        "bigValue": "18.4%"
+      }
+    },
+    {
+      "id": "s02",
+      "type": "metric",
+      "audioSrc": "audio/s02.mp3",
+      "captions": [
+        {
+          "text": "涨停",
+          "startMs": 0,
+          "endMs": 283
+        },
+        {
+          "text": "只有",
+          "startMs": 333,
+          "endMs": 617
+        },
+        {
+          "text": "二十一家",
+          "startMs": 667,
+          "endMs": 950
+        },
+        {
+          "text": "胜率",
+          "startMs": 1000,
+          "endMs": 1283
+        },
+        {
+          "text": "跌破",
+          "startMs": 1333,
+          "endMs": 1617
+        },
+        {
+          "text": "四成",
+          "startMs": 1667,
+          "endMs": 1950
+        },
+        {
+          "text": "中位数",
+          "startMs": 2000,
+          "endMs": 2283
+        },
+        {
+          "text": "转负",
+          "startMs": 2333,
+          "endMs": 2617
+        }
+      ],
+      "durationMs": 3000,
+      "visual": {
+        "kicker": "三个数字",
+        "headline": "赚钱效应退潮",
+        "bigValue": "38%",
+        "metrics": [
+          {
+            "label": "涨停家数",
+            "value": "21",
+            "tone": "down"
+          },
+          {
+            "label": "胜率",
+            "value": "38%",
+            "tone": "down"
+          },
+          {
+            "label": "中位数",
+            "value": "-1.2%",
+            "tone": "down"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s03",
+      "type": "cta",
+      "audioSrc": "audio/s03.mp3",
+      "captions": [
+        {
+          "text": "手痒",
+          "startMs": 0,
+          "endMs": 425
+        },
+        {
+          "text": "的时候",
+          "startMs": 500,
+          "endMs": 925
+        },
+        {
+          "text": "别乱动",
+          "startMs": 1000,
+          "endMs": 1425
+        },
+        {
+          "text": "等信号",
+          "startMs": 1500,
+          "endMs": 1925
+        },
+        {
+          "text": "再动手",
+          "startMs": 2000,
+          "endMs": 2425
+        }
+      ],
+      "durationMs": 3000,
+      "visual": {
+        "kicker": "明日计划",
+        "headline": "动个锤子",
+        "footer": "控制仓位，等待确认"
+      }
+    }
+  ]
+}

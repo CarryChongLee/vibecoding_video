@@ -1,0 +1,38 @@
+{
+  "_note": "确认位全部沿用 12/10 已拍板选项；画幅建项目时锁死 1080×1920；duration 待 TTS 实测更新。",
+  "theme": {
+    "choice": "素白 mono：accent #FFFFFF / signal #E24B4A；A股涨红跌绿语义槽",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "style": {
+    "choice": "NYT 风数据图表帧 + 瑞士网格数据帧（2 种风格轮换）",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "form": {
+    "choice": "主视觉 + 章节讲解：钩子 / 退潮证据 / 宽度陷阱 / 操作 / 周末收尾，11 场景",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "voice": {
+    "choice": "edge / zh-CN-YunjianNeural（云健）rate +8%；百分数与点位汉字化送 TTS，画面保留阿拉伯数字",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "duration_sec": {
+    "choice": "按 TTS 实测对齐 108.81 秒 / 3264 帧，文案一字不删",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "cover": {
+    "choice": "9:16 竖版封面，钩子「指数在跌，人气没跑」；抖音投放",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  },
+  "render_channel": {
+    "choice": "png-fast + balanced：1080×1920 / 30fps / 180° 快门 / crf18；多进程渲染",
+    "decided_by": "user",
+    "at": "2026-12-11T07:32:02Z"
+  }
+}

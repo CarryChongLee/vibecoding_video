@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>口播稿标注清单</title>
+<style>
+  :root{--bg:#f7f7f8;--card:#fff;--line:#e6e6e9;--tx:#1b1b1f;--tx2:#5a5a66;--tx3:#8e8e99}
+  @media(prefers-color-scheme:dark){:root{--bg:#141417;--card:#1c1c21;--line:#2c2c33;--tx:#ececf0;--tx2:#a8a8b4;--tx3:#7a7a88}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--tx);
+    font:15px/1.75 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:20px 16px 80px}
+  h1{font-size:19px;margin:0 0 6px}
+  .warn{background:#fdf6e3;border:1px solid #e8d7a6;color:#8a6a10;border-radius:10px;
+    padding:12px 14px;font-size:13.5px;margin:14px 0 22px;line-height:1.7}
+  @media(prefers-color-scheme:dark){.warn{background:#2a2416;border-color:#4a3d1c;color:#d9a640}}
+  section{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:16px 18px;margin:0 0 16px}
+  .hd{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px}
+  .vid{font-weight:650;font-size:15px}
+  .meta{font-size:12.5px;color:var(--tx3)}
+  .lab{font-size:12px;color:var(--tx3);margin:12px 0 4px}
+  .title{font-weight:600}
+  .hook{background:var(--bg);border-left:3px solid #c8433c;padding:8px 12px;border-radius:0 6px 6px 0}
+  .script{background:var(--bg);padding:12px 14px;border-radius:8px;font-size:14px;
+    line-height:1.9;white-space:pre-wrap}
+  details{margin-top:14px}
+  summary{cursor:pointer;font-size:13px;color:var(--tx2)}
+  table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:8px}
+  td{padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  td.k{white-space:nowrap;font-weight:600;width:96px}
+  td.d{color:var(--tx2)}
+  code{background:var(--bg);padding:1px 6px;border-radius:4px;font-size:12px;white-space:pre-wrap}
+  .done{color:#2f8f6f;font-weight:400;font-size:11.5px}
+</style></head><body><div class="wrap">
+<h1>口播稿标注清单</h1>
+<div style="font-size:12.5px;color:var(--tx3)">共 3 条待标注 · 生成于 2026-12-11 17:47</div>
+<div class="warn">
+  <b>本页刻意不显示任何播放量、粉丝数、完播率。</b>
+  先看到数据再打标签，人会不自觉地往「好结果」的解释上靠，标签就失去意义了。<br>
+  填好后把结果写进 <code>data/labels_todo.csv</code>（或直接回填对应 manifest 的
+  <code>structure.hook_type</code> / <code>structure.cta_type</code> / <code>topic.label</code> /
+  <code>title.style</code>），并把 <code>labels_source</code> 从 <code>none</code> 改成 <code>hindsight</code>。
+</div>
+
+<section>
+  <div class="hd">
+    <span class="vid">20261209-01</span>
+    <span class="meta">2026-12-09 17:36
+      · 时长 152.16s</span>
+  </div>
+  <div class="lab">抖音实际标题（判断 title_style 只看这个）</div>
+  <div class="title">12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记</div>
+  <div class="lab">开头 3 秒（判断 hook_type 只看这个）</div>
+  <div class="hook">今天上涨 993 家，下跌 4140 家，活跃度百分之十九，前天这个数字还是百分之九十三。</div>
+  <div class="lab">口播稿全文</div>
+  <div class="script">今天上涨 993 家，下跌 4140 家，活跃度百分之十九，前天这个数字还是百分之九十三。但今天真正该说的，不是“强还是弱”二选一，是两件事同时发生：重心在往下，差距在拉大——又弱，又窄。宽度数的是“多少股票收盘站上自己的均线”。今天站上 20 日线的有百分之三十九点三三，可这个数不能单看——百分之三十九的股票正挤在 20 日线上下百分之二的带里，一分钱就能跨线，换个阈值可以是百分之二十四，也可以是百分之六十三。换一条不带阈值的：站上 60 日线的只有百分之十七点二四，五只里不到一只。再往前看二十个交易日，这条线还在百分之二十六点五。这一个月里始终没回到百分之二十六点五。重心下移，这一条没有口径争议。31 个申万一级行业，今天最宽的计算机百分之六十九，最窄的传媒百分之十四点七，中位数只有百分之三十点九五。标准差 15 个点；去掉最高和最低，差距仍有 46 个点。所以这不是极值行业讲的故事，是整个分布被拉开了。前面全市场宽度和行业宽度，是同一份数据的两个切面，不算两个信源。真正独立的是 ETF 成交。同一个中证500：嘉实那只成交 52 亿、量比 15 倍，南方那只量比 0.76。同一个科创50：易方达 109 亿、量比 2.09，华夏 0.83。而沪深300 华泰只有 21 亿、量比 0.29。成交集中在个别标的上，不是全市场的普遍行为。但成交额不区分买卖，也不回答主体——是大额申赎、期现对冲还是配置盘，得看份额。回到开头：又弱，又窄。弱在只有百分之十七的股票站上 60 日线；窄在强度集中在少数行业，多数还在百分之三十附近。今晚美联储议息。明天验证三件事，都不靠猜：科技行业内部宽度有没有扩散，还是只有几只权重；中证500 和科创50 的ETF 份额有没有续增，份额比成交额更能分清真实申购和套利对倒；过滤掉贴线噪声之后，宽度还稳不稳。一句话：宽度没回到一半之前，别把少数股票的强，当成整个市场的转向。</div>
+  <details><summary>标签取值定义</summary>
+    <table class="defs"><tbody><tr><td class="k">钩子类型</td><td><code>提问 / 反常识 / 数字 / 故事 / 其他</code></td><td class="d">只判开头 3 秒（第一句）用的是哪种抓人方式。判断依据是「这句话靠什么留住人」，不是内容主题。</td></tr><tr><td class="k">CTA 类型</td><td><code>none / 提问互动 / 引导关注 / 其他</code></td><td class="d">只判结尾有没有明确的行动号召，以及是哪一种。没有就是 none。</td></tr><tr><td class="k">选题</td><td><code>自由文本，例如「A股宽度 · 收盘复盘」</code></td><td class="d">这条片子讲的是哪一类固定栏目。同一栏目用同一个字符串，方便以后按栏目分组。</td></tr><tr><td class="k">标题风格</td><td><code>陈述 / 提问 / 悬念 / 数字 / 情绪 / 其他</code></td><td class="d">只看抖音实际发布标题（不看口播稿）。一句话判断标题靠什么吸引点击。</td></tr></tbody></table>
+  </details>
+</section>
+<section>
+  <div class="hd">
+    <span class="vid">20261210-01</span>
+    <span class="meta">2026-12-10 16:16
+      · 时长 110.73s</span>
+  </div>
+  <div class="lab">抖音实际标题（判断 title_style 只看这个）</div>
+  <div class="title">几家欢喜几家愁 #股票投资 #股票交易 #股票</div>
+  <div class="lab">开头 3 秒（判断 hook_type 只看这个）</div>
+  <div class="hook">今天不是反转，是宽而弱。宽度修了，价格没守住。</div>
+  <div class="lab">口播稿全文</div>
+  <div class="script">今天不是反转，是宽而弱。宽度修了，价格没守住。欢喜的是早盘就在场内的人，愁的是把冲高当成突破的人。同一天，两拨人的感受完全相反。看冲高之后：上证从涨百分之一点零五收到百分之零点四九，创业板从百分之三点二八收到百分之一点五二，科创五十从百分之四点一五收到百分之零点四四。芯片ETF盘中零点九四七，收盘零点九一一。那个位置追进去，浮亏百分之三点八。半导体设备，从涨百分之七点八二收到百分之二点八一。盘中冲得多高，收盘就还回去多少。上涨家数，从四千七百六十缩到四千三百六十二；下跌的，从三百八十七增到七百四十七。所以别看涨跌家数热闹。今天真正该记住的，不是有多少人笑，是谁笑到了收盘。二十日均线宽度，严格值百分之六十点九零，单日上升二十一点五七个百分点。看着很猛。但缓冲上界只有百分之三十七点三九。严格值几乎被贴线股决定。一天完成的集体穿线，不是趋势级别的分布平移。再看六十日均线，只有百分之二十点五九，月变化还是负二点四三个百分点。短期热闹，中期没确认。创业板还在两千四百零三点八六下方；上证只是守住三千六百四十一点二七，那不是突破。买点区提示，不等于下单信号。三条件没凑齐之前，别把观察当成扣扳机。宽度是给提前蹲对的人修的，弱是留给午盘追高的人看的。等放量确认，再动手。</div>
+  <details><summary>标签取值定义</summary>
+    <table class="defs"><tbody><tr><td class="k">钩子类型</td><td><code>提问 / 反常识 / 数字 / 故事 / 其他</code></td><td class="d">只判开头 3 秒（第一句）用的是哪种抓人方式。判断依据是「这句话靠什么留住人」，不是内容主题。</td></tr><tr><td class="k">CTA 类型</td><td><code>none / 提问互动 / 引导关注 / 其他</code></td><td class="d">只判结尾有没有明确的行动号召，以及是哪一种。没有就是 none。</td></tr><tr><td class="k">选题</td><td><code>自由文本，例如「A股宽度 · 收盘复盘」</code></td><td class="d">这条片子讲的是哪一类固定栏目。同一栏目用同一个字符串，方便以后按栏目分组。</td></tr><tr><td class="k">标题风格</td><td><code>陈述 / 提问 / 悬念 / 数字 / 情绪 / 其他</code></td><td class="d">只看抖音实际发布标题（不看口播稿）。一句话判断标题靠什么吸引点击。</td></tr></tbody></table>
+  </details>
+</section>
+<section>
+  <div class="hd">
+    <span class="vid">20261211-01</span>
+    <span class="meta">2026-12-11 16:06
+      · 时长 108.81s</span>
+  </div>
+  <div class="lab">抖音实际标题（判断 title_style 只看这个）</div>
+  <div class="title">指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日记 #股市日常分享 #股市 #个人炒股日记</div>
+  <div class="lab">开头 3 秒（判断 hook_type 只看这个）</div>
+  <div class="hook">今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。</div>
+  <div class="lab">口播稿全文</div>
+  <div class="script">今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。先给结论：不是崩盘，是退潮。钱在跑，人气没跑。创业板盘中最低跌百分之三点三，收盘只跌百分之零点九六，从低点拉回两点四个点。上证最低三千六百零四，收在三千六百二十九。恐慌盘有没有？有。但低点被接住了。这是退潮，不是踩踏。昨天涨停的五十三只，今天平均还涨百分之二点八二，胜率百分之六十二。前天胜率还有百分之四十四，中位收益负百分之零点五六。两天翻转。按上一个交易日的数据，赚钱效应的两个拐点——涨停溢价连续三天为正，R20 收益回升——第一次同时成立。跌的是指数，活的是人气。但百分之六十八点七的宽度，别当成普涨。它只说明昨天站上线的，今天这点跌幅还没打回线下。票还在线上，钱已经不在场内。宽度测的是价格站在哪儿，不是钱流到哪儿。技术上，上证、创业板、科创五十，昨日关键位今天全部失守。芯片 ETF 跌破十日线，从周四高点下来近七个点。逻辑没错，但逻辑对，不等于现在买对。所以今天不动。人气在、资金退、形态破——三层没对齐，空仓也是一种操作。今天是周五，市场关门两天，你的账户不会跑。周末最好的操作，不是复盘到深夜，是把账户关了，睡两个好觉。人气在慢慢回来，不差这两天。周一它还在，你也还在——这就够了。</div>
+  <details><summary>标签取值定义</summary>
+    <table class="defs"><tbody><tr><td class="k">钩子类型 <span class="done">已标注</span></td><td><code>提问 / 反常识 / 数字 / 故事 / 其他</code></td><td class="d">只判开头 3 秒（第一句）用的是哪种抓人方式。判断依据是「这句话靠什么留住人」，不是内容主题。</td></tr><tr><td class="k">CTA 类型 <span class="done">已标注</span></td><td><code>none / 提问互动 / 引导关注 / 其他</code></td><td class="d">只判结尾有没有明确的行动号召，以及是哪一种。没有就是 none。</td></tr><tr><td class="k">选题 <span class="done">已标注</span></td><td><code>自由文本，例如「A股宽度 · 收盘复盘」</code></td><td class="d">这条片子讲的是哪一类固定栏目。同一栏目用同一个字符串，方便以后按栏目分组。</td></tr><tr><td class="k">标题风格</td><td><code>陈述 / 提问 / 悬念 / 数字 / 情绪 / 其他</code></td><td class="d">只看抖音实际发布标题（不看口播稿）。一句话判断标题靠什么吸引点击。</td></tr></tbody></table>
+  </details>
+</section>
+</div></body></html>

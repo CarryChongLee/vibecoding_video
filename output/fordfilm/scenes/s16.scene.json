@@ -1,0 +1,27 @@
+{
+  "title": "H · 把一件事拆成一百件，每个人只做一件",
+  "stage": {
+    "bounds": {"x0": -12, "x1": 12, "z0": -16, "z1": 8}, "ground": "#77756d", "stock": "#e8dfc6", "autoOpen": false,
+    "focus": [0, 1.1, -4], "view": {"portrait": {"pitch": 20, "dist": 11, "target": [0, 1.1, -4]}},
+    "testView": {"dist": 11, "target": [0, 1.1, -4]},
+    "lens": {"greenDesat": 0.14, "haze": "#4a4238", "hazeStart": 20, "hazeEnd": 52, "hazeAmount": 0.12, "exposure": 1.12, "contrast": 1.1, "saturation": 0.7, "focusBand": 1.2, "maxBlur": 2.2},
+    "light": {"key": "#f6e2b8", "keyIntensity": 2.5, "fill": "#6b7480", "fillIntensity": 0.8, "softness": 0.45}
+  },
+  "objects": [
+    {"part": "ground", "p": {"base": ["#6d6a60", "#7b786d", "#676457", "#79766a", "#5d5a50"], "stains": 18, "scratches": 26, "spot": {"x": 0, "z": -5, "color": "#ffd9a0", "alpha": 0.18}}},
+    {"part": "wall", "x": 0, "z": -15, "order": 60, "level": true, "p": {"w": 14, "h": 7, "color": "#6c6a63", "windows": {"n": 3, "w": 1.3, "h": 1, "y": 3, "gap": 1.9, "top": "#ffe4b0", "bottom": "#b39a6c"}}},
+    {"part": "card", "x": -1.6, "z": -7, "order": 30, "p": {"w": 0.42, "h": 0.3, "y": 2.3, "color": "#e6cf9a"}},
+    {"part": "card", "x": -0.8, "z": -6.5, "order": 29, "p": {"w": 0.42, "h": 0.3, "y": 1.9, "color": "#b08a72"}},
+    {"part": "card", "x": 0, "z": -6, "order": 28, "p": {"w": 0.42, "h": 0.3, "y": 2.5, "color": "#8fa6b8"}},
+    {"part": "card", "x": 0.8, "z": -6.5, "order": 27, "p": {"w": 0.42, "h": 0.3, "y": 1.8, "color": "#b08a72"}},
+    {"part": "card", "x": 1.6, "z": -7, "order": 26, "p": {"w": 0.42, "h": 0.3, "y": 2.2, "color": "#e6cf9a"}},
+    {"part": "card", "x": -1.2, "z": -4, "order": 24, "p": {"w": 0.42, "h": 0.3, "y": 1.4, "color": "#8fa6b8"}},
+    {"part": "card", "x": -0.4, "z": -4, "order": 23, "p": {"w": 0.42, "h": 0.3, "y": 1.7, "color": "#b08a72"}},
+    {"part": "card", "x": 0.4, "z": -4, "order": 22, "p": {"w": 0.42, "h": 0.3, "y": 1.3, "color": "#e6cf9a"}},
+    {"part": "card", "x": 1.2, "z": -4, "order": 21, "p": {"w": 0.42, "h": 0.3, "y": 1.6, "color": "#8fa6b8"}},
+    {"part": "figure", "x": -1.1, "z": -2.4, "order": 10, "p": {"pose": "stand", "cloth": "#4a5b6b", "clothPale": "#6a7b8c"}},
+    {"part": "figure", "x": 1.1, "z": -2.8, "order": 11, "p": {"pose": "stand", "cloth": "#6a5c46", "clothPale": "#8a7c60"}}
+  ],
+  "duration": 20,
+  "camera": {"from": {"dist": 11, "pitch": 20}, "to": {"dist": 12.2, "pitch": 21}, "ease": "smooth"}
+}

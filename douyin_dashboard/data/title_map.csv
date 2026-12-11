@@ -1,0 +1,6 @@
+﻿发布时间,video_id,备注
+# 人工对应表：pipeline 自动关联失败时，在这里指定作品对应的生产清单。
+# 发布时间格式 YYYY-MM-DD HH:MM（与 data/douyin/snapshot_*.csv 的「发布时间」前16位一致）。
+# video_id 取 manifest 文件名去掉 .manifest.json，例如 20261210-01。
+# 只在「待人工对应」清单里的作品才需要填；「无生产清单」的作品填了也没用（根本没有 manifest）。
+# 以 # 开头的行会被忽略。

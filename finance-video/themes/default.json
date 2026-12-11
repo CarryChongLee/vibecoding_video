@@ -1,0 +1,11 @@
+{
+  "backgroundColor": "#0B1020",
+  "textColor": "#FFFFFF",
+  "accentColor": "#4CC9F0",
+  "positiveColor": "#26C281",
+  "negativeColor": "#F25F5C",
+  "fontFamily": "sans-serif",
+  "cardStyle": "flat",
+  "titleSize": 72,
+  "bodySize": 36
+}

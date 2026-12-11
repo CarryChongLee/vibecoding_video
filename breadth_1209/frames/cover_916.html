@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>12/09 收盘 · 又弱，又窄 · 9:16 竖版封面</title>
+<link rel="stylesheet" href="../theme.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);
+  font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;
+  color:var(--text);-webkit-font-smoothing:antialiased}
+.bg{position:absolute;inset:0;background:var(--bg-radial)}
+.grid{position:absolute;inset:0;opacity:.42;background-image:
+  linear-gradient(var(--line-soft) 1px,transparent 1px),
+  linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:96px 96px}
+/* 9:16 三段式：角标 10% / 悖论视觉 10–45% / 钩子 50–88%。上下硬留平台 UI 层 */
+.kicker{position:absolute;left:96px;top:200px;font-size:26px;font-weight:800;
+  letter-spacing:.24em;color:var(--signal)}
+.paradox{position:absolute;left:96px;right:96px;top:350px;display:flex;flex-direction:column;gap:56px}
+.p{display:flex;flex-direction:column;gap:14px}
+.p .lab{font-size:28px;color:var(--text-dim);letter-spacing:.04em}
+.p .num{font-size:118px;font-weight:900;line-height:1;letter-spacing:-.035em}
+.p .num .u{font-size:52px;color:var(--text-dim);letter-spacing:0;margin-left:12px}
+.p.hot .num{color:var(--signal)}
+.split{position:absolute;left:96px;right:96px;top:810px;height:4px;
+  background:linear-gradient(90deg,var(--signal),transparent);opacity:.7}
+.hook{position:absolute;left:96px;right:96px;top:960px;
+  font-size:140px;font-weight:900;line-height:1.16;letter-spacing:-.02em}
+.hook .em{color:var(--signal)}
+.foot{position:absolute;left:96px;right:96px;bottom:210px;
+  font-size:28px;color:var(--text-faint);letter-spacing:.04em;line-height:1.5}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="kicker">12/09 收盘 · A 股宽度复盘</div>
+<div class="paradox" data-slot="paradox">
+  <div class="p">
+    <span class="lab">传媒 · MA20 宽度</span>
+    <div class="num">14.7<span class="u">%</span></div>
+  </div>
+  <div class="p hot">
+    <span class="lab">计算机 · MA20 宽度</span>
+    <div class="num">69<span class="u">%</span></div>
+  </div>
+</div>
+<div class="split"></div>
+<div class="hook" data-slot="hook">
+  现在不缺方向<br>缺的是<span class="em">宽度</span>
+</div>
+<div class="foot" data-slot="foot">993 涨 / 4140 跌 · 20 日线宽度 39.33%<br>又弱，又窄</div>
+</body>
+</html>

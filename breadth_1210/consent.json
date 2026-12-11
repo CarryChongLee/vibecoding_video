@@ -1,0 +1,38 @@
+{
+  "_note": "确认点记录：全部沿用 12/09 已拍板选项 + 本次明确的抖音竖版交付；duration 待 TTS 实测后更新。",
+  "theme": {
+    "choice": "素白 mono：accent #FFFFFF / signal #E24B4A；A股涨红跌绿语义槽单独重映射（涨 #E24B4A / 跌 #3D9B7A）",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "style": {
+    "choice": "NYT 风数据图表帧 + 瑞士网格数据帧（2 种风格轮换）",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "form": {
+    "choice": "主视觉 + 章节讲解：论点 / 盘中回落 / 宽度三证据 / 操作结论，13 场景",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "voice": {
+    "choice": "edge / zh-CN-YunjianNeural（云健）rate +8%；百分数与点位汉字化送 TTS 防误读，画面保留阿拉伯数字",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "duration_sec": {
+    "choice": "按 TTS 实测对齐 110.73 秒 / 3322 帧，文案一字不删",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "cover": {
+    "choice": "9:16 竖版封面，金句「宽而弱：谁笑到了收盘」；抖音投放",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  },
+  "render_channel": {
+    "choice": "png-fast + balanced：1080×1920 / 30fps / 180° 快门运动模糊 / crf18；多进程渲染",
+    "decided_by": "user",
+    "at": "2026-12-10T07:36:53Z"
+  }
+}

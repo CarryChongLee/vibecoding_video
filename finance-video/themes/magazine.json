@@ -1,0 +1,11 @@
+{
+  "backgroundColor": "#f5f0e8",
+  "textColor": "#333333",
+  "accentColor": "#B4493B",
+  "positiveColor": "#2E7D5B",
+  "negativeColor": "#8B1E1E",
+  "fontFamily": "Georgia, 'Noto Serif SC', serif",
+  "cardStyle": "bordered",
+  "titleSize": 72,
+  "bodySize": 36
+}

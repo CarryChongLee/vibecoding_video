@@ -1,0 +1,7 @@
+[capture&size=1280x720] build 1175 ms, pieces 100, 302 prints 623 ms (2.9 Mpx) | frame 1280x720, fovY 26.0, mag 1.00, print x1.00
+       123 ms    20 x    6.1 ms  buildWorld scene.js:205
+       121 ms    72 x    1.7 ms  houseOf scene.js:107
+        85 ms    32 x    2.7 ms  banner scene.js:125
+        61 ms    40 x    1.5 ms  stall scene.js:172
+        61 ms    18 x    3.4 ms  KINDS scene.js:238
+  -> frames\overview.png  (105 standing cards in frame)

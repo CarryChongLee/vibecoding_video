@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>outro</title>
+<link rel="stylesheet" href="../theme.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--bg-0);
+  font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;
+  color:var(--text);-webkit-font-smoothing:antialiased}
+.bg{position:absolute;inset:0;background:var(--bg-radial)}
+.grid{position:absolute;inset:0;opacity:.55;background-image:
+  linear-gradient(var(--line-soft) 1px,transparent 1px),
+  linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:96px 96px}
+.kicker{position:absolute;left:120px;top:78px;font-size:24px;font-weight:800;
+  letter-spacing:.3em;color:var(--signal)}
+.chap{position:absolute;right:120px;top:80px;font-size:22px;letter-spacing:.2em;color:var(--text-faint)}
+.stage{position:absolute;left:120px;right:120px;top:170px;bottom:190px;
+  display:flex;flex-direction:column;justify-content:center;gap:24px}
+.hero{font-size:246px;font-weight:900;line-height:1;letter-spacing:-.045em}
+.hero .u{font-size:96px;color:var(--signal);letter-spacing:0}
+.big{font-size:74px;font-weight:800;line-height:1.34}
+.huge{font-size:118px;font-weight:900;line-height:1.22}
+.em{color:var(--signal)}
+.sub{font-size:33px;color:var(--text-dim);line-height:1.6}
+.note{font-size:26px;color:var(--text-faint);line-height:1.6;
+  border-left:4px solid var(--signal);padding-left:22px}
+.hr{height:4px;width:400px;background:var(--signal);transform-origin:left center}
+.metrics{display:flex;gap:26px}
+.m{flex:1;background:var(--card-bg);border:1px solid var(--line);border-radius:14px;
+  padding:24px 30px;display:flex;flex-direction:column;gap:10px}
+.m b{font-size:62px;font-weight:900;line-height:1}
+.m span{font-size:24px;color:var(--text-dim)}
+.m.down b{color:var(--down)}
+.bars{display:flex;flex-direction:column;gap:18px}
+.brow{display:flex;align-items:center;gap:24px;font-size:28px}
+.brow>span{width:150px;color:var(--text-dim)}
+.brow b{width:130px;text-align:right;font-size:38px;font-weight:900}
+.bar{flex:1;height:20px;background:var(--accent-soft);border:1px solid var(--line);
+  border-radius:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--signal);transform-origin:left center}
+.w19 i{width:19%}.w93 i{width:93%}.w69 i{width:69%}.w31 i{width:31%}.w15 i{width:15%}
+.range{display:flex;gap:20px;align-items:stretch}
+.tick{flex:1;background:var(--card-bg);border:1px solid var(--line);border-radius:16px;
+  padding:26px 30px;display:flex;flex-direction:column;gap:12px}
+.tick b{font-size:72px;font-weight:900;line-height:1}
+.tick span{font-size:24px;color:var(--text-dim)}
+.tick.mid{border-color:var(--signal)}
+.tick.mid b{color:var(--signal)}
+.tbl{display:flex;flex-direction:column;gap:9px}
+.tr{display:flex;align-items:center;gap:24px;background:var(--card-bg);
+  border:1px solid var(--line);border-radius:10px;padding:14px 26px;font-size:29px}
+.tr span{flex:1;color:var(--text-dim)}
+.tr b{width:170px;text-align:right;font-weight:900;font-size:35px}
+.checks{display:flex;flex-direction:column;gap:16px}
+.c{display:flex;gap:26px;align-items:flex-start;background:var(--card-bg);
+  border:1px solid var(--line);border-left:5px solid var(--signal);border-radius:12px;padding:20px 28px}
+.c b{font-size:42px;color:var(--signal);font-weight:900}
+.c span{font-size:29px;line-height:1.5}
+
+/* ===== 9:16 竖版重排（抖音投放）=====
+ * 采用「后置覆盖」而非改写上面的横屏规则：删掉本段 + 把 project.json 改回
+ * 1920×1080 即可一键回到横版；SCENES 内容与节拍引用完全不变。
+ * 布局约束：右侧 150px 让开抖音交互栏；顶部 210px 让开平台信息层；
+ * 内容底边 ≤ y1350，字幕带抬到 y1500 附近，底部 360px 留给标题栏。 */
+html,body{width:1080px;height:1920px}
+.kicker{left:80px;top:210px;font-size:26px;letter-spacing:.24em}
+.chap{right:150px;top:212px;font-size:21px}
+.stage{left:80px;right:150px;top:310px;bottom:570px;gap:34px}
+.hero{font-size:168px}
+.hero .u{font-size:62px}
+.big{font-size:50px}
+.huge{font-size:72px}
+.sub{font-size:30px}
+.note{font-size:26px;padding-left:20px}
+.hr{width:300px}
+/* 横向多栏一律改竖排堆叠：窄画幅放不下并排卡片 */
+.metrics{flex-direction:column;gap:16px}
+.m{flex:none;flex-direction:row;align-items:baseline;justify-content:space-between;
+  padding:18px 28px;gap:20px}
+.m b{font-size:56px}
+.m span{font-size:26px;text-align:right}
+.bars{gap:20px}
+.brow{gap:18px;font-size:26px}
+.brow>span{width:110px}
+.brow b{width:150px;font-size:32px}
+.bar{height:18px}
+.range{flex-direction:column;gap:14px}
+.tick{flex:none;flex-direction:row;align-items:baseline;justify-content:space-between;
+  padding:18px 28px;gap:20px}
+.tick b{font-size:56px}
+.tick span{font-size:26px;text-align:right}
+.tbl{gap:10px}
+.tr{gap:16px;padding:14px 22px;font-size:27px}
+.tr b{width:120px;font-size:30px}
+.checks{gap:16px}
+.c{gap:20px;padding:18px 24px}
+.c b{font-size:40px}
+.c span{font-size:27px}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="kicker">一句话</div><div class="chap">13 / 收尾</div>
+<div class="stage">
+<div class="huge r1">宽度没回到一半之前</div>
+<div class="huge r2">别把少数股票的强</div>
+<div class="huge r3">当成<span class="em">整个市场的转向</span></div>
+<div class="sub r4">现在不缺方向，缺的是宽度</div>
+</div>
+<script src="../assets/gsap.min.js"></script>
+<script src="outro.beats.js"></script>
+<script>
+(function(){
+  if(!window.gsap){console.error('gsap missing');return;}
+  var tl = gsap.timeline({paused:true});
+  tl.fromTo('.kicker,.chap',{opacity:0,x:-22},{opacity:1,x:0,duration:.5,ease:'power3.out'},0.05);
+  tl.fromTo('.r1',{opacity:0,scale:.86,y:22},{opacity:1,scale:1,y:0,duration:.7,ease:'back.out(1.5)'},B("一句话："));
+  tl.fromTo('.r2',{opacity:0,scale:.86,y:22},{opacity:1,scale:1,y:0,duration:.7,ease:'back.out(1.5)'},B("宽度没回到一半之前，"));
+  tl.fromTo('.r3',{opacity:0,scale:.86,y:22},{opacity:1,scale:1,y:0,duration:.7,ease:'back.out(1.5)'},B("别把少数股票的强，"));
+  tl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B("当成整个市场的转向。"));
+  window.__tl = tl;
+  if(!window.__MG_RENDER__){requestAnimationFrame(function(){requestAnimationFrame(function(){tl.play(0);});});}
+})();
+</script>
+</body></html>

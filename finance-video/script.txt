@@ -1,0 +1,19 @@
+@scene s01|hook
+kicker: 市场观察
+headline: 宽度收窄的信号
+bigValue: 18.4%
+今天市场宽度明显收窄，上涨家数从七成降到四成。指数还在高位，但走强的品种越来越少。
+
+@scene s02|metric
+kicker: 三个数字
+headline: 赚钱效应退潮
+metric: 涨停家数|21|down
+metric: 胜率|38%|down
+metric: 中位数|-1.2%|down
+涨停家数只有二十一家，胜率跌破四成，中位数收益转负，说明赚钱效应正在退潮。
+
+@scene s03|cta
+kicker: 明日计划
+headline: 手痒的时候怎么办
+footer: 控制仓位，等待确认
+手痒的时候别乱动，动个锤子不如等信号确认。先把仓位降下来，再看有没有站上关键位。

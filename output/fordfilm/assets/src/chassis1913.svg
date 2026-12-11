@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <!-- 1913 Ford Model T 裸底盘 · 侧视（车头朝右）
+       这张 SVG 就是资产的母版：group 的顺序 = 纸片从后到前的顺序，data-paint = 每片的纸。
+       为什么要分层：一张单色剪影会把车架、发动机、座椅糊成一块白板（纸雕的读法靠"片与片之间"的落差）。
+       轮辐之间的空隙会被识别成真实孔洞，纸卡上就真的是镂空的。
+       同一片内的笔画必须彼此搭上，否则描出来只剩最大的那一块。 -->
+
+  <!-- ① 纵梁 + 后桥壳 + 踏板：底盘骨架，最靠后 -->
+  <g data-piece="base" data-paint="steel" fill="#000" stroke="#000">
+    <rect x="180" y="386" width="520" height="58" rx="26"/>
+    <rect x="150" y="372" width="900" height="22" rx="8"/>
+    <rect x="566" y="386" width="26" height="34" rx="6"/>
+  </g>
+
+  <!-- ② 油箱 + 座椅：驾驶位 -->
+  <g data-piece="seat" data-paint="kraft" fill="#000" stroke="#000">
+    <rect x="252" y="300" width="66" height="92" rx="16"/>
+    <rect x="318" y="330" width="204" height="64" rx="12"/>
+    <rect x="300" y="222" width="42" height="126" rx="16"/>
+  </g>
+
+  <!-- ③ 发动机 + 变速箱：车架中段那一坨 -->
+  <g data-piece="engine" data-paint="iron" fill="#000" stroke="#000">
+    <rect x="640" y="272" width="262" height="112" rx="10"/>
+    <rect x="600" y="352" width="120" height="46" rx="12"/>
+  </g>
+
+  <!-- ④ 后轮：外胎环 + 轮毂 + 五根辐条（辐条之间 = 自动识别的孔洞）
+       两轮各成一片 —— 一片只能是一个连通块，两轮画在同一组里会被当成两块、只剩最大那块。 -->
+  <g data-piece="wheel-rear" data-paint="iron" fill="#000" stroke="#000">
+    <g transform="translate(205,430)">
+      <circle r="135" fill="none" stroke-width="20"/>
+      <circle r="30"/>
+      <g stroke-width="11">
+        <line x1="0" y1="-130" x2="0" y2="130"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(36)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(72)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(108)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(144)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ⑤ 前轮 -->
+  <g data-piece="wheel-front" data-paint="iron" fill="#000" stroke="#000">
+    <g transform="translate(995,430)">
+      <circle r="135" fill="none" stroke-width="20"/>
+      <circle r="30"/>
+      <g stroke-width="11">
+        <line x1="0" y1="-130" x2="0" y2="130"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(36)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(72)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(108)"/>
+        <line x1="0" y1="-130" x2="0" y2="130" transform="rotate(144)"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ⑥ 转向柱 + 转向盘：悬空的环，靠柱子和座垫搭上 -->
+  <g data-piece="steer" data-paint="steel" fill="#000" stroke="#000">
+    <line x1="512" y1="262" x2="548" y2="378" stroke-width="17"/>
+    <line x1="470" y1="196" x2="512" y2="262" stroke-width="15"/>
+    <g transform="translate(470,196)">
+      <circle r="57" fill="none" stroke-width="15"/>
+      <circle r="15"/>
+      <g stroke-width="12">
+        <line x1="0" y1="0" x2="0" y2="-57"/>
+        <line x1="0" y1="0" x2="49" y2="28"/>
+        <line x1="0" y1="0" x2="-49" y2="28"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- ⑦ 散热器：车头的标志，最靠前 -->
+  <g data-piece="radiator" data-paint="brass" fill="#000" stroke="#000">
+    <rect x="898" y="238" width="88" height="146" rx="10"/>
+    <rect x="912" y="226" width="60" height="18" rx="6"/>
+  </g>
+</svg>

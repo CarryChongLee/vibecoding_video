@@ -1,0 +1,14 @@
+[capture&size=1280x720] build 1330 ms, pieces 135, 371 prints 728 ms (3.3 Mpx) | frame 1280x720, fovY 26.0, mag 1.00, print x1.00
+       119 ms    72 x    1.7 ms  houseOf scene.js:107
+       115 ms    20 x    5.7 ms  buildWorld scene.js:205
+        99 ms    42 x    2.3 ms  banner scene.js:125
+        87 ms    56 x    1.6 ms  stall scene.js:172
+        86 ms    28 x    3.1 ms  KINDS scene.js:238
+  -> frames\overview.png  (114 standing cards in frame)
+[capture&size=1280x720&diag=key] build 1222 ms, pieces 135, 371 prints 758 ms (3.3 Mpx) | frame 1280x720, fovY 26.0, mag 1.00, print x1.00
+       123 ms    20 x    6.2 ms  buildWorld scene.js:205
+       122 ms    72 x    1.7 ms  houseOf scene.js:107
+        98 ms    56 x    1.7 ms  stall scene.js:172
+        92 ms    42 x    2.2 ms  banner scene.js:125
+        89 ms    28 x    3.2 ms  KINDS scene.js:238
+  -> frames\key.png  (114 standing cards in frame)

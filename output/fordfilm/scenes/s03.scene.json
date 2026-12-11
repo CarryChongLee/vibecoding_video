@@ -1,0 +1,352 @@
+{
+  "title": "s03 · 芝加哥屠宰场：流水线不是福特发明的",
+  "note": "文案『流水线不是福特发明的。芝加哥的屠宰场，早就在这么干。福特只是把它搬进了汽车厂，然后做到了极致。』冷色吊轨朝镜头推进，悬挂胴体走同一条 conveyor；远处门洞里透出汽车厂的一台底盘，作为搬过去的伏笔。",
+  "stage": {
+    "bounds": {
+      "x0": -12,
+      "x1": 12,
+      "z0": -17,
+      "z1": 8
+    },
+    "ground": "#6d706c",
+    "stock": "#e8dfc6",
+    "autoOpen": false,
+    "focus": [
+      0,
+      1.1,
+      -3.8
+    ],
+    "view": {
+      "portrait": {
+        "pitch": 19,
+        "dist": 10.2,
+        "target": [
+          0,
+          1.05,
+          -3.8
+        ]
+      },
+      "landscape": {
+        "pitch": 20,
+        "dist": 14.6,
+        "target": [
+          0,
+          1.05,
+          -3.8
+        ]
+      }
+    },
+    "testView": {
+      "dist": 10.2,
+      "target": [
+        0,
+        1.05,
+        -3.8
+      ]
+    },
+    "lens": {
+      "greenDesat": 0.2,
+      "haze": "#3d4648",
+      "hazeStart": 18,
+      "hazeEnd": 50,
+      "hazeAmount": 0.14,
+      "exposure": 1.08,
+      "contrast": 1.16,
+      "saturation": 0.62,
+      "focusBand": 1.1,
+      "maxBlur": 2.4,
+      "aoTint": "#1a1f20"
+    },
+    "light": {
+      "key": "#e8edf0",
+      "keyIntensity": 2.5,
+      "fill": "#7b6b58",
+      "fillIntensity": 0.72,
+      "leak": "#8a5b32",
+      "softness": 0.55
+    }
+  },
+  "objects": [
+    {
+      "part": "ground",
+      "p": {
+        "bounds": {
+          "x0": -12,
+          "x1": 12,
+          "z0": -16,
+          "z1": 8
+        },
+        "base": [
+          "#5b605e",
+          "#6b6f6b",
+          "#555a58",
+          "#696d69",
+          "#4d5250"
+        ],
+        "tornColor": "#2f3231",
+        "tornAlpha": 0.24,
+        "stains": 34,
+        "scratches": 48,
+        "spot": {
+          "x": 0.9,
+          "z": -15.8,
+          "color": "#ffd9a0",
+          "alpha": 0.3
+        }
+      }
+    },
+    {
+      "part": "wall",
+      "x": 0,
+      "z": -17.6,
+      "order": 62,
+      "level": true,
+      "res": 1.6,
+      "edge": 0.07,
+      "p": {
+        "w": 14,
+        "h": 7.0,
+        "color": "#5f6668",
+        "windows": {
+          "n": 3,
+          "w": 1.35,
+          "h": 1.1,
+          "y": 3.15,
+          "gap": 2.0,
+          "top": "#ffe6b8",
+          "bottom": "#b79d70"
+        }
+      }
+    },
+    {
+      "part": "frame",
+      "x": 0,
+      "z": -15.8,
+      "order": 55,
+      "level": true,
+      "p": {
+        "halfW": 1.25,
+        "h": 3.0,
+        "cw": 0.16,
+        "beamH": 0.24,
+        "braceH": 0,
+        "color": "#343a3e",
+        "beamColor": "#3d4448",
+        "rod": 0.1
+      }
+    },
+    {
+      "part": "lamp",
+      "x": 0,
+      "z": -16.0,
+      "order": 54,
+      "level": true,
+      "p": {
+        "y": 2.4,
+        "top": 3.0,
+        "w": 0.45,
+        "glow": "#ffeec8",
+        "warm": "#d8a45e"
+      }
+    },
+    {
+      "part": "chassis",
+      "x": 0.95,
+      "z": -16.1,
+      "order": 53,
+      "level": true,
+      "p": {
+        "y": 0.1,
+        "L": 1.5,
+        "railColor": "#8d959a",
+        "rail": 0.2,
+        "hubR": 0.2,
+        "hubF": 0.18,
+        "upH": 0.3
+      }
+    },
+    {
+      "part": "overhead",
+      "x": 0,
+      "z": -14.5,
+      "order": 42,
+      "level": true,
+      "p": {
+        "y": 3.32,
+        "halfW": 1.3,
+        "color": "#3b4248"
+      }
+    },
+    {
+      "part": "overhead",
+      "x": 0,
+      "z": -10.0,
+      "order": 38,
+      "level": true,
+      "p": {
+        "y": 3.32,
+        "halfW": 1.3,
+        "color": "#3f464c"
+      }
+    },
+    {
+      "part": "overhead",
+      "x": 0,
+      "z": -5.5,
+      "order": 32,
+      "level": true,
+      "p": {
+        "y": 3.32,
+        "halfW": 1.3,
+        "color": "#434a50"
+      }
+    },
+    {
+      "part": "overhead",
+      "x": 0,
+      "z": -1.0,
+      "order": 26,
+      "level": true,
+      "p": {
+        "y": 3.32,
+        "halfW": 1.3,
+        "color": "#474e54"
+      }
+    },
+    {
+      "part": "carcass",
+      "x": -0.45,
+      "z": -15.0,
+      "order": 24,
+      "level": true,
+      "group": "meat",
+      "p": {
+        "top": 3.2,
+        "len": 1.12,
+        "w": 0.46,
+        "color": "#6e3a30",
+        "seam": "#b08a72"
+      }
+    },
+    {
+      "part": "carcass",
+      "x": -0.45,
+      "z": -10.5,
+      "order": 24,
+      "level": true,
+      "group": "meat",
+      "p": {
+        "top": 3.2,
+        "len": 1.12,
+        "w": 0.46,
+        "color": "#7a4234",
+        "seam": "#bd957a",
+        "seed": 3672
+      }
+    },
+    {
+      "part": "carcass",
+      "x": -0.45,
+      "z": -6.0,
+      "order": 24,
+      "level": true,
+      "group": "meat",
+      "p": {
+        "top": 3.2,
+        "len": 1.12,
+        "w": 0.46,
+        "color": "#6e3a30",
+        "seam": "#b08a72",
+        "seed": 3684
+      }
+    },
+    {
+      "part": "carcass",
+      "x": -0.45,
+      "z": -1.5,
+      "order": 24,
+      "level": true,
+      "group": "meat",
+      "p": {
+        "top": 3.2,
+        "len": 1.12,
+        "w": 0.46,
+        "color": "#7a4234",
+        "seam": "#bd957a",
+        "seed": 3696
+      }
+    },
+    {
+      "part": "figure",
+      "x": -1.02,
+      "z": -8.0,
+      "yaw": 0.25,
+      "scale": 0.96,
+      "order": 16,
+      "group": "men",
+      "p": {
+        "pose": "stand",
+        "cloth": "#5a5142",
+        "clothPale": "#7a6f58",
+        "legColor": "#2f2b26"
+      }
+    },
+    {
+      "part": "figure",
+      "x": 1.05,
+      "z": -3.8,
+      "yaw": -0.3,
+      "scale": 0.9,
+      "order": 12,
+      "group": "men",
+      "p": {
+        "pose": "stand",
+        "cloth": "#6b6250",
+        "clothPale": "#8b8068",
+        "legColor": "#38332c"
+      }
+    },
+    {
+      "part": "figure",
+      "x": 0.92,
+      "z": -12.8,
+      "yaw": 0.52,
+      "scale": 0.92,
+      "order": 22,
+      "group": "men",
+      "p": {
+        "pose": "stand",
+        "cloth": "#2f3337",
+        "clothPale": "#4a5055",
+        "legColor": "#22262a"
+      }
+    }
+  ],
+  "motion": {
+    "beat": 2.4,
+    "move": 0.45,
+    "drives": [
+      {
+        "do": "conveyor",
+        "target": "meat",
+        "axis": "z",
+        "gap": 4.5,
+        "lo": -15.0,
+        "hi": 2.5,
+        "slope": 0.05
+      }
+    ]
+  },
+  "duration": 16,
+  "camera": {
+    "from": {
+      "dist": 10.4,
+      "pitch": 19.0
+    },
+    "to": {
+      "dist": 9.5,
+      "pitch": 17.5
+    },
+    "ease": "smooth"
+  }
+}

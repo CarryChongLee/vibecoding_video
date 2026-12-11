@@ -1,0 +1,110 @@
+/* =============================================================
+ * 口播气泡层样式（竖屏 9:16）
+ * 全部使用 vw / vh / em 相对单位：540 小样与 1080 正式版观感一致
+ * 安全区：底部 22% 与右侧 12% 不放任何内容
+ * 变量由 build_voice.js 注入的 <style id="voice-vars"> 覆盖
+ * ============================================================= */
+
+/* 原页面自带的标题 / HUD 一律隐藏；晕影 #vignette 保留 */
+#title, #hud { display: none !important; }
+
+#bub {
+  position: fixed;
+  left: var(--vb-left, 6vw);
+  right: var(--vb-right, 14vw);
+  top: var(--vb-top, 10vh);
+  z-index: 9;
+  box-sizing: border-box;
+  padding: 1.9vw 2.1vw 1.8vw;
+  font-family: "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
+  color: #3a2a18;
+  background: linear-gradient(180deg, #fcf4de, #f6e9c8);
+  border: max(2px, .26vw) solid #5a432a;
+  border-radius: 1.5vw 2.1vw 1.7vw 2.3vw;
+  box-shadow: 0 .6vw 0 -.15vw rgba(90, 67, 42, .28), 0 2vw 3.4vw rgba(60, 40, 20, .38);
+  transform-origin: 50% 100%;
+  will-change: transform, opacity;
+  pointer-events: none;
+  /* 初始不可见，之后每帧由 JS 直接写 transform / opacity */
+  opacity: 0;
+  transform: scale(.86) rotate(-1deg);
+}
+
+#bub::after {
+  content: "";
+  position: absolute;
+  left: 26%;
+  bottom: -1.35vw;
+  width: 2.3vw;
+  height: 2.3vw;
+  background: #f6e9c8;
+  border-right: max(2px, .26vw) solid #5a432a;
+  border-bottom: max(2px, .26vw) solid #5a432a;
+  transform: rotate(45deg) skew(8deg, 8deg);
+}
+
+#bub .tag {
+  font-size: 2.4vw;
+  letter-spacing: .3em;
+  color: #8a6a43;
+  margin-bottom: .8vw;
+  min-height: 1.4em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#bub .tx {
+  font-size: 4.5vw;
+  font-weight: 700;
+  line-height: 1.36;
+  /* keep-all：不在汉字之间断行，只在标点/空格处断，避免「成 / 交」这种拆词 */
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-break: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+#bub .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .85vw;
+  margin-top: 1.35vw;
+}
+
+#bub .chips span {
+  font: 600 2.8vw/1 "Songti SC", "Noto Serif SC", "STSong", "SimSun", serif;
+  padding: 1.25vw 2vw;
+  border-radius: .85vw;
+  color: #fff8e8;
+  white-space: nowrap;
+  box-shadow: 0 .22vw 0 rgba(60, 40, 20, .22);
+}
+
+#bub .chips .up { background: #b8352b; }      /* A 股习惯：红涨 */
+#bub .chips .down { background: #3d7a5c; }    /* 绿跌 */
+#bub .chips .neutral { background: #6b5537; }
+
+/* 安全区参考线：只在 scan / ?guide=1 时出现，成片不带 */
+#safeguide { position: fixed; inset: 0; z-index: 20; pointer-events: none; display: none; }
+#safeguide.on { display: block; }
+#safeguide i {
+  position: absolute;
+  border: 1px dashed rgba(214, 48, 48, .9);
+  background: rgba(214, 48, 48, .06);
+}
+#safeguide i.b { left: 0; right: 0; bottom: 0; height: 22%; }      /* 底部危险区 */
+#safeguide i.r { top: 0; bottom: 0; right: 0; width: 12%; }        /* 右侧危险区 */
+#safeguide em {
+  position: absolute;
+  font: 1.35vw/1 "SF Mono", Menlo, monospace;
+  color: #d63030;
+  background: rgba(255, 250, 240, .82);
+  padding: .3vw .5vw;
+  font-style: normal;
+}
+#safeguide em.b { left: 1vw; bottom: 21%; }
+#safeguide em.r { right: 12.6%; top: 1vw; }

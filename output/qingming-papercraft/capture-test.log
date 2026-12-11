@@ -1,0 +1,6 @@
+[capture&size=1280x720&test] build 419 ms, pieces 4, 19 prints 64 ms (0.5 Mpx) | frame 1280x720, fovY 26.0, mag 1.00, print x1.16
+        26 ms     1 x   26.4 ms  scene.js:192
+        26 ms    12 x    2.2 ms  houseOf scene.js:107
+         6 ms     4 x    1.5 ms  boat scene.js:166
+         6 ms     2 x    2.9 ms  banner scene.js:125
+  -> frames\test.png  (12 standing cards in frame)

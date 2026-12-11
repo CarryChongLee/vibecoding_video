@@ -1,0 +1,56 @@
+# ── 依赖 ───────────────────────────────────────────────────────────────
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 逐帧渲染产物 ───────────────────────────────────────────────────────
+# render/ 是逐帧 PNG 序列（约 33 GB），可由渲染管线重跑生成。
+render/
+render_169_backup/
+# frames/ 下的逐帧图（22 GB）同样是产物，可由 tools/frame.mjs、render-s01.mjs 等重建。
+# 注意：只排 output/*/frames/ 与根 frames/ 下的逐帧图，
+# 不排 breadth_*/frames/*.html（那是看板 density 计算读的一手材料，只有几 KB）。
+output/*/frames/
+/frames/
+
+# ── 构建产物 ───────────────────────────────────────────────────────────
+dist/
+build/
+# webpack 产物：每次构建 hash 都变，进库是持续的 diff 噪音，且可由
+# 源码 + package-lock.json 重建。package-lock.json 必须保留在库里。
+bundle*.js
+
+# ── 媒体资产（视频/音频）────────────────────────────────────────────────
+# 视频与音频体积大且可重新渲染。
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# ── 内置二进制工具链（317 MB，可重新下载）──────────────────────────────
+output/qingming-papercraft/bin/
+
+# ── 凭据（当前扫描未命中，保留规则以防将来误提交）──────────────────────
+.env
+.env.*
+*cookie*
+*token*
+*secret*
+*credential*
+*.key
+*.pem
+
+# ── 系统 ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── 噪音与临时文件 ─────────────────────────────────────────────────────
+# Obsidian 窗口布局：每次开窗都变，进库是纯 diff 噪音。
+# 其余 4 个配置（app/appearance/core-plugins/graph）保留。
+.obsidian/workspace.json
+# 临时脚本：需要时重写比找回更靠谱。
+.workbuddy/tmp/

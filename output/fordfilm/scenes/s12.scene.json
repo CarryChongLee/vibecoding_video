@@ -1,0 +1,26 @@
+{
+  "title": "E · 1914 五美元：把人留住",
+  "stage": {
+    "bounds": {"x0": -12, "x1": 12, "z0": -16, "z1": 8}, "ground": "#77756c", "stock": "#e8dfc6", "autoOpen": false,
+    "focus": [0, 1.1, -5], "view": {"portrait": {"pitch": 18, "dist": 10.8, "target": [0, 1.1, -5]}},
+    "testView": {"dist": 10.8, "target": [0, 1.1, -5]},
+    "lens": {"greenDesat": 0.08, "haze": "#4a4238", "hazeStart": 20, "hazeEnd": 52, "hazeAmount": 0.1, "exposure": 1.16, "contrast": 1.1, "saturation": 0.74, "focusBand": 1.15, "maxBlur": 2.2},
+    "light": {"key": "#f8ead0", "keyIntensity": 2.7, "fill": "#7a6c56", "fillIntensity": 0.9, "softness": 0.4}
+  },
+  "objects": [
+    {"part": "ground", "p": {"base": ["#6d6b62", "#7b796f", "#666459", "#78766b", "#5d5b52"], "stains": 18, "scratches": 26, "spot": {"x": 0, "z": -6, "color": "#ffdca0", "alpha": 0.26}}},
+    {"part": "wall", "x": 0, "z": -16, "order": 62, "level": true, "p": {"w": 14, "h": 7, "color": "#77756d", "windows": {"n": 3, "w": 1.4, "h": 1.1, "y": 3.1, "gap": 2, "top": "#ffeec8", "bottom": "#c1a878"}}},
+    {"part": "frame", "x": 0, "z": -12.5, "order": 52, "level": true, "p": {"halfW": 1.5, "h": 3, "cw": 0.17, "beamH": 0.24, "braceH": 0, "color": "#3e4142"}},
+    {"part": "lamp", "x": 0, "z": -12.5, "order": 50, "level": true, "p": {"y": 2.4, "top": 3, "w": 0.55, "glow": "#fff0cf", "warm": "#d9ab60"}},
+    {"part": "card", "x": -1.4, "z": -7, "order": 20, "p": {"w": 1.7, "h": 0.95, "y": 1.4, "color": "#4f7a5a"}},
+    {"part": "card", "x": 1.4, "z": -7, "order": 20, "p": {"w": 1.7, "h": 0.95, "y": 1.4, "color": "#4f7a5a"}},
+    {"part": "card", "x": 0, "z": -6.6, "order": 18, "p": {"w": 0.9, "h": 0.6, "y": 1.9, "color": "#8fb08a"}},
+    {"part": "figure", "x": -1.35, "z": -4.5, "order": 12, "p": {"pose": "stand", "cloth": "#5a5142", "clothPale": "#7a6f58"}},
+    {"part": "figure", "x": -0.45, "z": -4.8, "order": 13, "p": {"pose": "stand", "cloth": "#6b6250", "clothPale": "#8b8068"}},
+    {"part": "figure", "x": 0.45, "z": -5.2, "order": 14, "p": {"pose": "stand", "cloth": "#4a5b6b", "clothPale": "#6a7b8c"}},
+    {"part": "figure", "x": 1.35, "z": -4.6, "order": 12, "p": {"pose": "stand", "cloth": "#5a5142", "clothPale": "#7a6f58"}},
+    {"part": "figure", "x": 0.7, "z": -10.5, "order": 30, "p": {"pose": "stand", "cloth": "#2f3337", "clothPale": "#4a5055"}}
+  ],
+  "duration": 22,
+  "camera": {"from": {"dist": 10.8, "pitch": 18}, "to": {"dist": 9.8, "pitch": 16.5}, "ease": "smooth"}
+}

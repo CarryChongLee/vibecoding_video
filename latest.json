@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "generated_at": "2026-12-11 17:43:16",
+  "n_days": 3,
+  "n_days_formal": 7,
+  "is_test_caliber": true,
+  "caliber_banner": "测试口径 N=3 天，仅用于验证代码，不用于判断",
+  "config": {
+   "n_days": 3,
+   "n_days_formal": 7,
+   "maturity_slack_days": 7,
+   "baseline_window": 20,
+   "baseline_min": 5,
+   "fail_distribution_ratio": 0.5,
+   "fail_retention_ratio": 0.8,
+   "fail_jump_ratio": 1.3,
+   "fail_follow_ratio": 0.5,
+   "min_home_views_for_conv": 20,
+   "include_backfilled_in_groups": false,
+   "group_unlock_min": 20
+  },
+  "snapshot_files": [],
+  "latest_snapshot": null,
+  "days_since_fetch": null,
+  "works_total": 0,
+  "excluded": {
+   "自见": 0,
+   "图文": 0
+  },
+  "analyzable": 0,
+  "analyzable_linked": 0,
+  "sample_status": "样本不足",
+  "group_unlock_min": 20
+ },
+ "account": {
+  "daily": [],
+  "caliber": {
+   "status": "缺账号级数据",
+   "note": "data/account_daily.csv 为空，无法校验"
+  }
+ },
+ "overview": {
+  "total_play": 0,
+  "total_fans": 0,
+  "fans_per_1k_aggregate": null,
+  "fans_per_1k_median": null,
+  "aggregate_dominated_by": null,
+  "works": []
+ },
+ "works": [],
+ "funnel": [
+  {
+   "stage": "互动",
+   "title": "播放 → 互动",
+   "metric": "interaction_rate",
+   "metric_label": "互动率",
+   "rows": [],
+   "median": null,
+   "baseline_median": null,
+   "sample": 0,
+   "note": "样本不足，仅列出数值不做判断"
+  },
+  {
+   "stage": "涨粉",
+   "title": "播放 → 涨粉",
+   "metric": "fans_per_1k",
+   "metric_label": "每千播放涨粉",
+   "rows": [],
+   "median": null,
+   "baseline_median": null,
+   "sample": 0,
+   "note": "样本不足，仅列出数值不做判断"
+  },
+  {
+   "stage": "主页访问",
+   "title": "播放 → 主页访问",
+   "metric": "home_view_rate",
+   "metric_label": "主页访问率",
+   "rows": [],
+   "median": null,
+   "baseline_median": null,
+   "sample": 0,
+   "note": "样本不足，仅列出数值不做判断"
+  }
+ ],
+ "groups": {
+  "usable_n": 0,
+  "unlocked": false,
+  "locked_note": "可分析（成熟且已关联）作品 0 条 < 20 条，分组对比/好坏对比/失败类型分布/A-B 页暂不开放",
+  "by_dimension": {},
+  "best_quartile_cut": null,
+  "worst_quartile_cut": null,
+  "best": [],
+  "worst": [],
+  "fail_label_dist": {},
+  "ab_ready": []
+ },
+ "pending_manual": [],
+ "no_manifest": [],
+ "events": [],
+ "fetch_log": [],
+ "upcoming_maturity": []
+}

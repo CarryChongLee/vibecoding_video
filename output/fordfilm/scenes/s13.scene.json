@@ -1,0 +1,29 @@
+{
+  "title": "F · 福特主义：把活拆成小块",
+  "stage": {
+    "bounds": {"x0": -12, "x1": 12, "z0": -16, "z1": 8}, "ground": "#807d73", "stock": "#e8dfc6", "autoOpen": false,
+    "focus": [0, 1, -4], "view": {"portrait": {"pitch": 19, "dist": 10.5, "target": [0, 1, -4]}},
+    "testView": {"dist": 10.5, "target": [0, 1, -4]},
+    "lens": {"greenDesat": 0.12, "haze": "#4a4238", "hazeStart": 20, "hazeEnd": 52, "hazeAmount": 0.1, "exposure": 1.14, "contrast": 1.12, "saturation": 0.68, "focusBand": 1.2, "maxBlur": 2.2},
+    "light": {"key": "#f8efd8", "keyIntensity": 2.6, "fill": "#7a6c56", "fillIntensity": 0.9, "softness": 0.4}
+  },
+  "objects": [
+    {"part": "ground", "p": {"base": ["#6a6962", "#76756d", "#615f59", "#76756d", "#5a5953"], "stains": 22, "scratches": 34}},
+    {"part": "wall", "x": 0, "z": -15, "order": 60, "level": true, "p": {"w": 14, "h": 7, "color": "#7c7a72", "windows": {"n": 3, "w": 1.4, "h": 1.1, "y": 3, "gap": 1.9, "top": "#fff0cc", "bottom": "#c9b58c"}}},
+    {"part": "belt", "x": 0, "z": -4, "order": 30, "level": true, "p": {"len": 10, "y": 0.95, "legGap": 1.4}},
+    {"part": "plate", "x": -4, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": -2.4, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": -0.8, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": 0.8, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": 2.4, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": 4, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "card", "x": -1.8, "z": -7, "order": 26, "p": {"w": 0.5, "h": 0.35, "y": 1.8, "color": "#b08a72"}},
+    {"part": "card", "x": 0, "z": -7, "order": 26, "p": {"w": 0.5, "h": 0.35, "y": 2.1, "color": "#8fa6b8"}},
+    {"part": "card", "x": 1.8, "z": -7, "order": 26, "p": {"w": 0.5, "h": 0.35, "y": 1.8, "color": "#b08a72"}},
+    {"part": "figure", "x": -1.5, "z": -2.5, "order": 10, "p": {"pose": "screw", "cloth": "#4a5b6b", "clothPale": "#6a7b8c"}},
+    {"part": "figure", "x": 1.5, "z": -6, "order": 20, "p": {"pose": "screw", "cloth": "#6a5c46", "clothPale": "#8a7c60"}}
+  ],
+  "motion": {"beat": 1.4, "move": 0.55, "drives": [{"do": "conveyor", "target": "parts", "axis": "x", "span": 10}]},
+  "duration": 9,
+  "camera": {"from": {"dist": 10.5, "pitch": 19}, "to": {"dist": 9.6, "pitch": 17.5}, "ease": "smooth"}
+}

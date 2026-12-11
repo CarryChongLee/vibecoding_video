@@ -1,0 +1,2257 @@
+{
+  "video_id": "20261206-01",
+  "created_at": "2026-12-06T22:44:39+08:00",
+  "template_version": "1.0.0",
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": null
+  },
+  "published_title": "本周消息面 #个人炒股日记 #周末消息面",
+  "duration_sec": 314.04,
+  "script": {
+    "full_text": "大盘在涨\n你的账户却在亏\n问题出在哪\n答案藏在三组背离里\n先看宏观\n当前市场有三组拧巴\n出口很强内需很弱\n11月出口增速\n机构测算25%到36%\n口径差异大\n但方向一致\n高技术出口在爆发\n韩国对华出口\n暴增154%\n同期社零\n只增长0.4%\n内需几乎停摆\n第一处拧巴\n外面订单很火\n国内需求很冷\n第二组背离\n上游在涨价\n下游涨不动\n10月PPI上涨5.7%\n创2022年6月新高\n超过预期\n但CPI只有0.7%\n11月预计回落至0.4%附近\n工厂进货贵了\n东西卖不上价\n中游被两头挤\n第三组背离\n工业很强\n投资在塌\n工业增加值增长4.8%\n高技术制造增长17.6%\n装备制造增长10.6%\n结构分化到了极致\n固投累计下降8.6%\n地产下降22%\n11月PMI是49.4\n还在荣枯线下\n社融存量增7.2%\n前10月同比少增2.29万亿\n信用扩张乏力\nM1增4.4%\nM2增7.1%\n资金活化偏弱\n三组背离拼在一起\n解释了今年A股\n结构性行情\n能涨的只有外需加高端制造\n剩下是估值修复或红利防守\n中信叫杠铃中段\n说白了\n中间地带没机会\n底层变量是利率\n中国10年国债1.58%\n美国5.010%\n倒挂343个基点\n这么深倒挂下\n人民币6.66附近偏强\n靠的不是利差\n是出口顺差结汇\n这结构很脆弱\n一旦出口回落\n汇率支撑就松动\n说完宏观看政策\n政策底三层证据\n已经凑齐\n11月27号\n国常会提出\n优化类平准基金\n稳住市场\n首次给平准基金定性\n还点了国家队\n11月30号\n融资保证金下限\n100%降到80%\n当天融资余额增加572.6亿\n去年10月以来最大单日增幅\n央行报告提出\n保持流动性充裕\n增强市场稳定性\n12月1号\n大行下调同业活期利率\n1.4%到1.25%\n接下来还有\n政治局会议\n中央经济工作会议\n要分清\n政策底不等于市场底\n市场底不等于盈利底\n全A26到27年净利润预测\n还在下调\n这是硬约束\n第三块看资金\n三类资金\n方向不一致\n第一类是ETF\n稳定资金\n越跌越买\n专门托底\n10月净申购3900亿\n11月约4000亿\n合计8000亿\n这是9·24以来\n最大的季度流入\n第二类是两融\n杠杆资金\n追涨最脆弱\n融资余额\n2.106万亿升到2.187万亿\n11月27到12月3\n累计增加932亿\n两融占成交额11%\n年内高点\n第三类是外资\n12月首期\n净流入2.9亿美元\n只买银行和食品饮料\n卖电子3240万美元\n还有产业资本\n股东连续三周净增持\n算弱正向\n最关键的一组对冲\n来了\n融资盘加仓电子261.6亿\n通信84.8亿\n外资却在同期卖电子\n杠杆往最贵地方冲\n长线资金却在撤\n典型的顶部特征\n加上4号大跌\n两融大概率转负\n最后一块看海外\nAI叙事出现裂痕\n但还没塌\n英伟达推迟提交10-Q\n撤回内控结论和审计意见\n此前文件全部声明\n不应再被依赖\n董事会调查\n黄仁勋与Megaspeed\n前高管关系\nSEC关注\nOpenAI四季度营收\n低于内部目标20%\n年化500亿美元\nGPT6.2反响平平\n战略从扩用户\n转向短期营收\n为上市铺路\n市场反应很直接\n费城半导体跌6.40%\n韩国综指跌5.01%\n日经跌2.70%\n甲骨文5年CDS\n触及385bp创纪录\nCDS是违约保险\n反转信号出现\n12月5号\n特朗普支持黄仁勋\n美股暗盘\nAI硬科技\n集体拉升\n宏观还有滞胀信号\n11月非农-0.6万\n而市场预期\n是增加9万\n四块拼在一起\n逻辑就清楚了\n宏观是三组背离\n政策在托底\n资金在分歧\n海外叙事松动\n对普通人来说\n记住一句话\n结构性行情里\n涨的从来不是全部\n看清哪头有戏\n比猜指数更重要\n以上是数据梳理\n不构成投资建议",
+    "total_chars": 1325,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "大盘在涨",
+        "start_sec": 0.0,
+        "end_sec": 1.104,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "你的账户却在亏",
+        "start_sec": 1.104,
+        "end_sec": 2.747,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "问题出在哪",
+        "start_sec": 2.747,
+        "end_sec": 3.893,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "答案藏在三组背离里",
+        "start_sec": 3.893,
+        "end_sec": 5.59,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "先看宏观",
+        "start_sec": 6.06,
+        "end_sec": 7.156,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 5,
+        "text": "当前市场有三组拧巴",
+        "start_sec": 7.156,
+        "end_sec": 9.159,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 6,
+        "text": "出口很强内需很弱",
+        "start_sec": 9.159,
+        "end_sec": 10.909,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 7,
+        "text": "11月出口增速",
+        "start_sec": 11.39,
+        "end_sec": 12.927,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 8,
+        "text": "机构测算25%到36%",
+        "start_sec": 12.927,
+        "end_sec": 15.763,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 9,
+        "text": "口径差异大",
+        "start_sec": 15.763,
+        "end_sec": 16.99,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 10,
+        "text": "但方向一致",
+        "start_sec": 16.99,
+        "end_sec": 17.921,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 11,
+        "text": "高技术出口在爆发",
+        "start_sec": 18.39,
+        "end_sec": 20.005,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 12,
+        "text": "韩国对华出口",
+        "start_sec": 20.005,
+        "end_sec": 21.313,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 13,
+        "text": "暴增154%",
+        "start_sec": 21.313,
+        "end_sec": 23.026,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 14,
+        "text": "同期社零",
+        "start_sec": 23.5,
+        "end_sec": 24.59,
+        "role": null,
+        "scene_id": "m4"
+      },
+      {
+        "idx": 15,
+        "text": "只增长0.4%",
+        "start_sec": 24.59,
+        "end_sec": 26.522,
+        "role": null,
+        "scene_id": "m4"
+      },
+      {
+        "idx": 16,
+        "text": "内需几乎停摆",
+        "start_sec": 26.522,
+        "end_sec": 27.636,
+        "role": null,
+        "scene_id": "m4"
+      },
+      {
+        "idx": 17,
+        "text": "第一处拧巴",
+        "start_sec": 28.11,
+        "end_sec": 29.139,
+        "role": null,
+        "scene_id": "m5"
+      },
+      {
+        "idx": 18,
+        "text": "外面订单很火",
+        "start_sec": 29.139,
+        "end_sec": 30.47,
+        "role": null,
+        "scene_id": "m5"
+      },
+      {
+        "idx": 19,
+        "text": "国内需求很冷",
+        "start_sec": 30.47,
+        "end_sec": 31.556,
+        "role": null,
+        "scene_id": "m5"
+      },
+      {
+        "idx": 20,
+        "text": "第二组背离",
+        "start_sec": 32.03,
+        "end_sec": 33.001,
+        "role": null,
+        "scene_id": "m6"
+      },
+      {
+        "idx": 21,
+        "text": "上游在涨价",
+        "start_sec": 33.001,
+        "end_sec": 34.309,
+        "role": null,
+        "scene_id": "m6"
+      },
+      {
+        "idx": 22,
+        "text": "下游涨不动",
+        "start_sec": 34.309,
+        "end_sec": 35.225,
+        "role": null,
+        "scene_id": "m6"
+      },
+      {
+        "idx": 23,
+        "text": "10月PPI上涨5.7%",
+        "start_sec": 35.7,
+        "end_sec": 38.287,
+        "role": null,
+        "scene_id": "m7"
+      },
+      {
+        "idx": 24,
+        "text": "创2022年6月新高",
+        "start_sec": 38.287,
+        "end_sec": 40.058,
+        "role": null,
+        "scene_id": "m7"
+      },
+      {
+        "idx": 25,
+        "text": "超过预期",
+        "start_sec": 40.058,
+        "end_sec": 40.908,
+        "role": null,
+        "scene_id": "m7"
+      },
+      {
+        "idx": 26,
+        "text": "但CPI只有0.7%",
+        "start_sec": 41.38,
+        "end_sec": 43.883,
+        "role": null,
+        "scene_id": "m8"
+      },
+      {
+        "idx": 27,
+        "text": "11月预计回落至0.4%附近",
+        "start_sec": 43.883,
+        "end_sec": 46.425,
+        "role": null,
+        "scene_id": "m8"
+      },
+      {
+        "idx": 28,
+        "text": "工厂进货贵了",
+        "start_sec": 46.9,
+        "end_sec": 48.378,
+        "role": null,
+        "scene_id": "m9"
+      },
+      {
+        "idx": 29,
+        "text": "东西卖不上价",
+        "start_sec": 48.378,
+        "end_sec": 49.663,
+        "role": null,
+        "scene_id": "m9"
+      },
+      {
+        "idx": 30,
+        "text": "中游被两头挤",
+        "start_sec": 49.663,
+        "end_sec": 50.845,
+        "role": null,
+        "scene_id": "m9"
+      },
+      {
+        "idx": 31,
+        "text": "第三组背离",
+        "start_sec": 51.32,
+        "end_sec": 52.441,
+        "role": null,
+        "scene_id": "m10"
+      },
+      {
+        "idx": 32,
+        "text": "工业很强",
+        "start_sec": 52.441,
+        "end_sec": 53.483,
+        "role": null,
+        "scene_id": "m10"
+      },
+      {
+        "idx": 33,
+        "text": "投资在塌",
+        "start_sec": 53.483,
+        "end_sec": 54.404,
+        "role": null,
+        "scene_id": "m10"
+      },
+      {
+        "idx": 34,
+        "text": "工业增加值增长4.8%",
+        "start_sec": 54.87,
+        "end_sec": 57.459,
+        "role": null,
+        "scene_id": "m11"
+      },
+      {
+        "idx": 35,
+        "text": "高技术制造增长17.6%",
+        "start_sec": 57.459,
+        "end_sec": 59.928,
+        "role": null,
+        "scene_id": "m11"
+      },
+      {
+        "idx": 36,
+        "text": "装备制造增长10.6%",
+        "start_sec": 60.4,
+        "end_sec": 63.118,
+        "role": null,
+        "scene_id": "m11b"
+      },
+      {
+        "idx": 37,
+        "text": "结构分化到了极致",
+        "start_sec": 63.118,
+        "end_sec": 64.599,
+        "role": null,
+        "scene_id": "m11b"
+      },
+      {
+        "idx": 38,
+        "text": "固投累计下降8.6%",
+        "start_sec": 65.08,
+        "end_sec": 67.439,
+        "role": null,
+        "scene_id": "m12"
+      },
+      {
+        "idx": 39,
+        "text": "地产下降22%",
+        "start_sec": 67.439,
+        "end_sec": 69.104,
+        "role": null,
+        "scene_id": "m12"
+      },
+      {
+        "idx": 40,
+        "text": "11月PMI是49.4",
+        "start_sec": 69.57,
+        "end_sec": 71.907,
+        "role": null,
+        "scene_id": "m12b"
+      },
+      {
+        "idx": 41,
+        "text": "还在荣枯线下",
+        "start_sec": 71.907,
+        "end_sec": 73.098,
+        "role": null,
+        "scene_id": "m12b"
+      },
+      {
+        "idx": 42,
+        "text": "社融存量增7.2%",
+        "start_sec": 73.57,
+        "end_sec": 75.73,
+        "role": null,
+        "scene_id": "m12c"
+      },
+      {
+        "idx": 43,
+        "text": "前10月同比少增2.29万亿",
+        "start_sec": 75.73,
+        "end_sec": 78.601,
+        "role": null,
+        "scene_id": "m12c"
+      },
+      {
+        "idx": 44,
+        "text": "信用扩张乏力",
+        "start_sec": 78.601,
+        "end_sec": 79.729,
+        "role": null,
+        "scene_id": "m12c"
+      },
+      {
+        "idx": 45,
+        "text": "M1增4.4%",
+        "start_sec": 80.2,
+        "end_sec": 82.007,
+        "role": null,
+        "scene_id": "m12d"
+      },
+      {
+        "idx": 46,
+        "text": "M2增7.1%",
+        "start_sec": 82.007,
+        "end_sec": 83.894,
+        "role": null,
+        "scene_id": "m12d"
+      },
+      {
+        "idx": 47,
+        "text": "资金活化偏弱",
+        "start_sec": 83.894,
+        "end_sec": 85.081,
+        "role": null,
+        "scene_id": "m12d"
+      },
+      {
+        "idx": 48,
+        "text": "三组背离拼在一起",
+        "start_sec": 85.55,
+        "end_sec": 87.21,
+        "role": null,
+        "scene_id": "m13"
+      },
+      {
+        "idx": 49,
+        "text": "解释了今年A股",
+        "start_sec": 87.21,
+        "end_sec": 88.599,
+        "role": null,
+        "scene_id": "m13"
+      },
+      {
+        "idx": 50,
+        "text": "结构性行情",
+        "start_sec": 88.599,
+        "end_sec": 89.64,
+        "role": null,
+        "scene_id": "m13"
+      },
+      {
+        "idx": 51,
+        "text": "能涨的只有外需加高端制造",
+        "start_sec": 90.11,
+        "end_sec": 92.831,
+        "role": null,
+        "scene_id": "m14"
+      },
+      {
+        "idx": 52,
+        "text": "剩下是估值修复或红利防守",
+        "start_sec": 92.831,
+        "end_sec": 95.239,
+        "role": null,
+        "scene_id": "m14"
+      },
+      {
+        "idx": 53,
+        "text": "中信叫杠铃中段",
+        "start_sec": 95.71,
+        "end_sec": 97.276,
+        "role": null,
+        "scene_id": "m15"
+      },
+      {
+        "idx": 54,
+        "text": "说白了",
+        "start_sec": 97.276,
+        "end_sec": 98.109,
+        "role": null,
+        "scene_id": "m15"
+      },
+      {
+        "idx": 55,
+        "text": "中间地带没机会",
+        "start_sec": 98.109,
+        "end_sec": 99.408,
+        "role": null,
+        "scene_id": "m15"
+      },
+      {
+        "idx": 56,
+        "text": "底层变量是利率",
+        "start_sec": 99.88,
+        "end_sec": 101.3,
+        "role": null,
+        "scene_id": "m16"
+      },
+      {
+        "idx": 57,
+        "text": "中国10年国债1.58%",
+        "start_sec": 101.3,
+        "end_sec": 103.962,
+        "role": null,
+        "scene_id": "m16"
+      },
+      {
+        "idx": 58,
+        "text": "美国5.010%",
+        "start_sec": 103.962,
+        "end_sec": 105.582,
+        "role": null,
+        "scene_id": "m16"
+      },
+      {
+        "idx": 59,
+        "text": "倒挂343个基点",
+        "start_sec": 106.05,
+        "end_sec": 108.0,
+        "role": null,
+        "scene_id": "m17"
+      },
+      {
+        "idx": 60,
+        "text": "这么深倒挂下",
+        "start_sec": 108.0,
+        "end_sec": 109.331,
+        "role": null,
+        "scene_id": "m17"
+      },
+      {
+        "idx": 61,
+        "text": "人民币6.66附近偏强",
+        "start_sec": 109.331,
+        "end_sec": 111.291,
+        "role": null,
+        "scene_id": "m17"
+      },
+      {
+        "idx": 62,
+        "text": "靠的不是利差",
+        "start_sec": 111.76,
+        "end_sec": 113.088,
+        "role": null,
+        "scene_id": "m18"
+      },
+      {
+        "idx": 63,
+        "text": "是出口顺差结汇",
+        "start_sec": 113.088,
+        "end_sec": 114.662,
+        "role": null,
+        "scene_id": "m18"
+      },
+      {
+        "idx": 64,
+        "text": "这结构很脆弱",
+        "start_sec": 114.662,
+        "end_sec": 115.794,
+        "role": null,
+        "scene_id": "m18"
+      },
+      {
+        "idx": 65,
+        "text": "一旦出口回落",
+        "start_sec": 116.26,
+        "end_sec": 117.641,
+        "role": null,
+        "scene_id": "m19"
+      },
+      {
+        "idx": 66,
+        "text": "汇率支撑就松动",
+        "start_sec": 117.641,
+        "end_sec": 118.987,
+        "role": null,
+        "scene_id": "m19"
+      },
+      {
+        "idx": 67,
+        "text": "说完宏观看政策",
+        "start_sec": 119.46,
+        "end_sec": 121.077,
+        "role": null,
+        "scene_id": "p1"
+      },
+      {
+        "idx": 68,
+        "text": "政策底三层证据",
+        "start_sec": 121.077,
+        "end_sec": 122.744,
+        "role": null,
+        "scene_id": "p1"
+      },
+      {
+        "idx": 69,
+        "text": "已经凑齐",
+        "start_sec": 122.744,
+        "end_sec": 123.54,
+        "role": null,
+        "scene_id": "p1"
+      },
+      {
+        "idx": 70,
+        "text": "11月27号",
+        "start_sec": 124.01,
+        "end_sec": 125.2,
+        "role": null,
+        "scene_id": "p2"
+      },
+      {
+        "idx": 71,
+        "text": "国常会提出",
+        "start_sec": 125.2,
+        "end_sec": 126.404,
+        "role": null,
+        "scene_id": "p2"
+      },
+      {
+        "idx": 72,
+        "text": "优化类平准基金",
+        "start_sec": 126.404,
+        "end_sec": 128.059,
+        "role": null,
+        "scene_id": "p2"
+      },
+      {
+        "idx": 73,
+        "text": "稳住市场",
+        "start_sec": 128.059,
+        "end_sec": 128.789,
+        "role": null,
+        "scene_id": "p2"
+      },
+      {
+        "idx": 74,
+        "text": "首次给平准基金定性",
+        "start_sec": 129.26,
+        "end_sec": 131.19,
+        "role": null,
+        "scene_id": "p3"
+      },
+      {
+        "idx": 75,
+        "text": "还点了国家队",
+        "start_sec": 131.19,
+        "end_sec": 132.132,
+        "role": null,
+        "scene_id": "p3"
+      },
+      {
+        "idx": 76,
+        "text": "11月30号",
+        "start_sec": 132.6,
+        "end_sec": 133.977,
+        "role": null,
+        "scene_id": "p4"
+      },
+      {
+        "idx": 77,
+        "text": "融资保证金下限",
+        "start_sec": 133.977,
+        "end_sec": 135.528,
+        "role": null,
+        "scene_id": "p4"
+      },
+      {
+        "idx": 78,
+        "text": "100%降到80%",
+        "start_sec": 135.528,
+        "end_sec": 137.652,
+        "role": null,
+        "scene_id": "p4"
+      },
+      {
+        "idx": 79,
+        "text": "当天融资余额增加572.6亿",
+        "start_sec": 138.12,
+        "end_sec": 141.313,
+        "role": null,
+        "scene_id": "p5"
+      },
+      {
+        "idx": 80,
+        "text": "去年10月以来最大单日增幅",
+        "start_sec": 141.313,
+        "end_sec": 143.622,
+        "role": null,
+        "scene_id": "p5"
+      },
+      {
+        "idx": 81,
+        "text": "央行报告提出",
+        "start_sec": 144.09,
+        "end_sec": 145.463,
+        "role": null,
+        "scene_id": "p6"
+      },
+      {
+        "idx": 82,
+        "text": "保持流动性充裕",
+        "start_sec": 145.463,
+        "end_sec": 146.945,
+        "role": null,
+        "scene_id": "p6"
+      },
+      {
+        "idx": 83,
+        "text": "增强市场稳定性",
+        "start_sec": 146.945,
+        "end_sec": 148.34,
+        "role": null,
+        "scene_id": "p6"
+      },
+      {
+        "idx": 84,
+        "text": "12月1号",
+        "start_sec": 148.81,
+        "end_sec": 149.917,
+        "role": null,
+        "scene_id": "p7"
+      },
+      {
+        "idx": 85,
+        "text": "大行下调同业活期利率",
+        "start_sec": 149.917,
+        "end_sec": 152.22,
+        "role": null,
+        "scene_id": "p7"
+      },
+      {
+        "idx": 86,
+        "text": "1.4%到1.25%",
+        "start_sec": 152.22,
+        "end_sec": 154.499,
+        "role": null,
+        "scene_id": "p7"
+      },
+      {
+        "idx": 87,
+        "text": "接下来还有",
+        "start_sec": 154.97,
+        "end_sec": 156.003,
+        "role": null,
+        "scene_id": "p8"
+      },
+      {
+        "idx": 88,
+        "text": "政治局会议",
+        "start_sec": 156.003,
+        "end_sec": 157.253,
+        "role": null,
+        "scene_id": "p8"
+      },
+      {
+        "idx": 89,
+        "text": "中央经济工作会议",
+        "start_sec": 157.253,
+        "end_sec": 158.692,
+        "role": null,
+        "scene_id": "p8"
+      },
+      {
+        "idx": 90,
+        "text": "要分清",
+        "start_sec": 159.16,
+        "end_sec": 160.047,
+        "role": null,
+        "scene_id": "p9"
+      },
+      {
+        "idx": 91,
+        "text": "政策底不等于市场底",
+        "start_sec": 160.047,
+        "end_sec": 161.864,
+        "role": null,
+        "scene_id": "p9"
+      },
+      {
+        "idx": 92,
+        "text": "市场底不等于盈利底",
+        "start_sec": 161.864,
+        "end_sec": 163.432,
+        "role": null,
+        "scene_id": "p9"
+      },
+      {
+        "idx": 93,
+        "text": "全A26到27年净利润预测",
+        "start_sec": 163.9,
+        "end_sec": 166.733,
+        "role": null,
+        "scene_id": "p10"
+      },
+      {
+        "idx": 94,
+        "text": "还在下调",
+        "start_sec": 166.733,
+        "end_sec": 167.716,
+        "role": null,
+        "scene_id": "p10"
+      },
+      {
+        "idx": 95,
+        "text": "这是硬约束",
+        "start_sec": 167.716,
+        "end_sec": 168.642,
+        "role": null,
+        "scene_id": "p10"
+      },
+      {
+        "idx": 96,
+        "text": "第三块看资金",
+        "start_sec": 169.11,
+        "end_sec": 170.486,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 97,
+        "text": "三类资金",
+        "start_sec": 170.486,
+        "end_sec": 171.435,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 98,
+        "text": "方向不一致",
+        "start_sec": 171.435,
+        "end_sec": 172.428,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 99,
+        "text": "第一类是ETF",
+        "start_sec": 172.9,
+        "end_sec": 174.261,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 100,
+        "text": "稳定资金",
+        "start_sec": 174.261,
+        "end_sec": 175.268,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 101,
+        "text": "越跌越买",
+        "start_sec": 175.268,
+        "end_sec": 176.24,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 102,
+        "text": "专门托底",
+        "start_sec": 176.24,
+        "end_sec": 177.021,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 103,
+        "text": "10月净申购3900亿",
+        "start_sec": 177.5,
+        "end_sec": 179.695,
+        "role": null,
+        "scene_id": "f3"
+      },
+      {
+        "idx": 104,
+        "text": "11月约4000亿",
+        "start_sec": 179.695,
+        "end_sec": 181.049,
+        "role": null,
+        "scene_id": "f3"
+      },
+      {
+        "idx": 105,
+        "text": "合计8000亿",
+        "start_sec": 181.049,
+        "end_sec": 181.999,
+        "role": null,
+        "scene_id": "f3"
+      },
+      {
+        "idx": 106,
+        "text": "这是9·24以来",
+        "start_sec": 182.47,
+        "end_sec": 184.146,
+        "role": null,
+        "scene_id": "f4"
+      },
+      {
+        "idx": 107,
+        "text": "最大的季度流入",
+        "start_sec": 184.146,
+        "end_sec": 185.455,
+        "role": null,
+        "scene_id": "f4"
+      },
+      {
+        "idx": 108,
+        "text": "第二类是两融",
+        "start_sec": 185.93,
+        "end_sec": 187.137,
+        "role": null,
+        "scene_id": "f5"
+      },
+      {
+        "idx": 109,
+        "text": "杠杆资金",
+        "start_sec": 187.137,
+        "end_sec": 188.098,
+        "role": null,
+        "scene_id": "f5"
+      },
+      {
+        "idx": 110,
+        "text": "追涨最脆弱",
+        "start_sec": 188.098,
+        "end_sec": 189.344,
+        "role": null,
+        "scene_id": "f5"
+      },
+      {
+        "idx": 111,
+        "text": "融资余额",
+        "start_sec": 189.81,
+        "end_sec": 190.862,
+        "role": null,
+        "scene_id": "f6"
+      },
+      {
+        "idx": 112,
+        "text": "2.106万亿升到2.187万亿",
+        "start_sec": 190.862,
+        "end_sec": 194.024,
+        "role": null,
+        "scene_id": "f6"
+      },
+      {
+        "idx": 113,
+        "text": "11月27到12月3",
+        "start_sec": 194.49,
+        "end_sec": 196.513,
+        "role": null,
+        "scene_id": "f7"
+      },
+      {
+        "idx": 114,
+        "text": "累计增加932亿",
+        "start_sec": 196.513,
+        "end_sec": 198.252,
+        "role": null,
+        "scene_id": "f7"
+      },
+      {
+        "idx": 115,
+        "text": "两融占成交额11%",
+        "start_sec": 198.72,
+        "end_sec": 201.171,
+        "role": null,
+        "scene_id": "f8"
+      },
+      {
+        "idx": 116,
+        "text": "年内高点",
+        "start_sec": 201.171,
+        "end_sec": 201.901,
+        "role": null,
+        "scene_id": "f8"
+      },
+      {
+        "idx": 117,
+        "text": "第三类是外资",
+        "start_sec": 202.37,
+        "end_sec": 203.625,
+        "role": null,
+        "scene_id": "f9"
+      },
+      {
+        "idx": 118,
+        "text": "12月首期",
+        "start_sec": 203.625,
+        "end_sec": 204.759,
+        "role": null,
+        "scene_id": "f9"
+      },
+      {
+        "idx": 119,
+        "text": "净流入2.9亿美元",
+        "start_sec": 204.759,
+        "end_sec": 206.369,
+        "role": null,
+        "scene_id": "f9"
+      },
+      {
+        "idx": 120,
+        "text": "只买银行和食品饮料",
+        "start_sec": 206.84,
+        "end_sec": 208.676,
+        "role": null,
+        "scene_id": "f10"
+      },
+      {
+        "idx": 121,
+        "text": "卖电子3240万美元",
+        "start_sec": 208.676,
+        "end_sec": 210.899,
+        "role": null,
+        "scene_id": "f10"
+      },
+      {
+        "idx": 122,
+        "text": "还有产业资本",
+        "start_sec": 211.37,
+        "end_sec": 212.707,
+        "role": null,
+        "scene_id": "f11"
+      },
+      {
+        "idx": 123,
+        "text": "股东连续三周净增持",
+        "start_sec": 212.707,
+        "end_sec": 214.709,
+        "role": null,
+        "scene_id": "f11"
+      },
+      {
+        "idx": 124,
+        "text": "算弱正向",
+        "start_sec": 214.709,
+        "end_sec": 215.559,
+        "role": null,
+        "scene_id": "f11"
+      },
+      {
+        "idx": 125,
+        "text": "最关键的一组对冲",
+        "start_sec": 216.03,
+        "end_sec": 217.657,
+        "role": null,
+        "scene_id": "f12"
+      },
+      {
+        "idx": 126,
+        "text": "来了",
+        "start_sec": 217.657,
+        "end_sec": 218.257,
+        "role": null,
+        "scene_id": "f12"
+      },
+      {
+        "idx": 127,
+        "text": "融资盘加仓电子261.6亿",
+        "start_sec": 218.73,
+        "end_sec": 221.572,
+        "role": null,
+        "scene_id": "f13"
+      },
+      {
+        "idx": 128,
+        "text": "通信84.8亿",
+        "start_sec": 221.572,
+        "end_sec": 223.051,
+        "role": null,
+        "scene_id": "f13"
+      },
+      {
+        "idx": 129,
+        "text": "外资却在同期卖电子",
+        "start_sec": 223.52,
+        "end_sec": 225.385,
+        "role": null,
+        "scene_id": "f14"
+      },
+      {
+        "idx": 130,
+        "text": "杠杆往最贵地方冲",
+        "start_sec": 225.86,
+        "end_sec": 227.709,
+        "role": null,
+        "scene_id": "f15"
+      },
+      {
+        "idx": 131,
+        "text": "长线资金却在撤",
+        "start_sec": 227.709,
+        "end_sec": 229.271,
+        "role": null,
+        "scene_id": "f15"
+      },
+      {
+        "idx": 132,
+        "text": "典型的顶部特征",
+        "start_sec": 229.271,
+        "end_sec": 230.69,
+        "role": null,
+        "scene_id": "f15"
+      },
+      {
+        "idx": 133,
+        "text": "加上4号大跌",
+        "start_sec": 231.16,
+        "end_sec": 232.617,
+        "role": null,
+        "scene_id": "f16"
+      },
+      {
+        "idx": 134,
+        "text": "两融大概率转负",
+        "start_sec": 232.617,
+        "end_sec": 233.902,
+        "role": null,
+        "scene_id": "f16"
+      },
+      {
+        "idx": 135,
+        "text": "最后一块看海外",
+        "start_sec": 234.37,
+        "end_sec": 235.864,
+        "role": null,
+        "scene_id": "o1"
+      },
+      {
+        "idx": 136,
+        "text": "AI叙事出现裂痕",
+        "start_sec": 235.864,
+        "end_sec": 237.658,
+        "role": null,
+        "scene_id": "o1"
+      },
+      {
+        "idx": 137,
+        "text": "但还没塌",
+        "start_sec": 237.658,
+        "end_sec": 238.357,
+        "role": null,
+        "scene_id": "o1"
+      },
+      {
+        "idx": 138,
+        "text": "英伟达推迟提交10-Q",
+        "start_sec": 238.83,
+        "end_sec": 240.916,
+        "role": null,
+        "scene_id": "o2"
+      },
+      {
+        "idx": 139,
+        "text": "撤回内控结论和审计意见",
+        "start_sec": 240.916,
+        "end_sec": 243.254,
+        "role": null,
+        "scene_id": "o2"
+      },
+      {
+        "idx": 140,
+        "text": "此前文件全部声明",
+        "start_sec": 243.73,
+        "end_sec": 245.674,
+        "role": null,
+        "scene_id": "o3"
+      },
+      {
+        "idx": 141,
+        "text": "不应再被依赖",
+        "start_sec": 245.674,
+        "end_sec": 246.742,
+        "role": null,
+        "scene_id": "o3"
+      },
+      {
+        "idx": 142,
+        "text": "董事会调查",
+        "start_sec": 247.21,
+        "end_sec": 248.363,
+        "role": null,
+        "scene_id": "o4"
+      },
+      {
+        "idx": 143,
+        "text": "黄仁勋与Megaspeed",
+        "start_sec": 248.363,
+        "end_sec": 249.798,
+        "role": null,
+        "scene_id": "o4"
+      },
+      {
+        "idx": 144,
+        "text": "前高管关系",
+        "start_sec": 249.798,
+        "end_sec": 251.048,
+        "role": null,
+        "scene_id": "o4"
+      },
+      {
+        "idx": 145,
+        "text": "SEC关注",
+        "start_sec": 251.048,
+        "end_sec": 251.921,
+        "role": null,
+        "scene_id": "o4"
+      },
+      {
+        "idx": 146,
+        "text": "OpenAI四季度营收",
+        "start_sec": 252.39,
+        "end_sec": 253.993,
+        "role": null,
+        "scene_id": "o5"
+      },
+      {
+        "idx": 147,
+        "text": "低于内部目标20%",
+        "start_sec": 253.993,
+        "end_sec": 255.793,
+        "role": null,
+        "scene_id": "o5"
+      },
+      {
+        "idx": 148,
+        "text": "年化500亿美元",
+        "start_sec": 256.27,
+        "end_sec": 257.844,
+        "role": null,
+        "scene_id": "o6"
+      },
+      {
+        "idx": 149,
+        "text": "GPT6.2反响平平",
+        "start_sec": 257.844,
+        "end_sec": 259.596,
+        "role": null,
+        "scene_id": "o6"
+      },
+      {
+        "idx": 150,
+        "text": "战略从扩用户",
+        "start_sec": 260.07,
+        "end_sec": 261.563,
+        "role": null,
+        "scene_id": "o7"
+      },
+      {
+        "idx": 151,
+        "text": "转向短期营收",
+        "start_sec": 261.563,
+        "end_sec": 263.09,
+        "role": null,
+        "scene_id": "o7"
+      },
+      {
+        "idx": 152,
+        "text": "为上市铺路",
+        "start_sec": 263.09,
+        "end_sec": 264.067,
+        "role": null,
+        "scene_id": "o7"
+      },
+      {
+        "idx": 153,
+        "text": "市场反应很直接",
+        "start_sec": 264.54,
+        "end_sec": 266.008,
+        "role": null,
+        "scene_id": "o8"
+      },
+      {
+        "idx": 154,
+        "text": "费城半导体跌6.40%",
+        "start_sec": 266.008,
+        "end_sec": 268.374,
+        "role": null,
+        "scene_id": "o8"
+      },
+      {
+        "idx": 155,
+        "text": "韩国综指跌5.01%",
+        "start_sec": 268.84,
+        "end_sec": 271.163,
+        "role": null,
+        "scene_id": "o9"
+      },
+      {
+        "idx": 156,
+        "text": "日经跌2.70%",
+        "start_sec": 271.163,
+        "end_sec": 272.821,
+        "role": null,
+        "scene_id": "o9"
+      },
+      {
+        "idx": 157,
+        "text": "甲骨文5年CDS",
+        "start_sec": 273.29,
+        "end_sec": 274.959,
+        "role": null,
+        "scene_id": "o10"
+      },
+      {
+        "idx": 158,
+        "text": "触及385bp创纪录",
+        "start_sec": 274.959,
+        "end_sec": 277.263,
+        "role": null,
+        "scene_id": "o10"
+      },
+      {
+        "idx": 159,
+        "text": "CDS是违约保险",
+        "start_sec": 277.263,
+        "end_sec": 278.639,
+        "role": null,
+        "scene_id": "o10"
+      },
+      {
+        "idx": 160,
+        "text": "反转信号出现",
+        "start_sec": 279.11,
+        "end_sec": 280.649,
+        "role": null,
+        "scene_id": "o11"
+      },
+      {
+        "idx": 161,
+        "text": "12月5号",
+        "start_sec": 280.649,
+        "end_sec": 281.761,
+        "role": null,
+        "scene_id": "o11"
+      },
+      {
+        "idx": 162,
+        "text": "特朗普支持黄仁勋",
+        "start_sec": 281.761,
+        "end_sec": 283.321,
+        "role": null,
+        "scene_id": "o11"
+      },
+      {
+        "idx": 163,
+        "text": "美股暗盘",
+        "start_sec": 283.79,
+        "end_sec": 284.91,
+        "role": null,
+        "scene_id": "o12"
+      },
+      {
+        "idx": 164,
+        "text": "AI硬科技",
+        "start_sec": 284.91,
+        "end_sec": 285.894,
+        "role": null,
+        "scene_id": "o12"
+      },
+      {
+        "idx": 165,
+        "text": "集体拉升",
+        "start_sec": 285.894,
+        "end_sec": 286.759,
+        "role": null,
+        "scene_id": "o12"
+      },
+      {
+        "idx": 166,
+        "text": "宏观还有滞胀信号",
+        "start_sec": 287.23,
+        "end_sec": 288.938,
+        "role": null,
+        "scene_id": "o13"
+      },
+      {
+        "idx": 167,
+        "text": "11月非农-0.6万",
+        "start_sec": 288.938,
+        "end_sec": 290.684,
+        "role": null,
+        "scene_id": "o13"
+      },
+      {
+        "idx": 168,
+        "text": "而市场预期",
+        "start_sec": 291.16,
+        "end_sec": 292.214,
+        "role": null,
+        "scene_id": "o14"
+      },
+      {
+        "idx": 169,
+        "text": "是增加9万",
+        "start_sec": 292.214,
+        "end_sec": 293.258,
+        "role": null,
+        "scene_id": "o14"
+      },
+      {
+        "idx": 170,
+        "text": "四块拼在一起",
+        "start_sec": 293.73,
+        "end_sec": 295.143,
+        "role": null,
+        "scene_id": "e1"
+      },
+      {
+        "idx": 171,
+        "text": "逻辑就清楚了",
+        "start_sec": 295.143,
+        "end_sec": 296.184,
+        "role": null,
+        "scene_id": "e1"
+      },
+      {
+        "idx": 172,
+        "text": "宏观是三组背离",
+        "start_sec": 296.65,
+        "end_sec": 298.2,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 173,
+        "text": "政策在托底",
+        "start_sec": 298.2,
+        "end_sec": 299.427,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 174,
+        "text": "资金在分歧",
+        "start_sec": 299.427,
+        "end_sec": 300.584,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 175,
+        "text": "海外叙事松动",
+        "start_sec": 300.584,
+        "end_sec": 301.77,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 176,
+        "text": "对普通人来说",
+        "start_sec": 302.24,
+        "end_sec": 303.434,
+        "role": null,
+        "scene_id": "e3"
+      },
+      {
+        "idx": 177,
+        "text": "记住一句话",
+        "start_sec": 303.434,
+        "end_sec": 304.32,
+        "role": null,
+        "scene_id": "e3"
+      },
+      {
+        "idx": 178,
+        "text": "结构性行情里",
+        "start_sec": 304.79,
+        "end_sec": 306.112,
+        "role": null,
+        "scene_id": "e4"
+      },
+      {
+        "idx": 179,
+        "text": "涨的从来不是全部",
+        "start_sec": 306.112,
+        "end_sec": 307.63,
+        "role": null,
+        "scene_id": "e4"
+      },
+      {
+        "idx": 180,
+        "text": "看清哪头有戏",
+        "start_sec": 308.1,
+        "end_sec": 309.385,
+        "role": null,
+        "scene_id": "e5"
+      },
+      {
+        "idx": 181,
+        "text": "比猜指数更重要",
+        "start_sec": 309.385,
+        "end_sec": 310.716,
+        "role": null,
+        "scene_id": "e5"
+      },
+      {
+        "idx": 182,
+        "text": "以上是数据梳理",
+        "start_sec": 311.19,
+        "end_sec": 312.654,
+        "role": null,
+        "scene_id": "e6"
+      },
+      {
+        "idx": 183,
+        "text": "不构成投资建议",
+        "start_sec": 312.654,
+        "end_sec": 313.917,
+        "role": null,
+        "scene_id": "e6"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "大盘在涨",
+    "first3s_chars": 16,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.71
+  },
+  "visual": {
+    "style": "A股市场消息面复盘",
+    "style_version": null,
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 6.06,
+        "asset_ids": [
+          "frames/hook.html",
+          "frames/hook.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m1",
+        "start_sec": 6.06,
+        "end_sec": 11.39,
+        "asset_ids": [
+          "frames/m1.html",
+          "frames/m1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m2",
+        "start_sec": 11.39,
+        "end_sec": 18.39,
+        "asset_ids": [
+          "frames/m2.html",
+          "frames/m2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m3",
+        "start_sec": 18.39,
+        "end_sec": 23.5,
+        "asset_ids": [
+          "frames/m3.html",
+          "frames/m3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m4",
+        "start_sec": 23.5,
+        "end_sec": 28.11,
+        "asset_ids": [
+          "frames/m4.html",
+          "frames/m4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m5",
+        "start_sec": 28.11,
+        "end_sec": 32.03,
+        "asset_ids": [
+          "frames/m5.html",
+          "frames/m5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m6",
+        "start_sec": 32.03,
+        "end_sec": 35.7,
+        "asset_ids": [
+          "frames/m6.html",
+          "frames/m6.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m7",
+        "start_sec": 35.7,
+        "end_sec": 41.38,
+        "asset_ids": [
+          "frames/m7.html",
+          "frames/m7.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m8",
+        "start_sec": 41.38,
+        "end_sec": 46.9,
+        "asset_ids": [
+          "frames/m8.html",
+          "frames/m8.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m9",
+        "start_sec": 46.9,
+        "end_sec": 51.32,
+        "asset_ids": [
+          "frames/m9.html",
+          "frames/m9.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m10",
+        "start_sec": 51.32,
+        "end_sec": 54.87,
+        "asset_ids": [
+          "frames/m10.html",
+          "frames/m10.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m11",
+        "start_sec": 54.87,
+        "end_sec": 60.4,
+        "asset_ids": [
+          "frames/m11.html",
+          "frames/m11.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m11b",
+        "start_sec": 60.4,
+        "end_sec": 65.08,
+        "asset_ids": [
+          "frames/m11b.html",
+          "frames/m11b.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m12",
+        "start_sec": 65.08,
+        "end_sec": 69.57,
+        "asset_ids": [
+          "frames/m12.html",
+          "frames/m12.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m12b",
+        "start_sec": 69.57,
+        "end_sec": 73.57,
+        "asset_ids": [
+          "frames/m12b.html",
+          "frames/m12b.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m12c",
+        "start_sec": 73.57,
+        "end_sec": 80.2,
+        "asset_ids": [
+          "frames/m12c.html",
+          "frames/m12c.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m12d",
+        "start_sec": 80.2,
+        "end_sec": 85.55,
+        "asset_ids": [
+          "frames/m12d.html",
+          "frames/m12d.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m13",
+        "start_sec": 85.55,
+        "end_sec": 90.11,
+        "asset_ids": [
+          "frames/m13.html",
+          "frames/m13.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m14",
+        "start_sec": 90.11,
+        "end_sec": 95.71,
+        "asset_ids": [
+          "frames/m14.html",
+          "frames/m14.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m15",
+        "start_sec": 95.71,
+        "end_sec": 99.88,
+        "asset_ids": [
+          "frames/m15.html",
+          "frames/m15.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m16",
+        "start_sec": 99.88,
+        "end_sec": 106.05,
+        "asset_ids": [
+          "frames/m16.html",
+          "frames/m16.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m17",
+        "start_sec": 106.05,
+        "end_sec": 111.76,
+        "asset_ids": [
+          "frames/m17.html",
+          "frames/m17.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m18",
+        "start_sec": 111.76,
+        "end_sec": 116.26,
+        "asset_ids": [
+          "frames/m18.html",
+          "frames/m18.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m19",
+        "start_sec": 116.26,
+        "end_sec": 119.46,
+        "asset_ids": [
+          "frames/m19.html",
+          "frames/m19.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p1",
+        "start_sec": 119.46,
+        "end_sec": 124.01,
+        "asset_ids": [
+          "frames/p1.html",
+          "frames/p1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p2",
+        "start_sec": 124.01,
+        "end_sec": 129.26,
+        "asset_ids": [
+          "frames/p2.html",
+          "frames/p2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p3",
+        "start_sec": 129.26,
+        "end_sec": 132.6,
+        "asset_ids": [
+          "frames/p3.html",
+          "frames/p3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p4",
+        "start_sec": 132.6,
+        "end_sec": 138.12,
+        "asset_ids": [
+          "frames/p4.html",
+          "frames/p4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p5",
+        "start_sec": 138.12,
+        "end_sec": 144.09,
+        "asset_ids": [
+          "frames/p5.html",
+          "frames/p5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p6",
+        "start_sec": 144.09,
+        "end_sec": 148.81,
+        "asset_ids": [
+          "frames/p6.html",
+          "frames/p6.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p7",
+        "start_sec": 148.81,
+        "end_sec": 154.97,
+        "asset_ids": [
+          "frames/p7.html",
+          "frames/p7.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p8",
+        "start_sec": 154.97,
+        "end_sec": 159.16,
+        "asset_ids": [
+          "frames/p8.html",
+          "frames/p8.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p9",
+        "start_sec": 159.16,
+        "end_sec": 163.9,
+        "asset_ids": [
+          "frames/p9.html",
+          "frames/p9.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "p10",
+        "start_sec": 163.9,
+        "end_sec": 169.11,
+        "asset_ids": [
+          "frames/p10.html",
+          "frames/p10.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f1",
+        "start_sec": 169.11,
+        "end_sec": 172.9,
+        "asset_ids": [
+          "frames/f1.html",
+          "frames/f1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f2",
+        "start_sec": 172.9,
+        "end_sec": 177.5,
+        "asset_ids": [
+          "frames/f2.html",
+          "frames/f2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f3",
+        "start_sec": 177.5,
+        "end_sec": 182.47,
+        "asset_ids": [
+          "frames/f3.html",
+          "frames/f3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f4",
+        "start_sec": 182.47,
+        "end_sec": 185.93,
+        "asset_ids": [
+          "frames/f4.html",
+          "frames/f4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f5",
+        "start_sec": 185.93,
+        "end_sec": 189.81,
+        "asset_ids": [
+          "frames/f5.html",
+          "frames/f5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f6",
+        "start_sec": 189.81,
+        "end_sec": 194.49,
+        "asset_ids": [
+          "frames/f6.html",
+          "frames/f6.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f7",
+        "start_sec": 194.49,
+        "end_sec": 198.72,
+        "asset_ids": [
+          "frames/f7.html",
+          "frames/f7.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f8",
+        "start_sec": 198.72,
+        "end_sec": 202.37,
+        "asset_ids": [
+          "frames/f8.html",
+          "frames/f8.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f9",
+        "start_sec": 202.37,
+        "end_sec": 206.84,
+        "asset_ids": [
+          "frames/f9.html",
+          "frames/f9.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f10",
+        "start_sec": 206.84,
+        "end_sec": 211.37,
+        "asset_ids": [
+          "frames/f10.html",
+          "frames/f10.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f11",
+        "start_sec": 211.37,
+        "end_sec": 216.03,
+        "asset_ids": [
+          "frames/f11.html",
+          "frames/f11.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f12",
+        "start_sec": 216.03,
+        "end_sec": 218.73,
+        "asset_ids": [
+          "frames/f12.html",
+          "frames/f12.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f13",
+        "start_sec": 218.73,
+        "end_sec": 223.52,
+        "asset_ids": [
+          "frames/f13.html",
+          "frames/f13.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f14",
+        "start_sec": 223.52,
+        "end_sec": 225.86,
+        "asset_ids": [
+          "frames/f14.html",
+          "frames/f14.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f15",
+        "start_sec": 225.86,
+        "end_sec": 231.16,
+        "asset_ids": [
+          "frames/f15.html",
+          "frames/f15.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f16",
+        "start_sec": 231.16,
+        "end_sec": 234.37,
+        "asset_ids": [
+          "frames/f16.html",
+          "frames/f16.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o1",
+        "start_sec": 234.37,
+        "end_sec": 238.83,
+        "asset_ids": [
+          "frames/o1.html",
+          "frames/o1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o2",
+        "start_sec": 238.83,
+        "end_sec": 243.73,
+        "asset_ids": [
+          "frames/o2.html",
+          "frames/o2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o3",
+        "start_sec": 243.73,
+        "end_sec": 247.21,
+        "asset_ids": [
+          "frames/o3.html",
+          "frames/o3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o4",
+        "start_sec": 247.21,
+        "end_sec": 252.39,
+        "asset_ids": [
+          "frames/o4.html",
+          "frames/o4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o5",
+        "start_sec": 252.39,
+        "end_sec": 256.27,
+        "asset_ids": [
+          "frames/o5.html",
+          "frames/o5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o6",
+        "start_sec": 256.27,
+        "end_sec": 260.07,
+        "asset_ids": [
+          "frames/o6.html",
+          "frames/o6.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o7",
+        "start_sec": 260.07,
+        "end_sec": 264.54,
+        "asset_ids": [
+          "frames/o7.html",
+          "frames/o7.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o8",
+        "start_sec": 264.54,
+        "end_sec": 268.84,
+        "asset_ids": [
+          "frames/o8.html",
+          "frames/o8.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o9",
+        "start_sec": 268.84,
+        "end_sec": 273.29,
+        "asset_ids": [
+          "frames/o9.html",
+          "frames/o9.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o10",
+        "start_sec": 273.29,
+        "end_sec": 279.11,
+        "asset_ids": [
+          "frames/o10.html",
+          "frames/o10.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o11",
+        "start_sec": 279.11,
+        "end_sec": 283.79,
+        "asset_ids": [
+          "frames/o11.html",
+          "frames/o11.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o12",
+        "start_sec": 283.79,
+        "end_sec": 287.23,
+        "asset_ids": [
+          "frames/o12.html",
+          "frames/o12.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o13",
+        "start_sec": 287.23,
+        "end_sec": 291.16,
+        "asset_ids": [
+          "frames/o13.html",
+          "frames/o13.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "o14",
+        "start_sec": 291.16,
+        "end_sec": 293.73,
+        "asset_ids": [
+          "frames/o14.html",
+          "frames/o14.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e1",
+        "start_sec": 293.73,
+        "end_sec": 296.65,
+        "asset_ids": [
+          "frames/e1.html",
+          "frames/e1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e2",
+        "start_sec": 296.65,
+        "end_sec": 302.24,
+        "asset_ids": [
+          "frames/e2.html",
+          "frames/e2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e3",
+        "start_sec": 302.24,
+        "end_sec": 304.79,
+        "asset_ids": [
+          "frames/e3.html",
+          "frames/e3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e4",
+        "start_sec": 304.79,
+        "end_sec": 308.1,
+        "asset_ids": [
+          "frames/e4.html",
+          "frames/e4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e5",
+        "start_sec": 308.1,
+        "end_sec": 311.19,
+        "asset_ids": [
+          "frames/e5.html",
+          "frames/e5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e6",
+        "start_sec": 311.19,
+        "end_sec": 314.04,
+        "asset_ids": [
+          "frames/e6.html",
+          "frames/e6.beats.js"
+        ],
+        "camera_move": null
+      }
+    ],
+    "cuts_per_min": 13.2,
+    "screen_text_density": null,
+    "cover": {
+      "type": "9:16+16:9+4:3"
+    }
+  },
+  "audio": {
+    "bgm": null,
+    "bgm_volume": null
+  },
+  "_schema_version": "3",
+  "_adopted_from_schema": "1.0.0",
+  "_adopted_at": "2026-12-11 20:41",
+  "_origin_file": "C:/Users/HUAWEI/Downloads/ashare-review.manifest.json",
+  "_project_slug": "ashare-review",
+  "_project_dir": null,
+  "_link_evidence": "口播稿开头「大盘在涨 / 你的账户却在亏 / 问题出在哪」+ 全篇三组背离/宏观消息面 ↔ 抖音标题「本周消息面 #周末消息面」；created_at 12-06 22:44 早于发布 23:31；时长 314.04s 与快照体裁「5min+视频」一致",
+  "published_at": "2026-12-06 23:31:00",
+  "title_source": "douyin_actual",
+  "title": {
+    "text": "本周消息面 #个人炒股日记 #周末消息面",
+    "chars": 18,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 2,
+    "style": null
+  },
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "云电脑 v1.0.0 manifest 无写稿阶段标签，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "lineage": {
+    "series_id": "ashare_review",
+    "parent_video_id": null
+  },
+  "experiment": null,
+  "douyin": {
+    "publish_time": "2026-12-06 23:31",
+    "genre": "5min+视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261211.csv"
+  }
+}

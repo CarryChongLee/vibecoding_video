@@ -1,0 +1,795 @@
+{
+  "video_id": "20261207-01",
+  "created_at": "2026-12-07T20:50:15+08:00",
+  "template_version": "1.0.0",
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": null
+  },
+  "published_title": "大盘在涨 你却在亏 #个人炒股日记",
+  "duration_sec": 92.27,
+  "script": {
+    "full_text": "指数没怎么跌\n我却高兴不起来\n为什么\n权重撑住了指数\n上证50只跌\n百分之零点零二\n中证1000跌\n百分之一点四八\n屏幕上的稳\n不是你账户的稳\n个股体感接近\n负百分之一点五\n所以我今天的判断是\n不是恐慌\n也不是见底\n是资金在换位置\n第一个反常\n航展开幕\n飞机制造跌\n百分之五点一四\n风偏收缩的时候\n事件催化容易兑现\n开幕反而成了出货点\n但我不把它当铁律\n只记下这个信号\n第二个反常\n创业板回吐\n百分之五十九\n科创50只回吐\n百分之三十一\n涨得最凶的\n先进入兑现期\n跌得少的\n反而要防补跌\n钱去了哪\n消费\n酒ETF量比2.04\n消费ETF量比2.93\n这是今天少数\n有真实买盘的地方\n但我不追\n低位补涨持续不过三天\n这是交易机会\n不是配置机会\n尾盘宽基ETF放量\n把指数拉回3600\n我的理解是\n它保证收盘好看\n不改变第二天开盘\n所以我今天没动\n三个观察点\n一个都没到\n159995看0.865\n562590看0.759\n粤电看收盘\n能不能进5.00到5.05\n到了先验证\n不到不动\n个人炒股日记\n不构成投资建议",
+    "total_chars": 396,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "指数没怎么跌",
+        "start_sec": 0.0,
+        "end_sec": 1.235,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "我却高兴不起来",
+        "start_sec": 1.235,
+        "end_sec": 2.52,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "为什么",
+        "start_sec": 2.52,
+        "end_sec": 3.226,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "权重撑住了指数",
+        "start_sec": 3.226,
+        "end_sec": 4.647,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "上证50只跌",
+        "start_sec": 5.12,
+        "end_sec": 6.571,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 5,
+        "text": "百分之零点零二",
+        "start_sec": 6.571,
+        "end_sec": 8.03,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 6,
+        "text": "中证1000跌",
+        "start_sec": 8.03,
+        "end_sec": 9.291,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 7,
+        "text": "百分之一点四八",
+        "start_sec": 9.291,
+        "end_sec": 10.528,
+        "role": null,
+        "scene_id": "m1"
+      },
+      {
+        "idx": 8,
+        "text": "屏幕上的稳",
+        "start_sec": 11.0,
+        "end_sec": 12.094,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 9,
+        "text": "不是你账户的稳",
+        "start_sec": 12.094,
+        "end_sec": 13.54,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 10,
+        "text": "个股体感接近",
+        "start_sec": 13.54,
+        "end_sec": 14.918,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 11,
+        "text": "负百分之一点五",
+        "start_sec": 14.918,
+        "end_sec": 16.134,
+        "role": null,
+        "scene_id": "m2"
+      },
+      {
+        "idx": 12,
+        "text": "所以我今天的判断是",
+        "start_sec": 16.6,
+        "end_sec": 18.532,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 13,
+        "text": "不是恐慌",
+        "start_sec": 18.532,
+        "end_sec": 19.631,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 14,
+        "text": "也不是见底",
+        "start_sec": 19.631,
+        "end_sec": 20.486,
+        "role": null,
+        "scene_id": "m3"
+      },
+      {
+        "idx": 15,
+        "text": "是资金在换位置",
+        "start_sec": 20.97,
+        "end_sec": 22.395,
+        "role": null,
+        "scene_id": "m4"
+      },
+      {
+        "idx": 16,
+        "text": "第一个反常",
+        "start_sec": 22.86,
+        "end_sec": 23.877,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 17,
+        "text": "航展开幕",
+        "start_sec": 23.877,
+        "end_sec": 24.896,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 18,
+        "text": "飞机制造跌",
+        "start_sec": 24.896,
+        "end_sec": 26.169,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 19,
+        "text": "百分之五点一四",
+        "start_sec": 26.169,
+        "end_sec": 27.443,
+        "role": null,
+        "scene_id": "f1"
+      },
+      {
+        "idx": 20,
+        "text": "风偏收缩的时候",
+        "start_sec": 27.91,
+        "end_sec": 29.294,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 21,
+        "text": "事件催化容易兑现",
+        "start_sec": 29.294,
+        "end_sec": 31.007,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 22,
+        "text": "开幕反而成了出货点",
+        "start_sec": 31.007,
+        "end_sec": 32.527,
+        "role": null,
+        "scene_id": "f2"
+      },
+      {
+        "idx": 23,
+        "text": "但我不把它当铁律",
+        "start_sec": 33.0,
+        "end_sec": 34.459,
+        "role": null,
+        "scene_id": "f3"
+      },
+      {
+        "idx": 24,
+        "text": "只记下这个信号",
+        "start_sec": 34.459,
+        "end_sec": 35.697,
+        "role": null,
+        "scene_id": "f3"
+      },
+      {
+        "idx": 25,
+        "text": "第二个反常",
+        "start_sec": 36.17,
+        "end_sec": 37.247,
+        "role": null,
+        "scene_id": "g1"
+      },
+      {
+        "idx": 26,
+        "text": "创业板回吐",
+        "start_sec": 37.247,
+        "end_sec": 38.439,
+        "role": null,
+        "scene_id": "g1"
+      },
+      {
+        "idx": 27,
+        "text": "百分之五十九",
+        "start_sec": 38.439,
+        "end_sec": 39.724,
+        "role": null,
+        "scene_id": "g1"
+      },
+      {
+        "idx": 28,
+        "text": "科创50只回吐",
+        "start_sec": 39.724,
+        "end_sec": 41.24,
+        "role": null,
+        "scene_id": "g1"
+      },
+      {
+        "idx": 29,
+        "text": "百分之三十一",
+        "start_sec": 41.24,
+        "end_sec": 42.32,
+        "role": null,
+        "scene_id": "g1"
+      },
+      {
+        "idx": 30,
+        "text": "涨得最凶的",
+        "start_sec": 42.79,
+        "end_sec": 43.969,
+        "role": null,
+        "scene_id": "g2"
+      },
+      {
+        "idx": 31,
+        "text": "先进入兑现期",
+        "start_sec": 43.969,
+        "end_sec": 45.098,
+        "role": null,
+        "scene_id": "g2"
+      },
+      {
+        "idx": 32,
+        "text": "跌得少的",
+        "start_sec": 45.57,
+        "end_sec": 46.483,
+        "role": null,
+        "scene_id": "g3"
+      },
+      {
+        "idx": 33,
+        "text": "反而要防补跌",
+        "start_sec": 46.483,
+        "end_sec": 47.496,
+        "role": null,
+        "scene_id": "g3"
+      },
+      {
+        "idx": 34,
+        "text": "钱去了哪",
+        "start_sec": 47.97,
+        "end_sec": 48.861,
+        "role": null,
+        "scene_id": "c1"
+      },
+      {
+        "idx": 35,
+        "text": "消费",
+        "start_sec": 48.861,
+        "end_sec": 49.461,
+        "role": null,
+        "scene_id": "c1"
+      },
+      {
+        "idx": 36,
+        "text": "酒ETF量比2.04",
+        "start_sec": 49.93,
+        "end_sec": 51.959,
+        "role": null,
+        "scene_id": "c2"
+      },
+      {
+        "idx": 37,
+        "text": "消费ETF量比2.93",
+        "start_sec": 51.959,
+        "end_sec": 54.01,
+        "role": null,
+        "scene_id": "c2"
+      },
+      {
+        "idx": 38,
+        "text": "这是今天少数",
+        "start_sec": 54.48,
+        "end_sec": 55.787,
+        "role": null,
+        "scene_id": "c3"
+      },
+      {
+        "idx": 39,
+        "text": "有真实买盘的地方",
+        "start_sec": 55.787,
+        "end_sec": 57.209,
+        "role": null,
+        "scene_id": "c3"
+      },
+      {
+        "idx": 40,
+        "text": "但我不追",
+        "start_sec": 57.68,
+        "end_sec": 58.509,
+        "role": null,
+        "scene_id": "c4"
+      },
+      {
+        "idx": 41,
+        "text": "低位补涨持续不过三天",
+        "start_sec": 58.509,
+        "end_sec": 60.364,
+        "role": null,
+        "scene_id": "c4"
+      },
+      {
+        "idx": 42,
+        "text": "这是交易机会",
+        "start_sec": 60.83,
+        "end_sec": 62.049,
+        "role": null,
+        "scene_id": "c5"
+      },
+      {
+        "idx": 43,
+        "text": "不是配置机会",
+        "start_sec": 62.049,
+        "end_sec": 63.123,
+        "role": null,
+        "scene_id": "c5"
+      },
+      {
+        "idx": 44,
+        "text": "尾盘宽基ETF放量",
+        "start_sec": 63.59,
+        "end_sec": 65.456,
+        "role": null,
+        "scene_id": "e1"
+      },
+      {
+        "idx": 45,
+        "text": "把指数拉回3600",
+        "start_sec": 65.456,
+        "end_sec": 67.325,
+        "role": null,
+        "scene_id": "e1"
+      },
+      {
+        "idx": 46,
+        "text": "我的理解是",
+        "start_sec": 67.8,
+        "end_sec": 68.905,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 47,
+        "text": "它保证收盘好看",
+        "start_sec": 68.905,
+        "end_sec": 70.502,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 48,
+        "text": "不改变第二天开盘",
+        "start_sec": 70.502,
+        "end_sec": 71.82,
+        "role": null,
+        "scene_id": "e2"
+      },
+      {
+        "idx": 49,
+        "text": "所以我今天没动",
+        "start_sec": 72.3,
+        "end_sec": 73.784,
+        "role": null,
+        "scene_id": "w1"
+      },
+      {
+        "idx": 50,
+        "text": "三个观察点",
+        "start_sec": 73.784,
+        "end_sec": 75.011,
+        "role": null,
+        "scene_id": "w1"
+      },
+      {
+        "idx": 51,
+        "text": "一个都没到",
+        "start_sec": 75.011,
+        "end_sec": 76.012,
+        "role": null,
+        "scene_id": "w1"
+      },
+      {
+        "idx": 52,
+        "text": "159995看0.865",
+        "start_sec": 76.48,
+        "end_sec": 80.248,
+        "role": null,
+        "scene_id": "w2"
+      },
+      {
+        "idx": 53,
+        "text": "562590看0.759",
+        "start_sec": 80.248,
+        "end_sec": 82.712,
+        "role": null,
+        "scene_id": "w2"
+      },
+      {
+        "idx": 54,
+        "text": "粤电看收盘",
+        "start_sec": 83.18,
+        "end_sec": 84.571,
+        "role": null,
+        "scene_id": "w3"
+      },
+      {
+        "idx": 55,
+        "text": "能不能进5.00到5.05",
+        "start_sec": 84.571,
+        "end_sec": 86.749,
+        "role": null,
+        "scene_id": "w3"
+      },
+      {
+        "idx": 56,
+        "text": "到了先验证",
+        "start_sec": 87.22,
+        "end_sec": 88.37,
+        "role": null,
+        "scene_id": "w4"
+      },
+      {
+        "idx": 57,
+        "text": "不到不动",
+        "start_sec": 88.37,
+        "end_sec": 88.974,
+        "role": null,
+        "scene_id": "w4"
+      },
+      {
+        "idx": 58,
+        "text": "个人炒股日记",
+        "start_sec": 89.44,
+        "end_sec": 90.777,
+        "role": null,
+        "scene_id": "end"
+      },
+      {
+        "idx": 59,
+        "text": "不构成投资建议",
+        "start_sec": 90.777,
+        "end_sec": 92.152,
+        "role": null,
+        "scene_id": "end"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "指数没怎么跌",
+    "first3s_chars": 16,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.84
+  },
+  "visual": {
+    "style": "violet",
+    "style_version": null,
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 5.12,
+        "asset_ids": [
+          "frames/hook.html",
+          "frames/hook.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m1",
+        "start_sec": 5.12,
+        "end_sec": 11.0,
+        "asset_ids": [
+          "frames/m1.html",
+          "frames/m1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m2",
+        "start_sec": 11.0,
+        "end_sec": 16.6,
+        "asset_ids": [
+          "frames/m2.html",
+          "frames/m2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m3",
+        "start_sec": 16.6,
+        "end_sec": 20.97,
+        "asset_ids": [
+          "frames/m3.html",
+          "frames/m3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "m4",
+        "start_sec": 20.97,
+        "end_sec": 22.86,
+        "asset_ids": [
+          "frames/m4.html",
+          "frames/m4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f1",
+        "start_sec": 22.86,
+        "end_sec": 27.91,
+        "asset_ids": [
+          "frames/f1.html",
+          "frames/f1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f2",
+        "start_sec": 27.91,
+        "end_sec": 33.0,
+        "asset_ids": [
+          "frames/f2.html",
+          "frames/f2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "f3",
+        "start_sec": 33.0,
+        "end_sec": 36.17,
+        "asset_ids": [
+          "frames/f3.html",
+          "frames/f3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "g1",
+        "start_sec": 36.17,
+        "end_sec": 42.79,
+        "asset_ids": [
+          "frames/g1.html",
+          "frames/g1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "g2",
+        "start_sec": 42.79,
+        "end_sec": 45.57,
+        "asset_ids": [
+          "frames/g2.html",
+          "frames/g2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "g3",
+        "start_sec": 45.57,
+        "end_sec": 47.97,
+        "asset_ids": [
+          "frames/g3.html",
+          "frames/g3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "c1",
+        "start_sec": 47.97,
+        "end_sec": 49.93,
+        "asset_ids": [
+          "frames/c1.html",
+          "frames/c1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "c2",
+        "start_sec": 49.93,
+        "end_sec": 54.48,
+        "asset_ids": [
+          "frames/c2.html",
+          "frames/c2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "c3",
+        "start_sec": 54.48,
+        "end_sec": 57.68,
+        "asset_ids": [
+          "frames/c3.html",
+          "frames/c3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "c4",
+        "start_sec": 57.68,
+        "end_sec": 60.83,
+        "asset_ids": [
+          "frames/c4.html",
+          "frames/c4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "c5",
+        "start_sec": 60.83,
+        "end_sec": 63.59,
+        "asset_ids": [
+          "frames/c5.html",
+          "frames/c5.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e1",
+        "start_sec": 63.59,
+        "end_sec": 67.8,
+        "asset_ids": [
+          "frames/e1.html",
+          "frames/e1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "e2",
+        "start_sec": 67.8,
+        "end_sec": 72.3,
+        "asset_ids": [
+          "frames/e2.html",
+          "frames/e2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "w1",
+        "start_sec": 72.3,
+        "end_sec": 76.48,
+        "asset_ids": [
+          "frames/w1.html",
+          "frames/w1.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "w2",
+        "start_sec": 76.48,
+        "end_sec": 83.18,
+        "asset_ids": [
+          "frames/w2.html",
+          "frames/w2.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "w3",
+        "start_sec": 83.18,
+        "end_sec": 87.22,
+        "asset_ids": [
+          "frames/w3.html",
+          "frames/w3.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "w4",
+        "start_sec": 87.22,
+        "end_sec": 89.44,
+        "asset_ids": [
+          "frames/w4.html",
+          "frames/w4.beats.js"
+        ],
+        "camera_move": null
+      },
+      {
+        "scene_id": "end",
+        "start_sec": 89.44,
+        "end_sec": 92.27,
+        "asset_ids": [
+          "frames/end.html",
+          "frames/end.beats.js"
+        ],
+        "camera_move": null
+      }
+    ],
+    "cuts_per_min": 14.3,
+    "screen_text_density": null,
+    "cover": {
+      "type": "9:16+16:9+4:3"
+    }
+  },
+  "audio": {
+    "bgm": null,
+    "bgm_volume": null
+  },
+  "_schema_version": "3",
+  "_adopted_from_schema": "1.0.0",
+  "_adopted_at": "2026-12-11 20:41",
+  "_origin_file": "C:/Users/HUAWEI/Downloads/ashare-diary-1207_百分数汉字版.manifest.json",
+  "_project_slug": "ashare-diary-1207",
+  "_project_dir": null,
+  "_link_evidence": "口播稿「指数没怎么跌 / 我却高兴不起来」↔ 抖音标题「大盘在涨 你却在亏」；created_at 12-07 20:50 早于发布 21:00；时长 92.27s 与「1-3min视频」一致",
+  "published_at": "2026-12-07 21:00:00",
+  "title_source": "douyin_actual",
+  "title": {
+    "text": "大盘在涨 你却在亏 #个人炒股日记",
+    "chars": 15,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 1,
+    "style": null
+  },
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "云电脑 v1.0.0 manifest 无写稿阶段标签，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "lineage": {
+    "series_id": "ashare_diary",
+    "parent_video_id": null
+  },
+  "experiment": null,
+  "douyin": {
+    "publish_time": "2026-12-07 21:00",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261211.csv"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "breadth_1209",
+  "lang": "zh",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "gap": 0.35,
+  "order": [
+    "hook",
+    "thesis",
+    "breadth_def",
+    "threshold_noise",
+    "weak_ma60",
+    "trend_check",
+    "narrow_dist",
+    "independence",
+    "etf",
+    "etf_caveat",
+    "recap",
+    "verify",
+    "outro"
+  ],
+  "theme": "素白",
+  "progress": true,
+  "provider": "edge",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+8%"
+}

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "s1",
+  "text": "流水线不是福特发明的。",
+  "wav": "D:\\今日头条\\output\\fordfilm\\voice\\clips\\s3_s1.wav",
+  "sec": 3.22
+ },
+ {
+  "id": "s2",
+  "text": "芝加哥的屠宰场，早就在这么干。",
+  "wav": "D:\\今日头条\\output\\fordfilm\\voice\\clips\\s3_s2.wav",
+  "sec": 4.08
+ },
+ {
+  "id": "s3",
+  "text": "福特只是把它搬进了汽车厂，然后做到了极致。",
+  "wav": "D:\\今日头条\\output\\fordfilm\\voice\\clips\\s3_s3.wav",
+  "sec": 4.94
+ }
+]

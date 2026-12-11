@@ -1,0 +1,53 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 6.96
+  },
+  "thesis": {
+    "start_sec": 7.31,
+    "duration_sec": 5.09
+  },
+  "intraday": {
+    "start_sec": 12.75,
+    "duration_sec": 11.87
+  },
+  "limitup": {
+    "start_sec": 24.97,
+    "duration_sec": 6.42
+  },
+  "turn": {
+    "start_sec": 31.74,
+    "duration_sec": 12.79
+  },
+  "breadth": {
+    "start_sec": 44.88,
+    "duration_sec": 10.83
+  },
+  "trap": {
+    "start_sec": 56.06,
+    "duration_sec": 11.28
+  },
+  "tech": {
+    "start_sec": 67.69,
+    "duration_sec": 9.98
+  },
+  "discipline": {
+    "start_sec": 78.02,
+    "duration_sec": 7.61
+  },
+  "weekend": {
+    "start_sec": 85.98,
+    "duration_sec": 11.2
+  },
+  "outro": {
+    "start_sec": 97.53,
+    "duration_sec": 11.28
+  },
+  "_total": {
+    "audio_duration_sec": 108.83,
+    "video_duration_sec": 108.81,
+    "gap_sec": 0.35,
+    "fps": 30,
+    "total_frames": 3264
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "A · 高考结束，一张去南方工厂的单程票",
+  "stage": {
+    "bounds": {"x0": -12, "x1": 12, "z0": -16, "z1": 8}, "ground": "#77756d", "stock": "#e8dfc6", "autoOpen": false,
+    "focus": [0, 1.1, -4], "view": {"portrait": {"pitch": 19, "dist": 11, "target": [0, 1.05, -4]}},
+    "testView": {"dist": 11, "target": [0, 1.05, -4]},
+    "lens": {"greenDesat": 0.16, "haze": "#5a5040", "hazeStart": 20, "hazeEnd": 52, "hazeAmount": 0.12, "exposure": 1.12, "contrast": 1.1, "saturation": 0.7, "focusBand": 1.1, "maxBlur": 2.2},
+    "light": {"key": "#f6e2b8", "keyIntensity": 2.5, "fill": "#6b7480", "fillIntensity": 0.8, "softness": 0.45}
+  },
+  "objects": [
+    {"part": "ground", "p": {"base": ["#6d6a60", "#7b786d", "#676457", "#79766a", "#5d5a50"], "stains": 20, "scratches": 30, "spot": {"x": 0, "z": -5, "color": "#ffd9a0", "alpha": 0.2}}},
+    {"part": "wall", "x": 0, "z": -15, "order": 60, "level": true, "p": {"w": 14, "h": 7, "color": "#6c6a63", "windows": {"n": 3, "w": 1.3, "h": 1, "y": 3, "gap": 1.9, "top": "#ffe4b0", "bottom": "#b39a6c"}}},
+    {"part": "frame", "x": 0, "z": -11, "order": 50, "level": true, "p": {"halfW": 1.4, "h": 3, "cw": 0.16, "beamH": 0.22, "braceH": 0, "color": "#3f4448"}},
+    {"part": "belt", "x": 0, "z": -4, "order": 30, "level": true, "p": {"len": 9, "y": 0.95, "legGap": 1.5}},
+    {"part": "plate", "x": -3, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": -1, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": 1, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "plate", "x": 3, "z": -4, "order": 28, "group": "parts", "p": {"y": 0.95}},
+    {"part": "figure", "x": -1.4, "z": -2.4, "order": 10, "p": {"pose": "screw", "cloth": "#4a5b6b", "clothPale": "#6a7b8c"}},
+    {"part": "figure", "x": 1.5, "z": -6.5, "order": 20, "p": {"pose": "stand", "cloth": "#6a5c46", "clothPale": "#8a7c60"}},
+    {"part": "card", "x": -0.8, "z": -8.5, "order": 24, "p": {"w": 0.55, "h": 0.34, "y": 2.4, "color": "#e6cf9a"}},
+    {"part": "card", "x": 0.6, "z": -7, "order": 23, "p": {"w": 0.55, "h": 0.34, "y": 2.8, "color": "#e6cf9a"}},
+    {"part": "card", "x": 1.2, "z": -5.5, "order": 22, "p": {"w": 0.55, "h": 0.34, "y": 2.2, "color": "#e6cf9a"}}
+  ],
+  "motion": {"beat": 1.7, "move": 0.5, "drives": [{"do": "conveyor", "target": "parts", "axis": "x", "span": 9}]},
+  "duration": 18,
+  "camera": {"from": {"dist": 11, "pitch": 19}, "to": {"dist": 9.8, "pitch": 17}, "ease": "smooth"}
+}

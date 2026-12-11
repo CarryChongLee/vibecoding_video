@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSE L1 · Papercraft</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #c2b28c; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+
+  #vignette {
+    position: fixed; inset: 0; pointer-events: none; z-index: 4;
+    background: radial-gradient(120% 100% at 50% 44%,
+      rgba(0,0,0,0) 54%, rgba(74,52,28,.11) 82%, rgba(52,34,18,.30) 100%);
+  }
+  #hud { position: fixed; inset: 0; z-index: 5; pointer-events: none; }
+
+  /* 右上：行业名与三件意象 */
+  #head { position: absolute; top: 5vh; right: 3.6vw; text-align: right; }
+  #no {
+    font-family: "Helvetica Neue",Arial,sans-serif;
+    font-size: 11px; letter-spacing: .28em; color: #6b5a42; opacity: .78;
+    font-variant-numeric: tabular-nums;
+  }
+  #ttl {
+    margin-top: 10px;
+    writing-mode: vertical-rl;
+    font-family: "Songti SC","STSong","SimSun","Noto Serif SC",serif;
+    font-size: clamp(26px, 3.0vw, 48px); letter-spacing: .2em; font-weight: 600;
+    color: #2f2a22;
+    text-shadow: 0 1px 0 rgba(255,250,236,.78), 0 8px 22px rgba(70,44,20,.26);
+    margin-left: auto;
+  }
+  #sub {
+    margin-top: 12px;
+    writing-mode: vertical-rl; max-height: 34vh;
+    font-family: "Songti SC","STSong","SimSun",serif;
+    font-size: 12.5px; letter-spacing: .34em; color: #6d5c44;
+    line-height: 1.9;
+    margin-left: auto;
+  }
+  #sub:empty, #cat:empty { display: none; }
+  #cat {
+    margin-top: 10px;
+    font-family: "Songti SC","STSong","SimSun",serif;
+    font-size: 10.5px; letter-spacing: .4em; color: #8a7756;
+  }
+
+  /* 底部：三十一格行业条 */
+  #bar {
+    position: absolute; left: 0; right: 0; bottom: 0;
+    padding: 0 0 2.2vh; pointer-events: auto;
+    background: linear-gradient(to top, rgba(58,42,24,.30), rgba(58,42,24,0));
+  }
+  #strip {
+    display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none;
+    padding: 2.6vh 3vw 0;
+    -webkit-overflow-scrolling: touch;
+  }
+  #strip::-webkit-scrollbar { display: none; }
+  #bar { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 22px, #000 calc(100% - 22px), transparent 100%); }
+  .si {
+    flex: 0 0 auto; cursor: pointer;
+    display: flex; align-items: baseline; gap: .5em;
+    padding: 9px 12px 8px;
+    border: 0; border-radius: 1px;
+    background: rgba(246,239,219,.42);
+    -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+    font-family: "Songti SC","STSong","SimSun",serif;
+    font-size: 12px; letter-spacing: .16em; color: #4a3f2c;
+    transition: background .2s ease, color .2s ease;
+    white-space: nowrap;
+  }
+  .si i {
+    font-style: normal; font-size: 9px; letter-spacing: .1em;
+    opacity: .55; font-variant-numeric: tabular-nums;
+  }
+  .si:hover { background: rgba(250,244,226,.72); }
+  .si.on {
+    background: rgba(52,38,22,.82); color: #f3e9d0;
+    box-shadow: 0 3px 14px rgba(40,26,12,.28);
+  }
+  .si.on i { opacity: .7; }
+
+  #hint {
+    position: absolute; left: 50%; bottom: 12.5vh; transform: translateX(-50%);
+    font-family: "Songti SC","STSong","SimSun",serif;
+    font-size: 12px; letter-spacing: .3em; color: #f7eeda;
+    padding: 8px 18px 8px 22px;
+    background: rgba(56,38,20,.44);
+    -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
+    white-space: nowrap; opacity: 0;
+    animation: hintIn 1.4s ease 2.6s forwards;
+  }
+  @keyframes hintIn { to { opacity: .85; } }
+
+  #load {
+    position: fixed; inset: 0; z-index: 9; display: grid; place-items: center;
+    background: radial-gradient(90% 80% at 50% 50%, #f3ead8 0%, #e6dac2 58%, #cdbb9c 100%);
+    font-family: "Songti SC","STSong","SimSun",serif;
+    color: #4d4130; letter-spacing: .4em; font-size: 15px;
+  }
+  #load.gone { animation: curtainOut .95s ease forwards; }
+  @keyframes curtainOut { to { opacity: 0; visibility: hidden; } }
+
+  /* 右下：行情纸笺。收起态只有一枚朱印，不占画面；展开是撕边纸卡。 */
+  #qwrap {
+    position: absolute; right: 3.6vw; bottom: 17vh; z-index: 2;
+    display: flex; flex-direction: column; align-items: flex-end;
+    pointer-events: none;
+  }
+  #qseal, #qcard { pointer-events: auto; }
+  #qseal {
+    width: 44px; height: 44px; padding: 0; border: 0; border-radius: 2px; cursor: pointer;
+    background: #a8341f;
+    box-shadow: 0 4px 13px rgba(70,32,12,.34), inset 0 0 0 1px rgba(247,237,212,.42), inset 0 0 0 4px rgba(122,28,14,.22), inset 0 0 0 5px rgba(247,237,212,.16);
+    opacity: .9; transition: transform .22s ease, opacity .22s ease;
+  }
+  #qseal:hover { opacity: 1; transform: translateY(-2px); }
+  /* 立绘站定之前，看板一寸都不露：默认藏，站定后加 .on 淡入 */
+  #qwrap { opacity: 0; transform: translateY(9px); pointer-events: none; transition: opacity .55s ease, transform .55s ease; }
+  #qwrap.on { opacity: 1; transform: none; }
+  #qwrap.open #qseal { display: none; }
+
+  #qbadge {
+    position: absolute; right: 53px; bottom: 12px; white-space: nowrap;
+    font-family: "Helvetica Neue",Arial,sans-serif; font-size: 12px;
+    font-variant-numeric: tabular-nums; letter-spacing: .04em;
+    padding: 4px 8px; background: rgba(246,239,219,.92); color: #4a3f2c;
+    border-left: 2px solid currentColor;
+    opacity: 0; transform: translateX(6px);
+    transition: opacity .3s ease, transform .3s ease;
+  }
+  #qbadge.show { opacity: .96; transform: translateX(0); }
+
+  #qcard {
+    position: relative; display: none;
+    width: 334px; max-width: 82vw; padding: 15px 17px 16px;
+    color: #3a3026;
+    /* 半透窗纸：底色留 86%，背后道具只透出轮廓不抢字；柔化 2px 把硬边杆子摊成虚影 */
+    background-color: rgba(240, 230, 200, .86);
+    background-image: repeating-linear-gradient(0deg, rgba(120,95,60,.06) 0 1px, transparent 1px 3px);
+    -webkit-backdrop-filter: blur(2px) saturate(.95);
+    backdrop-filter: blur(2px) saturate(.95);
+    box-shadow: inset 0 0 0 1px rgba(120,95,60,.34), inset 0 0 22px rgba(150,120,80,.10);
+    filter: drop-shadow(0 8px 18px rgba(58,36,16,.28));
+  }
+  #qwrap.open #qcard { display: block; animation: qin .26s ease both; }
+  @keyframes qin { from { opacity: 0; transform: translateY(7px); } }
+
+  #qcard .qtop { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; padding-right: 26px; }
+  #qcard .qno { font-family: "Helvetica Neue",Arial,sans-serif; font-size: 10px; letter-spacing: .16em; color: #907c5b; font-variant-numeric: tabular-nums; }
+  #qcard .qname { font-family: "Songti SC","STSong","SimSun",serif; font-size: 15px; font-weight: 600; letter-spacing: .14em; }
+  #qcard .qnum { display: flex; align-items: baseline; gap: 9px; margin-top: 9px; }
+  #qcard .qpx { font-family: "Helvetica Neue",Arial,sans-serif; font-size: 23px; font-weight: 500; font-variant-numeric: tabular-nums; }
+  #qcard .qchg { font-family: "Helvetica Neue",Arial,sans-serif; font-size: 14px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--qc, #a8341f); }
+  #qspark { display: block; width: 100%; height: 50px; margin-top: 7px; }
+  #qcard .qgrid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 7px; margin-top: 9px; }
+  #qcard .qgrid > div { background: rgba(158,130,90,.2); padding: 6px 8px; }
+  #qcard .qgrid i { display: block; font-style: normal; font-size: 10px; letter-spacing: .1em; color: #907c5b; }
+  #qcard .qgrid b { display: block; margin-top: 2px; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  #qcard .qbrief {
+    margin: 11px 0 0; padding-top: 9px; border-top: 1px solid rgba(120,95,60,.26);
+    font-family: "Songti SC","STSong","SimSun",serif; font-size: 12.5px; line-height: 1.85; color: #44392a;
+  }
+  #qx {
+    position: absolute; top: 9px; right: 9px; width: 22px; height: 22px; padding: 0; z-index: 2;
+    border: 0; background: none; cursor: pointer; color: #907c5b;
+    font-size: 12px; line-height: 1; font-family: inherit;
+  }
+  #qx:hover { color: #3a3026; }
+
+  @media (max-width: 760px) {
+    #ttl { font-size: 21px; }
+    #sub { font-size: 10.5px; letter-spacing: .22em; max-height: 26vh; }
+    #no, #cat { font-size: 9.5px; }
+    #head { top: 3.4vh; right: 5vw; }
+    .si { font-size: 11px; padding: 8px 10px 7px; }
+    #hint { display: none; }        /* 竖屏没有方向键，那条提示只是块脏玻璃 */
+    /* 竖屏底部 0–19vh 留给字幕/文案（剪映、抖音的安全区），行业条和看板都要让开 */
+    #bar { bottom: 17.4vh; padding-bottom: 0; background: none; }
+    #strip { padding: 0 3vw 1.2vh; }
+    #qwrap { right: 4vw; bottom: 24.6vh; }
+    /* 竖屏：卡片是"下半张纸"，要矮而密，不能吃掉画面 */
+    #qcard { width: 92vw; padding: 11px 13px 12px; background-color: rgba(242,232,202,.92); -webkit-backdrop-filter: none; backdrop-filter: none; }
+    #qcard { padding: 9px 12px 10px; }
+    #qcard .qnum { margin-top: 4px; }
+    #qcard .qpx { font-size: 19px; }
+    #qcard .qchg { font-size: 12.5px; }
+    #qspark { height: 24px; margin-top: 2px; }
+    #qcard .qgrid { gap: 5px; margin-top: 6px; }
+    #qcard .qgrid > div { padding: 4px 7px; }
+    #qcard .qgrid b { font-size: 11.5px; }
+    /* 竖屏不放口播稿：这句话本来就该作为视频字幕念出来，卡片里再印一遍是重复占高 */
+    #qcard .qbrief { display: none; }
+  }
+</style>
+</head>
+<body>
+<div id="load">· · ·</div>
+<div id="vignette"></div>
+<div id="hud">
+  <div id="head">
+    <div id="no"></div>
+    <div id="ttl"></div>
+    <div id="sub"></div>
+    <div id="cat"></div>
+  </div>
+  <div id="hint">← →   ·   ⟲</div>
+
+  <div id="qwrap">
+    <div id="qbadge"></div>
+    <div id="qcard">
+      <button id="qx" type="button" aria-label="收起">▸</button>
+      <div class="qtop">
+        <span class="qno" id="qno">01 / 31</span>
+        <span class="qname" id="qname"></span>
+      </div>
+      <div class="qnum">
+        <span class="qpx" id="qpx">—</span>
+        <span class="qchg" id="qchg">—</span>
+      </div>
+      <svg id="qspark" viewBox="0 0 280 50" preserveAspectRatio="none" role="img" aria-label="当日走势"></svg>
+      <div class="qgrid">
+        <div><i>成交額</i><b id="qamt">—</b></div>
+        <div><i>換手</i><b id="qtov">—</b></div>
+        <div><i>領漲</i><b id="qlead">—</b></div>
+      </div>
+      <p class="qbrief" id="qbrief"></p>
+    </div>
+    <button id="qseal" type="button" aria-label="行情播报"></button>
+  </div>
+
+  <div id="bar"><div id="strip"></div></div>
+</div>
+<!-- SSE level-1 industries, Song-dynasty papercraft stage: one paper courtyard, one blank plaque, three objects. -->
+<script>
+  (function () {
+    var load = document.getElementById('load');
+    if (!load) return;
+    if (new URLSearchParams(location.search).has('capture')) { load.remove(); return; }
+
+    // 换行业走的是 location.search，等于整页重载 —— 幕布本该只在「第一次进场」放一次，
+    // 否则每切一格都重放一遍「展卷中」，那不是仪式感，是闪烁。
+    // 存一次标记：sessionStorage 优先（file:// 下可能被禁），失败退回 window.name。
+    var seen = false;
+    try { seen = sessionStorage.getItem('pc-entered') === '1'; sessionStorage.setItem('pc-entered', '1'); }
+    catch (e) { seen = window.name.indexOf('pc-entered') >= 0; try { window.name += ' pc-entered'; } catch (e2) {} }
+    if (seen) { load.remove(); window.__raiseCurtain = function () {}; return; }
+
+    var raised = false;
+    window.__raiseCurtain = function () {
+      if (raised) return;
+      raised = true;
+      load.classList.add('gone');
+      setTimeout(function () { if (load && load.parentNode) load.parentNode.removeChild(load); }, 1200);
+    };
+    setTimeout(function () { window.__raiseCurtain(); }, 7000);
+  })();
+</script>
+<!-- 已打包为普通脚本（IIFE）：file:// 双击即可打开，无需本地服务 -->
+<script src="./bundle.js"></script>
+</body>
+</html>

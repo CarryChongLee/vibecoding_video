@@ -1,0 +1,60 @@
+/* 自动生成（make_theme.py）—— 全片唯一色源，画面代码禁止写死色值。
+ * 颜色即语义：accent=重点/我们的 · signal=指标/另一方 · warn=警示 · ok=正确
+ * 灰系 = 未激活（不参与换肤）。换主题 = 重写本文件（make_theme.py --use）。
+ * 主题：素白 · 适合：严肃议题 / 新闻调查 / 纪实 */
+:root {
+  --bg-0: #000000;
+  --bg-1: #111111;
+  --bg-radial: radial-gradient(1000px 700px at 50% 44%, rgba(255,255,255,.14), transparent 66%),
+    linear-gradient(170deg, #111111 0%, #000000 58%, #111111 100%);
+  --accent: #FFFFFF;
+  --accent-light: #E8E8E8;
+  --accent-deep: #A0A0A1;
+  --accent-pale: #2A2A2A;
+  --accent-rgb: 255,255,255;
+  --accent-soft: rgba(255,255,255, .10);
+  --accent-border: rgba(255,255,255, .55);
+  --accent-glow: rgba(255,255,255, .55);
+  --signal: #E24B4A;
+  --signal-rgb: 226,75,74;
+  --warn: #C81E1E;
+  --ok: #6FCF5A;
+  --glitch-a: #D100D6;
+  --glitch-b: #58FFEE;
+  --text: #FFFFFF;
+  --text-dim: rgba(255,255,255,.55);
+  --text-faint: rgba(255,255,255,.38);
+  --line: rgba(255,255,255,.15);
+  --line-soft: rgba(255,255,255,.08);
+  --card-bg: rgba(255,255,255,.045);
+  --grey: #A0A0A1;
+
+  /* ── 亮底「编辑页」变量（NYT 风数据帧 / 样板墙 / 亮底章节卡用）──────────
+   * 用法：亮底帧**必须自己铺 --paper 背景**（绝不能露出暗色幕底），
+   * 文字一律用 --ink 系、描边用 --line-ink 系，强调色用 --accent-on-paper
+   * （= accentDeep，保证亮底上的对比度）。暗底帧不要用这一组。 */
+  --paper: #F7F5EE;
+  --paper-2: #EAE5D9;
+  --ink: #17140F;
+  --ink-dim: rgba(23,20,15,.62);
+  --ink-faint: rgba(23,20,15,.38);
+  --line-ink: rgba(23,20,15,.18);
+  --line-ink-soft: rgba(23,20,15,.09);
+  --accent-on-paper: #A0A0A1;
+}
+
+/* ── A 股口径专用：涨/强 = 红，跌/弱 = 青绿。不沿用 warn/ok 的「警示/正确」语义 ── */
+:root {
+  --up: #E24B4A;
+  --down: #3D9B7A;
+}
+
+/* ── 9:16 竖版投放：字幕层位置覆盖 ──────────────────────────────
+ * 渲染器把字幕样式追加到 head 末尾（默认 bottom:96px），竖屏会被
+ * 抖音底部标题栏吃掉。!important 覆盖注入样式与 JS 内联字号：
+ * 抬到 y≈1500，略偏左让开右侧交互栏。 */
+#mg-subs .mg-sub{
+  bottom:360px !important;
+  left:48% !important;
+  font-size:52px !important;
+}

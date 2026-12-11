@@ -1,0 +1,291 @@
+{
+ "title": "23 · 快递分拣传送带，纸质包裹飞过",
+ "stage": {
+  "bounds": {
+   "x0": -14,
+   "x1": 14,
+   "z0": -16,
+   "z1": 8
+  },
+  "stock": "#e8dfc6",
+  "autoOpen": false,
+  "lens": {
+   "greenDesat": 0.1,
+   "haze": "#39404a",
+   "hazeStart": 20,
+   "hazeEnd": 56,
+   "hazeAmount": 0.1,
+   "exposure": 1.14,
+   "contrast": 1.16,
+   "saturation": 0.8,
+   "focusBand": 1.05,
+   "maxBlur": 3.0,
+   "aoTint": "#1b2026"
+  },
+  "light": {
+   "key": "#e6eef8",
+   "keyIntensity": 2.55,
+   "fill": "#5d6c80",
+   "fillIntensity": 0.95,
+   "leak": "#2a323b",
+   "softness": 0.34
+  },
+  "ground": "#8a8c87",
+  "focus": [
+   0.05,
+   1.42,
+   0.1
+  ],
+  "view": {
+   "portrait": {
+    "pitch": 12,
+    "dist": 7.2,
+    "target": [
+     0.05,
+     1.44,
+     0.1
+    ]
+   }
+  },
+  "testView": {
+   "dist": 7.0,
+   "target": [
+    0.05,
+    1.44,
+    0.1
+   ]
+  }
+ },
+ "objects": [
+  {
+   "part": "ground",
+   "p": {
+    "base": [
+     "#7e7d75",
+     "#8a897f",
+     "#74736b",
+     "#8a897f",
+     "#6b6a62"
+    ],
+    "stains": 24,
+    "scratches": 34,
+    "lines": [
+     {
+      "z": -0.6,
+      "h": 0.1,
+      "color": "#c2a038",
+      "alpha": 0.58
+     },
+     {
+      "z": 2.35,
+      "h": 0.1,
+      "color": "#c2a038",
+      "alpha": 0.52
+     }
+    ],
+    "spot": {
+     "x": 0.1,
+     "z": -1.2,
+     "color": "#e8d8b4",
+     "alpha": 0.3
+    }
+   }
+  },
+  {
+   "part": "wall",
+   "x": 0,
+   "z": -9.5,
+   "order": 60,
+   "level": true,
+   "res": 1.6,
+   "edge": 0.07,
+   "p": {
+    "w": 14,
+    "h": 7.5,
+    "color": "#5f666c",
+    "windows": {
+     "n": 4,
+     "w": 1.32,
+     "h": 1.2,
+     "y": 3.15,
+     "gap": 1.7
+    }
+   }
+  },
+  {
+   "part": "lamp",
+   "x": 0,
+   "z": -3.4,
+   "order": 52,
+   "level": true,
+   "p": {
+    "y": 3.36,
+    "top": 5.6,
+    "w": 0.52,
+    "glow": "#fff2d4",
+    "warm": "#e6bd77"
+   }
+  },
+  {
+   "part": "belt",
+   "x": 0,
+   "z": 0.4,
+   "order": 41,
+   "level": true,
+   "p": {
+    "len": 18,
+    "y": 0.95,
+    "legGap": 1.4,
+    "surface": "#2f3439",
+    "edgeColor": "#20242a",
+    "legColor": "#474c51"
+   }
+  },
+  {
+   "part": "card",
+   "x": -2.6,
+   "z": 0.36,
+   "order": 22,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3840
+   },
+   "group": "parts"
+  },
+  {
+   "part": "card",
+   "x": -0.9,
+   "z": 0.36,
+   "order": 23,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3841
+   },
+   "group": "parts"
+  },
+  {
+   "part": "card",
+   "x": 0.9,
+   "z": 0.36,
+   "order": 24,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3842
+   },
+   "group": "parts"
+  },
+  {
+   "part": "card",
+   "x": 2.6,
+   "z": 0.36,
+   "order": 25,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3843
+   },
+   "group": "parts"
+  },
+  {
+   "part": "card",
+   "x": 4.0,
+   "z": 0.36,
+   "order": 26,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3844
+   },
+   "group": "parts"
+  },
+  {
+   "part": "card",
+   "x": -4.0,
+   "z": 0.36,
+   "order": 27,
+   "p": {
+    "y": 1.0,
+    "w": 0.55,
+    "h": 0.45,
+    "color": "#b9a889",
+    "seed": 3845
+   },
+   "group": "parts"
+  },
+  {
+   "part": "figure",
+   "x": -1.5,
+   "z": -0.8,
+   "order": 12,
+   "scale": 1.0,
+   "yaw": 0.0,
+   "p": {
+    "pose": "stand",
+    "cloth": "#3d5b78",
+    "clothPale": "#527795",
+    "legColor": "#33506e"
+   }
+  },
+  {
+   "part": "figure",
+   "x": 1.6,
+   "z": -4.0,
+   "order": 16,
+   "scale": 0.9,
+   "yaw": 0.0,
+   "p": {
+    "pose": "stand",
+    "cloth": "#6a5c46",
+    "clothPale": "#8a7c60",
+    "legColor": "#38332c"
+   }
+  }
+ ],
+ "duration": 5,
+ "camera": {
+  "from": {
+   "dist": 7.2,
+   "pitch": 12,
+   "target": [
+    0.05,
+    1.44,
+    0.1
+   ]
+  },
+  "to": {
+   "dist": 6.768,
+   "pitch": 13.2,
+   "target": [
+    0.13,
+    1.44,
+    0.1
+   ]
+  },
+  "ease": "smooth"
+ },
+ "motion": {
+  "beat": 0.9,
+  "move": 0.45,
+  "drives": [
+   {
+    "do": "conveyor",
+    "target": "parts",
+    "gap": 0.95,
+    "span": 16
+   }
+  ]
+ }
+}

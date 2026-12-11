@@ -1,0 +1,1588 @@
+{
+  "provider": "edge",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+8%",
+  "trimmed": true,
+  "engine": "edge-tts 7.3.1",
+  "boundary_mode": "WordBoundary",
+  "items": [
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\hook.mp3",
+      "bytes": 112556,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "今天最反直觉：|指数全线跌，|站上二十日线的|股票占比，|却创了这轮反弹新高。",
+      "original_text": "今天最反直觉：|指数全线跌，|站上二十日线的|股票占比，|却创了这轮反弹新高。",
+      "duration_sec": 6.971,
+      "lead_cut_sec": 0.136,
+      "container_duration_sec": 6.96,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 6.842,
+      "tail_pad_sec": 0.118,
+      "boundary_count": 19,
+      "boundaries": [
+        {
+          "text": "今天",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "最",
+          "offset_sec": 0.4667,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "反直",
+          "offset_sec": 0.6518,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "觉",
+          "offset_sec": 0.9991,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "指数",
+          "offset_sec": 1.5083,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "全线",
+          "offset_sec": 1.925,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "跌",
+          "offset_sec": 2.3301,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "站上",
+          "offset_sec": 2.7005,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "二十日线",
+          "offset_sec": 3.1055,
+          "duration_sec": 0.7292
+        },
+        {
+          "text": "的",
+          "offset_sec": 3.8347,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "股票",
+          "offset_sec": 4.2398,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "占比",
+          "offset_sec": 4.6565,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "却",
+          "offset_sec": 5.2467,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "创",
+          "offset_sec": 5.4435,
+          "duration_sec": 0.2546
+        },
+        {
+          "text": "了",
+          "offset_sec": 5.6982,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "这",
+          "offset_sec": 5.7792,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "轮",
+          "offset_sec": 5.9296,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "反弹",
+          "offset_sec": 6.1148,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "新高",
+          "offset_sec": 6.543,
+          "duration_sec": 0.4283
+        }
+      ],
+      "id": "hook"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\thesis.mp3",
+      "bytes": 82604,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "先给结论：|不是崩盘，|是退潮。|钱在跑，|人气没跑。",
+      "original_text": "先给结论：|不是崩盘，|是退潮。|钱在跑，|人气没跑。",
+      "duration_sec": 5.127,
+      "lead_cut_sec": 0.13,
+      "container_duration_sec": 5.09,
+      "speech_start_sec": 0.032,
+      "speech_end_sec": 4.965,
+      "tail_pad_sec": 0.125,
+      "boundary_count": 13,
+      "boundaries": [
+        {
+          "text": "先",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "给",
+          "offset_sec": 0.3278,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "结论",
+          "offset_sec": 0.4783,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "不是",
+          "offset_sec": 1.0801,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "崩盘",
+          "offset_sec": 1.3926,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "是",
+          "offset_sec": 2.0639,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "退潮",
+          "offset_sec": 2.2375,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "钱",
+          "offset_sec": 3.2407,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "在",
+          "offset_sec": 3.5301,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "跑",
+          "offset_sec": 3.7153,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "人气",
+          "offset_sec": 4.2592,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "没",
+          "offset_sec": 4.6759,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "跑",
+          "offset_sec": 4.8495,
+          "duration_sec": 0.2778
+        }
+      ],
+      "id": "thesis"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\intraday.mp3",
+      "bytes": 190892,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "创业板盘中|最低跌百分之三点三，|收盘只跌|百分之零点九六，|从低点拉回|两点四个点。|上证最低三千六百零四，|收在三千六百二十九。",
+      "original_text": "创业板盘中|最低跌百分之三点三，|收盘只跌|百分之零点九六，|从低点拉回|两点四个点。|上证最低三千六百零四，|收在三千六百二十九。",
+      "duration_sec": 11.875,
+      "lead_cut_sec": 0.146,
+      "container_duration_sec": 11.87,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 11.754,
+      "tail_pad_sec": 0.116,
+      "boundary_count": 26,
+      "boundaries": [
+        {
+          "text": "创业",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "板盘",
+          "offset_sec": 0.4898,
+          "duration_sec": 0.3356
+        },
+        {
+          "text": "中",
+          "offset_sec": 0.8255,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "最低",
+          "offset_sec": 1.3,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "跌",
+          "offset_sec": 1.682,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "百分之三点三",
+          "offset_sec": 1.8324,
+          "duration_sec": 0.9375
+        },
+        {
+          "text": "收盘",
+          "offset_sec": 2.9667,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "只",
+          "offset_sec": 3.3602,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "跌",
+          "offset_sec": 3.5454,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "百分之零点九六",
+          "offset_sec": 4.0778,
+          "duration_sec": 1.2153
+        },
+        {
+          "text": "从",
+          "offset_sec": 5.4783,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "低",
+          "offset_sec": 5.6982,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "点",
+          "offset_sec": 5.8949,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "拉",
+          "offset_sec": 6.057,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "回",
+          "offset_sec": 6.2421,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "两",
+          "offset_sec": 6.7861,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "点",
+          "offset_sec": 7.0176,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "四",
+          "offset_sec": 7.1796,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "个",
+          "offset_sec": 7.388,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "点",
+          "offset_sec": 7.4574,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "上证",
+          "offset_sec": 8.1713,
+          "duration_sec": 0.463
+        },
+        {
+          "text": "最低",
+          "offset_sec": 8.6458,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "三千六百零四",
+          "offset_sec": 9.0046,
+          "duration_sec": 1.0648
+        },
+        {
+          "text": "收",
+          "offset_sec": 10.3125,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "在",
+          "offset_sec": 10.4977,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "三千六百二十九",
+          "offset_sec": 10.6597,
+          "duration_sec": 1.2153
+        }
+      ],
+      "id": "intraday"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\limitup.mp3",
+      "bytes": 103724,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "恐慌盘有没有？|有。|但低点被接住了。|这是退潮，|不是踩踏。",
+      "original_text": "恐慌盘有没有？|有。|但低点被接住了。|这是退潮，|不是踩踏。",
+      "duration_sec": 6.435,
+      "lead_cut_sec": 0.148,
+      "container_duration_sec": 6.42,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 6.301,
+      "tail_pad_sec": 0.119,
+      "boundary_count": 15,
+      "boundaries": [
+        {
+          "text": "恐慌",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.4977
+        },
+        {
+          "text": "盘",
+          "offset_sec": 0.594,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "有没有",
+          "offset_sec": 0.8486,
+          "duration_sec": 0.5787
+        },
+        {
+          "text": "有",
+          "offset_sec": 1.956,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "但",
+          "offset_sec": 2.7546,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "低",
+          "offset_sec": 2.9398,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "点",
+          "offset_sec": 3.1366,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "被",
+          "offset_sec": 3.3333,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "接住",
+          "offset_sec": 3.4954,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "了",
+          "offset_sec": 3.912,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "这",
+          "offset_sec": 4.5833,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "是",
+          "offset_sec": 4.7338,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "退潮",
+          "offset_sec": 4.8495,
+          "duration_sec": 0.5324
+        },
+        {
+          "text": "不是",
+          "offset_sec": 5.5903,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "踩踏",
+          "offset_sec": 5.9259,
+          "duration_sec": 0.5092
+        }
+      ],
+      "id": "limitup"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\turn.mp3",
+      "bytes": 205484,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "昨天涨停的五十三只，|今天平均还涨|百分之二点八二，|胜率百分之六十二。|前天胜率还有|百分之四十四，|中位收益|负百分之零点五六。|两天翻转。",
+      "original_text": "昨天涨停的五十三只，|今天平均还涨|百分之二点八二，|胜率百分之六十二。|前天胜率还有|百分之四十四，|中位收益|负百分之零点五六。|两天翻转。",
+      "duration_sec": 12.801,
+      "lead_cut_sec": 0.134,
+      "container_duration_sec": 12.79,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 12.669,
+      "tail_pad_sec": 0.121,
+      "boundary_count": 23,
+      "boundaries": [
+        {
+          "text": "昨天",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "涨停",
+          "offset_sec": 0.4435,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "的",
+          "offset_sec": 0.8486,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "五十三",
+          "offset_sec": 1.0338,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "只",
+          "offset_sec": 1.5199,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "今天",
+          "offset_sec": 1.9482,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "平均",
+          "offset_sec": 2.2838,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "还",
+          "offset_sec": 2.6426,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "涨",
+          "offset_sec": 2.8625,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "百分之二点八二",
+          "offset_sec": 3.3718,
+          "duration_sec": 1.0301
+        },
+        {
+          "text": "胜率",
+          "offset_sec": 4.6449,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "百分之六十二",
+          "offset_sec": 4.9921,
+          "duration_sec": 0.9375
+        },
+        {
+          "text": "前天",
+          "offset_sec": 6.4467,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "胜率",
+          "offset_sec": 6.794,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "还有",
+          "offset_sec": 7.0949,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "百分之四十四",
+          "offset_sec": 7.7083,
+          "duration_sec": 1.0764
+        },
+        {
+          "text": "中位",
+          "offset_sec": 8.9467,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "收益",
+          "offset_sec": 9.3287,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "负",
+          "offset_sec": 9.9305,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "百分之零点五六",
+          "offset_sec": 10.162,
+          "duration_sec": 1.2616
+        },
+        {
+          "text": "两",
+          "offset_sec": 11.956,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "天",
+          "offset_sec": 12.1875,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "翻转",
+          "offset_sec": 12.3727,
+          "duration_sec": 0.4283
+        }
+      ],
+      "id": "turn"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\breadth.mp3",
+      "bytes": 174380,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "按上一个交易日的数据，|赚钱效应的两个拐点——|涨停溢价连续三天为正，|R20 收益回升——|第一次同时成立。|跌的是指数，|活的是人气。",
+      "original_text": "按上一个交易日的数据，|赚钱效应的两个拐点——|涨停溢价连续三天为正，|R20 收益回升——|第一次同时成立。|跌的是指数，|活的是人气。",
+      "duration_sec": 10.845,
+      "lead_cut_sec": 0.157,
+      "container_duration_sec": 10.83,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 10.704,
+      "tail_pad_sec": 0.126,
+      "boundary_count": 36,
+      "boundaries": [
+        {
+          "text": "按",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "上",
+          "offset_sec": 0.293,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "一个",
+          "offset_sec": 0.4551,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "交易日",
+          "offset_sec": 0.8023,
+          "duration_sec": 0.463
+        },
+        {
+          "text": "的",
+          "offset_sec": 1.2653,
+          "duration_sec": 0.0926
+        },
+        {
+          "text": "数据",
+          "offset_sec": 1.3695,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "赚钱",
+          "offset_sec": 1.9597,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "效应",
+          "offset_sec": 2.3764,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "的",
+          "offset_sec": 2.8046,
+          "duration_sec": 0.0926
+        },
+        {
+          "text": "两",
+          "offset_sec": 2.9204,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "个",
+          "offset_sec": 3.0824,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "拐点",
+          "offset_sec": 3.175,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "涨",
+          "offset_sec": 3.7884,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "停溢",
+          "offset_sec": 3.9852,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "价",
+          "offset_sec": 4.2167,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "连续",
+          "offset_sec": 4.425,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "三",
+          "offset_sec": 4.7375,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "天",
+          "offset_sec": 4.9574,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "为",
+          "offset_sec": 5.1079,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "正",
+          "offset_sec": 5.2815,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "R",
+          "offset_sec": 5.7445,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "20",
+          "offset_sec": 5.8717,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "收益",
+          "offset_sec": 6.2653,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "回升",
+          "offset_sec": 6.5199,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "第一",
+          "offset_sec": 7.1217,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "次",
+          "offset_sec": 7.3648,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "同时",
+          "offset_sec": 7.55,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "成立",
+          "offset_sec": 7.9667,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "跌",
+          "offset_sec": 8.8195,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "的",
+          "offset_sec": 9.0046,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "是",
+          "offset_sec": 9.1088,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "指数",
+          "offset_sec": 9.2824,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "活",
+          "offset_sec": 9.9768,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "的",
+          "offset_sec": 10.1852,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "是",
+          "offset_sec": 10.2662,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "人气",
+          "offset_sec": 10.4167,
+          "duration_sec": 0.4283
+        }
+      ],
+      "id": "breadth"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\trap.mp3",
+      "bytes": 181292,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "但百分之六十八点七的宽度，|别当成普涨。|它只说明昨天站上线的，|今天这点跌幅|还没打回线下。|票还在线上，|钱已经不在场内。",
+      "original_text": "但百分之六十八点七的宽度，|别当成普涨。|它只说明昨天站上线的，|今天这点跌幅|还没打回线下。|票还在线上，|钱已经不在场内。",
+      "duration_sec": 11.319,
+      "lead_cut_sec": 0.143,
+      "container_duration_sec": 11.28,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 11.156,
+      "tail_pad_sec": 0.124,
+      "boundary_count": 29,
+      "boundaries": [
+        {
+          "text": "但",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "百分之六十八点七",
+          "offset_sec": 0.3278,
+          "duration_sec": 1.3542
+        },
+        {
+          "text": "的",
+          "offset_sec": 1.682,
+          "duration_sec": 0.0926
+        },
+        {
+          "text": "宽度",
+          "offset_sec": 1.7861,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "别",
+          "offset_sec": 2.3417,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "当成",
+          "offset_sec": 2.5963,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "普涨",
+          "offset_sec": 2.9435,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "它",
+          "offset_sec": 3.831,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "只",
+          "offset_sec": 3.9699,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "说明",
+          "offset_sec": 4.132,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "昨天",
+          "offset_sec": 4.6296,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "站上线",
+          "offset_sec": 5.0,
+          "duration_sec": 0.6366
+        },
+        {
+          "text": "的",
+          "offset_sec": 5.6366,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "今天",
+          "offset_sec": 6.007,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "这点",
+          "offset_sec": 6.3426,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "跌幅",
+          "offset_sec": 6.6783,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "还",
+          "offset_sec": 7.3033,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "没",
+          "offset_sec": 7.4305,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "打回线",
+          "offset_sec": 7.5695,
+          "duration_sec": 0.5903
+        },
+        {
+          "text": "下",
+          "offset_sec": 8.1597,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "票",
+          "offset_sec": 8.8889,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "还",
+          "offset_sec": 9.1204,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "在线",
+          "offset_sec": 9.2708,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "上",
+          "offset_sec": 9.618,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "钱",
+          "offset_sec": 10.0463,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "已经",
+          "offset_sec": 10.2778,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "不在",
+          "offset_sec": 10.5903,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "场",
+          "offset_sec": 10.8912,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "内",
+          "offset_sec": 11.1342,
+          "duration_sec": 0.1852
+        }
+      ],
+      "id": "trap"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\tech.mp3",
+      "bytes": 160940,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "宽度测的是|价格站在哪儿，|不是钱流到哪儿。|技术上，|上证、创业板、科创五十，|昨日关键位|今天全部失守。",
+      "original_text": "宽度测的是|价格站在哪儿，|不是钱流到哪儿。|技术上，|上证、创业板、科创五十，|昨日关键位|今天全部失守。",
+      "duration_sec": 10.0,
+      "lead_cut_sec": 0.148,
+      "container_duration_sec": 9.98,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 9.864,
+      "tail_pad_sec": 0.116,
+      "boundary_count": 23,
+      "boundaries": [
+        {
+          "text": "宽度",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.463
+        },
+        {
+          "text": "测",
+          "offset_sec": 0.5593,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "的",
+          "offset_sec": 0.7329,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "是",
+          "offset_sec": 0.8139,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "价格",
+          "offset_sec": 1.3579,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "站",
+          "offset_sec": 1.8208,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "在哪儿",
+          "offset_sec": 2.0292,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "不是",
+          "offset_sec": 2.631,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "钱",
+          "offset_sec": 2.9551,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "流到",
+          "offset_sec": 3.256,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "哪儿",
+          "offset_sec": 3.5801,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "技术",
+          "offset_sec": 4.3287,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "上",
+          "offset_sec": 4.6875,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "上证",
+          "offset_sec": 5.0579,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "创业板",
+          "offset_sec": 5.7176,
+          "duration_sec": 0.6366
+        },
+        {
+          "text": "科创",
+          "offset_sec": 6.5162,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "五十",
+          "offset_sec": 6.9213,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "昨日",
+          "offset_sec": 7.5232,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "关",
+          "offset_sec": 7.9167,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "键位",
+          "offset_sec": 8.125,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "今天",
+          "offset_sec": 8.6921,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "全部",
+          "offset_sec": 9.1088,
+          "duration_sec": 0.5208
+        },
+        {
+          "text": "失守",
+          "offset_sec": 9.6412,
+          "duration_sec": 0.3588
+        }
+      ],
+      "id": "tech"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\discipline.mp3",
+      "bytes": 122924,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "芯片 ETF 跌破十日线，|从周四高点下来|近七个点。|逻辑没错，|但逻辑对，|不等于现在买对。",
+      "original_text": "芯片 ETF 跌破十日线，|从周四高点下来|近七个点。|逻辑没错，|但逻辑对，|不等于现在买对。",
+      "duration_sec": 7.627,
+      "lead_cut_sec": 0.136,
+      "container_duration_sec": 7.61,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 7.492,
+      "tail_pad_sec": 0.118,
+      "boundary_count": 23,
+      "boundaries": [
+        {
+          "text": "芯片",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.463
+        },
+        {
+          "text": "ETF",
+          "offset_sec": 0.6518,
+          "duration_sec": 0.4514
+        },
+        {
+          "text": "跌破",
+          "offset_sec": 1.1148,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "十日线",
+          "offset_sec": 1.5199,
+          "duration_sec": 0.4514
+        },
+        {
+          "text": "从",
+          "offset_sec": 2.1102,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "周四",
+          "offset_sec": 2.3533,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "高",
+          "offset_sec": 2.7236,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "点",
+          "offset_sec": 2.8972,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "下来",
+          "offset_sec": 3.0477,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "近",
+          "offset_sec": 3.4412,
+          "duration_sec": 0.2546
+        },
+        {
+          "text": "七",
+          "offset_sec": 3.6958,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "个",
+          "offset_sec": 3.9273,
+          "duration_sec": 0.0694
+        },
+        {
+          "text": "点",
+          "offset_sec": 3.9968,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "逻辑",
+          "offset_sec": 4.7107,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "没错",
+          "offset_sec": 5.0116,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "但",
+          "offset_sec": 5.6018,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "逻辑",
+          "offset_sec": 5.7755,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "对",
+          "offset_sec": 6.0764,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "不",
+          "offset_sec": 6.4583,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "等于",
+          "offset_sec": 6.5857,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "现在",
+          "offset_sec": 6.8866,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "买",
+          "offset_sec": 7.2222,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "对",
+          "offset_sec": 7.4074,
+          "duration_sec": 0.2199
+        }
+      ],
+      "id": "discipline"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\weekend.mp3",
+      "bytes": 180140,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "所以今天不动。|人气在、资金退、形态破——|三层没对齐，|空仓也是一种操作。|今天是周五，|市场关门两天，|你的账户不会跑。",
+      "original_text": "所以今天不动。|人气在、资金退、形态破——|三层没对齐，|空仓也是一种操作。|今天是周五，|市场关门两天，|你的账户不会跑。",
+      "duration_sec": 11.25,
+      "lead_cut_sec": 0.128,
+      "container_duration_sec": 11.2,
+      "speech_start_sec": 0.031,
+      "speech_end_sec": 11.082,
+      "tail_pad_sec": 0.118,
+      "boundary_count": 31,
+      "boundaries": [
+        {
+          "text": "所以",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "今天",
+          "offset_sec": 0.4204,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "不",
+          "offset_sec": 0.7676,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "动",
+          "offset_sec": 0.8949,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "人气",
+          "offset_sec": 1.6783,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "在",
+          "offset_sec": 2.0486,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "资金",
+          "offset_sec": 2.5463,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "退",
+          "offset_sec": 2.882,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "形态",
+          "offset_sec": 3.3218,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "破",
+          "offset_sec": 3.7616,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "三",
+          "offset_sec": 4.1551,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "层",
+          "offset_sec": 4.456,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "没",
+          "offset_sec": 4.618,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "对齐",
+          "offset_sec": 4.7685,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "空仓",
+          "offset_sec": 5.3241,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "也",
+          "offset_sec": 5.7639,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "是",
+          "offset_sec": 5.9143,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "一种",
+          "offset_sec": 6.0533,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "操作",
+          "offset_sec": 6.2963,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "今天",
+          "offset_sec": 7.2685,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "是",
+          "offset_sec": 7.6158,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "周五",
+          "offset_sec": 7.7778,
+          "duration_sec": 0.4745
+        },
+        {
+          "text": "市场",
+          "offset_sec": 8.4722,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "关门",
+          "offset_sec": 8.8889,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "两",
+          "offset_sec": 9.1898,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "天",
+          "offset_sec": 9.3982,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "你",
+          "offset_sec": 9.9653,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "的",
+          "offset_sec": 10.0926,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "账户",
+          "offset_sec": 10.1852,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "不会",
+          "offset_sec": 10.5787,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "跑",
+          "offset_sec": 10.9491,
+          "duration_sec": 0.3009
+        }
+      ],
+      "id": "weekend"
+    },
+    {
+      "path": "D:\\今日头条\\breadth_1211\\audio\\outro.mp3",
+      "bytes": 181676,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "周末最好的操作，|不是复盘到深夜，|是把账户关了，|睡两个好觉。|人气在慢慢回来，|不差这两天。|周一它还在，|你也还在——|这就够了。",
+      "original_text": "周末最好的操作，|不是复盘到深夜，|是把账户关了，|睡两个好觉。|人气在慢慢回来，|不差这两天。|周一它还在，|你也还在——|这就够了。",
+      "duration_sec": 11.319,
+      "lead_cut_sec": 0.146,
+      "container_duration_sec": 11.28,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 11.161,
+      "tail_pad_sec": 0.119,
+      "boundary_count": 38,
+      "boundaries": [
+        {
+          "text": "周末",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "最好",
+          "offset_sec": 0.4898,
+          "duration_sec": 0.3356
+        },
+        {
+          "text": "的",
+          "offset_sec": 0.8255,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "操作",
+          "offset_sec": 0.9065,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "不是",
+          "offset_sec": 1.4968,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "复盘",
+          "offset_sec": 1.7977,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "到",
+          "offset_sec": 2.168,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "深夜",
+          "offset_sec": 2.307,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "是",
+          "offset_sec": 2.8857,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "把账",
+          "offset_sec": 3.0245,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "户关",
+          "offset_sec": 3.3949,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "了",
+          "offset_sec": 3.8,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "睡",
+          "offset_sec": 4.1935,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "两",
+          "offset_sec": 4.4134,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "个",
+          "offset_sec": 4.587,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "好",
+          "offset_sec": 4.668,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "觉",
+          "offset_sec": 4.8648,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "人气",
+          "offset_sec": 5.5903,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "在",
+          "offset_sec": 6.0185,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "慢慢",
+          "offset_sec": 6.1342,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "回来",
+          "offset_sec": 6.5278,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "不",
+          "offset_sec": 7.0717,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "差",
+          "offset_sec": 7.2685,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "这",
+          "offset_sec": 7.5,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "两",
+          "offset_sec": 7.6736,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "天",
+          "offset_sec": 7.8472,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "周一",
+          "offset_sec": 8.5995,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "它",
+          "offset_sec": 8.9236,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "还",
+          "offset_sec": 9.0509,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "在",
+          "offset_sec": 9.2361,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "你",
+          "offset_sec": 9.6875,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "也",
+          "offset_sec": 9.7917,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "还",
+          "offset_sec": 9.9074,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "在",
+          "offset_sec": 10.1389,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "这",
+          "offset_sec": 10.5555,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "就",
+          "offset_sec": 10.7639,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "够",
+          "offset_sec": 10.9259,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "了",
+          "offset_sec": 11.169,
+          "duration_sec": 0.1505
+        }
+      ],
+      "id": "outro"
+    }
+  ]
+}

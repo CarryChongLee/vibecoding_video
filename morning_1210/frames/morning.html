@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>隔夜早报 · 12.10 · 5s 动态卡片</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0b0f;
+    font-family:"PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+  body{display:flex;align-items:center;justify-content:center}
+  .card{
+    width:920px;
+    background:linear-gradient(160deg,#1a0f0f 0%,#120b16 55%,#0b0f1a 100%);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:62px;padding:58px 48px;
+    position:relative;overflow:hidden;
+  }
+  .glow{
+    position:absolute;top:-190px;right:-145px;width:528px;height:528px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,64,64,.22),transparent 70%);
+    pointer-events:none;
+  }
+  .top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+  .tag{font-size:26px;color:#fff;background:#ff3b3b;
+    padding:10px 24px;border-radius:14px;font-weight:700;letter-spacing:.06em}
+  .date{font-size:26px;color:#8a8a99}
+
+  .title{position:relative;z-index:1;margin-top:52px;font-size:72px;line-height:1.22;font-weight:900;color:#fff}
+  .title .line{display:block}
+  .title em{font-style:normal;color:#ffd43b;position:relative;z-index:0}
+  .title em .hl{position:absolute;left:0;right:0;bottom:5px;height:22px;
+    background:rgba(255,212,59,.28);z-index:-1;border-radius:4px;transform-origin:left center}
+
+  .lead{position:relative;z-index:1;margin-top:28px;font-size:34px;line-height:1.65;color:#b9b9c7}
+  .lead b{color:#fff}
+
+  .divider{position:relative;z-index:1;height:2px;margin:42px 0;
+    background:linear-gradient(90deg,rgba(255,92,92,.5),transparent);transform-origin:left center}
+
+  .point{position:relative;z-index:1;display:flex;gap:28px;margin-bottom:42px}
+  .dot{flex:0 0 72px;height:72px;border-radius:24px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:36px;font-weight:900;
+    background:rgba(255,92,92,.14);color:#ff6b6b;
+    border:1px solid rgba(255,92,92,.25)}
+  .txt{font-size:38px;line-height:1.55;color:#e6e6ef;font-weight:700}
+  .txt small{display:block;font-size:31px;color:#9a9aac;font-weight:400;margin-top:10px;line-height:1.55}
+  /* A 股口径：涨=红。原稿的 green 强调改为 up，与上一支片一致 */
+  .txt .up{color:#ff6b6b;font-weight:800;display:inline-block;transform-origin:center}
+  .txt .yellow{color:#ffd43b}
+
+  .footer{position:relative;z-index:1;margin-top:48px;padding-top:34px;
+    border-top:1px solid rgba(255,255,255,.06);font-size:26px;color:#6a6a7c;line-height:1.6}
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="glow"></div>
+
+    <div class="top">
+      <span class="tag">隔夜早报</span>
+      <span class="date">12.10 周四</span>
+    </div>
+
+    <div class="title">
+      <span class="line t1">美联储又加息</span>
+      <span class="line t2">结果市场<em>反着走<span class="hl"></span></em></span>
+    </div>
+
+    <p class="lead">
+      昨晚很拧巴：<b>加息是鹰派的，价格却是鸽派的</b>。
+      指数几乎没动，但内部杀得很厉害，<b>长期利率反而跌了</b>。
+      一句话：这不是普涨行情，是资金在换方向。
+    </p>
+
+    <div class="divider"></div>
+
+    <div class="point">
+      <div class="dot">1</div>
+      <div class="txt">
+        费城半导体涨了 <span class="up num">3.29%</span>
+        <small>但别上头。这只是给A股半导体一个线索，A50只涨了0.36%，外围没给强方向。</small>
+      </div>
+    </div>
+
+    <div class="point">
+      <div class="dot">2</div>
+      <div class="txt">
+        高开 <span class="yellow">不等于</span> 能追
+        <small>老规矩：高开秒板不追，等回调后放量反包，三个条件缺一不可。</small>
+      </div>
+    </div>
+
+    <div class="point">
+      <div class="dot">3</div>
+      <div class="txt">
+        收盘看一个数：总仓位
+        <small>如果总仓位低于15%，说明之前贴线买的资金快用完了，别恋战。</small>
+      </div>
+    </div>
+
+    <div class="footer">
+      数据交叉：新浪 / 腾讯<br>
+      不构成投资建议
+    </div>
+  </div>
+<script src="../assets/gsap.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap) return;
+  var tl = gsap.timeline({paused:true});
+  // 单卡片动画：无场景切换，所有动作都发生在同一张卡片内部
+  tl.fromTo('.card',{opacity:0,y:70,scale:.965},
+    {opacity:1,y:0,scale:1,duration:.7,ease:'power3.out'},0)
+    .fromTo('.glow',{scale:1,opacity:.72},
+    {scale:1.22,opacity:1,duration:1.25,yoyo:true,repeat:3,ease:'sine.inOut'},0)
+    .fromTo('.tag',{opacity:0,x:-45},{opacity:1,x:0,duration:.5,ease:'power3.out'},.25)
+    .fromTo('.date',{opacity:0,x:45},{opacity:1,x:0,duration:.5,ease:'power3.out'},.3)
+    .fromTo('.t1',{opacity:0,y:45},{opacity:1,y:0,duration:.6,ease:'power3.out'},.55)
+    .fromTo('.t2',{opacity:0,y:45},{opacity:1,y:0,duration:.6,ease:'power3.out'},.8)
+    .fromTo('.hl',{scaleX:0},{scaleX:1,duration:.55,ease:'power3.out'},1.15)
+    .fromTo('.lead',{opacity:0,y:26},{opacity:1,y:0,duration:.7,ease:'power3.out'},1.35)
+    .fromTo('.divider',{scaleX:0},{scaleX:1,duration:.6,ease:'power2.out'},1.95)
+    .fromTo('.point',{opacity:0,x:-38},{opacity:1,x:0,duration:.55,stagger:.35,ease:'power3.out'},2.25)
+    .fromTo('.dot',{scale:.7},{scale:1,duration:.5,stagger:.35,ease:'back.out(2)'},2.3)
+    .fromTo('.num',{scale:1},{scale:1.16,duration:.25,yoyo:true,repeat:1,ease:'power2.out'},2.85)
+    .fromTo('.footer',{opacity:0,y:20},{opacity:1,y:0,duration:.6,ease:'power3.out'},3.75)
+    .set({}, {}, 5);
+  window.__tl = tl;
+  if(!window.__MG_RENDER__){requestAnimationFrame(function(){requestAnimationFrame(function(){tl.play(0);});});}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+{
+ "01": {
+  "duration": 6.5,
+  "target": 3.8,
+  "voice": 6.0,
+  "narr": "voice/sb/01_narr.wav",
+  "text": "高考结束那天，爸妈送你一张，去南方工厂的单程票。",
+  "overlay": [
+   "南方工厂 单程"
+  ],
+  "recipe": "ticket"
+ },
+ "02": {
+  "duration": 4.9,
+  "target": 3.5,
+  "voice": 4.32,
+  "narr": "voice/sb/02_narr.wav",
+  "text": "你站上流水线，一天拧三千个螺丝。",
+  "overlay": [],
+  "recipe": "worker_belt"
+ },
+ "03": {
+  "duration": 5.5,
+  "target": 3.2,
+  "voice": 4.9,
+  "narr": "voice/sb/03_narr.wav",
+  "text": "你大概会想：这种活法，是谁发明的？",
+  "overlay": [
+   "?"
+  ],
+  "recipe": "question"
+ },
+ "04": {
+  "duration": 4.1,
+  "target": 2.8,
+  "voice": 3.53,
+  "narr": "voice/sb/04_narr.wav",
+  "text": "答案在一九一三年，底特律，",
+  "overlay": [
+   "1913"
+  ],
+  "recipe": "calendar"
+ },
+ "05": {
+  "duration": 2.9,
+  "target": 2.6,
+  "voice": 2.4,
+  "narr": "voice/sb/05_narr.wav",
+  "text": "高地公园工厂。",
+  "overlay": [
+   "Highland Park"
+  ],
+  "recipe": "gate"
+ },
+ "06": {
+  "duration": 6.0,
+  "target": 4.0,
+  "voice": 5.47,
+  "narr": "voice/sb/06_narr.wav",
+  "text": "在那之前，装一辆T型车，要十二个半小时的人工。",
+  "overlay": [],
+  "recipe": "crowd_chassis"
+ },
+ "07": {
+  "duration": 7.2,
+  "target": 3.8,
+  "voice": 6.65,
+  "narr": "voice/sb/07_narr.wav",
+  "text": "工人不是不会干。时间全花在，找零件、搬零件上。",
+  "overlay": [],
+  "recipe": "search_parts"
+ },
+ "08": {
+  "duration": 3.4,
+  "target": 2.5,
+  "voice": 2.9,
+  "narr": "voice/sb/08_narr.wav",
+  "text": "福特只改了一件事：",
+  "overlay": [],
+  "recipe": "ford_point"
+ },
+ "09": {
+  "duration": 6.0,
+  "target": 4.2,
+  "voice": 5.45,
+  "narr": "voice/sb/09_narr.wav",
+  "text": "让人站着不动，用一根绳子，把底盘拖到工人面前。",
+  "overlay": [],
+  "recipe": "rope_line"
+ },
+ "10": {
+  "duration": 6.3,
+  "target": 3.8,
+  "voice": 5.76,
+  "narr": "voice/sb/10_narr.wav",
+  "text": "一九一四年初，十二个半小时，压成了九十三分钟。",
+  "overlay": [
+   "12.5 h  →  93 min"
+  ],
+  "recipe": "clock"
+ },
+ "11": {
+  "duration": 6.0,
+  "target": 3.6,
+  "voice": 5.45,
+  "narr": "voice/sb/11_narr.wav",
+  "text": "这办法不是福特首创，灵感来自，芝加哥的屠宰场。",
+  "overlay": [],
+  "recipe": "slaughter"
+ },
+ "12": {
+  "duration": 9.3,
+  "target": 4.5,
+  "voice": 8.71,
+  "narr": "voice/sb/12_narr.wav",
+  "text": "但这条线有代价。一九一三年，为了留住一万四千个工人，福特招了五万多人。",
+  "overlay": [
+   "14000",
+   "50000+"
+  ],
+  "recipe": "hiring"
+ },
+ "13": {
+  "duration": 8.4,
+  "target": 4.2,
+  "voice": 7.85,
+  "narr": "voice/sb/13_narr.wav",
+  "text": "一九一四年一月，他给符合条件的工人，开出日薪五美元，比同行高出一倍多。",
+  "overlay": [
+   "$5"
+  ],
+  "recipe": "five_dollar"
+ },
+ "14": {
+  "duration": 3.9,
+  "target": 3.0,
+  "voice": 3.38,
+  "narr": "voice/sb/14_narr.wav",
+  "text": "不是发善心，是要把人留住。",
+  "overlay": [],
+  "recipe": "ford_watch"
+ },
+ "15": {
+  "duration": 7.8,
+  "target": 4.0,
+  "voice": 7.22,
+  "narr": "voice/sb/15_narr.wav",
+  "text": "这套办法，叫福特主义：把活拆成小块，不用手艺，也能上手。",
+  "overlay": [],
+  "recipe": "scissors"
+ },
+ "16": {
+  "duration": 6.1,
+  "target": 3.5,
+  "voice": 5.52,
+  "narr": "voice/sb/16_narr.wav",
+  "text": "T型车的价格，从八百五十美元，降到不足三百。",
+  "overlay": [
+   "$850",
+   "$290"
+  ],
+  "recipe": "price"
+ },
+ "17": {
+  "duration": 4.5,
+  "target": 3.5,
+  "voice": 3.94,
+  "narr": "voice/sb/17_narr.wav",
+  "text": "十九年，造了一千五百多万辆。",
+  "overlay": [
+   "1500万+"
+  ],
+  "recipe": "cars_1500"
+ },
+ "18": {
+  "duration": 6.3,
+  "target": 4.0,
+  "voice": 5.71,
+  "narr": "voice/sb/18_narr.wav",
+  "text": "汽车第一次，从富人的玩具，变成普通人家的工具。",
+  "overlay": [],
+  "recipe": "rich_vs_ford"
+ },
+ "19": {
+  "duration": 8.7,
+  "target": 4.3,
+  "voice": 8.14,
+  "narr": "voice/sb/19_narr.wav",
+  "text": "一九二七年，第一千五百万辆T型车，驶出高地公园工厂，成了它的象征性终点。",
+  "overlay": [
+   "1500万"
+  ],
+  "recipe": "car_1927"
+ },
+ "20": {
+  "duration": 3.4,
+  "target": 2.8,
+  "voice": 2.9,
+  "narr": "voice/sb/20_narr.wav",
+  "text": "但那套办法，没停。",
+  "overlay": [],
+  "recipe": "line_continue"
+ },
+ "21": {
+  "duration": 2.8,
+  "target": 2.5,
+  "voice": 2.3,
+  "narr": "voice/sb/21_narr.wav",
+  "text": "它进了电子厂，",
+  "overlay": [],
+  "recipe": "electronics"
+ },
+ "22": {
+  "duration": 3.5,
+  "target": 2.5,
+  "voice": 2.95,
+  "narr": "voice/sb/22_narr.wav",
+  "text": "进了芯片厂的洁净间，",
+  "overlay": [],
+  "recipe": "cleanroom"
+ },
+ "23": {
+  "duration": 4.4,
+  "target": 3.2,
+  "voice": 3.89,
+  "narr": "voice/sb/23_narr.wav",
+  "text": "进了你拆快递时，那条传送带。",
+  "overlay": [],
+  "recipe": "parcels"
+ },
+ "24": {
+  "duration": 4.4,
+  "target": 3.0,
+  "voice": 3.82,
+  "narr": "voice/sb/24_narr.wav",
+  "text": "福特真正造出来的，不是车。",
+  "overlay": [],
+  "recipe": "gear"
+ },
+ "25": {
+  "duration": 7.6,
+  "target": 4.5,
+  "voice": 7.1,
+  "narr": "voice/sb/25_narr.wav",
+  "text": "是一种活法：把一件事，拆成一百件，让每个人，只做一件。",
+  "overlay": [],
+  "recipe": "pieces_100"
+ },
+ "26": {
+  "duration": 3.7,
+  "target": 2.8,
+  "voice": 3.14,
+  "narr": "voice/sb/26_narr.wav",
+  "text": "所以回到开头那个问题：",
+  "overlay": [],
+  "recipe": "back_worker"
+ },
+ "27": {
+  "duration": 6.0,
+  "target": 4.5,
+  "voice": 5.5,
+  "narr": "voice/sb/27_narr.wav",
+  "text": "你是那个拆事的人，还是那件事里，一百件之一？",
+  "overlay": [],
+  "recipe": "split"
+ },
+ "28": {
+  "duration": 3.0,
+  "target": 3.0,
+  "voice": 0,
+  "narr": null,
+  "text": "",
+  "overlay": [],
+  "recipe": "fade"
+ }
+}

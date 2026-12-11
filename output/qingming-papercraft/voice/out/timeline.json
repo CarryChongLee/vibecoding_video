@@ -1,0 +1,88 @@
+{
+  "generated": "2026-12-08T05:50:50.482Z",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "totalFrames": 438,
+  "totalSec": 14.6,
+  "direction": 1,
+  "settleFrames": 2,
+  "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A7A8) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "avgFrameMs": 0,
+  "lines": [
+    {
+      "index": 1,
+      "tag": "收盘速递 · 12月7日",
+      "text": "三大指数收跌，成交缩量逾4500亿",
+      "startFrame": 0,
+      "endFrame": 156,
+      "startSec": 0,
+      "endSec": 5.2,
+      "advance": 0.30274,
+      "pushFrames": 154,
+      "duPerFrame": 0.0019658,
+      "bubble": {
+        "popIn": [
+          0,
+          0.25
+        ],
+        "popOut": [
+          5,
+          5.2
+        ]
+      },
+      "audio": null,
+      "audioExists": false
+    },
+    {
+      "index": 2,
+      "tag": "结构分化",
+      "text": "消费逆势走强，白酒、食品饮料、贵金属涨幅居前",
+      "startFrame": 156,
+      "endFrame": 330,
+      "startSec": 5.2,
+      "endSec": 11,
+      "advance": 0.33767,
+      "pushFrames": 172,
+      "duPerFrame": 0.0019632,
+      "bubble": {
+        "popIn": [
+          5.2,
+          5.45
+        ],
+        "popOut": [
+          10.8,
+          11
+        ]
+      },
+      "audio": null,
+      "audioExists": false
+    },
+    {
+      "index": 3,
+      "tag": "风险提示",
+      "text": "以上内容仅为信息整理，不构成投资建议。",
+      "startFrame": 330,
+      "endFrame": 438,
+      "startSec": 11,
+      "endSec": 14.6,
+      "advance": 0.20959,
+      "pushFrames": 106,
+      "duPerFrame": 0.0019773,
+      "bubble": {
+        "popIn": [
+          11,
+          11.25
+        ],
+        "popOut": [
+          14.4,
+          14.6
+        ]
+      },
+      "audio": null,
+      "audioExists": false
+    }
+  ]
+}
