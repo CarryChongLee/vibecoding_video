@@ -1,0 +1,602 @@
+{
+  "version": 1,
+  "historyId": "d34e0f6c-b9c7-4006-8b3a-e9aae08423f3",
+  "currentRevision": "73fff9d1-1465-4783-a953-42eab62efe00",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\7a\\7aceedd0bf70429a92b51b3574c17287dd1fad5cf5f820bf4bf2807ba6f44fd8"
+    },
+    "CLAUDE.md": {
+      "hash": "90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\90\\90a2f8510f7b1bd050abdcb843fd702e4618d17ee3209b92e0406c9c5330b1bc"
+    },
+    "assets/breadth.png": {
+      "hash": "51e7a0290b6a16f092c849f01ca43bf4fcb9f3718bfbb135a857227e66a2b25f",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\51\\51e7a0290b6a16f092c849f01ca43bf4fcb9f3718bfbb135a857227e66a2b25f"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "889fe9b5aefc017f60e9cc9139c91384e7ab2de4b1502f414c87890e03f13830",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\88\\889fe9b5aefc017f60e9cc9139c91384e7ab2de4b1502f414c87890e03f13830"
+    },
+    "meta.json": {
+      "hash": "0d16fa6f37b3b43e2b2943072801678573b259ebcb1e315ea82ec7d1a28b77e5",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\0d\\0d16fa6f37b3b43e2b2943072801678573b259ebcb1e315ea82ec7d1a28b77e5"
+    },
+    "package.json": {
+      "hash": "9aed9b74c599a40f4718cec54b24073ebd4f5753bf092b7d5eec395dd87eb2be",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\9a\\9aed9b74c599a40f4718cec54b24073ebd4f5753bf092b7d5eec395dd87eb2be"
+    },
+    "assets/breadth_crop.png": {
+      "hash": "29fcb5ad7f1dc7118bf64996ccc1f1f19a6e95a66f51ff3fb8aa05e60f456f61",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\29\\29fcb5ad7f1dc7118bf64996ccc1f1f19a6e95a66f51ff3fb8aa05e60f456f61"
+    },
+    "assets/caption.srt": {
+      "hash": "7a14753e541bbe1f65bafda1a96006567d0887c4e62a5b9f89b9ac4d771662a0",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\7a\\7a14753e541bbe1f65bafda1a96006567d0887c4e62a5b9f89b9ac4d771662a0"
+    },
+    "assets/subs.json": {
+      "hash": "d74c827c055fe8c2ad9f6f5281fb74c5f97d2b9e219e69e0919509e26bbf2a27",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\d7\\d74c827c055fe8c2ad9f6f5281fb74c5f97d2b9e219e69e0919509e26bbf2a27"
+    },
+    "assets/voice.wav": {
+      "hash": "a6223735df5748b62a81855c3de9e944b30965020250622c46a6fee4c0ca97ee",
+      "content": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\a6\\a6223735df5748b62a81855c3de9e944b30965020250622c46a6fee4c0ca97ee"
+    }
+  },
+  "revisions": {
+    "31f1bf0f-2cd3-415e-8ffb-28e8e0613a6a": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797492600522,
+      "endedAt": 1797492600593,
+      "files": {
+        "assets/breadth_crop.png": {
+          "before": null,
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\29\\29fcb5ad7f1dc7118bf64996ccc1f1f19a6e95a66f51ff3fb8aa05e60f456f61"
+        },
+        "assets/caption.srt": {
+          "before": null,
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\7a\\7a14753e541bbe1f65bafda1a96006567d0887c4e62a5b9f89b9ac4d771662a0"
+        },
+        "assets/subs.json": {
+          "before": null,
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\d7\\d74c827c055fe8c2ad9f6f5281fb74c5f97d2b9e219e69e0919509e26bbf2a27"
+        },
+        "assets/voice.wav": {
+          "before": null,
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\a6\\a6223735df5748b62a81855c3de9e944b30965020250622c46a6fee4c0ca97ee"
+        },
+        "index.html": {
+          "before": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\96\\967d913b9ec009aa92f95b9e896b405ad70e2dbe5c87b3a4c436d5dd0343c351",
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\74\\74f873780d57f60c3f9acc9d65e1f132b8a02fb7462c11afe0b154c09c66e653"
+        }
+      }
+    },
+    "616b456c-0fd3-40c8-bb08-b8577f8333ef": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797492697464,
+      "endedAt": 1797492697475,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\74\\74f873780d57f60c3f9acc9d65e1f132b8a02fb7462c11afe0b154c09c66e653",
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\1b\\1bbe4645d6b2856136a2612793718bbcd644bf682e9ae93ca779adf5110cf647"
+        }
+      }
+    },
+    "73fff9d1-1465-4783-a953-42eab62efe00": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797492780227,
+      "endedAt": 1797492780234,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\1b\\1bbe4645d6b2856136a2612793718bbcd644bf682e9ae93ca779adf5110cf647",
+          "after": "C:\\Users\\HUAWEI\\.cache\\hyperframes\\history\\d34e0f6c-b9c7-4006-8b3a-e9aae08423f3\\blobs\\88\\889fe9b5aefc017f60e9cc9139c91384e7ab2de4b1502f414c87890e03f13830"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+      "id": "aa44ed5a-a856-4753-87ff-fc19ce591703"
+    },
+    "revisions": {
+      "31f1bf0f-2cd3-415e-8ffb-28e8e0613a6a": [
+        {
+          "id": "372c6f74-8c47-4368-878d-3e5a7305eb40",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797492614785,
+          "contentHash": "3ba77a2398403401f645d5f8dcd376b0c976630753384728107c6fe272e97e58",
+          "revision": "31f1bf0f-2cd3-415e-8ffb-28e8e0613a6a",
+          "inputFingerprint": "ad8df190e37129c2e735201a8a4d6f6ea56288ac135b283cba0c14d8ce290a64",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "id": "d408caa9-1fa2-403e-b208-34e833ca9a15",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797492657619,
+          "contentHash": "3ba77a2398403401f645d5f8dcd376b0c976630753384728107c6fe272e97e58",
+          "revision": "31f1bf0f-2cd3-415e-8ffb-28e8e0613a6a",
+          "inputFingerprint": "ad8df190e37129c2e735201a8a4d6f6ea56288ac135b283cba0c14d8ce290a64",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        }
+      ],
+      "616b456c-0fd3-40c8-bb08-b8577f8333ef": [
+        {
+          "id": "4432c34c-7bf2-411e-b50a-857447c3d6d2",
+          "scope": "project",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797492713517,
+          "contentHash": "558d4c0cb852860bc7bc39f077f42ef540a23e343d63fb21922893d0ca11f498",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        }
+      ],
+      "73fff9d1-1465-4783-a953-42eab62efe00": [
+        {
+          "id": "aa44ed5a-a856-4753-87ff-fc19ce591703",
+          "scope": "project",
+          "report": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\checks\\aa44ed5a-a856-4753-87ff-fc19ce591703.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797492793569,
+          "contentHash": "8fe17d00a59eb91772399fff765bf1b545e1d0929f478fb43713cb46ec95d1da",
+          "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+          "inputFingerprint": "61b1eb84dad65080d0ada1a87ee80b951d5bfc43e305a05c8d3fbb9ffb5c0dfa",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "5a3ec2f1-fa6a-4022-a8de-a44d670760f2",
+        "scope": "project",
+        "report": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\checks\\5a3ec2f1-fa6a-4022-a8de-a44d670760f2.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797489855182,
+        "contentHash": "7cc9666f4cf854119158d5c1c9c39aadebd4953dc730a2e4b767207a3029a2ed",
+        "revision": null,
+        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+      "id": "90307c8f-becb-44db-98a6-d521db792ea0-2"
+    },
+    "revisions": {
+      "616b456c-0fd3-40c8-bb08-b8577f8333ef": [
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-0",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742358,
+          "contentHash": "6148b899b404611ca0e5719a56d64fef8400e147fa6ebf865603366c024994b0",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-1",
+          "time": 8,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742359,
+          "contentHash": "f1e380ff0811d7bb8bcb6ff914f2a29449e5de88be195338f1ac3c774e23b9ff",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-2",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742359,
+          "contentHash": "92d23ac6d740e279265ba105e990618b53ded18b1d1ca1e90496086a6afdbc91",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-3",
+          "time": 40,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742359,
+          "contentHash": "e82da3d8112868730b28e7d0ad323f955dfa16854fdd728ee0c15f560ea2aa62",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-4",
+          "time": 61,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742359,
+          "contentHash": "8abecda58c0ea70126332c2aa41eb8c5c026ed0d002937348e4f737fcef14b56",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        },
+        {
+          "scope": "full",
+          "id": "9eaedbf3-e63f-4b52-aadb-4f3dafb5a294-5",
+          "time": 64.09,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492742360,
+          "contentHash": "c6d2097e0f1b88d265d400ec83f13de44c4f18b874c4363566da270a67692482",
+          "revision": "616b456c-0fd3-40c8-bb08-b8577f8333ef",
+          "inputFingerprint": "6daeb808f550d9291b6a18704398a57859ca21f1e3ed4e957a2d288c5da7db2b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "7b8c92af-e1cc-4f89-aa37-552cb95a012b"
+        }
+      ],
+      "73fff9d1-1465-4783-a953-42eab62efe00": [
+        {
+          "scope": "full",
+          "id": "90307c8f-becb-44db-98a6-d521db792ea0-0",
+          "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\86aff1b4-58c9-4f7f-ab4b-9c1769b4b592\\frame-00-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492807060,
+          "contentHash": "9a6783c4773eae8755815560bdfbd7f1b7c95366f8a3a044718c7d819bb91d2a",
+          "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+          "inputFingerprint": "61b1eb84dad65080d0ada1a87ee80b951d5bfc43e305a05c8d3fbb9ffb5c0dfa",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "90307c8f-becb-44db-98a6-d521db792ea0-1",
+          "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\86aff1b4-58c9-4f7f-ab4b-9c1769b4b592\\frame-01-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492807061,
+          "contentHash": "4c22457813db3209764d531d90917acdeb68f66b650da0558c7d7b925be8f462",
+          "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+          "inputFingerprint": "61b1eb84dad65080d0ada1a87ee80b951d5bfc43e305a05c8d3fbb9ffb5c0dfa",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "90307c8f-becb-44db-98a6-d521db792ea0-2",
+          "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\86aff1b4-58c9-4f7f-ab4b-9c1769b4b592\\frame-02-at-64.09s.png",
+          "time": 64.09,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797492807061,
+          "contentHash": "ead56ac5ab97d6d1501b38cc6bd21441d5b9110e583a224100f9c2199e1d95ed",
+          "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
+          "inputFingerprint": "61b1eb84dad65080d0ada1a87ee80b951d5bfc43e305a05c8d3fbb9ffb5c0dfa",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "263bd194-a035-4371-a8c2-b35b8b6066f8-0",
+        "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\961e3548-fd1c-44f8-8832-56191787aa1e\\frame-00-at-0.5s.png",
+        "time": 0.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797489870311,
+        "contentHash": "0260c4b8abf81d75a035be099abd447bc02efcbc402c2f3ab9c0f61fa6a32492",
+        "revision": null,
+        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "263bd194-a035-4371-a8c2-b35b8b6066f8-1",
+        "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\961e3548-fd1c-44f8-8832-56191787aa1e\\frame-01-at-2.5s.png",
+        "time": 2.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797489870312,
+        "contentHash": "b5d0b2d7da3713ef84f72d41843e641a25121d0676c108328631b93a09f6ed54",
+        "revision": null,
+        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "263bd194-a035-4371-a8c2-b35b8b6066f8-2",
+        "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\961e3548-fd1c-44f8-8832-56191787aa1e\\frame-02-at-4.5s.png",
+        "time": 4.5,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797489870312,
+        "contentHash": "8582fdd29b6534fdaa74551bed6c497980e2c029d8038742b62cf19fddf90acb",
+        "revision": null,
+        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "263bd194-a035-4371-a8c2-b35b8b6066f8-3",
+        "image": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\snapshots\\961e3548-fd1c-44f8-8832-56191787aa1e\\frame-03-at-4.85s.png",
+        "time": 4.85,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1797489870312,
+        "contentHash": "8582fdd29b6534fdaa74551bed6c497980e2c029d8038742b62cf19fddf90acb",
+        "revision": null,
+        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "7b8c92af-e1cc-4f89-aa37-552cb95a012b",
+      "completedAt": 1797492937266,
+      "output": "D:\\今日头条\\hf_sample_5s\\close_1217.mp4",
+      "status": "completed",
+      "revision": "73fff9d1-1465-4783-a953-42eab62efe00"
+    },
+    "retainedRevisions": [
+      "73fff9d1-1465-4783-a953-42eab62efe00"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

@@ -233,7 +233,15 @@ def main():
         cdp("goto", {"target": target, "url": MANAGE_URL})
         time.sleep(3.5)
 
-        txt = cdp("eval", {"target": target, "js": "(document.body.innerText||'').slice(0,800)"})["value"]
+        # 页面刚 goto 时还没渲染完，body 里可能同时出现「扫码登录」字样（登录弹窗/水印），
+        # 旧逻辑直接判「需登录」——实测 12-14 已登录却被误判，整轮抓取被拦死。
+        # 改成：轮询等「导出数据」出现（说明内容管理页已渲染）再判定登录态。
+        txt = ""
+        for _ in range(12):
+            txt = cdp("eval", {"target": target, "js": "(document.body.innerText||'').slice(0,800)"})["value"] or ""
+            if "导出数据" in txt:
+                break
+            time.sleep(1.5)
         if need_login(txt):
             log("需登录", 0, time.time() - t0, "页面出现登录界面")
             print("[需人工登录] 在 Edge 窗口扫码后重跑")

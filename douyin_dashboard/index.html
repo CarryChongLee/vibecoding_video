@@ -167,6 +167,25 @@
     justify-content:center;margin-top:1px}
   .rt-drops .txt{flex:1;min-width:0}
   .rt-drops .txt .s{color:var(--tx-2)}
+
+  /* 口播稿标注 */
+  .lr-item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:14px 16px;margin:0 0 12px}
+  .lr-hd{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:8px}
+  .lr-vid{font-weight:650;font-size:14.5px}
+  .lr-meta{font-size:12.5px;color:var(--tx-3)}
+  .lr-lab{font-size:12px;color:var(--tx-3);margin:10px 0 4px}
+  .lr-title{font-weight:600}
+  .lr-hook{background:var(--line-2);border-left:3px solid var(--bad);padding:8px 12px;
+    border-radius:0 6px 6px 0}
+  .lr-script{background:var(--line-2);padding:12px 14px;border-radius:8px;font-size:13.5px;
+    line-height:1.9;white-space:pre-wrap;word-break:break-word}
+  .lr-defs{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:8px}
+  .lr-defs td{padding:7px 8px;border-bottom:1px solid var(--line-2);vertical-align:top}
+  .lr-defs td.k{white-space:nowrap;font-weight:600;width:96px}
+  .lr-defs td.d{color:var(--tx-2)}
+  .lr-done{color:var(--ok);font-weight:400;font-size:11.5px;margin-left:4px}
+  .lr-need{color:var(--warn);font-weight:600;font-size:11.5px;margin-left:4px}
 </style>
 </head>
 <body>
@@ -185,6 +204,7 @@
     <a href="#funnel">漏斗</a>
     <a href="#detail">单条复盘</a>
     <a href="#lists">对应清单</a>
+    <a href="#labels">口播稿标注</a>
     <a href="#events">事件日志</a>
     <a href="#fetchlog">抓取日志</a>
     <a href="#config">配置</a>
@@ -259,6 +279,19 @@
         想让它们可分析，只能事后补建 manifest（技术参数可补，判断类标签补不出来）。
       </div>
     </div>
+  </section>
+
+  <!-- 口播稿标注 -->
+  <section id="labels">
+    <h2>口播稿标注 <span class="sub" id="labelsCount"></span></h2>
+    <div class="caliber">
+      本区刻意不显示任何播放量、粉丝数、完播率——先看到数据再打标签，人会不自觉地往「好结果」的解释上靠，标签就失去意义了。<br>
+      填好后把结果写进 <code>data/labels_todo.csv</code>（或直接回填对应 manifest 的
+      <code>structure.hook_type</code> / <code>structure.cta_type</code> / <code>topic.label</code> /
+      <code>title.style</code>），并把 <code>labels_source</code> 从 <code>none</code> 或 <code>write</code> 改成 <code>hindsight</code>。
+      独立版页面：<code>labels_review.html</code>（与本区同源，均由 <code>latest.json</code> 的 <code>labels</code> 节点渲染）。
+    </div>
+    <div id="labelsBox"></div>
   </section>
 
   <!-- 事件日志 -->
@@ -1053,6 +1086,53 @@
             '<td class="l"><span class="sub">'+esc(r.reason||'')+'</span></td></tr>';
         }).join('')+'</tbody></table></div>';
     }
+  })();
+
+  // ---------- 口播稿标注 ----------
+  (function labels(){
+    var L = (D.labels||[]);
+    var defs = [
+      ['hook_type','钩子类型','提问 / 反常识 / 数字 / 故事 / 其他',
+       '只判开头 3 秒（第一句）用的是哪种抓人方式。判断依据是「这句话靠什么留住人」，不是内容主题。'],
+      ['cta_type','CTA 类型','none / 提问互动 / 引导关注 / 其他',
+       '只判结尾有没有明确的行动号召，以及是哪一种。没有就是 none。'],
+      ['topic','选题','自由文本，例如「A股宽度 · 收盘复盘」',
+       '这条片子讲的是哪一类固定栏目。同一栏目用同一个字符串，方便以后按栏目分组。'],
+      ['title_style','标题风格','陈述 / 提问 / 悬念 / 数字 / 情绪 / 其他',
+       '只看抖音实际发布标题（不看口播稿）。一句话判断标题靠什么吸引点击。']
+    ];
+    $('#labelsCount').textContent = '共 ' + L.length + ' 条待标注 / 复核';
+    if(!L.length){
+      $('#labelsBox').innerHTML = '<div class="card"><div class="empty">没有需要标注的 manifest（labels_source 全部为 original / hindsight）。</div></div>';
+      return;
+    }
+    $('#labelsBox').innerHTML = L.map(function(m){
+      var need = m.need||[];
+      var badge = (m.need_sources||[]).indexOf('write')>=0
+        ? ' <span class="tag info">机器写入 · 待复核</span>' : '';
+      var rows = defs.map(function(d){
+        var k = d[0];
+        var needIt = need.indexOf(k)>=0;
+        var mark = needIt ? '<span class="lr-need">待标</span>'
+                          : '<span class="lr-done">已标注</span>';
+        return '<tr><td class="k">'+d[1]+mark+'</td><td><code>'+esc(d[2])+'</code></td>'+
+               '<td class="d">'+esc(d[3])+'</td></tr>';
+      }).join('');
+      return '<div class="lr-item">'+
+        '<div class="lr-hd"><span class="lr-vid">'+esc(m.video_id||'')+'</span>'+badge+
+          '<span class="lr-meta">'+esc(String(m.published_at||'').slice(0,16))+
+          ' · 时长 '+esc(m.duration_sec)+'s</span></div>'+
+        '<div class="lr-lab">抖音实际标题（判断 title_style 只看这个）</div>'+
+        '<div class="lr-title">'+esc(m.published_title||'—')+'</div>'+
+        '<div class="lr-lab">开头 3 秒（判断 hook_type 只看这个）</div>'+
+        '<div class="lr-hook">'+esc(m.hook_text||'—')+'</div>'+
+        '<div class="lr-lab">口播稿全文</div>'+
+        '<div class="lr-script">'+esc(m.full_text||'')+'</div>'+
+        '<details><summary>标签取值定义</summary>'+
+          '<table class="lr-defs"><tbody>'+rows+'</tbody></table>'+
+        '</details>'+
+      '</div>';
+    }).join('');
   })();
 
   // ---------- 事件 ----------

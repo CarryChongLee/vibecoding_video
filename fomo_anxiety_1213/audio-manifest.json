@@ -1,0 +1,1407 @@
+{
+  "provider": "edge",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+8%",
+  "trimmed": true,
+  "engine": "edge-tts 7.3.1",
+  "boundary_mode": "WordBoundary",
+  "items": [
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\hook.mp3",
+      "bytes": 61100,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "这周最难受的|不是亏钱|是看着别人赚钱",
+      "original_text": "这周最难受的|不是亏钱|是看着别人赚钱",
+      "duration_sec": 3.777,
+      "lead_cut_sec": 0.144,
+      "container_duration_sec": 3.76,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 3.641,
+      "tail_pad_sec": 0.119,
+      "boundary_count": 12,
+      "boundaries": [
+        {
+          "text": "这",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "周",
+          "offset_sec": 0.293,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "最",
+          "offset_sec": 0.4667,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "难受",
+          "offset_sec": 0.675,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "的",
+          "offset_sec": 1.1148,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "不是",
+          "offset_sec": 1.5199,
+          "duration_sec": 0.2662
+        },
+        {
+          "text": "亏钱",
+          "offset_sec": 1.7861,
+          "duration_sec": 0.463
+        },
+        {
+          "text": "是",
+          "offset_sec": 2.4805,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "看",
+          "offset_sec": 2.6195,
+          "duration_sec": 0.2546
+        },
+        {
+          "text": "着",
+          "offset_sec": 2.8741,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "别人",
+          "offset_sec": 3.0014,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "赚钱",
+          "offset_sec": 3.3486,
+          "duration_sec": 0.4283
+        }
+      ],
+      "id": "hook"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\gap.mp3",
+      "bytes": 166700,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "指数一周没怎么动|上证就涨了百分之零点三|但你打开手机|旅游酒店涨了百分之十六|身边有人在晒收益|你手里的科技还在跌",
+      "original_text": "指数一周没怎么动|上证就涨了百分之零点三|但你打开手机|旅游酒店涨了百分之十六|身边有人在晒收益|你手里的科技还在跌",
+      "duration_sec": 10.374,
+      "lead_cut_sec": 0.148,
+      "container_duration_sec": 10.35,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 10.229,
+      "tail_pad_sec": 0.121,
+      "boundary_count": 32,
+      "boundaries": [
+        {
+          "text": "指数",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "一",
+          "offset_sec": 0.4435,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "周",
+          "offset_sec": 0.6287,
+          "duration_sec": 0.2546
+        },
+        {
+          "text": "没",
+          "offset_sec": 0.9643,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "怎么",
+          "offset_sec": 1.1727,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "动",
+          "offset_sec": 1.381,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "上证",
+          "offset_sec": 1.844,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "就",
+          "offset_sec": 2.2722,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "涨",
+          "offset_sec": 2.4111,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "了",
+          "offset_sec": 2.5847,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "百分之零点三",
+          "offset_sec": 2.6658,
+          "duration_sec": 0.9375
+        },
+        {
+          "text": "但",
+          "offset_sec": 3.9158,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "你",
+          "offset_sec": 4.043,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "打开",
+          "offset_sec": 4.1357,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "手机",
+          "offset_sec": 4.425,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "旅游",
+          "offset_sec": 5.2005,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "酒店",
+          "offset_sec": 5.4435,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "涨",
+          "offset_sec": 5.837,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "了",
+          "offset_sec": 5.9875,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "百分之十六",
+          "offset_sec": 6.0685,
+          "duration_sec": 0.7986
+        },
+        {
+          "text": "身边",
+          "offset_sec": 7.1796,
+          "duration_sec": 0.2662
+        },
+        {
+          "text": "有人",
+          "offset_sec": 7.4574,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "在",
+          "offset_sec": 7.8741,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "晒",
+          "offset_sec": 8.0824,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "收益",
+          "offset_sec": 8.2445,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "你",
+          "offset_sec": 8.9505,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "手里",
+          "offset_sec": 9.0662,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "的",
+          "offset_sec": 9.3787,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "科技",
+          "offset_sec": 9.4597,
+          "duration_sec": 0.4051
+        },
+        {
+          "text": "还",
+          "offset_sec": 9.888,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "在",
+          "offset_sec": 10.0153,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "跌",
+          "offset_sec": 10.1773,
+          "duration_sec": 0.1968
+        }
+      ],
+      "id": "gap"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\define.mp3",
+      "bytes": 125612,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "这种感觉有个名字|踏空焦虑|它比亏钱更磨人|亏钱是你自己的事|踏空是别人天天提醒你的事",
+      "original_text": "这种感觉有个名字|踏空焦虑|它比亏钱更磨人|亏钱是你自己的事|踏空是别人天天提醒你的事",
+      "duration_sec": 7.793,
+      "lead_cut_sec": 0.141,
+      "container_duration_sec": 7.78,
+      "speech_start_sec": 0.031,
+      "speech_end_sec": 7.662,
+      "tail_pad_sec": 0.118,
+      "boundary_count": 26,
+      "boundaries": [
+        {
+          "text": "这种",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "感觉",
+          "offset_sec": 0.3972,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "有",
+          "offset_sec": 0.7329,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "个",
+          "offset_sec": 0.8718,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "名字",
+          "offset_sec": 0.9643,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "踏空",
+          "offset_sec": 1.5893,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "焦虑",
+          "offset_sec": 2.0292,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "它",
+          "offset_sec": 2.7236,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "比",
+          "offset_sec": 2.8857,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "亏钱",
+          "offset_sec": 3.013,
+          "duration_sec": 0.4514
+        },
+        {
+          "text": "更",
+          "offset_sec": 3.4875,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "磨人",
+          "offset_sec": 3.6958,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "亏钱",
+          "offset_sec": 4.344,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "是",
+          "offset_sec": 4.7259,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "你",
+          "offset_sec": 4.8764,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "自己",
+          "offset_sec": 5.0037,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "的",
+          "offset_sec": 5.293,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "事",
+          "offset_sec": 5.3972,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "踏空",
+          "offset_sec": 5.8949,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "是",
+          "offset_sec": 6.3,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "别人",
+          "offset_sec": 6.4505,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "天天",
+          "offset_sec": 6.763,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "提醒",
+          "offset_sec": 7.0755,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "你",
+          "offset_sec": 7.4458,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "的",
+          "offset_sec": 7.55,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "事",
+          "offset_sec": 7.6195,
+          "duration_sec": 0.1736
+        }
+      ],
+      "id": "define"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\chase.mp3",
+      "bytes": 239276,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "你肯定会想追|但先看钱去哪了|电子板块主力资金|10天流出291亿|旅游酒店|5天涨了百分之十六点五|钱确实搬了家|可你现在追进去|是接第一棒还是最后一棒|没人告诉你",
+      "original_text": "你肯定会想追|但先看钱去哪了|电子板块主力资金|10天流出291亿|旅游酒店|5天涨了百分之十六点五|钱确实搬了家|可你现在追进去|是接第一棒还是最后一棒|没人告诉你",
+      "duration_sec": 14.903,
+      "lead_cut_sec": 0.091,
+      "container_duration_sec": 14.89,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 14.766,
+      "tail_pad_sec": 0.124,
+      "boundary_count": 49,
+      "boundaries": [
+        {
+          "text": "你",
+          "offset_sec": 0.0463,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "肯定",
+          "offset_sec": 0.1968,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "会",
+          "offset_sec": 0.4977,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "想",
+          "offset_sec": 0.625,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "追",
+          "offset_sec": 0.8102,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "但",
+          "offset_sec": 1.2847,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "先",
+          "offset_sec": 1.4467,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "看",
+          "offset_sec": 1.5972,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "钱",
+          "offset_sec": 1.7824,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "去",
+          "offset_sec": 1.9329,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "哪",
+          "offset_sec": 2.0718,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "了",
+          "offset_sec": 2.2801,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "电子",
+          "offset_sec": 2.6505,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "板块",
+          "offset_sec": 2.9514,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "主力",
+          "offset_sec": 3.3449,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "资金",
+          "offset_sec": 3.6343,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "10",
+          "offset_sec": 4.2824,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "天",
+          "offset_sec": 4.456,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "流出",
+          "offset_sec": 4.5833,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "291亿",
+          "offset_sec": 4.919,
+          "duration_sec": 1.0532
+        },
+        {
+          "text": "旅游",
+          "offset_sec": 6.2732,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "酒店",
+          "offset_sec": 6.5625,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "5",
+          "offset_sec": 7.3033,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "天",
+          "offset_sec": 7.4653,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "涨",
+          "offset_sec": 7.6389,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "了",
+          "offset_sec": 7.8125,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "百分之十六点五",
+          "offset_sec": 7.9051,
+          "duration_sec": 1.1458
+        },
+        {
+          "text": "钱",
+          "offset_sec": 9.213,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "确实",
+          "offset_sec": 9.4676,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "搬",
+          "offset_sec": 9.8264,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "了",
+          "offset_sec": 9.9537,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "家",
+          "offset_sec": 10.0232,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "可",
+          "offset_sec": 10.4861,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "你",
+          "offset_sec": 10.625,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "现在",
+          "offset_sec": 10.9143,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "追",
+          "offset_sec": 11.2153,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "进去",
+          "offset_sec": 11.4236,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "是",
+          "offset_sec": 11.9908,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "接",
+          "offset_sec": 12.1065,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "第一",
+          "offset_sec": 12.2801,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "棒",
+          "offset_sec": 12.5,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "还是",
+          "offset_sec": 12.7778,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "最后",
+          "offset_sec": 13.1366,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "一",
+          "offset_sec": 13.5417,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "棒",
+          "offset_sec": 13.6458,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "没",
+          "offset_sec": 13.9542,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "人",
+          "offset_sec": 14.1162,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "告诉",
+          "offset_sec": 14.2782,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "你",
+          "offset_sec": 14.637,
+          "duration_sec": 0.2662
+        }
+      ],
+      "id": "chase"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\dividend.mp3",
+      "bytes": 142124,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "有人说|那买红利躲一躲|红利市盈率|市净率|都在近5年百分之九十七的位置|避风港还在|票价贵了",
+      "original_text": "有人说|那买红利躲一躲|红利市盈率|市净率|都在近5年百分之九十七的位置|避风港还在|票价贵了",
+      "duration_sec": 8.846,
+      "lead_cut_sec": 0.147,
+      "container_duration_sec": 8.81,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 8.691,
+      "tail_pad_sec": 0.119,
+      "boundary_count": 25,
+      "boundaries": [
+        {
+          "text": "有人",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "说",
+          "offset_sec": 0.3741,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "那",
+          "offset_sec": 0.8833,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "买",
+          "offset_sec": 1.0107,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "红利",
+          "offset_sec": 1.2074,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "躲",
+          "offset_sec": 1.5546,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "一",
+          "offset_sec": 1.7051,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "躲",
+          "offset_sec": 1.8208,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "红利市",
+          "offset_sec": 2.2491,
+          "duration_sec": 0.5208
+        },
+        {
+          "text": "盈",
+          "offset_sec": 2.7699,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "率",
+          "offset_sec": 2.9783,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "市",
+          "offset_sec": 3.3949,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "净率",
+          "offset_sec": 3.557,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "都",
+          "offset_sec": 4.2398,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "在",
+          "offset_sec": 4.4482,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "近5年",
+          "offset_sec": 4.6102,
+          "duration_sec": 0.4977
+        },
+        {
+          "text": "百分之九十七",
+          "offset_sec": 5.131,
+          "duration_sec": 1.088
+        },
+        {
+          "text": "的",
+          "offset_sec": 6.219,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "位置",
+          "offset_sec": 6.3,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "避风港",
+          "offset_sec": 6.9482,
+          "duration_sec": 0.4977
+        },
+        {
+          "text": "还",
+          "offset_sec": 7.4574,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "在",
+          "offset_sec": 7.6542,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "票价",
+          "offset_sec": 8.013,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "贵",
+          "offset_sec": 8.4643,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "了",
+          "offset_sec": 8.6958,
+          "duration_sec": 0.1505
+        }
+      ],
+      "id": "dividend"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\design.mp3",
+      "bytes": 78764,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "市场就是这么设计的|等你觉得安全的时候|安全已经不便宜了",
+      "original_text": "市场就是这么设计的|等你觉得安全的时候|安全已经不便宜了",
+      "duration_sec": 4.876,
+      "lead_cut_sec": 0.133,
+      "container_duration_sec": 4.85,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 4.733,
+      "tail_pad_sec": 0.117,
+      "boundary_count": 17,
+      "boundaries": [
+        {
+          "text": "市场",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "就",
+          "offset_sec": 0.6055,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "是",
+          "offset_sec": 0.756,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "这么",
+          "offset_sec": 0.8833,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "设计",
+          "offset_sec": 1.0801,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "的",
+          "offset_sec": 1.4505,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "等",
+          "offset_sec": 1.9482,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "你",
+          "offset_sec": 2.0986,
+          "duration_sec": 0.0926
+        },
+        {
+          "text": "觉得",
+          "offset_sec": 2.2028,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "安全",
+          "offset_sec": 2.4574,
+          "duration_sec": 0.3819
+        },
+        {
+          "text": "的",
+          "offset_sec": 2.8393,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "时候",
+          "offset_sec": 2.932,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "安全",
+          "offset_sec": 3.5107,
+          "duration_sec": 0.4398
+        },
+        {
+          "text": "已经",
+          "offset_sec": 3.962,
+          "duration_sec": 0.2662
+        },
+        {
+          "text": "不",
+          "offset_sec": 4.2398,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "便宜",
+          "offset_sec": 4.3903,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "了",
+          "offset_sec": 4.7375,
+          "duration_sec": 0.1389
+        }
+      ],
+      "id": "design"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\next.mp3",
+      "bytes": 163628,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "下周看两个数|15号社零|预期从百分之零点四回到百分之一|量能|这周日均1.59万亿|比上周少百分之十八",
+      "original_text": "下周看两个数|15号社零|预期从百分之零点四回到百分之一|量能|这周日均1.59万亿|比上周少百分之十八",
+      "duration_sec": 10.154,
+      "lead_cut_sec": 0.133,
+      "container_duration_sec": 10.15,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 10.03,
+      "tail_pad_sec": 0.12,
+      "boundary_count": 22,
+      "boundaries": [
+        {
+          "text": "下周",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.4861
+        },
+        {
+          "text": "看",
+          "offset_sec": 0.6055,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "两",
+          "offset_sec": 0.756,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "个数",
+          "offset_sec": 0.8949,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "15",
+          "offset_sec": 1.4505,
+          "duration_sec": 0.4283
+        },
+        {
+          "text": "号",
+          "offset_sec": 1.8787,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "社",
+          "offset_sec": 2.0639,
+          "duration_sec": 0.1968
+        },
+        {
+          "text": "零",
+          "offset_sec": 2.2607,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "预期",
+          "offset_sec": 2.712,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "从",
+          "offset_sec": 3.0708,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "百分之零点四",
+          "offset_sec": 3.256,
+          "duration_sec": 0.9954
+        },
+        {
+          "text": "回到",
+          "offset_sec": 4.3555,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "百分之一",
+          "offset_sec": 4.7143,
+          "duration_sec": 0.5903
+        },
+        {
+          "text": "量能",
+          "offset_sec": 5.5477,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "这",
+          "offset_sec": 6.2421,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "周日",
+          "offset_sec": 6.3926,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "均",
+          "offset_sec": 6.7283,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "1.59万亿",
+          "offset_sec": 6.9945,
+          "duration_sec": 1.1574
+        },
+        {
+          "text": "比",
+          "offset_sec": 8.4412,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "上",
+          "offset_sec": 8.5801,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "周少",
+          "offset_sec": 8.7653,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "百分之十八",
+          "offset_sec": 9.263,
+          "duration_sec": 0.8912
+        }
+      ],
+      "id": "next"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\reframe.mp3",
+      "bytes": 233516,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "所以今天周日|别急着想周一|这周真正赚到的|不是选对板块的人|是没被焦虑推着走的人|搬家的钱是它的|不是你的|周末好好睡两觉|记住一句话|别人赚钱|不是你亏钱",
+      "original_text": "所以今天周日|别急着想周一|这周真正赚到的|不是选对板块的人|是没被焦虑推着走的人|搬家的钱是它的|不是你的|周末好好睡两觉|记住一句话|别人赚钱|不是你亏钱",
+      "duration_sec": 14.552,
+      "lead_cut_sec": 0.139,
+      "container_duration_sec": 14.53,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 14.413,
+      "tail_pad_sec": 0.117,
+      "boundary_count": 49,
+      "boundaries": [
+        {
+          "text": "所以",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "今天",
+          "offset_sec": 0.432,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "周日",
+          "offset_sec": 0.7213,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "别",
+          "offset_sec": 1.2305,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "急",
+          "offset_sec": 1.4736,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "着想",
+          "offset_sec": 1.6472,
+          "duration_sec": 0.3357
+        },
+        {
+          "text": "周一",
+          "offset_sec": 1.9945,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "这",
+          "offset_sec": 2.6426,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "周",
+          "offset_sec": 2.8162,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "真正",
+          "offset_sec": 2.9898,
+          "duration_sec": 0.3935
+        },
+        {
+          "text": "赚",
+          "offset_sec": 3.3949,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "到",
+          "offset_sec": 3.6148,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "的",
+          "offset_sec": 3.7884,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "不是",
+          "offset_sec": 4.1704,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "选",
+          "offset_sec": 4.4597,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "对",
+          "offset_sec": 4.6796,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "板块",
+          "offset_sec": 4.8301,
+          "duration_sec": 0.4167
+        },
+        {
+          "text": "的",
+          "offset_sec": 5.2467,
+          "duration_sec": 0.0926
+        },
+        {
+          "text": "人",
+          "offset_sec": 5.3393,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "是",
+          "offset_sec": 5.7445,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "没",
+          "offset_sec": 5.8717,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "被",
+          "offset_sec": 6.057,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "焦虑",
+          "offset_sec": 6.2074,
+          "duration_sec": 0.382
+        },
+        {
+          "text": "推",
+          "offset_sec": 6.6125,
+          "duration_sec": 0.243
+        },
+        {
+          "text": "着",
+          "offset_sec": 6.8555,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "走",
+          "offset_sec": 6.9713,
+          "duration_sec": 0.2083
+        },
+        {
+          "text": "的",
+          "offset_sec": 7.1796,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "人",
+          "offset_sec": 7.2607,
+          "duration_sec": 0.1158
+        },
+        {
+          "text": "搬家",
+          "offset_sec": 7.6542,
+          "duration_sec": 0.3588
+        },
+        {
+          "text": "的",
+          "offset_sec": 8.013,
+          "duration_sec": 0.081
+        },
+        {
+          "text": "钱",
+          "offset_sec": 8.094,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "是",
+          "offset_sec": 8.337,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "它",
+          "offset_sec": 8.4643,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "的",
+          "offset_sec": 8.6843,
+          "duration_sec": 0.1042
+        },
+        {
+          "text": "不是",
+          "offset_sec": 9.0662,
+          "duration_sec": 0.2778
+        },
+        {
+          "text": "你",
+          "offset_sec": 9.3555,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "的",
+          "offset_sec": 9.5176,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "周末",
+          "offset_sec": 9.9458,
+          "duration_sec": 0.3704
+        },
+        {
+          "text": "好好",
+          "offset_sec": 10.3393,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "睡",
+          "offset_sec": 10.675,
+          "duration_sec": 0.1852
+        },
+        {
+          "text": "两",
+          "offset_sec": 10.8602,
+          "duration_sec": 0.2199
+        },
+        {
+          "text": "觉",
+          "offset_sec": 11.0801,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "记住",
+          "offset_sec": 11.4852,
+          "duration_sec": 0.3125
+        },
+        {
+          "text": "一句话",
+          "offset_sec": 11.8093,
+          "duration_sec": 0.5092
+        },
+        {
+          "text": "别人",
+          "offset_sec": 12.5616,
+          "duration_sec": 0.3241
+        },
+        {
+          "text": "赚钱",
+          "offset_sec": 12.8972,
+          "duration_sec": 0.4514
+        },
+        {
+          "text": "不是",
+          "offset_sec": 13.5801,
+          "duration_sec": 0.3472
+        },
+        {
+          "text": "你",
+          "offset_sec": 13.9389,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "亏钱",
+          "offset_sec": 14.0778,
+          "duration_sec": 0.4745
+        }
+      ],
+      "id": "reframe"
+    },
+    {
+      "path": "D:\\今日头条\\fomo_anxiety_1213\\audio\\cta.mp3",
+      "bytes": 60716,
+      "voice": "zh-CN-YunjianNeural",
+      "rate": "+8%",
+      "spoken_text": "这周你是动了|还是没动|评论区打个1或者2",
+      "original_text": "这周你是动了|还是没动|评论区打个1或者2",
+      "duration_sec": 3.742,
+      "lead_cut_sec": 0.147,
+      "container_duration_sec": 3.73,
+      "speech_start_sec": 0.03,
+      "speech_end_sec": 3.613,
+      "tail_pad_sec": 0.117,
+      "boundary_count": 15,
+      "boundaries": [
+        {
+          "text": "这",
+          "offset_sec": 0.0963,
+          "duration_sec": 0.162
+        },
+        {
+          "text": "周",
+          "offset_sec": 0.2583,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "你",
+          "offset_sec": 0.432,
+          "duration_sec": 0.1157
+        },
+        {
+          "text": "是",
+          "offset_sec": 0.5477,
+          "duration_sec": 0.1389
+        },
+        {
+          "text": "动",
+          "offset_sec": 0.6982,
+          "duration_sec": 0.2315
+        },
+        {
+          "text": "了",
+          "offset_sec": 0.9296,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "还是",
+          "offset_sec": 1.3695,
+          "duration_sec": 0.2893
+        },
+        {
+          "text": "没",
+          "offset_sec": 1.6704,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "动",
+          "offset_sec": 1.844,
+          "duration_sec": 0.1505
+        },
+        {
+          "text": "评论区",
+          "offset_sec": 2.307,
+          "duration_sec": 0.4745
+        },
+        {
+          "text": "打",
+          "offset_sec": 2.8046,
+          "duration_sec": 0.1736
+        },
+        {
+          "text": "个",
+          "offset_sec": 2.9783,
+          "duration_sec": 0.0695
+        },
+        {
+          "text": "1",
+          "offset_sec": 3.0593,
+          "duration_sec": 0.1273
+        },
+        {
+          "text": "或者",
+          "offset_sec": 3.1982,
+          "duration_sec": 0.3009
+        },
+        {
+          "text": "2",
+          "offset_sec": 3.5107,
+          "duration_sec": 0.2315
+        }
+      ],
+      "id": "cta"
+    }
+  ]
+}

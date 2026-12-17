@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音作品数据分析看板</title>
+<style>
+  :root{
+    --bg:#f7f7f8; --card:#fff; --line:#e6e6e9; --line-2:#f0f0f2;
+    --tx:#1b1b1f; --tx-2:#5a5a66; --tx-3:#8e8e99;
+    --up:#c8433c; --down:#2f8f6f;          /* A股语义：涨红跌绿 */
+    --warn:#b8860b; --warn-bg:#fdf6e3;
+    --info:#3a6ea5; --info-bg:#eef4fa;
+    --bad:#c8433c; --bad-bg:#fdeeee;
+    --ok:#2f8f6f; --ok-bg:#eef7f3;
+    --r:10px; --sh:0 1px 2px rgba(16,24,40,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141417; --card:#1c1c21; --line:#2c2c33; --line-2:#24242a;
+      --tx:#ececf0; --tx-2:#a8a8b4; --tx-3:#7a7a88;
+      --up:#e56a63; --down:#4fb894;
+      --warn:#d9a640; --warn-bg:#2a2416;
+      --info:#7aa7d8; --info-bg:#1a2330;
+      --bad:#e56a63; --bad-bg:#2c1c1c;
+      --ok:#4fb894; --ok-bg:#16261f;
+      --sh:0 1px 2px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-text-size-adjust:100%}
+  a{color:var(--info);text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:16px 14px 64px}
+  h1{font-size:20px;margin:0 0 2px;font-weight:650;letter-spacing:.2px}
+  h2{font-size:16px;margin:0 0 12px;font-weight:650;display:flex;align-items:center;gap:8px}
+  h3{font-size:14px;margin:18px 0 8px;font-weight:600;color:var(--tx-2)}
+  .sub{color:var(--tx-3);font-size:12.5px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);
+    padding:14px 16px;margin:0 0 14px;box-shadow:var(--sh)}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .grid{display:grid;gap:12px}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media(max-width:760px){.g2,.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:460px){.g2,.g3,.g4{grid-template-columns:1fr}}
+
+  /* 状态条 */
+  .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+  .pill{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;
+    font-size:12.5px;border:1px solid var(--line);background:var(--card);color:var(--tx-2)}
+  .pill.warn{background:var(--warn-bg);border-color:#e8d7a6;color:var(--warn)}
+  .pill.bad{background:var(--bad-bg);border-color:#f0c9c9;color:var(--bad)}
+  .pill.ok{background:var(--ok-bg);border-color:#c6e5d8;color:var(--ok)}
+  .pill.info{background:var(--info-bg);border-color:#cfe0f0;color:var(--info)}
+  @media (prefers-color-scheme: dark){
+    .pill.warn{border-color:#4a3d1c}.pill.bad{border-color:#4a2626}
+    .pill.ok{border-color:#22453a}.pill.info{border-color:#24374a}
+  }
+  .caliber{background:var(--warn-bg);border:1px solid #e8d7a6;color:var(--warn);
+    border-radius:var(--r);padding:10px 14px;margin:0 0 14px;font-size:13.5px;font-weight:600}
+  @media (prefers-color-scheme: dark){.caliber{border-color:#4a3d1c}}
+
+  /* 导航 */
+  nav{position:sticky;top:0;z-index:20;background:var(--bg);padding:8px 0 10px;
+    border-bottom:1px solid var(--line);margin-bottom:14px;overflow-x:auto;white-space:nowrap;
+    -webkit-overflow-scrolling:touch}
+  nav a{display:inline-block;padding:6px 12px;border-radius:999px;font-size:13px;
+    color:var(--tx-2);border:1px solid transparent}
+  nav a:hover{background:var(--card);border-color:var(--line)}
+
+  /* 指标块 */
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+  .kpi .lab{font-size:12px;color:var(--tx-3);margin-bottom:4px}
+  .kpi .val{font-size:22px;font-weight:650;font-variant-numeric:tabular-nums;line-height:1.25}
+  .kpi .hint{font-size:11.5px;color:var(--tx-3);margin-top:4px}
+  .kpi .val small{font-size:12px;font-weight:400;color:var(--tx-3);margin-left:3px}
+
+  /* 表格 */
+  .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:640px}
+  th,td{padding:8px 9px;text-align:right;border-bottom:1px solid var(--line-2);white-space:nowrap;
+    font-variant-numeric:tabular-nums}
+  th{font-size:12px;color:var(--tx-3);font-weight:600;position:sticky;top:0;background:var(--card);
+    cursor:pointer;user-select:none}
+  th:hover{color:var(--tx)}
+  th.sorted::after{content:" ▾";font-size:10px}
+  th.sorted.asc::after{content:" ▴"}
+  td.l,th.l{text-align:left;white-space:normal;min-width:150px}
+  #rankTable{font-size:12.5px}
+  #rankTable th,#rankTable td{padding:7px 6px}
+  #rankTable td.l,#rankTable th.l{min-width:120px}
+  tr:hover td{background:var(--line-2)}
+  .num-null{color:var(--tx-3)}
+  .up{color:var(--up)}.down{color:var(--down)}
+
+  .tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:11.5px;
+    border:1px solid var(--line);color:var(--tx-2);background:var(--line-2)}
+  .tag.bad{background:var(--bad-bg);border-color:#f0c9c9;color:var(--bad)}
+  .tag.ok{background:var(--ok-bg);border-color:#c6e5d8;color:var(--ok)}
+  .tag.warn{background:var(--warn-bg);border-color:#e8d7a6;color:var(--warn)}
+  .tag.info{background:var(--info-bg);border-color:#cfe0f0;color:var(--info)}
+  @media (prefers-color-scheme: dark){
+    .tag.bad{border-color:#4a2626}.tag.ok{border-color:#22453a}
+    .tag.warn{border-color:#4a3d1c}.tag.info{border-color:#24374a}
+  }
+
+  .empty{padding:18px 14px;border:1px dashed var(--line);border-radius:var(--r);
+    color:var(--tx-3);font-size:13px;background:var(--line-2)}
+  .note{font-size:12.5px;color:var(--tx-3);margin-top:8px;line-height:1.7}
+  .note b{color:var(--tx-2);font-weight:600}
+
+  /* 漏斗 */
+  .funnel{display:grid;gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media(max-width:900px){.funnel{grid-template-columns:1fr}}
+  .fn{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px}
+  .fn h4{margin:0 0 2px;font-size:14px;font-weight:650}
+  .fn .big{font-size:26px;font-weight:650;font-variant-numeric:tabular-nums;margin:6px 0 2px}
+  .fn .cmp{font-size:12.5px;color:var(--tx-3)}
+  .bar-track{height:7px;border-radius:4px;background:var(--line-2);margin:10px 0 6px;overflow:hidden}
+  .bar-fill{height:100%;border-radius:4px;background:var(--info)}
+  .bar-fill.low{background:var(--bad)}
+
+  /* 单条复盘时间轴 */
+  .tl{margin-top:10px}
+  .tl-scenes{display:flex;height:18px;border-radius:4px;overflow:hidden;margin-bottom:3px;
+    border:1px solid var(--line)}
+  .tl-scenes div{height:100%;border-right:1px solid var(--card);font-size:9px;color:#fff;
+    overflow:hidden;display:flex;align-items:center;justify-content:center;opacity:.85}
+  .tl-sents{display:flex;height:34px;border-radius:4px;overflow:hidden;border:1px solid var(--line)}
+  .tl-sents div{height:100%;border-right:1px solid var(--card);background:var(--info-bg);
+    cursor:pointer;position:relative;transition:background .12s}
+  .tl-sents div:hover{background:var(--info);opacity:.9}
+  .tl-axis{display:flex;justify-content:space-between;font-size:11px;color:var(--tx-3);margin-top:4px}
+  #tip{position:fixed;z-index:99;max-width:340px;background:#1b1b1f;color:#fff;border-radius:8px;
+    padding:8px 11px;font-size:12.5px;line-height:1.6;pointer-events:none;opacity:0;
+    transition:opacity .1s;box-shadow:0 6px 24px rgba(0,0,0,.28)}
+  #tip b{color:#ffd479}
+
+  select,input{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid var(--line);
+    background:var(--card);color:var(--tx);max-width:100%}
+  .flex{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  details summary{cursor:pointer;color:var(--tx-2);font-size:13px;padding:4px 0}
+  code{background:var(--line-2);padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .divider{height:1px;background:var(--line);margin:16px 0}
+  .kv{display:grid;grid-template-columns:120px 1fr;gap:6px 12px;font-size:13px}
+  .kv .k{color:var(--tx-3)}
+  @media(max-width:520px){.kv{grid-template-columns:96px 1fr}}
+
+  /* 留存曲线 */
+  .rt{position:relative;margin:10px 0 4px}
+  .rt-svg{width:100%;height:auto;display:block;touch-action:pan-y}
+  .rt-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--tx-3);margin:6px 0 0}
+  .rt-legend i{display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:6px;
+    vertical-align:middle}
+  .rt-tip{position:absolute;pointer-events:none;background:var(--card);border:1px solid var(--line);
+    border-radius:8px;padding:7px 10px;font-size:12.5px;line-height:1.55;box-shadow:var(--sh);
+    max-width:280px;z-index:5;display:none;white-space:normal}
+  .rt-tip b{color:var(--tx)}
+  .rt-drops{margin-top:10px;font-size:12.5px}
+  .rt-drops .d{display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--line-2);align-items:flex-start}
+  .rt-drops .d:last-child{border-bottom:none}
+  .rt-drops .no{flex:0 0 22px;height:22px;border-radius:50%;background:var(--bad-bg);
+    color:var(--bad);font-size:11.5px;font-weight:700;display:flex;align-items:center;
+    justify-content:center;margin-top:1px}
+  .rt-drops .txt{flex:1;min-width:0}
+  .rt-drops .txt .s{color:var(--tx-2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>抖音作品数据分析看板</h1>
+  <div class="sub" id="genAt">数据生成于 2026-12-14 13:05:06 · 快照 snapshot_20261211.csv、snapshot_20261214.csv</div>
+
+  <div class="bar" id="caliberSwitch" style="margin-top:12px"><span class="sub" style="margin-right:2px">成熟期口径：</span><span class="pill ok"><b>正式 N=7</b>（当前）</span><a class="pill" href="#n=3" id="btnTest">测试 N=3</a><span class="sub">N = 作品发布后第几天取分析值。切口径会重算基线、相对值和失败标签。</span></div>
+  <div class="bar" id="statusBar"><span class="pill ok">距上次抓取 0 天</span><span class="pill info">当前可分析（成熟且已关联）作品 <b>2</b> 条</span><span class="pill">已成熟 2 条 / 全部公开视频 8 条</span><span class="pill">来源 本机 3 条 / 云端旧版 3 条 / 未知 2 条</span><span class="pill">详情页数据 3 条</span><span class="pill">排除自见 61 条、图文 0 条</span></div>
+  <div id="caliberBox"></div>
+
+  <nav>
+    <a href="#overview">总览</a>
+    <a href="#rank">作品榜</a>
+    <a href="#funnel">漏斗</a>
+    <a href="#detail">单条复盘</a>
+    <a href="#lists">对应清单</a>
+    <a href="#events">事件日志</a>
+    <a href="#fetchlog">抓取日志</a>
+    <a href="#config">配置</a>
+  </nav>
+
+  <!-- 总览 -->
+  <section id="overview">
+    <h2>总览</h2>
+    <div id="kpis" class="grid g4"><div class="kpi"><div class="lab">每千播放涨粉（分条中位数）</div><div class="val">0.53<small>人 / 千播放</small></div><div class="hint">北极星 · 分条取中位数，抗单条主导</div></div><div class="kpi"><div class="lab">播放量合计</div><div class="val">37,143</div><div class="hint">2 条已成熟作品</div></div><div class="kpi"><div class="lab">作品归因粉丝增量（累计）合计</div><div class="val">79</div><div class="hint">平台累计归因的毛涨粉，不是净增</div></div><div class="kpi"><div class="lab">每千播放涨粉（汇总）</div><div class="val">2.13</div><div class="hint">仅参考</div></div></div>
+    <div class="note" id="overviewNote"><div class="caliber" style="margin-top:12px">⚠ 汇总值受单条主导：<b>2026-12-08 18:27</b> 一条占了全部归因粉丝的 <b>84.8%</b>。所以北极星默认看分条中位数，汇总值只做参考。</div></div>
+
+    <h3>分条数据（北极星：每千播放涨粉）</h3>
+    <div class="card">
+      <div class="tw"><table id="ovTable"><thead><tr><th class="l" data-i="0">发布时间</th><th class="l" data-i="1">标题</th><th class="" data-i="2">播放</th><th class="" data-i="3">归因粉丝（累计）</th><th class="" data-i="4">每千播放涨粉</th><th class="" data-i="5">成熟状态</th><th class="" data-i="6">来源</th><th class="" data-i="7">关联</th></tr></thead><tbody><tr><td class="l">2026-12-06 23:31</td><td class="l"><span class="sub">本周消息面 #个人炒股日记 #周末消息面</span></td><td class="">631</td><td class="">0</td><td class="">0.00</td><td class=""><span class="tag ok">已成熟</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-07 21:00</td><td class="l"><span class="sub">大盘在涨 你却在亏 #个人炒股日记</span></td><td class="">190</td><td class="">0</td><td class="">0.00</td><td class=""><span class="tag ok">已成熟</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-08 18:27</td><td class="l"><span class="sub">个人炒股日记 普涨，但没有量 卖方消失，买方没回#个人炒股日记</span></td><td class="">19,692</td><td class="">67</td><td class="">3.40</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-09 17:36</td><td class="l"><span class="sub">12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人</span></td><td class="">2,091</td><td class="">2</td><td class="">0.96</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-10 16:16</td><td class="l"><span class="sub">几家欢喜几家愁 #股票投资 #股票交易 #股票</span></td><td class="">5,531</td><td class="">2</td><td class="">0.36</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-11 16:06</td><td class="l"><span class="sub">指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 </span></td><td class="">4,253</td><td class="">5</td><td class="">1.18</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag ok">已关联</span></td></tr><tr><td class="l">2026-12-12 17:57</td><td class="l"><span class="sub">关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股</span></td><td class="">4,361</td><td class="">3</td><td class="">0.69</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag warn">未知</span></td><td class=""><span class="tag bad">无生产清单</span></td></tr><tr><td class="l">2026-12-13 21:06</td><td class="l"><span class="sub">踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民</span></td><td class="">394</td><td class="">0</td><td class="">0.00</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag warn">未知</span></td><td class=""><span class="tag bad">无生产清单</span></td></tr></tbody></table></div>
+      <div class="note">北极星默认看<b>分条中位数</b>：样本里只有 1~2 条爆款时，汇总值会被单条主导，不代表平均水平。</div>
+    </div>
+
+    <h3>账号级护栏（涨粉 / 取关 / 净增）</h3>
+    <div class="card" id="accountBox"><div class="tw"><table><thead><tr><th class="l">日期</th><th>总粉丝量</th><th>粉丝净增</th><th>吸粉量</th><th>脱粉量</th><th>回访粉丝量</th></tr></thead><tbody><tr><td class="l">2026-11-14</td><td>783</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-15</td><td>782</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-16</td><td>782</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-17</td><td>782</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-18</td><td>781</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-19</td><td>780</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-20</td><td>779</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-21</td><td>779</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-22</td><td>779</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-23</td><td>779</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-24</td><td>779</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-25</td><td>778</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-11-26</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-27</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-28</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-29</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-11-30</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-01</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-02</td><td>778</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-03</td><td>776</td><td class="down">-2</td><td>0</td><td>2</td><td>0</td></tr><tr><td class="l">2026-12-04</td><td>776</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-05</td><td>775</td><td class="down">-1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="l">2026-12-06</td><td>775</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-07</td><td>775</td><td class="">0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="l">2026-12-08</td><td>828</td><td class="up">+53</td><td>58</td><td>5</td><td>20</td></tr><tr><td class="l">2026-12-09</td><td>843</td><td class="up">+15</td><td>16</td><td>1</td><td>8</td></tr><tr><td class="l">2026-12-10</td><td>846</td><td class="up">+3</td><td>4</td><td>1</td><td>3</td></tr><tr><td class="l">2026-12-11</td><td>854</td><td class="up">+8</td><td>8</td><td>0</td><td>3</td></tr><tr><td class="l">2026-12-12</td><td>857</td><td class="up">+3</td><td>3</td><td>0</td><td>1</td></tr><tr><td class="l">2026-12-13</td><td>857</td><td class="">0</td><td>3</td><td>3</td><td>2</td></tr></tbody></table></div><div class="note">取关/脱粉只在账号级有，作品级没有。作品级「粉丝增量」不含取关。</div></div>
+    <div class="card" id="caliberCheck"><h3 style="margin-top:0">口径校验：作品「粉丝增量」到底是毛涨粉还是净增？</h3><div class="grid g3"><div class="kpi"><div class="lab">作品归因粉丝增量合计（区间内 8 条）</div><div class="val">79</div></div><div class="kpi"><div class="lab">账号同期吸粉量（毛）</div><div class="val">92</div><div class="hint">脱粉 19 · 净增 73</div></div><div class="kpi"><div class="lab">可归因比例</div><div class="val">85.9%</div><div class="hint">占账号吸粉量</div></div></div><div class="note" style="margin-top:12px"><b>结论：</b>作品「粉丝增量」≈ 毛涨粉（吸粉量）口径，不是净增<br>区间 2026-11-14 ~ 2026-12-13。作品级涨粉是累计归因值（可跨多天），不能按单日与账号日增对齐，只能按区间合计对比。区间外作品不计入。</div></div>
+  </section>
+
+  <!-- 作品榜 -->
+  <section id="rank">
+    <h2>作品榜</h2>
+    <div class="note" style="margin-bottom:10px">
+      点表头可排序。播放量、粉丝增量取的是<b>分析值</b>（第 N 天那份快照），未成熟作品显示最新快照值。
+      「作品归因粉丝增量（累计）」= 平台给的作品级累计涨粉，是毛涨粉不是净增，不严格等于该视频播放直接产生的粉丝。
+    </div>
+    <div class="card">
+      <div class="tw"><table id="rankTable"><thead><tr><th class="l" data-i="0">发布时间</th><th class="l" data-i="1">标题</th><th class="" data-i="2">播放量</th><th class="" data-i="3">归因粉丝（累计）</th><th class="" data-i="4">每千播放涨粉</th><th class="" data-i="5">5秒完播率</th><th class="" data-i="6">2秒跳出率</th><th class="" data-i="7">互动率</th><th class="" data-i="8">主页访问率</th><th class="" data-i="9">主页转化率</th><th class="" data-i="10">失败标签</th><th class="" data-i="11">关联状态</th><th class="" data-i="12">来源</th><th class="" data-i="13">成熟状态</th></tr></thead><tbody><tr><td class="l">2026-12-06 23:31<br><span class="sub">第 8.0 天</span></td><td class="l"><span class="sub">本周消息面 #个人炒股日记 #周末消息面</span></td><td class="">631</td><td class="">0</td><td class="">0.00</td><td class="">23.44%</td><td class="">37.21%</td><td class="">0.32%</td><td class="">0.317%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag">基线不足</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag ok">已成熟</span></td></tr><tr><td class="l">2026-12-07 21:00<br><span class="sub">第 7.0 天</span></td><td class="l"><span class="sub">大盘在涨 你却在亏 #个人炒股日记</span></td><td class="">190</td><td class="">0</td><td class="">0.00</td><td class="">28.50%</td><td class="">33.16%</td><td class="">0.53%</td><td class="">0.526%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag">基线不足</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag ok">已成熟</span></td></tr><tr><td class="l">2026-12-08 18:27<br><span class="sub">第 6.0 天</span></td><td class="l"><span class="sub">个人炒股日记 普涨，但没有量 卖方消失，买方没回#个人炒股日记</span></td><td class="">19,692</td><td class="">67</td><td class="">3.40</td><td class="">47.93%</td><td class="">29.68%</td><td class="">0.96%</td><td class="">1.092%</td><td class="">31.2%</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span></td><td class=""><span class="tag warn">未成熟</span></td></tr><tr><td class="l">2026-12-09 17:36<br><span class="sub">第 5.0 天</span></td><td class="l"><span class="sub">12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记</span></td><td class="">2,091</td><td class="">2</td><td class="">0.96</td><td class="">39.30%</td><td class="">30.13%</td><td class="">0.43%</td><td class="">0.383%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag warn">未成熟</span></td></tr><tr><td class="l">2026-12-10 16:16<br><span class="sub">第 4.0 天</span></td><td class="l"><span class="sub">几家欢喜几家愁 #股票投资 #股票交易 #股票</span></td><td class="">5,531</td><td class="">2</td><td class="">0.36</td><td class="">38.40%</td><td class="">24.38%</td><td class="">0.40%</td><td class="">0.235%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag warn">未成熟</span></td></tr><tr><td class="l">2026-12-11 16:06<br><span class="sub">第 3.0 天</span></td><td class="l"><span class="sub">指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日</span></td><td class="">4,253</td><td class="">5</td><td class="">1.18</td><td class="">46.30%</td><td class="">26.51%</td><td class="">0.42%</td><td class="">0.517%</td><td class="">22.7%</td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag ok">已关联</span></td><td class=""><span class="tag ok">本机</span></td><td class=""><span class="tag warn">未成熟</span></td></tr><tr><td class="l">2026-12-12 17:57<br><span class="sub">第 2.0 天</span></td><td class="l"><span class="sub">关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记</span></td><td class="">4,361</td><td class="">3</td><td class="">0.69</td><td class="">43.72%</td><td class="">29.57%</td><td class="">0.60%</td><td class="">0.275%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag bad">无生产清单</span></td><td class=""><span class="tag warn">未知</span></td><td class=""><span class="tag warn">未成熟</span></td></tr><tr><td class="l">2026-12-13 21:06<br><span class="sub">第 1.0 天</span></td><td class="l"><span class="sub">踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民</span></td><td class="">394</td><td class="">0</td><td class="">0.00</td><td class="">31.11%</td><td class="">34.10%</td><td class="">1.02%</td><td class="">0.000%</td><td class=""><span class="tag">样本不足</span></td><td class=""><span class="tag warn">未成熟</span></td><td class=""><span class="tag bad">无生产清单</span></td><td class=""><span class="tag warn">未知</span></td><td class=""><span class="tag warn">未成熟</span></td></tr></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- 漏斗 -->
+  <section id="funnel">
+    <h2>漏斗（三条并列，不是串联）</h2>
+    <div class="note" style="margin-bottom:10px">
+      观众可以在视频页直接点关注，不经过主页，所以「播放→主页访问→关注」不是串联漏斗。
+      这里拆成三条独立路径，各自与基线比。明显偏低（相对值 &lt; 0.8）的标红。
+    </div>
+    <div class="funnel" id="funnelBox"><div class="fn"><h4>播放 → 互动</h4><div class="cmp">互动率</div><div class="big">0.42%</div><div class="cmp">基线中位数 <span class="num-null">—</span></div><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><div class="note">样本 2 条（少于 5 条），只列数值不做判断。</div></div><div class="fn"><h4>播放 → 涨粉</h4><div class="cmp">每千播放涨粉（归因粉丝·累计口径）</div><div class="big">0.00 <small>人/千播放</small></div><div class="cmp">基线中位数 <span class="num-null">—</span></div><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><div class="note">样本 2 条（少于 5 条），只列数值不做判断。</div></div><div class="fn"><h4>播放 → 主页访问</h4><div class="cmp">主页访问率</div><div class="big">0.42%</div><div class="cmp">基线中位数 <span class="num-null">—</span></div><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><div class="note">样本 2 条（少于 5 条），只列数值不做判断。</div></div></div>
+  </section>
+
+  <!-- 单条复盘 -->
+  <section id="detail">
+    <h2>单条作品复盘</h2>
+    <div class="card">
+      <div class="flex">
+        <select id="workSel"><option value="0">2026-12-06 23:31 本周消息面 #个人炒股日记 #周末消息面</option><option value="1">2026-12-07 21:00 大盘在涨 你却在亏 #个人炒股日记</option><option value="2">2026-12-08 18:27 个人炒股日记 普涨，但没有量 卖方消失，（未成熟）</option><option value="3">2026-12-09 17:36 12/09 收盘：又弱，又窄 现在不缺方（未成熟）</option><option value="4">2026-12-10 16:16 几家欢喜几家愁 #股票投资 #股票交易 （未成熟）</option><option value="5">2026-12-11 16:06 指数在跌，人气还没散 退潮不是崩盘，祝大（未成熟）</option><option value="6">2026-12-12 17:57 关关难过关关过 今儿好像变天了，冷的不行（未成熟）</option><option value="7">2026-12-13 21:06 踏空不必焦虑，重要的是还在牌桌上 #股票（未成熟）</option></select>
+        <span class="sub" id="workSelHint"></span>
+      </div>
+    </div>
+    <div id="detailBox"><div class="card"><h3 style="margin-top:0">指标</h3><div class="grid g4"><div class="kpi"><div class="lab">播放量</div><div class="val">631</div></div><div class="kpi"><div class="lab">作品归因粉丝增量（累计）</div><div class="val">0</div><div class="hint">累计毛涨粉，非净增</div></div><div class="kpi"><div class="lab">每千播放涨粉</div><div class="val">0.00</div><div class="hint">北极星</div></div><div class="kpi"><div class="lab">互动率</div><div class="val">0.32%</div><div class="hint">自算 (赞+评+享+藏)/播放</div></div><div class="kpi"><div class="lab">5秒完播率</div><div class="val">23.44%</div></div><div class="kpi"><div class="lab">2秒跳出率</div><div class="val">37.21%</div></div><div class="kpi"><div class="lab">平均播放时长</div><div class="val">21.9s</div></div><div class="kpi"><div class="lab">主页访问率</div><div class="val">0.317%</div></div></div><div class="note">主页转化率：<b>样本不足</b>（主页访问量 &lt; 20，分母太小算出来的转化率是噪声）。分析值取自快照 <b>2026-12-14</b>。</div></div><div class="card"><h3 style="margin-top:0">生产参数 <span class="tag warn">事后补建 manifest</span></h3><div class="kv"><div class="k">video_id</div><div>20261206-01</div><div class="k">时长</div><div>314.04s</div><div class="k">模板版本</div><div>1.0.0</div><div class="k">画面风格</div><div>A股市场消息面复盘</div><div class="k">风格版本</div><div>—</div><div class="k">镜头节奏</div><div>13.20 次/分</div><div class="k">画面文字密度</div><div>—</div><div class="k">配音</div><div>zh-CN-YunjianNeural / +8% · 4.71 字/秒</div><div class="k">钩子类型</div><div>— <span class="tag">未标注</span></div><div class="k">CTA 类型</div><div>— <span class="tag">未标注</span></div><div class="k">选题</div><div>—</div><div class="k">标题字数</div><div>18 字 · 含数字 否 · 话题 2 个</div><div class="k">实际标题</div><div>本周消息面 #个人炒股日记 #周末消息面</div></div><div class="note">这条 manifest 是事后补建的：技术参数可算，判断类标签（钩子类型 / CTA / 选题 / 标题风格）当时没记录，一律留空不推断，因此默认不进入分组对比。</div></div><div class="card"><h3 style="margin-top:0">句子 / 镜头时间轴</h3><div class="tl"><div class="tl-scenes"><div style="width:1.930%;background:var(--info)" title="hook"></div><div style="width:1.698%;background:var(--info)" title="m1"></div><div style="width:2.230%;background:var(--info)" title="m2"></div><div style="width:1.628%;background:var(--info)" title="m3"></div><div style="width:1.469%;background:var(--info)" title="m4"></div><div style="width:1.249%;background:var(--info)" title="m5"></div><div style="width:1.169%;background:var(--info)" title="m6"></div><div style="width:1.809%;background:var(--info)" title="m7"></div><div style="width:1.758%;background:var(--info)" title="m8"></div><div style="width:1.408%;background:var(--info)" title="m9"></div><div style="width:1.131%;background:var(--info)" title="m10"></div><div style="width:1.762%;background:var(--info)" title="m11"></div><div style="width:1.491%;background:var(--info)" title="m11b"></div><div style="width:1.430%;background:var(--info)" title="m12"></div><div style="width:1.274%;background:var(--info)" title="m12b"></div><div style="width:2.112%;background:var(--info)" title="m12c"></div><div style="width:1.704%;background:var(--info)" title="m12d"></div><div style="width:1.453%;background:var(--info)" title="m13"></div><div style="width:1.784%;background:var(--info)" title="m14"></div><div style="width:1.328%;background:var(--info)" title="m15"></div><div style="width:1.965%;background:var(--info)" title="m16"></div><div style="width:1.819%;background:var(--info)" title="m17"></div><div style="width:1.433%;background:var(--info)" title="m18"></div><div style="width:1.019%;background:var(--info)" title="m19"></div><div style="width:1.449%;background:var(--info)" title="p1"></div><div style="width:1.672%;background:var(--info)" title="p2"></div><div style="width:1.064%;background:var(--info)" title="p3"></div><div style="width:1.758%;background:var(--info)" title="p4"></div><div style="width:1.902%;background:var(--info)" title="p5"></div><div style="width:1.504%;background:var(--info)" title="p6"></div><div style="width:1.962%;background:var(--info)" title="p7"></div><div style="width:1.335%;background:var(--info)" title="p8"></div><div style="width:1.510%;background:var(--info)" title="p9"></div><div style="width:1.660%;background:var(--info)" title="p10"></div><div style="width:1.207%;background:var(--info)" title="f1"></div><div style="width:1.465%;background:var(--info)" title="f2"></div><div style="width:1.583%;background:var(--info)" title="f3"></div><div style="width:1.102%;background:var(--info)" title="f4"></div><div style="width:1.236%;background:var(--info)" title="f5"></div><div style="width:1.491%;background:var(--info)" title="f6"></div><div style="width:1.347%;background:var(--info)" title="f7"></div><div style="width:1.163%;background:var(--info)" title="f8"></div><div style="width:1.424%;background:var(--info)" title="f9"></div><div style="width:1.443%;background:var(--info)" title="f10"></div><div style="width:1.484%;background:var(--info)" title="f11"></div><div style="width:0.860%;background:var(--info)" title="f12"></div><div style="width:1.526%;background:var(--info)" title="f13"></div><div style="width:0.745%;background:var(--info)" title="f14"></div><div style="width:1.688%;background:var(--info)" title="f15"></div><div style="width:1.023%;background:var(--info)" title="f16"></div><div style="width:1.421%;background:var(--info)" title="o1"></div><div style="width:1.561%;background:var(--info)" title="o2"></div><div style="width:1.109%;background:var(--info)" title="o3"></div><div style="width:1.650%;background:var(--info)" title="o4"></div><div style="width:1.236%;background:var(--info)" title="o5"></div><div style="width:1.211%;background:var(--info)" title="o6"></div><div style="width:1.424%;background:var(--info)" title="o7"></div><div style="width:1.370%;background:var(--info)" title="o8"></div><div style="width:1.418%;background:var(--info)" title="o9"></div><div style="width:1.854%;background:var(--info)" title="o10"></div><div style="width:1.491%;background:var(--info)" title="o11"></div><div style="width:1.096%;background:var(--info)" title="o12"></div><div style="width:1.252%;background:var(--info)" title="o13"></div><div style="width:0.819%;background:var(--info)" title="o14"></div><div style="width:0.930%;background:var(--info)" title="e1"></div><div style="width:1.781%;background:var(--info)" title="e2"></div><div style="width:0.812%;background:var(--info)" title="e3"></div><div style="width:1.054%;background:var(--info)" title="e4"></div><div style="width:0.984%;background:var(--info)" title="e5"></div><div style="width:0.908%;background:var(--info)" title="e6"></div></div><div class="tl-sents" id="tlSents"><div data-i="0" style="width:0.352%"></div><div data-i="1" style="width:0.523%"></div><div data-i="2" style="width:0.365%"></div><div data-i="3" style="width:0.541%"></div><div data-i="4" style="width:0.349%"></div><div data-i="5" style="width:0.638%"></div><div data-i="6" style="width:0.557%"></div><div data-i="7" style="width:0.490%"></div><div data-i="8" style="width:0.903%"></div><div data-i="9" style="width:0.391%"></div><div data-i="10" style="width:0.297%"></div><div data-i="11" style="width:0.514%"></div><div data-i="12" style="width:0.417%"></div><div data-i="13" style="width:0.546%"></div><div data-i="14" style="width:0.347%"></div><div data-i="15" style="width:0.615%"></div><div data-i="16" style="width:0.355%"></div><div data-i="17" style="width:0.328%"></div><div data-i="18" style="width:0.424%"></div><div data-i="19" style="width:0.346%"></div><div data-i="20" style="width:0.309%"></div><div data-i="21" style="width:0.417%"></div><div data-i="22" style="width:0.292%"></div><div data-i="23" style="width:0.824%"></div><div data-i="24" style="width:0.564%"></div><div data-i="25" style="width:0.271%"></div><div data-i="26" style="width:0.797%"></div><div data-i="27" style="width:0.810%"></div><div data-i="28" style="width:0.471%"></div><div data-i="29" style="width:0.409%"></div><div data-i="30" style="width:0.377%"></div><div data-i="31" style="width:0.357%"></div><div data-i="32" style="width:0.332%"></div><div data-i="33" style="width:0.293%"></div><div data-i="34" style="width:0.825%"></div><div data-i="35" style="width:0.787%"></div><div data-i="36" style="width:0.866%"></div><div data-i="37" style="width:0.472%"></div><div data-i="38" style="width:0.751%"></div><div data-i="39" style="width:0.530%"></div><div data-i="40" style="width:0.744%"></div><div data-i="41" style="width:0.379%"></div><div data-i="42" style="width:0.688%"></div><div data-i="43" style="width:0.915%"></div><div data-i="44" style="width:0.359%"></div><div data-i="45" style="width:0.576%"></div><div data-i="46" style="width:0.601%"></div><div data-i="47" style="width:0.378%"></div><div data-i="48" style="width:0.529%"></div><div data-i="49" style="width:0.442%"></div><div data-i="50" style="width:0.332%"></div><div data-i="51" style="width:0.867%"></div><div data-i="52" style="width:0.767%"></div><div data-i="53" style="width:0.499%"></div><div data-i="54" style="width:0.265%"></div><div data-i="55" style="width:0.414%"></div><div data-i="56" style="width:0.452%"></div><div data-i="57" style="width:0.848%"></div><div data-i="58" style="width:0.516%"></div><div data-i="59" style="width:0.621%"></div><div data-i="60" style="width:0.424%"></div><div data-i="61" style="width:0.624%"></div><div data-i="62" style="width:0.423%"></div><div data-i="63" style="width:0.501%"></div><div data-i="64" style="width:0.361%"></div><div data-i="65" style="width:0.440%"></div><div data-i="66" style="width:0.429%"></div><div data-i="67" style="width:0.515%"></div><div data-i="68" style="width:0.531%"></div><div data-i="69" style="width:0.254%"></div><div data-i="70" style="width:0.379%"></div><div data-i="71" style="width:0.384%"></div><div data-i="72" style="width:0.527%"></div><div data-i="73" style="width:0.233%"></div><div data-i="74" style="width:0.615%"></div><div data-i="75" style="width:0.300%"></div><div data-i="76" style="width:0.439%"></div><div data-i="77" style="width:0.494%"></div><div data-i="78" style="width:0.677%"></div><div data-i="79" style="width:1.017%"></div><div data-i="80" style="width:0.736%"></div><div data-i="81" style="width:0.437%"></div><div data-i="82" style="width:0.472%"></div><div data-i="83" style="width:0.444%"></div><div data-i="84" style="width:0.353%"></div><div data-i="85" style="width:0.734%"></div><div data-i="86" style="width:0.726%"></div><div data-i="87" style="width:0.329%"></div><div data-i="88" style="width:0.398%"></div><div data-i="89" style="width:0.458%"></div><div data-i="90" style="width:0.283%"></div><div data-i="91" style="width:0.579%"></div><div data-i="92" style="width:0.499%"></div><div data-i="93" style="width:0.902%"></div><div data-i="94" style="width:0.313%"></div><div data-i="95" style="width:0.295%"></div><div data-i="96" style="width:0.438%"></div><div data-i="97" style="width:0.302%"></div><div data-i="98" style="width:0.316%"></div><div data-i="99" style="width:0.434%"></div><div data-i="100" style="width:0.321%"></div><div data-i="101" style="width:0.310%"></div><div data-i="102" style="width:0.249%"></div><div data-i="103" style="width:0.699%"></div><div data-i="104" style="width:0.431%"></div><div data-i="105" style="width:0.303%"></div><div data-i="106" style="width:0.534%"></div><div data-i="107" style="width:0.417%"></div><div data-i="108" style="width:0.384%"></div><div data-i="109" style="width:0.306%"></div><div data-i="110" style="width:0.397%"></div><div data-i="111" style="width:0.335%"></div><div data-i="112" style="width:1.007%"></div><div data-i="113" style="width:0.644%"></div><div data-i="114" style="width:0.554%"></div><div data-i="115" style="width:0.781%"></div><div data-i="116" style="width:0.233%"></div><div data-i="117" style="width:0.400%"></div><div data-i="118" style="width:0.361%"></div><div data-i="119" style="width:0.513%"></div><div data-i="120" style="width:0.585%"></div><div data-i="121" style="width:0.708%"></div><div data-i="122" style="width:0.426%"></div><div data-i="123" style="width:0.638%"></div><div data-i="124" style="width:0.271%"></div><div data-i="125" style="width:0.518%"></div><div data-i="126" style="width:0.191%"></div><div data-i="127" style="width:0.905%"></div><div data-i="128" style="width:0.471%"></div><div data-i="129" style="width:0.594%"></div><div data-i="130" style="width:0.589%"></div><div data-i="131" style="width:0.498%"></div><div data-i="132" style="width:0.452%"></div><div data-i="133" style="width:0.464%"></div><div data-i="134" style="width:0.409%"></div><div data-i="135" style="width:0.476%"></div><div data-i="136" style="width:0.571%"></div><div data-i="137" style="width:0.223%"></div><div data-i="138" style="width:0.665%"></div><div data-i="139" style="width:0.745%"></div><div data-i="140" style="width:0.619%"></div><div data-i="141" style="width:0.340%"></div><div data-i="142" style="width:0.367%"></div><div data-i="143" style="width:0.457%"></div><div data-i="144" style="width:0.398%"></div><div data-i="145" style="width:0.278%"></div><div data-i="146" style="width:0.511%"></div><div data-i="147" style="width:0.573%"></div><div data-i="148" style="width:0.501%"></div><div data-i="149" style="width:0.558%"></div><div data-i="150" style="width:0.476%"></div><div data-i="151" style="width:0.486%"></div><div data-i="152" style="width:0.311%"></div><div data-i="153" style="width:0.468%"></div><div data-i="154" style="width:0.754%"></div><div data-i="155" style="width:0.740%"></div><div data-i="156" style="width:0.528%"></div><div data-i="157" style="width:0.532%"></div><div data-i="158" style="width:0.734%"></div><div data-i="159" style="width:0.438%"></div><div data-i="160" style="width:0.490%"></div><div data-i="161" style="width:0.354%"></div><div data-i="162" style="width:0.497%"></div><div data-i="163" style="width:0.357%"></div><div data-i="164" style="width:0.313%"></div><div data-i="165" style="width:0.276%"></div><div data-i="166" style="width:0.544%"></div><div data-i="167" style="width:0.556%"></div><div data-i="168" style="width:0.336%"></div><div data-i="169" style="width:0.333%"></div><div data-i="170" style="width:0.450%"></div><div data-i="171" style="width:0.332%"></div><div data-i="172" style="width:0.494%"></div><div data-i="173" style="width:0.391%"></div><div data-i="174" style="width:0.369%"></div><div data-i="175" style="width:0.378%"></div><div data-i="176" style="width:0.380%"></div><div data-i="177" style="width:0.282%"></div><div data-i="178" style="width:0.421%"></div><div data-i="179" style="width:0.484%"></div><div data-i="180" style="width:0.409%"></div><div data-i="181" style="width:0.424%"></div><div data-i="182" style="width:0.466%"></div><div data-i="183" style="width:0.402%"></div></div><div class="tl-axis"><span>0s</span><span>313.9s</span></div></div><div class="note">上排是镜头（scene_id），下排是字幕块。悬停看句子全文、起止时间与所属镜头。留存曲线见下一张卡片。</div></div><div class="card"><h3 style="margin-top:0">留存曲线 </h3><div class="empty">这条作品还没读取详情页数据。<br>它还没有作品 ID（作品 ID 只出现在详情页 URL 里），自动打开不了详情页。<br>读取：在 douyin_dashboard 下运行 <code>python scripts/fetch_detail.py</code>，每次最多 3 条。</div></div><div class="card"><h3 style="margin-top:0">流量来源</h3><div class="empty">没有流量来源数据（要先读取这条作品的详情页）。</div></div><div class="card"><h3 style="margin-top:0">相对基线</h3><div class="note" style="margin:0 0 8px">基线 = 该作品发布前、已成熟、公开、<b>同体裁（5min+视频）</b>的最近 20 条作品各指标中位数；共 <b>0</b> 条。</div><div class="empty">前面没有同体裁的已成熟作品，基线为空，相对值全部留空。</div></div><div class="card"><h3 style="margin-top:0">诊断</h3><div class="kv"><div class="k">成熟状态</div><div>已成熟</div><div class="k">基线样本</div><div>0 条（不足 5 条，不做诊断）</div><div class="k">失败标签</div><div>—</div><div class="k">依据</div><div>基线不足，不做诊断</div></div><div class="note">标签是<b>线索</b>，不是原因。样本很少时不要对单个参数下结论。</div></div></div>
+  </section>
+
+  <!-- 清单 -->
+  <section id="lists">
+    <h2>对应清单</h2>
+    <div class="card">
+      <h3 style="margin-top:0">待人工对应（有 manifest，但规则没匹配上）</h3>
+      <div id="pendingBox"><div class="empty">没有待人工对应的作品。</div></div>
+      <div class="note">
+        处理方式：在 <code>data/title_map.csv</code> 里加一行 <code>发布时间,video_id,备注</code>，重跑 pipeline 即生效。
+      </div>
+    </div>
+    <div class="card">
+      <h3 style="margin-top:0">无生产清单（工作区根本没有 manifest）</h3>
+      <div id="noManifestBox"><div class="tw"><table><thead><tr><th class="l">发布时间</th><th class="l">标题</th><th>体裁</th><th>播放</th><th class="l">原因</th></tr></thead><tbody><tr><td class="l">2026-12-12 17:57</td><td class="l">关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记</td><td>1-3min视频</td><td>4,361</td><td class="l"><span class="sub">工作区无对应项目目录 / manifest</span></td></tr><tr><td class="l">2026-12-13 21:06</td><td class="l">踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民</td><td>1-3min视频</td><td>394</td><td class="l"><span class="sub">工作区无对应项目目录 / manifest</span></td></tr></tbody></table></div></div>
+      <div class="note">
+        这类作品能进总览和作品榜，但进不了分组对比。填 title_map 也没用——没有清单可对。
+        想让它们可分析，只能事后补建 manifest（技术参数可补，判断类标签补不出来）。
+      </div>
+    </div>
+  </section>
+
+  <!-- 事件日志 -->
+  <section id="events">
+    <h2>事件日志（非内容因素）</h2>
+    <div class="note" style="margin-bottom:10px">
+      记录限流、违规提醒、热点冲突等非内容因素。命中事件的作品会被标为「非内容因素」，不参与失败原因统计。
+      编辑 <code>data/events.csv</code> 后重跑 pipeline。
+    </div>
+    <div class="card"><div class="tw"><table id="evTable"><thead><tr><th class="l">日期</th><th class="l">事件</th><th class="l">涉及作品</th><th class="l">备注</th></tr></thead><tbody><tr><td class="l">2026-12-07</td><td class="l">热点冲突</td><td class="l">2026-12-07 21:00</td><td class="l"><span class="sub">当日大盘话题被头部账号刷屏，本条自然流量被稀释</span></td></tr><tr><td class="l">2026-12-06</td><td class="l">平台故障</td><td class="l">（账号整体）</td><td class="l"><span class="sub">当日晚间创作者中心数据延迟更新，作品数据可能偏低</span></td></tr></tbody></table></div></div>
+  </section>
+
+  <!-- 抓取日志 -->
+  <section id="fetchlog">
+    <h2>抓取日志</h2>
+    <div class="card"><div class="tw"><table id="flTable"><thead><tr><th class="l">时间</th><th class="l">状态</th><th>作品数</th><th>耗时(秒)</th><th class="l">错误信息</th></tr></thead><tbody><tr><td class="l">2026-12-14 13:04:59</td><td class="l"><span class="tag warn">详情页读取</span></td><td>0</td><td>27.9</td><td class="l"><span class="sub">失败 2 条</span></td></tr><tr><td class="l">2026-12-14 13:04:04</td><td class="l"><span class="tag ok">成功</span></td><td>69</td><td>12.2</td><td class="l"><span class="sub"></span></td></tr><tr><td class="l">2026-12-14 13:02:11</td><td class="l"><span class="tag warn">需登录</span></td><td>0</td><td>7.7</td><td class="l"><span class="sub">页面出现登录界面</span></td></tr><tr><td class="l">2026-12-11 19:37:24</td><td class="l"><span class="tag warn">详情页读取</span></td><td>1</td><td>24.4</td><td class="l"><span class="sub"></span></td></tr><tr><td class="l">2026-12-11 19:36:14</td><td class="l"><span class="tag warn">详情页读取</span></td><td>1</td><td>24.4</td><td class="l"><span class="sub"></span></td></tr><tr><td class="l">2026-12-11 19:34:04</td><td class="l"><span class="tag warn">详情页读取</span></td><td>1</td><td>53.5</td><td class="l"><span class="sub">失败 2 条</span></td></tr><tr><td class="l">2026-12-11 17:16:23</td><td class="l"><span class="tag ok">成功</span></td><td>67</td><td>9.0</td><td class="l"><span class="sub"></span></td></tr></tbody></table></div></div>
+  </section>
+
+  <!-- 配置 -->
+  <section id="config">
+    <h2>配置区</h2>
+    <div class="card">
+      <div class="note" style="margin-top:0">
+        阈值都写在 <code>pipeline.py</code> 顶部的 <code>CONFIG</code> 里，改完重跑 pipeline 生效。
+        页面只读展示，避免页面改一半、数据和口径对不上。
+      </div>
+      <div class="kv" id="cfgKv"><div class="k">成熟期 N</div><div>当前 7 天（正式口径）</div><div class="k">成熟值精度容差</div><div>快照距第 N 天超过 7 天 → 标「精度不足」</div><div class="k">基线窗口</div><div>发布前最近 20 条已成熟公开、<b>同体裁</b>作品</div><div class="k">基线最少条数</div><div>5 条（不足则不做诊断）</div><div class="k">基线体裁过滤</div><div>只取同体裁桶（5min+ 不进 1-3min 的基线）</div><div class="k">基线为 0 时</div><div>相对值留空并标「基线为0」，不改用均值</div><div class="k">没被分发阈值</div><div>相对播放量 &lt; 0.5</div><div class="k">进来就走阈值</div><div>相对5秒完播率 &lt; 0.8 或 2秒跳出率 &gt; 基线×1.3</div><div class="k">看了不转化阈值</div><div>相对播放量 ≥ 0.5 且 相对每千播放涨粉 &lt; 0.5</div><div class="k">主页转化率最小分母</div><div>主页访问量 ≥ 20 才计算</div><div class="k">补建 manifest 进分组</div><div>不进</div><div class="k">分组对比解锁门槛</div><div>20 条可分析作品</div></div>
+    </div>
+    <div class="card" id="groupBox"><h3 style="margin-top:0">分组对比 / 好坏对比 / 失败类型分布 / A-B</h3><div class="empty">可分析（成熟且已关联）作品 0 条 &lt; 20 条，分组对比/好坏对比/失败类型分布/A-B 页暂不开放</div><div class="note">这些派生字段 pipeline 已经在 latest.json 里算好了（<code>groups</code> 节点），样本够了直接接页面即可，不用重算。<br>当前可分析（成熟且已关联）0 条。</div></div>
+  </section>
+
+</div>
+<div id="tip"></div>
+
+<script src="latest.js"></script>
+<script src="latest_n3.js"></script>
+<script>
+(function(){
+  "use strict";
+  // 口径开关：默认正式 N=7；地址带 #n=3 时切到测试口径（页面顶部按钮改 hash 并重载）
+  var CAL = /(^|[#&])n=3/.test(location.hash||'') ? 3 : 7;
+  var D = window.__LATEST__;
+  if(CAL===3){
+    if(window.__LATEST_N3__){ D = window.__LATEST_N3__; }
+    else { CAL = 7; }
+  }
+  if(!D){
+    document.body.innerHTML = '<div class="wrap"><div class="card"><b>没有读到 latest.js</b><br>'+
+      '请先在 douyin_dashboard 目录下运行 <code>python pipeline.py --emit-both</code>。</div></div>';
+    return;
+  }
+  var $ = function(s){ return document.querySelector(s); };
+  var esc = function(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+
+  // ---------- 格式化 ----------
+  function n(v, d){
+    if(v===null||v===undefined) return '<span class="num-null">—</span>';
+    var x = Number(v);
+    if(!isFinite(x)) return '<span class="num-null">—</span>';
+    d = (d===undefined?0:d);
+    return x.toLocaleString('zh-CN',{minimumFractionDigits:d,maximumFractionDigits:d});
+  }
+  function pc(v, d){
+    if(v===null||v===undefined) return '<span class="num-null">—</span>';
+    d = (d===undefined?2:d);
+    return (Number(v)*100).toFixed(d)+'%';
+  }
+  function x2(v){ return (v===null||v===undefined)?'<span class="num-null">—</span>':Number(v).toFixed(2)+'×'; }
+  function relCell(v){
+    if(v===null||v===undefined) return '<span class="num-null">—</span>';
+    var cls = v<0.8 ? 'up' : (v>1.2 ? 'down' : '');
+    // 相对值低 = 差；用红色（A股语义里红是"涨"，但这里是"偏离"，改用中性+红标差）
+    cls = v<0.8 ? 'up' : '';
+    return '<span class="'+cls+'">'+Number(v).toFixed(2)+'×</span>';
+  }
+
+  // ---------- 顶部状态 ----------
+  var M = D.meta || {};
+  $('#genAt').textContent = '数据生成于 ' + (M.generated_at||'—') +
+    ' · 快照 ' + ((M.snapshot_files||[]).join('、')||'—');
+
+  // ---------- 口径开关 ----------
+  (function caliberSwitch(){
+    var isTest = (CAL===3);
+    var h = '<span class="sub" style="margin-right:2px">成熟期口径：</span>';
+    h += isTest
+      ? '<a class="pill" href="#n=7" id="btnFormal">正式 N=7</a>'+
+        '<span class="pill warn"><b>测试 N=3</b>（当前）</span>'
+      : '<span class="pill ok"><b>正式 N=7</b>（当前）</span>'+
+        '<a class="pill" href="#n=3" id="btnTest">测试 N=3</a>';
+    h += '<span class="sub">N = 作品发布后第几天取分析值。切口径会重算基线、相对值和失败标签。</span>';
+    var box = $('#caliberSwitch');
+    box.innerHTML = h;
+    var t = document.getElementById('btnTest');
+    var f = document.getElementById('btnFormal');
+    if(t) t.onclick = function(e){ e.preventDefault(); location.hash = 'n=3'; location.reload(); };
+    if(f) f.onclick = function(e){ e.preventDefault(); location.hash = ''; location.reload(); };
+  })();
+
+  (function statusBar(){
+    var h = '';
+    var d = M.days_since_fetch;
+    if(d===null||d===undefined){
+      h += '<span class="pill bad">还没有快照数据</span>';
+    }else if(d>7){
+      h += '<span class="pill warn">距上次抓取 '+d+' 天 · 建议更新数据，否则新作品成熟值可能不准</span>';
+    }else{
+      h += '<span class="pill ok">距上次抓取 '+d+' 天</span>';
+    }
+    h += '<span class="pill info">当前可分析（成熟且已关联）作品 <b>'+ (M.analyzable_linked||0) +'</b> 条</span>';
+    h += '<span class="pill">已成熟 '+(M.analyzable||0)+' 条 / 全部公开视频 '+
+         ((D.works||[]).length)+' 条</span>';
+    h += '<span class="pill">来源 本机 '+((D.works||[]).filter(function(w){return w.source==='pipeline';}).length)+
+         ' 条 / 云端旧版 '+((D.works||[]).filter(function(w){return w.source==='pipeline·云端';}).length)+
+         ' 条 / 未知 '+((D.works||[]).filter(function(w){return w.source==='未知';}).length)+' 条</span>';
+    if(M.detail_stats){
+      h += '<span class="pill">详情页数据 '+M.detail_stats.works_with_detail+' 条</span>';
+    }
+    h += '<span class="pill">排除自见 '+(M.excluded&&M.excluded['自见']||0)+' 条、图文 '+
+         (M.excluded&&M.excluded['图文']||0)+' 条</span>';
+    $('#statusBar').innerHTML = h;
+  })();
+
+  if(CAL===3){
+    $('#caliberBox').innerHTML = '<div class="caliber">⚠ ' + esc(M.caliber_banner) +
+      '（正式口径为 N='+M.n_days_formal+' 天。切换后全部结果自动重算）</div>';
+  }
+
+  // ---------- 总览 KPI ----------
+  (function overview(){
+    var O = D.overview||{};
+    var works = O.works||[];
+    var mature = works.filter(function(w){return w.mature;});
+    var h = '';
+    h += '<div class="kpi"><div class="lab">每千播放涨粉（分条中位数）</div><div class="val">'+
+         (O.fans_per_1k_median==null?'<span class="num-null">—</span>':Number(O.fans_per_1k_median).toFixed(2))+
+         '<small>人 / 千播放</small></div><div class="hint">北极星 · 分条取中位数，抗单条主导</div></div>';
+    h += '<div class="kpi"><div class="lab">播放量合计</div><div class="val">'+n(O.total_play)+
+         '</div><div class="hint">'+(mature.length)+' 条已成熟作品</div></div>';
+    h += '<div class="kpi"><div class="lab">作品归因粉丝增量（累计）合计</div><div class="val">'+n(O.total_fans)+
+         '</div><div class="hint">平台累计归因的毛涨粉，不是净增</div></div>';
+    h += '<div class="kpi"><div class="lab">每千播放涨粉（汇总）</div><div class="val">'+
+         (O.fans_per_1k_aggregate==null?'<span class="num-null">—</span>':Number(O.fans_per_1k_aggregate).toFixed(2))+
+         '</div><div class="hint">仅参考</div></div>';
+    $('#kpis').innerHTML = h;
+
+    var note = '';
+    if(O.aggregate_dominated_by && O.aggregate_dominated_by.share_of_fans>=0.5){
+      note = '⚠ 汇总值受单条主导：<b>'+esc(O.aggregate_dominated_by.publish_time)+
+        '</b> 一条占了全部归因粉丝的 <b>'+pc(O.aggregate_dominated_by.share_of_fans,1)+
+        '</b>。所以北极星默认看分条中位数，汇总值只做参考。';
+    }
+    $('#overviewNote').innerHTML = note ? '<div class="caliber" style="margin-top:12px">'+note+'</div>' : '';
+
+    // 分条表
+    var cols = [
+      {k:'publish_time', t:'发布时间', l:1, f:function(w){return esc(w.publish_time);}},
+      {k:'title', t:'标题', l:1, f:function(w){return '<span class="sub">'+esc((w.title||'').slice(0,34))+'</span>';}},
+      {k:'play', t:'播放', f:function(w){return n(w.play);}},
+      {k:'fans', t:'归因粉丝（累计）', f:function(w){return n(w.fans);}},
+      {k:'fans_per_1k', t:'每千播放涨粉', f:function(w){return w.fans_per_1k==null?'<span class="num-null">—</span>':Number(w.fans_per_1k).toFixed(2);}},
+      {k:'mature', t:'成熟状态', f:function(w){return w.mature?'<span class="tag ok">已成熟</span>':'<span class="tag warn">未成熟</span>';}},
+      {k:'source', t:'来源', f:function(w){return srcTag(w.source);}},
+      {k:'link_status', t:'关联', f:function(w){return linkTag(w.link_status);}}
+    ];
+    renderTable('#ovTable', cols, works);
+  })();
+
+  function srcTag(s){
+    if(s==='pipeline') return '<span class="tag ok">本机</span>';
+    if(s==='pipeline·云端') return '<span class="tag info" title="云电脑产出的旧版 manifest（v1.0.0）：有时长/句子/镜头，无写稿阶段标签">云端旧版</span>';
+    return '<span class="tag warn">未知</span>';
+  }
+
+  function linkTag(s){
+    if(s==='linked') return '<span class="tag ok">已关联</span>';
+    if(s==='pending_manual') return '<span class="tag warn">待人工对应</span>';
+    return '<span class="tag bad">无生产清单</span>';
+  }
+
+  // ---------- 账号级 ----------
+  (function account(){
+    var A = D.account||{};
+    var daily = A.daily||[];
+    if(!daily.length){
+      $('#accountBox').innerHTML = '<div class="empty">还没有账号级粉丝数据。运行 '+
+        '<code>python scripts/fetch_fans.py</code> 抓取后即可看到每日涨粉 / 取关 / 净增。</div>';
+      return;
+    }
+    var rows = daily.map(function(r){
+      var net = r.net;
+      // A股语义：涨红跌绿。净增为正用红、为负用绿
+      var cls = (net>0?'up':(net<0?'down':''));
+      return '<tr><td class="l">'+esc(r.date)+'</td><td>'+n(r.total_fans)+'</td>'+
+        '<td class="'+cls+'">'+(net>0?'+':'')+n(net)+'</td>'+
+        '<td>'+n(r.gained)+'</td><td>'+n(r.lost)+'</td><td>'+n(r.returning)+'</td></tr>';
+    }).join('');
+    $('#accountBox').innerHTML =
+      '<div class="tw"><table><thead><tr><th class="l">日期</th><th>总粉丝量</th>'+
+      '<th>粉丝净增</th><th>吸粉量</th><th>脱粉量</th><th>回访粉丝量</th></tr></thead>'+
+      '<tbody>'+rows+'</tbody></table></div>'+
+      '<div class="note">取关/脱粉只在账号级有，作品级没有。作品级「粉丝增量」不含取关。</div>';
+
+    // 口径校验
+    var C = A.caliber||{};
+    var box = '';
+    if(C.status!=='ok'){
+      box = '<div class="empty">口径校验：'+(esc(C.note||'缺数据'))+'</div>';
+    }else{
+      box = '<h3 style="margin-top:0">口径校验：作品「粉丝增量」到底是毛涨粉还是净增？</h3>'+
+        '<div class="grid g3">'+
+        '<div class="kpi"><div class="lab">作品归因粉丝增量合计（区间内 '+C.work_count+' 条）</div>'+
+          '<div class="val">'+n(C.work_sum)+'</div></div>'+
+        '<div class="kpi"><div class="lab">账号同期吸粉量（毛）</div><div class="val">'+n(C.account_gained)+
+          '</div><div class="hint">脱粉 '+n(C.account_lost)+' · 净增 '+n(C.account_net)+'</div></div>'+
+        '<div class="kpi"><div class="lab">可归因比例</div><div class="val">'+
+          (C.attributable_ratio_vs_gained==null?'—':pc(C.attributable_ratio_vs_gained,1))+
+          '</div><div class="hint">占账号吸粉量</div></div>'+
+        '</div>'+
+        '<div class="note" style="margin-top:12px"><b>结论：</b>'+esc(C.verdict)+
+        '<br>区间 '+esc((C.account_range||[]).join(' ~ '))+'。'+esc(C.note)+
+        (C.excluded_count? '<br>区间外作品 '+C.excluded_count+' 条未计入（账号数据还没覆盖到）。':'')+
+        '</div>';
+    }
+    $('#caliberCheck').innerHTML = box;
+  })();
+
+  // ---------- 通用表格 ----------
+  function renderTable(sel, cols, data){
+    var el = $(sel);
+    if(!data || !data.length){ el.outerHTML = '<div class="empty">暂无数据</div>'; return; }
+    var head = '<thead><tr>' + cols.map(function(c,i){
+      return '<th class="'+(c.l?'l':'')+'" data-i="'+i+'">'+c.t+'</th>'; }).join('') + '</tr></thead>';
+    var body = '<tbody>' + data.map(function(d){
+      return '<tr>' + cols.map(function(c){
+        return '<td class="'+(c.l?'l':'')+'">'+c.f(d)+'</td>'; }).join('') + '</tr>';
+    }).join('') + '</tbody>';
+    el.innerHTML = head + body;
+
+    // 排序
+    var state = {i:-1, asc:false};
+    Array.prototype.forEach.call(el.querySelectorAll('th'), function(th){
+      th.addEventListener('click', function(){
+        var i = +th.getAttribute('data-i');
+        var asc = (state.i===i) ? !state.asc : false;
+        state = {i:i, asc:asc};
+        Array.prototype.forEach.call(el.querySelectorAll('th'), function(x){
+          x.classList.remove('sorted','asc'); });
+        th.classList.add('sorted'); if(asc) th.classList.add('asc');
+        var key = cols[i].k;
+        var sorted = data.slice().sort(function(a,b){
+          var va = a[key], vb = b[key];
+          if(va==null && vb==null) return 0;
+          if(va==null) return 1;
+          if(vb==null) return -1;
+          if(typeof va==='number' && typeof vb==='number') return asc?va-vb:vb-va;
+          return asc ? String(va).localeCompare(String(vb)) : String(vb).localeCompare(String(va));
+        });
+        var tb = el.querySelector('tbody');
+        tb.innerHTML = sorted.map(function(d){
+          return '<tr>' + cols.map(function(c){
+            return '<td class="'+(c.l?'l':'')+'">'+c.f(d)+'</td>'; }).join('') + '</tr>';
+        }).join('');
+      });
+    });
+  }
+
+  // ---------- 作品榜 ----------
+  (function rank(){
+    var works = (D.works||[]).slice();
+    var cols = [
+      {k:'publish_time', t:'发布时间', l:1, f:function(w){
+        return esc(w.publish_time) + (w.age_days!=null?'<br><span class="sub">第 '+
+          Number(w.age_days).toFixed(1)+' 天</span>':''); }},
+      {k:'title', t:'标题', l:1, f:function(w){ return '<span class="sub">'+esc((w.title||'').slice(0,40))+'</span>'; }},
+      {k:'play', t:'播放量', f:function(w){return n(w.m.play);}},
+      {k:'fans', t:'归因粉丝（累计）', f:function(w){return n(w.m.fans);}},
+      {k:'fans_per_1k', t:'每千播放涨粉', f:function(w){
+        return w.m.fans_per_1k==null?'<span class="num-null">—</span>':Number(w.m.fans_per_1k).toFixed(2);}},
+      {k:'finish_5s', t:'5秒完播率', f:function(w){return pc(w.m.finish_5s);}},
+      {k:'jump_2s', t:'2秒跳出率', f:function(w){return pc(w.m.jump_2s);}},
+      {k:'interaction_rate', t:'互动率', f:function(w){return pc(w.m.interaction_rate);}},
+      {k:'home_view_rate', t:'主页访问率', f:function(w){return pc(w.m.home_view_rate,3);}},
+      {k:'home_conv_rate', t:'主页转化率', f:function(w){
+        if(w.m.home_conv_rate==null) return '<span class="tag">样本不足</span>';
+        return pc(w.m.home_conv_rate,1);}},
+      {k:'fail_label', t:'失败标签', f:function(w){
+        if(!w.mature) return '<span class="tag warn">未成熟</span>';
+        if(!w.fail_label) return '<span class="tag">基线不足</span>';
+        var cls = (w.fail_label==='表现正常或优秀')?'ok':(w.fail_label==='非内容因素'?'info':'bad');
+        return '<span class="tag '+cls+'">'+esc(w.fail_label)+'</span>';}},
+      {k:'link_status', t:'关联状态', f:function(w){return linkTag(w.link_status);}},
+      {k:'source', t:'来源', f:function(w){return srcTag(w.source);}},
+      {k:'mature', t:'成熟状态', f:function(w){
+        if(!w.mature) return '<span class="tag warn">未成熟</span>';
+        return w.maturity_precision==='low'
+          ? '<span class="tag warn">已成熟·精度不足</span>'
+          : '<span class="tag ok">已成熟</span>';}}
+    ];
+    renderTable('#rankTable', cols, works);
+  })();
+
+  // ---------- 漏斗 ----------
+  (function funnel(){
+    var F = D.funnel||[];
+    if(!F.length){ $('#funnelBox').innerHTML = '<div class="empty">暂无漏斗数据</div>'; return; }
+    $('#funnelBox').innerHTML = F.map(function(f){
+      var head = '<div class="fn"><h4>'+esc(f.title)+'</h4>'+
+        '<div class="cmp">'+esc(f.metric_label)+'</div>';
+      if(!f.sample){
+        return head + '<div class="empty" style="margin-top:10px">还没有已成熟作品，'+
+          '这一环暂时没有可对比的数据。</div></div>';
+      }
+      var med = f.median, base = f.baseline_median;
+      var rel = (med!=null && base)? (med/base) : null;
+      var w = (rel==null)?0:Math.max(4,Math.min(100, rel*60));
+      var body = '<div class="big">'+fmtMetric(f.metric, med)+'</div>'+
+        '<div class="cmp">基线中位数 '+(base==null?'<span class="num-null">—</span>':fmtMetric(f.metric, base))+
+        (rel!=null? ' · 相对 <b>'+rel.toFixed(2)+'×</b>':'')+'</div>'+
+        '<div class="bar-track"><div class="bar-fill'+(rel!=null&&rel<0.8?' low':'')+
+        '" style="width:'+w+'%"></div></div>';
+      if(f.sample < 5){
+        body += '<div class="note">样本 '+f.sample+' 条（少于 5 条），只列数值不做判断。</div>';
+      }
+      var zeroNotes = (f.rows||[]).filter(function(r){return r.rel_note==='基线为0';});
+      if(zeroNotes.length){
+        body += '<div class="note">其中 '+zeroNotes.length+' 条作品该指标的<b>基线为 0</b>'+
+          '（基线里这些作品该值都是 0），相对值留空，不改用均值凑数。</div>';
+      }
+      var low = (f.rows||[]).filter(function(r){return r.low;});
+      if(low.length){
+        body += '<div class="note"><b>相对基线偏低（&lt;0.8×）的作品：</b><br>'+
+          low.map(function(r){ return esc(r.publish_time)+' '+esc(r.title)+' · 相对 '+
+            (r.rel==null?'—':r.rel.toFixed(2)+'×'); }).join('<br>')+'</div>';
+      }
+      return head + body + '</div>';
+    }).join('');
+  })();
+
+  function fmtMetric(key, v){
+    if(v==null) return '<span class="num-null">—</span>';
+    if(key==='fans_per_1k') return Number(v).toFixed(2)+' <small>人/千播放</small>';
+    return (Number(v)*100).toFixed(2)+'%';
+  }
+
+  // ---------- 单条复盘 ----------
+  (function detail(){
+    var works = D.works||[];
+    var sel = $('#workSel');
+    if(!works.length){ $('#detailBox').innerHTML='<div class="empty">暂无作品</div>'; return; }
+    sel.innerHTML = works.map(function(w,i){
+      var tag = w.mature ? '' : '（未成熟）';
+      return '<option value="'+i+'">'+esc(w.publish_time)+' '+esc((w.title||'').slice(0,20))+tag+'</option>';
+    }).join('');
+    // 默认选第一条已关联的，没有就选最新一条
+    var def = works.findIndex(function(w){return w.link_status==='linked';});
+    sel.value = (def>=0? def : works.length-1);
+    sel.addEventListener('change', function(){ renderDetail(+sel.value); });
+    renderDetail(+sel.value);
+  })();
+
+  // ---------- 留存曲线 ----------
+  function mmssToSec(s){
+    if(!s) return null;
+    var p = String(s).trim().split(':');
+    if(p.length===2) return (+p[0])*60 + (+p[1]);
+    if(p.length===3) return (+p[0])*3600 + (+p[1])*60 + (+p[2]);
+    var v = parseFloat(s);
+    return isFinite(v)?v:null;
+  }
+  function fmtSec(sec){
+    sec = Math.max(0, Math.round(sec));
+    var m = Math.floor(sec/60), s = sec%60;
+    return m+':'+(s<10?'0':'')+s;
+  }
+  function sentAt(sents, sec){
+    for(var i=0;i<sents.length;i++){
+      var s = sents[i];
+      if(sec >= s.start_sec - 0.01 && sec < s.end_sec) return s;
+    }
+    return null;
+  }
+
+  function retentionCard(w, sents){
+    var dt = w.detail;
+    var nNow = (D.meta && D.meta.n_days) || 7;
+    var ageTag = '';
+    if(dt){
+      ageTag = '<span class="tag'+(dt.age_target==nNow?'':' warn')+'">'+
+        (dt.age_target==nNow ? ('第 '+dt.age_target+' 天抓取')
+                             : ('第 '+dt.age_target+' 天抓取 · 与当前口径 N='+nNow+' 不一致'))+
+        '</span>';
+    }
+    var head = '<div class="card"><h3 style="margin-top:0">留存曲线 '+
+      (dt && dt.duration_text ? '<span class="sub">时长 '+esc(dt.duration_text)+'</span> ' : '')+
+      ageTag+'</h3>';
+    if(!dt){
+      return head + '<div class="empty">这条作品还没读取详情页数据。'+
+        (w.work_id ? '' : '<br>它还没有作品 ID（作品 ID 只出现在详情页 URL 里），自动打开不了详情页。')+
+        '<br>读取：在 douyin_dashboard 下运行 <code>python scripts/fetch_detail.py</code>，每次最多 3 条。</div></div>';
+    }
+    var ret = dt.retention||[];
+    if(ret.length < 3){
+      return head + '<div class="empty">详情页已读取（'+esc(dt.captured_at||'—')+
+        '，天龄 '+esc(String(dt.age_actual))+' 天），但没拿到留存曲线。</div></div>';
+    }
+
+    var totalSec = mmssToSec(dt.duration_text);
+    if(!totalSec && sents.length) totalSec = sents[sents.length-1].end_sec;
+    if(!totalSec) totalSec = ret[ret.length-1].sec || 1;
+
+    var W=1000, H=256, PL=44, PR=986, PT=16, PB=186;
+    var sx = function(sec){ return PL + (Math.max(0,Math.min(sec,totalSec))/totalSec)*(PR-PL); };
+    var sy = function(v){ return PB - Math.max(0,Math.min(1,v))*(PB-PT); };
+    var g = '';
+
+    // 网格 + y 轴
+    [0,0.25,0.5,0.75,1].forEach(function(v){
+      var y = sy(v);
+      g += '<line x1="'+PL+'" y1="'+y+'" x2="'+PR+'" y2="'+y+'" stroke="var(--line-2)" stroke-width="1"/>'+
+           '<text x="'+(PL-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="11" fill="var(--tx-3)">'+
+           Math.round(v*100)+'%</text>';
+    });
+
+    // 句子色块（底条）
+    if(sents.length){
+      sents.forEach(function(s,i){
+        var x0 = sx(s.start_sec), x1 = sx(s.end_sec);
+        g += '<rect x="'+x0.toFixed(2)+'" y="'+(PB+8)+'" width="'+Math.max(x1-x0-1,1).toFixed(2)+
+          '" height="16" rx="2" fill="var(--info)" opacity="'+(i%2?0.18:0.34)+'"/>';
+      });
+    }
+
+    // 同类创作者（虚线，先画，压在主线下）
+    var sim = dt.retention_similar||[];
+    if(sim.length){
+      g += '<polyline points="'+sim.map(function(p){return sx(p.sec)+','+sy(p.v);}).join(' ')+
+        '" fill="none" stroke="var(--tx-3)" stroke-width="1.6" stroke-dasharray="5 4" opacity="0.85"/>';
+    }
+
+    // 主线
+    g += '<polyline points="'+ret.map(function(p){return sx(p.sec)+','+sy(p.v);}).join(' ')+
+      '" fill="none" stroke="var(--info)" stroke-width="2.2" stroke-linejoin="round"/>';
+
+    // 最陡下降前 3 个点
+    var drops = [];
+    for(var i=1;i<ret.length;i++){
+      var d = ret[i-1].v - ret[i].v;
+      if(d > 0) drops.push({sec:ret[i].sec, prev:ret[i-1].sec, drop:d, from:ret[i-1].v, to:ret[i].v});
+    }
+    drops.sort(function(a,b){ return b.drop-a.drop; });
+    var top3 = drops.slice(0,3);
+    top3.forEach(function(d,i){
+      g += '<circle cx="'+sx(d.sec).toFixed(2)+'" cy="'+sy(d.to).toFixed(2)+
+        '" r="5" fill="var(--bad)" stroke="var(--card)" stroke-width="1.6"/>'+
+        '<text x="'+(sx(d.sec)+8).toFixed(2)+'" y="'+(sy(d.to)-7).toFixed(2)+
+        '" font-size="11.5" font-weight="700" fill="var(--bad)">'+(i+1)+'</text>';
+    });
+
+    // x 轴刻度
+    [0,0.25,0.5,0.75,1].forEach(function(f){
+      var sec = totalSec*f;
+      g += '<text x="'+sx(sec).toFixed(2)+'" y="'+(PB+44)+
+        '" text-anchor="middle" font-size="11" fill="var(--tx-3)">'+fmtSec(sec)+'</text>';
+    });
+
+    // 命中层
+    g += '<rect x="'+PL+'" y="'+PT+'" width="'+(PR-PL)+'" height="'+(PB-PT+26)+
+      '" fill="transparent" id="rtHit"/>';
+
+    var svg = '<svg class="rt-svg" id="rtSvg" viewBox="0 0 '+W+' '+H+'" role="img" '+
+      'aria-label="留存曲线，横轴是视频时间，纵轴是留存比例">'+g+'</svg>';
+
+    var legend = '<div class="rt-legend">'+
+      '<span><i style="background:var(--info)"></i>本作品留存</span>'+
+      (sim.length?'<span><i style="background:var(--tx-3)"></i>同类创作者</span>':'')+
+      (sents.length?'<span><i style="background:var(--info);opacity:.34"></i>句子分段</span>':'')+
+      '<span><i style="background:var(--bad)"></i>下降最陡的 3 个点</span>'+
+      '</div>';
+
+    // 最陡 3 点的句子
+    var listH = '';
+    if(top3.length){
+      listH = '<div class="rt-drops">'+top3.map(function(d,i){
+        var s = sents.length ? sentAt(sents, d.prev) || sentAt(sents, d.sec) : null;
+        var line = '<b>'+fmtSec(d.sec)+'</b> 留存 '+pc(d.from,1)+' → '+pc(d.to,1)+
+          '（'+(d.drop*100).toFixed(1)+' pt，'+d.drop.toFixed(4)+'）';
+        var sent = s
+          ? '<div class="s">「'+esc(s.text)+'」<span class="tag">'+esc(s.scene_id||'—')+'</span>'+
+            ' <span class="sub">'+Number(s.start_sec).toFixed(1)+'s–'+Number(s.end_sec).toFixed(1)+'s</span></div>'
+          : (sents.length ? '<div class="s"><span class="num-null">该时间点落在句子间隙</span></div>'
+                          : '<div class="s"><span class="num-null">这条作品没有生产清单，无法对齐句子</span></div>');
+        return '<div class="d"><span class="no">'+(i+1)+'</span><div class="txt">'+line+sent+'</div></div>';
+      }).join('')+'</div>';
+    }
+
+    var foot = '<div class="note">采样 2 秒一个点，共 '+ret.length+' 个点；同类创作者曲线由平台给出。'+
+      '悬停看该时刻的留存、句子与镜头。'+
+      '<br><b>这是发布后数据，只用于单条复盘，不进入基线、失败诊断或任何预测特征。</b>'+
+      (sents.length?'':'<br>无生产清单 → 无法把曲线对齐到句子，只显示时间点。')+'</div>';
+
+    return head + '<div class="rt" id="rtBox">'+svg+'<div class="rt-tip" id="rtTip"></div></div>'+
+      legend + listH + foot + '</div>';
+  }
+
+  function bindRetention(w, sents){
+    var svg = document.getElementById('rtSvg');
+    var box = document.getElementById('rtBox');
+    var tip = document.getElementById('rtTip');
+    if(!svg || !box || !tip || !w.detail) return;
+    var ret = (w.detail.retention||[]);
+    if(ret.length<3) return;
+    var sim = w.detail.retention_similar||[];
+    var totalSec = mmssToSec(w.detail.duration_text);
+    if(!totalSec && sents.length) totalSec = sents[sents.length-1].end_sec;
+    if(!totalSec) totalSec = ret[ret.length-1].sec || 1;
+
+    function secAt(evt){
+      var pt = svg.createSVGPoint();
+      pt.x = evt.clientX; pt.y = evt.clientY;
+      var m = svg.getScreenCTM();
+      if(!m) return null;
+      var loc = pt.matrixTransform(m.inverse());
+      var PL=44, PR=986;
+      var f = (loc.x-PL)/(PR-PL);
+      return Math.max(0, Math.min(1, f))*totalSec;
+    }
+    function nearest(arr, sec){
+      var best=null, bd=1e9;
+      arr.forEach(function(p){ var d=Math.abs(p.sec-sec); if(d<bd){bd=d;best=p;} });
+      return best;
+    }
+    box.addEventListener('mousemove', function(evt){
+      var sec = secAt(evt);
+      if(sec===null){ tip.style.display='none'; return; }
+      var cur = nearest(ret, sec);
+      var sm = sim.length ? nearest(sim, sec) : null;
+      if(!cur){ tip.style.display='none'; return; }
+      var s = sents.length ? sentAt(sents, cur.sec) : null;
+      var h = '<b>'+fmtSec(cur.sec)+'</b> · 留存 <b>'+pc(cur.v,1)+'</b>';
+      if(sm) h += ' <span class="sub">（同类 '+pc(sm.v,1)+'）</span>';
+      if(s) h += '<br>'+esc(s.text)+'<br><span class="sub">'+esc(s.scene_id||'—')+' · '+
+        Number(s.start_sec).toFixed(1)+'s–'+Number(s.end_sec).toFixed(1)+'s</span>';
+      else if(!sents.length) h += '<br><span class="sub">无生产清单，无法对齐句子</span>';
+      tip.innerHTML = h;
+      tip.style.display = 'block';
+      var br = box.getBoundingClientRect();
+      var x = evt.clientX - br.left + 14;
+      tip.style.left = Math.min(br.width-270, Math.max(0, x))+'px';
+      tip.style.top = Math.max(0, evt.clientY - br.top - 76)+'px';
+    });
+    box.addEventListener('mouseleave', function(){ tip.style.display='none'; });
+  }
+
+  // ---------- 流量来源 ----------
+  function sourceCard(w){
+    var dt = w.detail;
+    var head = '<div class="card"><h3 style="margin-top:0">流量来源</h3>';
+    if(!dt || !(dt.play_source||[]).length){
+      return head + '<div class="empty">没有流量来源数据（要先读取这条作品的详情页）。</div></div>';
+    }
+    var h = head + '<div class="tw"><table><thead><tr>'+
+      '<th class="l">来源</th><th>占比</th><th>对比 7 日</th></tr></thead><tbody>';
+    (dt.play_source||[]).forEach(function(r){
+      var lab = r.label ? esc(r.label)
+        : esc(r.key)+' <span class="tag">页面未给中文名</span>';
+      var hd = (r.hist_diff==null) ? '<span class="num-null">—</span>'
+        : ((r.hist_diff>0?'+':'')+Number(r.hist_diff).toFixed(2)+' pt');
+      h += '<tr><td class="l">'+lab+'</td><td>'+Number(r.value).toFixed(2)+'%</td><td>'+hd+'</td></tr>';
+    });
+    h += '</tbody></table></div>'+
+      '<div class="note">取自作品详情页「流量分析 · 流量来源」（对比 7 日 = 与 7 天前相比的变化）。'+
+      '平台只对页面上出现过的来源给中文名；占比极小的来源页面不显示，这里保留原始 key，不猜中文名。</div></div>';
+    return h;
+  }
+
+  // ---------- 相对基线 ----------
+  function baselineCard(w){
+    var B = w.baseline||{}, R = w.rel||{}, RN = w.rel_notes||{};
+    var rows = [
+      ['play','播放量','num'],
+      ['fans','作品归因粉丝增量（累计）','num'],
+      ['fans_per_1k','每千播放涨粉','num2'],
+      ['interaction_rate','互动率','pc'],
+      ['home_view_rate','主页访问率','pc3'],
+      ['finish_5s','5秒完播率','pc'],
+      ['jump_2s','2秒跳出率','pc'],
+      ['finish_rate','完播率','pc'],
+      ['avg_play_sec','平均播放时长','sec']
+    ];
+    function fmt(kind, v){
+      if(v==null) return '<span class="num-null">—</span>';
+      if(kind==='pc') return (Number(v)*100).toFixed(2)+'%';
+      if(kind==='pc3') return (Number(v)*100).toFixed(3)+'%';
+      if(kind==='num2') return Number(v).toFixed(2);
+      if(kind==='sec') return Number(v).toFixed(1)+'s';
+      return n(v);
+    }
+    var h = '<div class="card"><h3 style="margin-top:0">相对基线</h3>'+
+      '<div class="note" style="margin:0 0 8px">基线 = 该作品发布前、已成熟、公开、'+
+      '<b>同体裁（'+esc(w.baseline_genre||'—')+'）</b>的最近 20 条作品各指标中位数；'+
+      '共 <b>'+(w.baseline_n||0)+'</b> 条。'+
+      (w.baseline_dropped_other_genre?('已排除 '+w.baseline_dropped_other_genre+' 条不同体裁的作品。'):'')+
+      '</div>';
+    if(!w.baseline_n){
+      return h + '<div class="empty">前面没有同体裁的已成熟作品，基线为空，相对值全部留空。</div></div>';
+    }
+    h += '<div class="tw"><table><thead><tr><th class="l">指标</th><th>本作品</th><th>基线中位数</th>'+
+      '<th>相对</th></tr></thead><tbody>';
+    rows.forEach(function(r){
+      var k=r[0], lab=r[1], kind=r[2];
+      var rel = R[k], note = RN[k];
+      var relH;
+      if(note==='基线为0'){
+        relH = '<span class="tag warn">基线为0</span>';
+      }else if(note==='基线缺失'){
+        relH = '<span class="num-null">—</span>';
+      }else if(rel==null){
+        relH = '<span class="num-null">—</span>';
+      }else{
+        var cls = rel<0.8?'up':'';
+        relH = '<span class="'+cls+'">'+Number(rel).toFixed(2)+'×</span>';
+      }
+      h += '<tr><td class="l">'+lab+'</td><td>'+fmt(kind, (w.m||{})[k])+'</td><td>'+
+        fmt(kind, B[k])+'</td><td>'+relH+'</td></tr>';
+    });
+    h += '</tbody></table></div>'+
+      '<div class="note">基线中位数为 0 时不计算相对值（标「基线为0」），不改用均值凑数。</div></div>';
+    return h;
+  }
+
+  function renderDetail(i){
+    var w = (D.works||[])[i];
+    if(!w){ $('#detailBox').innerHTML=''; return; }
+    var m = w.m, mf = w.manifest;
+    var h = '';
+
+    // 指标
+    h += '<div class="card"><h3 style="margin-top:0">指标</h3><div class="grid g4">'+
+      kpi('播放量', n(m.play), w.mature?'':'未成熟') +
+      kpi('作品归因粉丝增量（累计）', n(m.fans), '累计毛涨粉，非净增') +
+      kpi('每千播放涨粉', m.fans_per_1k==null?'—':Number(m.fans_per_1k).toFixed(2), '北极星') +
+      kpi('互动率', pc(m.interaction_rate), '自算 (赞+评+享+藏)/播放') +
+      kpi('5秒完播率', pc(m.finish_5s), '') +
+      kpi('2秒跳出率', pc(m.jump_2s), '') +
+      kpi('平均播放时长', m.avg_play_sec==null?'—':Number(m.avg_play_sec).toFixed(1)+'s', '') +
+      kpi('主页访问率', pc(m.home_view_rate,3), '') +
+      '</div>'+
+      '<div class="note">主页转化率：'+(m.home_conv_rate==null
+        ? '<b>样本不足</b>（主页访问量 &lt; 20，分母太小算出来的转化率是噪声）'
+        : pc(m.home_conv_rate,1))+'。'+
+      '分析值取自快照 <b>'+esc(w.analysis_snapshot||'—')+'</b>'+
+      (w.maturity_precision==='immature'?'（<b>未成熟</b>，显示的是最新快照值）':'')+
+      (w.maturity_precision==='low'?'（<b>成熟值精度不足</b>：快照间隔过大）':'')+'。</div></div>';
+
+    // manifest 关键参数
+    if(!mf){
+      h += '<div class="card"><h3 style="margin-top:0">生产参数</h3>'+
+        '<div class="empty">这条作品没有生产清单（manifest），拿不到文案结构、配音、画面风格、镜头节奏。'+
+        '它只能进总览和作品榜，进不了任何参数对比。</div></div>';
+    }else{
+      var st = mf.structure||{}, vo = mf.voice||{}, ti = mf.title||{}, to = mf.topic||{};
+      var ls = mf.labels_source||{};
+      h += '<div class="card"><h3 style="margin-top:0">生产参数'+
+        (mf.backfilled?' <span class="tag warn">事后补建 manifest</span>':'')+'</h3>'+
+        '<div class="kv">'+
+        kv('video_id', esc(mf.video_id||'—'))+
+        kv('时长', (mf.duration_sec==null?'—':Number(mf.duration_sec).toFixed(2)+'s'))+
+        kv('模板版本', esc(mf.template_version||'—'))+
+        kv('画面风格', esc(mf.visual_style||'—'))+
+        kv('风格版本', esc(mf.style_version||'—'))+
+        kv('镜头节奏', (mf.cuts_per_min==null?'—':Number(mf.cuts_per_min).toFixed(2)+' 次/分'))+
+        kv('画面文字密度', esc(mf.screen_text_density||'—'))+
+        kv('配音', esc((vo.voice||'—')+' / '+(vo.rate||'—'))+
+           (vo.chars_per_sec?(' · '+Number(vo.chars_per_sec).toFixed(2)+' 字/秒'):''))+
+        kv('钩子类型', esc(st.hook_type||'—')+(ls.hook_type==='none'?' <span class="tag">未标注</span>':''))+
+        kv('CTA 类型', esc(st.cta_type||'—')+(ls.cta_type==='none'?' <span class="tag">未标注</span>':''))+
+        kv('选题', esc(to.label||'—'))+
+        kv('标题字数', (ti.chars==null?'—':ti.chars+' 字')+
+           ' · 含数字 '+(ti.has_number?'是':'否')+' · 话题 '+(ti.has_hashtag_count||0)+' 个')+
+        kv('实际标题', esc(mf.published_title||'—'))+
+        '</div>'+
+        ((mf.backfilled)?'<div class="note">这条 manifest 是事后补建的：技术参数可算，'+
+          '判断类标签（钩子类型 / CTA / 选题 / 标题风格）当时没记录，一律留空不推断，'+
+          '因此默认不进入分组对比。</div>':'')+
+        '</div>';
+
+      // 时间轴
+      var sents = mf.sentences||[], scenes = mf.scenes||[];
+      if(sents.length){
+        var total = sents[sents.length-1].end_sec || (mf.duration_sec||1);
+        var sh = scenes.map(function(s){
+          var p = (s.end_sec - s.start_sec)/total*100;
+          return '<div style="width:'+p.toFixed(3)+'%;background:var(--info)" title="'+esc(s.scene_id)+'">'+
+            (p>6?esc(s.scene_id):'')+'</div>';
+        }).join('');
+        var th = sents.map(function(s,idx){
+          var p = (s.end_sec - s.start_sec)/total*100;
+          return '<div data-i="'+idx+'" style="width:'+Math.max(p,0.15).toFixed(3)+'%"></div>';
+        }).join('');
+        h += '<div class="card"><h3 style="margin-top:0">句子 / 镜头时间轴</h3>'+
+          '<div class="tl"><div class="tl-scenes">'+sh+'</div>'+
+          '<div class="tl-sents" id="tlSents">'+th+'</div>'+
+          '<div class="tl-axis"><span>0s</span><span>'+Number(total).toFixed(1)+'s</span></div></div>'+
+          '<div class="note">上排是镜头（scene_id），下排是字幕块。悬停看句子全文、起止时间与所属镜头。'+
+          '留存曲线见下一张卡片。</div></div>';
+      }
+    }
+
+    // 留存曲线（有详情页数据才画；句子对齐依赖 manifest，没有就只画曲线）
+    h += retentionCard(w, (mf||{}).sentences||[]);
+
+    // 流量来源（只在读到详情页时有数据）
+    h += sourceCard(w);
+
+    // 相对基线
+    h += baselineCard(w);
+
+    // 失败标签
+    h += '<div class="card"><h3 style="margin-top:0">诊断</h3>'+
+      '<div class="kv">'+
+      kv('成熟状态', w.mature?'已成熟'+(w.maturity_precision==='low'?'（精度不足）':''):'未成熟')+
+      kv('基线样本', (w.baseline_n||0)+' 条'+(w.baseline_status!=='ok'?'（不足 5 条，不做诊断）':'') )+
+      kv('失败标签', w.fail_label?esc(w.fail_label):'—')+
+      kv('依据', esc(w.fail_reason||'—'))+
+      '</div>'+
+      '<div class="note">标签是<b>线索</b>，不是原因。样本很少时不要对单个参数下结论。</div></div>';
+
+    $('#detailBox').innerHTML = h;
+
+    bindRetention(w, (mf && mf.sentences) ? mf.sentences : []);
+
+    // 悬停
+    var tl = document.getElementById('tlSents');
+    if(tl && mf){
+      var sents2 = mf.sentences||[];
+      var tip = $('#tip');
+      Array.prototype.forEach.call(tl.children, function(el){
+        el.addEventListener('mouseenter', function(e){
+          var s = sents2[+el.getAttribute('data-i')];
+          if(!s) return;
+          tip.innerHTML = '<b>'+esc(s.scene_id||'—')+'</b> · '+s.start_sec.toFixed(2)+'s → '+
+            s.end_sec.toFixed(2)+'s'+(s.role?(' · '+esc(s.role)):'')+'<br>'+esc(s.text);
+          tip.style.opacity = 1;
+        });
+        el.addEventListener('mousemove', function(e){
+          var x = e.clientX + 14, y = e.clientY + 16;
+          if(x + 340 > window.innerWidth) x = e.clientX - 350;
+          tip.style.left = Math.max(8,x)+'px'; tip.style.top = y+'px';
+        });
+        el.addEventListener('mouseleave', function(){ tip.style.opacity = 0; });
+      });
+    }
+  }
+
+  function kpi(lab, val, hint){
+    return '<div class="kpi"><div class="lab">'+lab+'</div><div class="val">'+val+'</div>'+
+      (hint?'<div class="hint">'+esc(hint)+'</div>':'')+'</div>';
+  }
+  function kv(k, v){ return '<div class="k">'+k+'</div><div>'+v+'</div>'; }
+
+  // ---------- 清单 ----------
+  (function lists(){
+    var P = D.pending_manual||[];
+    if(!P.length){
+      $('#pendingBox').innerHTML = '<div class="empty">没有待人工对应的作品。</div>';
+    }else{
+      $('#pendingBox').innerHTML = '<div class="tw"><table><thead><tr>'+
+        '<th class="l">发布时间</th><th class="l">标题</th><th>体裁</th><th>播放</th>'+
+        '<th class="l">候选 video_id</th><th class="l">原因</th></tr></thead><tbody>'+
+        P.map(function(r){
+          return '<tr><td class="l">'+esc(r.publish_time)+'</td>'+
+            '<td class="l">'+esc(r.title)+'</td><td>'+esc(r.genre||'—')+'</td>'+
+            '<td>'+n(r.play)+'</td>'+
+            '<td class="l">'+esc((r.candidate_video_ids||[]).join(', ')||'—')+'</td>'+
+            '<td class="l"><span class="sub">'+esc(r.reason||'')+'</span></td></tr>';
+        }).join('')+'</tbody></table></div>';
+    }
+
+    var N2 = D.no_manifest||[];
+    if(!N2.length){
+      $('#noManifestBox').innerHTML = '<div class="empty">所有公开视频都有生产清单。</div>';
+    }else{
+      $('#noManifestBox').innerHTML = '<div class="tw"><table><thead><tr>'+
+        '<th class="l">发布时间</th><th class="l">标题</th><th>体裁</th><th>播放</th>'+
+        '<th class="l">原因</th></tr></thead><tbody>'+
+        N2.map(function(r){
+          return '<tr><td class="l">'+esc(r.publish_time)+'</td>'+
+            '<td class="l">'+esc(r.title)+'</td><td>'+esc(r.genre||'—')+'</td>'+
+            '<td>'+n(r.play)+'</td>'+
+            '<td class="l"><span class="sub">'+esc(r.reason||'')+'</span></td></tr>';
+        }).join('')+'</tbody></table></div>';
+    }
+  })();
+
+  // ---------- 事件 ----------
+  (function events(){
+    var E = (D.events||[]).filter(function(e){ return e.event && !e.event.startsWith('#'); });
+    if(!E.length){
+      $('#evTable').outerHTML = '<div class="empty">事件日志为空。编辑 <code>data/events.csv</code> 记录限流、违规提醒、热点冲突等非内容因素。</div>';
+      return;
+    }
+    $('#evTable').innerHTML = '<thead><tr><th class="l">日期</th><th class="l">事件</th>'+
+      '<th class="l">涉及作品</th><th class="l">备注</th></tr></thead><tbody>'+
+      E.map(function(e){
+        return '<tr><td class="l">'+esc(e.date)+'</td><td class="l">'+esc(e.event)+'</td>'+
+          '<td class="l">'+esc(e.work||'（账号整体）')+'</td>'+
+          '<td class="l"><span class="sub">'+esc(e.note)+'</span></td></tr>';
+      }).join('')+'</tbody>';
+  })();
+
+  // ---------- 抓取日志 ----------
+  (function fetchlog(){
+    var L = (D.fetch_log||[]).slice().reverse();
+    if(!L.length){
+      $('#flTable').outerHTML = '<div class="empty">还没有抓取记录。</div>';
+      return;
+    }
+    $('#flTable').innerHTML = '<thead><tr><th class="l">时间</th><th class="l">状态</th>'+
+      '<th>作品数</th><th>耗时(秒)</th><th class="l">错误信息</th></tr></thead><tbody>'+
+      L.map(function(r){
+        var cls = (r.status==='成功')?'ok':(r.status==='失败'?'bad':'warn');
+        return '<tr><td class="l">'+esc(r.time||'—')+'</td>'+
+          '<td class="l"><span class="tag '+cls+'">'+esc(r.status||'—')+'</span></td>'+
+          '<td>'+n(r.count)+'</td><td>'+n(r.elapsed,1)+'</td>'+
+          '<td class="l"><span class="sub">'+esc(r.error||'')+'</span></td></tr>';
+      }).join('')+'</tbody>';
+  })();
+
+  // ---------- 配置 ----------
+  (function config(){
+    var c = M.config||{};
+    var rows = [
+      ['成熟期 N', '当前 '+M.n_days+' 天'+(M.is_test_caliber?('（正式口径 '+M.n_days_formal+' 天，上方可切回）'):'（正式口径）')],
+      ['成熟值精度容差', '快照距第 N 天超过 '+(c.maturity_slack_days)+' 天 → 标「精度不足」'],
+      ['基线窗口', '发布前最近 '+(c.baseline_window)+' 条已成熟公开、<b>同体裁</b>作品'],
+      ['基线最少条数', (c.baseline_min)+' 条（不足则不做诊断）'],
+      ['基线体裁过滤', c.baseline_same_genre?'只取同体裁桶（5min+ 不进 1-3min 的基线）':'不过滤'],
+      ['基线为 0 时', '相对值留空并标「基线为0」，不改用均值'],
+      ['没被分发阈值', '相对播放量 &lt; '+(c.fail_distribution_ratio)],
+      ['进来就走阈值', '相对5秒完播率 &lt; '+(c.fail_retention_ratio)+' 或 2秒跳出率 &gt; 基线×'+(c.fail_jump_ratio)],
+      ['看了不转化阈值', '相对播放量 ≥ '+(c.fail_distribution_ratio)+' 且 相对每千播放涨粉 &lt; '+(c.fail_follow_ratio)],
+      ['主页转化率最小分母', '主页访问量 ≥ '+(c.min_home_views_for_conv)+' 才计算'],
+      ['补建 manifest 进分组', c.include_backfilled_in_groups?'进':'不进'],
+      ['分组对比解锁门槛', (c.group_unlock_min)+' 条可分析作品']
+    ];
+    $('#cfgKv').innerHTML = rows.map(function(r){
+      return kv(r[0], r[1]); }).join('');
+
+    var G = D.groups||{};
+    $('#groupBox').innerHTML = '<h3 style="margin-top:0">分组对比 / 好坏对比 / 失败类型分布 / A-B</h3>'+
+      '<div class="empty">'+
+      (G.unlocked? '已解锁（可分析作品 '+G.usable_n+' 条）。但页面还没做——这批视图留到样本足够后再开。'
+        : esc(G.locked_note||'样本不足，暂不开放。'))+
+      '</div>'+
+      '<div class="note">这些派生字段 pipeline 已经在 latest.json 里算好了（<code>groups</code> 节点），'+
+      '样本够了直接接页面即可，不用重算。<br>当前可分析（成熟且已关联）'+ (G.usable_n||0) +' 条。</div>';
+  })();
+
+})();
+</script>
+
+
+</body></html>

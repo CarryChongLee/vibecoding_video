@@ -1,0 +1,410 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "家人们，今天这盘，就俩字——卡住了。",
+      "chunks": [
+        "家人们，今天这盘，",
+        "就俩字——卡住了。"
+      ],
+      "tts_text": "家人们，今天这盘，就俩字——卡住了。",
+      "start_sec": 0.0,
+      "duration_sec": 4.44,
+      "speech_end_sec": 3.94,
+      "tail_silence_sec": 0.5,
+      "blocks": [
+        {
+          "text": "家人们今天这盘",
+          "spoken": "家人们，今天这盘，",
+          "from": 1,
+          "to": 18,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 0.595,
+          "size": 52
+        },
+        {
+          "text": "就俩字——卡住了",
+          "spoken": "就俩字——卡住了。",
+          "from": 19,
+          "to": 118,
+          "local_start_sec": 0.595,
+          "global_start_sec": 0.595,
+          "global_end_sec": 3.94,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "text": "昨天我让你们盯三件事。|跌停从37掉到25，|这个算兑现了；|上证3616，|十日线3632还是没站上；量能1.35万亿，|说好的1.5万亿没到。三件事，就兑现一件。",
+      "chunks": [
+        "昨天我让你们盯三件事。",
+        "跌停从37掉到25，",
+        "这个算兑现了；",
+        "上证3616，",
+        "十日线3632还是没站上；量能1.35万亿，",
+        "说好的1.5万亿没到。三件事，就兑现一件。"
+      ],
+      "tts_text": "昨天我让你们盯三件事。跌停从37掉到25，这个算兑现了；上证3616，十日线3632还是没站上；量能1.35万亿，说好的1.5万亿没到。三件事，就兑现一件。",
+      "start_sec": 4.44,
+      "duration_sec": 17.28,
+      "speech_end_sec": 16.22,
+      "tail_silence_sec": 1.06,
+      "blocks": [
+        {
+          "text": "昨天我让你们盯三件事",
+          "spoken": "昨天我让你们盯三件事。",
+          "from": 1,
+          "to": 64,
+          "local_start_sec": 0.0,
+          "global_start_sec": 4.44,
+          "global_end_sec": 6.56,
+          "size": 52
+        },
+        {
+          "text": "跌停从37掉到25",
+          "spoken": "跌停从37掉到25，",
+          "from": 65,
+          "to": 122,
+          "local_start_sec": 2.12,
+          "global_start_sec": 6.56,
+          "global_end_sec": 8.52,
+          "size": 52
+        },
+        {
+          "text": "这个算兑现了",
+          "spoken": "这个算兑现了；",
+          "from": 123,
+          "to": 170,
+          "local_start_sec": 4.08,
+          "global_start_sec": 8.52,
+          "global_end_sec": 10.12,
+          "size": 52
+        },
+        {
+          "text": "上证3616",
+          "spoken": "上证3616，",
+          "from": 171,
+          "to": 217,
+          "local_start_sec": 5.68,
+          "global_start_sec": 10.12,
+          "global_end_sec": 11.68,
+          "size": 52
+        },
+        {
+          "text": "十日线3632还是没站上量能1.35万亿",
+          "spoken": "十日线3632还是没站上；量能1.35万亿，",
+          "from": 218,
+          "to": 344,
+          "local_start_sec": 7.24,
+          "global_start_sec": 11.68,
+          "global_end_sec": 15.92,
+          "size": 46
+        },
+        {
+          "text": "说好的1.5万亿没到三件事就兑现一件",
+          "spoken": "说好的1.5万亿没到。三件事，就兑现一件。",
+          "from": 345,
+          "to": 487,
+          "local_start_sec": 11.48,
+          "global_start_sec": 15.92,
+          "global_end_sec": 20.66,
+          "size": 46
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": "昨天涨停那批，|今天平均还赚2.8个点，|胜率59%。|接力的人是赚到了——|可指数，它就是不往上走。",
+      "chunks": [
+        "昨天涨停那批，",
+        "今天平均还赚2.8个点，",
+        "胜率59%。",
+        "接力的人是赚到了——",
+        "可指数，它就是不往上走。"
+      ],
+      "tts_text": "昨天涨停那批，今天平均还赚2.8个点，胜率59%。接力的人是赚到了——可指数，它就是不往上走。",
+      "start_sec": 21.72,
+      "duration_sec": 9.64,
+      "speech_end_sec": 9.02,
+      "tail_silence_sec": 0.62,
+      "blocks": [
+        {
+          "text": "昨天涨停那批",
+          "spoken": "昨天涨停那批，",
+          "from": 1,
+          "to": 35,
+          "local_start_sec": 0.0,
+          "global_start_sec": 21.72,
+          "global_end_sec": 22.88,
+          "size": 52
+        },
+        {
+          "text": "今天平均还赚2.8个点",
+          "spoken": "今天平均还赚2.8个点，",
+          "from": 36,
+          "to": 97,
+          "local_start_sec": 1.16,
+          "global_start_sec": 22.88,
+          "global_end_sec": 24.96,
+          "size": 52
+        },
+        {
+          "text": "胜率59%",
+          "spoken": "胜率59%。",
+          "from": 98,
+          "to": 154,
+          "local_start_sec": 3.24,
+          "global_start_sec": 24.96,
+          "global_end_sec": 26.84,
+          "size": 52
+        },
+        {
+          "text": "接力的人是赚到了——",
+          "spoken": "接力的人是赚到了——",
+          "from": 155,
+          "to": 196,
+          "local_start_sec": 5.12,
+          "global_start_sec": 26.84,
+          "global_end_sec": 28.24,
+          "size": 52
+        },
+        {
+          "text": "可指数它就是不往上走",
+          "spoken": "可指数，它就是不往上走。",
+          "from": 197,
+          "to": 271,
+          "local_start_sec": 6.52,
+          "global_start_sec": 28.24,
+          "global_end_sec": 30.74,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "text": "我翻评论，|有人说每天温水煮青蛙，|连跌20多天；|也有人说今天又亏了一百多。|另一边喊——大胆买入，起飞咯。",
+      "chunks": [
+        "我翻评论，",
+        "有人说每天温水煮青蛙，",
+        "连跌20多天；",
+        "也有人说今天又亏了一百多。",
+        "另一边喊——大胆买入，起飞咯。"
+      ],
+      "tts_text": "我翻评论，有人说每天温水煮青蛙，连跌20多天；也有人说今天又亏了一百多。另一边喊——大胆买入，起飞咯。",
+      "start_sec": 31.36,
+      "duration_sec": 10.96,
+      "speech_end_sec": 10.3,
+      "tail_silence_sec": 0.66,
+      "blocks": [
+        {
+          "text": "我翻评论",
+          "spoken": "我翻评论，",
+          "from": 1,
+          "to": 36,
+          "local_start_sec": 0.0,
+          "global_start_sec": 31.36,
+          "global_end_sec": 32.56,
+          "size": 52
+        },
+        {
+          "text": "有人说每天温水煮青蛙",
+          "spoken": "有人说每天温水煮青蛙，",
+          "from": 37,
+          "to": 100,
+          "local_start_sec": 1.2,
+          "global_start_sec": 32.56,
+          "global_end_sec": 34.68,
+          "size": 52
+        },
+        {
+          "text": "连跌20多天",
+          "spoken": "连跌20多天；",
+          "from": 101,
+          "to": 152,
+          "local_start_sec": 3.32,
+          "global_start_sec": 34.68,
+          "global_end_sec": 36.44,
+          "size": 52
+        },
+        {
+          "text": "也有人说今天又亏了一百多",
+          "spoken": "也有人说今天又亏了一百多。",
+          "from": 153,
+          "to": 227,
+          "local_start_sec": 5.08,
+          "global_start_sec": 36.44,
+          "global_end_sec": 38.92,
+          "size": 52
+        },
+        {
+          "text": "另一边喊——大胆买入起飞咯",
+          "spoken": "另一边喊——大胆买入，起飞咯。",
+          "from": 228,
+          "to": 309,
+          "local_start_sec": 7.56,
+          "global_start_sec": 38.92,
+          "global_end_sec": 41.66,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "text": "同一个盘，|有人怕，有人冲。|我不评判谁对。",
+      "chunks": [
+        "同一个盘，",
+        "有人怕，有人冲。",
+        "我不评判谁对。"
+      ],
+      "tts_text": "同一个盘，有人怕，有人冲。我不评判谁对。",
+      "start_sec": 42.32,
+      "duration_sec": 5.6,
+      "speech_end_sec": 5.06,
+      "tail_silence_sec": 0.54,
+      "blocks": [
+        {
+          "text": "同一个盘",
+          "spoken": "同一个盘，",
+          "from": 1,
+          "to": 49,
+          "local_start_sec": 0.0,
+          "global_start_sec": 42.32,
+          "global_end_sec": 43.96,
+          "size": 52
+        },
+        {
+          "text": "有人怕有人冲",
+          "spoken": "有人怕，有人冲。",
+          "from": 50,
+          "to": 108,
+          "local_start_sec": 1.64,
+          "global_start_sec": 43.96,
+          "global_end_sec": 45.92,
+          "size": 52
+        },
+        {
+          "text": "我不评判谁对",
+          "spoken": "我不评判谁对。",
+          "from": 109,
+          "to": 152,
+          "local_start_sec": 3.6,
+          "global_start_sec": 45.92,
+          "global_end_sec": 47.38,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "text": "我就知道，|量没跟上的时候，|冲进去的那个，|往往是明天发帖问“怎么办”的那个。",
+      "chunks": [
+        "我就知道，",
+        "量没跟上的时候，",
+        "冲进去的那个，",
+        "往往是明天发帖问“怎么办”的那个。"
+      ],
+      "tts_text": "我就知道，量没跟上的时候，冲进去的那个，往往是明天发帖问“怎么办”的那个。",
+      "start_sec": 47.92,
+      "duration_sec": 8.0,
+      "speech_end_sec": 6.1,
+      "tail_silence_sec": 1.9,
+      "blocks": [
+        {
+          "text": "我就知道",
+          "spoken": "我就知道，",
+          "from": 1,
+          "to": 31,
+          "local_start_sec": 0.0,
+          "global_start_sec": 47.92,
+          "global_end_sec": 48.96,
+          "size": 52
+        },
+        {
+          "text": "量没跟上的时候",
+          "spoken": "量没跟上的时候，",
+          "from": 32,
+          "to": 74,
+          "local_start_sec": 1.04,
+          "global_start_sec": 48.96,
+          "global_end_sec": 50.4,
+          "size": 52
+        },
+        {
+          "text": "冲进去的那个",
+          "spoken": "冲进去的那个，",
+          "from": 75,
+          "to": 112,
+          "local_start_sec": 2.48,
+          "global_start_sec": 50.4,
+          "global_end_sec": 51.64,
+          "size": 52
+        },
+        {
+          "text": "往往是明天发帖问“怎么办”的那个",
+          "spoken": "往往是明天发帖问“怎么办”的那个。",
+          "from": 113,
+          "to": 183,
+          "local_start_sec": 3.72,
+          "global_start_sec": 51.64,
+          "global_end_sec": 54.02,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": "明天我还盯那三个数，|一个没变。|3632站不上、量回不来，我就当它是门口的假动作。",
+      "chunks": [
+        "明天我还盯那三个数，",
+        "一个没变。",
+        "3632站不上、量回不来，我就当它是门口的假动作。"
+      ],
+      "tts_text": "明天我还盯那三个数，一个没变。3632站不上、量回不来，我就当它是门口的假动作。",
+      "start_sec": 55.92,
+      "duration_sec": 7.07,
+      "speech_end_sec": 7.22,
+      "tail_silence_sec": 0.0,
+      "blocks": [
+        {
+          "text": "明天我还盯那三个数",
+          "spoken": "明天我还盯那三个数，",
+          "from": 1,
+          "to": 50,
+          "local_start_sec": 0.0,
+          "global_start_sec": 55.92,
+          "global_end_sec": 57.6,
+          "size": 52
+        },
+        {
+          "text": "一个没变",
+          "spoken": "一个没变。",
+          "from": 51,
+          "to": 89,
+          "local_start_sec": 1.68,
+          "global_start_sec": 57.6,
+          "global_end_sec": 58.88,
+          "size": 52
+        },
+        {
+          "text": "3632站不上、量回不来我就当它是门口的假动作",
+          "spoken": "3632站不上、量回不来，我就当它是门口的假动作。",
+          "from": 90,
+          "to": 212,
+          "local_start_sec": 2.96,
+          "global_start_sec": 58.88,
+          "global_end_sec": 62.99,
+          "size": 42
+        }
+      ]
+    }
+  ]
+}

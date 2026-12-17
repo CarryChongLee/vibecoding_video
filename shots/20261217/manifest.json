@@ -1,0 +1,51 @@
+{
+ "date": "20261217",
+ "generated_at": "2026-12-17 14:23:24",
+ "root": "D:/今日头条/shots\\20261217",
+ "counts": {
+  "ok": 1,
+  "fail": 0
+ },
+ "shots": [
+  {
+   "id": "s02_baidu_breadth",
+   "label": "A股涨跌分布与成交额",
+   "url": "https://finance.baidu.com/",
+   "expect": [
+    "A股涨跌分布",
+    "成交额",
+    "上涨"
+   ],
+   "title": "FinScope-AI让投资更简单",
+   "expect_ok": true,
+   "text_len": 4879,
+   "as_of": "2026-12-16",
+   "snapshot": {
+    "amount": null,
+    "up": 3126,
+    "down": 1860,
+    "sh": "3616.05",
+    "sz": "10824.37",
+    "boards": [
+     "消费电子",
+     "通信设备",
+     "计算机设备",
+     "软件开发",
+     "金属新材料"
+    ]
+   },
+   "window": {
+    "width": 1502,
+    "height": 951,
+    "bytes": 91944,
+    "path": "D:/今日头条/shots\\20261217\\s02_baidu_breadth\\window.png"
+   },
+   "page": {
+    "path": "D:/今日头条/shots\\20261217\\s02_baidu_breadth\\page.png",
+    "bytes": 148105
+   },
+   "status": "ok",
+   "reason": ""
+  }
+ ]
+}

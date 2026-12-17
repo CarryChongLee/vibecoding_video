@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11 20:47:20",
+  "generated_at": "2026-12-16 10:24:16",
   "n_days": 3,
   "n_days_formal": 7,
   "n_days_test": 3,
@@ -23,17 +23,19 @@
    "group_unlock_min": 20
   },
   "snapshot_files": [
-   "snapshot_20261211.csv"
+   "snapshot_20261211.csv",
+   "snapshot_20261214.csv",
+   "snapshot_20261216.csv"
   ],
-  "latest_snapshot": "2026-12-11",
+  "latest_snapshot": "2026-12-16",
   "days_since_fetch": 0,
-  "works_total": 67,
+  "works_total": 71,
   "excluded": {
    "自见": 61,
    "图文": 0
   },
-  "analyzable": 3,
-  "analyzable_linked": 3,
+  "analyzable": 8,
+  "analyzable_linked": 8,
   "sample_status": "样本不足",
   "group_unlock_min": 20,
   "labels": {
@@ -43,11 +45,171 @@
   },
   "detail_stats": {
    "works_with_detail": 3,
-   "works_missing_id": 3
+   "works_missing_id": 7
   }
  },
  "account": {
   "daily": [
+   {
+    "date": "2026-11-14",
+    "total_fans": 783.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-15",
+    "total_fans": 782.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-16",
+    "total_fans": 782.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-17",
+    "total_fans": 782.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-18",
+    "total_fans": 781.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-19",
+    "total_fans": 780.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-20",
+    "total_fans": 779.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-21",
+    "total_fans": 779.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-22",
+    "total_fans": 779.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-23",
+    "total_fans": 779.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-24",
+    "total_fans": 779.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-25",
+    "total_fans": 778.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-26",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-27",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-28",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-29",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-11-30",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-12-01",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-12-02",
+    "total_fans": 778.0,
+    "net": 0.0,
+    "gained": 0.0,
+    "lost": 0.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-12-03",
+    "total_fans": 776.0,
+    "net": -2.0,
+    "gained": 0.0,
+    "lost": 2.0,
+    "returning": 0.0
+   },
    {
     "date": "2026-12-04",
     "total_fans": 776.0,
@@ -103,34 +265,74 @@
     "gained": 4.0,
     "lost": 1.0,
     "returning": 3.0
+   },
+   {
+    "date": "2026-12-11",
+    "total_fans": 854.0,
+    "net": 8.0,
+    "gained": 8.0,
+    "lost": 0.0,
+    "returning": 3.0
+   },
+   {
+    "date": "2026-12-12",
+    "total_fans": 857.0,
+    "net": 3.0,
+    "gained": 3.0,
+    "lost": 0.0,
+    "returning": 1.0
+   },
+   {
+    "date": "2026-12-13",
+    "total_fans": 857.0,
+    "net": 0.0,
+    "gained": 3.0,
+    "lost": 3.0,
+    "returning": 2.0
+   },
+   {
+    "date": "2026-12-14",
+    "total_fans": 856.0,
+    "net": -1.0,
+    "gained": 0.0,
+    "lost": 1.0,
+    "returning": 0.0
+   },
+   {
+    "date": "2026-12-15",
+    "total_fans": 858.0,
+    "net": 2.0,
+    "gained": 2.0,
+    "lost": 0.0,
+    "returning": 1.0
    }
   ],
   "caliber": {
    "status": "ok",
    "account_range": [
-    "2026-12-04",
-    "2026-12-10"
+    "2026-11-14",
+    "2026-12-15"
    ],
-   "account_gained": 78.0,
-   "account_lost": 8.0,
-   "account_net": 70.0,
-   "work_sum": 71.0,
-   "work_count": 5,
-   "attributable_ratio_vs_gained": 0.9103,
-   "attributable_ratio_vs_net": 1.0143,
+   "account_gained": 94.0,
+   "account_lost": 20.0,
+   "account_net": 74.0,
+   "work_sum": 90.0,
+   "work_count": 10,
+   "attributable_ratio_vs_gained": 0.9574,
+   "attributable_ratio_vs_net": 1.2162,
    "verdict": "作品「粉丝增量」≈ 毛涨粉（吸粉量）口径，不是净增",
    "note": "作品级涨粉是累计归因值（可跨多天），不能按单日与账号日增对齐，只能按区间合计对比。区间外作品不计入。",
-   "excluded_count": 1
+   "excluded_count": 0
   }
  },
  "overview": {
-  "total_play": 28413.0,
-  "total_fans": 72.0,
-  "fans_per_1k_aggregate": 2.534,
-  "fans_per_1k_median": 0.66,
+  "total_play": 46524.0,
+  "total_fans": 90.0,
+  "fans_per_1k_aggregate": 1.934,
+  "fans_per_1k_median": 0.544,
   "aggregate_dominated_by": {
    "publish_time": "2026-12-08 18:27",
-   "share_of_fans": 0.931
+   "share_of_fans": 0.744
   },
   "works": [
    {
@@ -169,10 +371,10 @@
    {
     "publish_time": "2026-12-09 17:36",
     "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记",
-    "play": 2088.0,
+    "play": 2091.0,
     "fans": 2.0,
-    "fans_per_1k": 0.958,
-    "mature": false,
+    "fans_per_1k": 0.956,
+    "mature": true,
     "link_status": "linked",
     "source": "pipeline",
     "genre": "1-3min视频"
@@ -180,10 +382,10 @@
    {
     "publish_time": "2026-12-10 16:16",
     "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
-    "play": 5515.0,
+    "play": 5531.0,
     "fans": 2.0,
-    "fans_per_1k": 0.363,
-    "mature": false,
+    "fans_per_1k": 0.362,
+    "mature": true,
     "link_status": "linked",
     "source": "pipeline",
     "genre": "1-3min视频"
@@ -191,9 +393,53 @@
    {
     "publish_time": "2026-12-11 16:06",
     "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日",
-    "play": 318.0,
+    "play": 4253.0,
+    "fans": 5.0,
+    "fans_per_1k": 1.176,
+    "mature": true,
+    "link_status": "linked",
+    "source": "pipeline",
+    "genre": "1-3min视频"
+   },
+   {
+    "publish_time": "2026-12-12 17:57",
+    "title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+    "play": 4368.0,
+    "fans": 3.0,
+    "fans_per_1k": 0.687,
+    "mature": true,
+    "link_status": "linked",
+    "source": "pipeline",
+    "genre": "1-3min视频"
+   },
+   {
+    "publish_time": "2026-12-13 21:06",
+    "title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+    "play": 438.0,
+    "fans": 0.0,
+    "fans_per_1k": 0.0,
+    "mature": true,
+    "link_status": "linked",
+    "source": "pipeline",
+    "genre": "1-3min视频"
+   },
+   {
+    "publish_time": "2026-12-14 16:19",
+    "title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还",
+    "play": 2486.0,
     "fans": 1.0,
-    "fans_per_1k": 3.145,
+    "fans_per_1k": 0.402,
+    "mature": false,
+    "link_status": "linked",
+    "source": "pipeline",
+    "genre": "1-3min视频"
+   },
+   {
+    "publish_time": "2026-12-15 16:56",
+    "title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+    "play": 6865.0,
+    "fans": 10.0,
+    "fans_per_1k": 1.457,
     "mature": false,
     "link_status": "linked",
     "source": "pipeline",
@@ -210,7 +456,7 @@
    "status": "公开",
    "mature": true,
    "maturity_precision": "ok",
-   "age_days": 5,
+   "age_days": 10,
    "analysis_snapshot": "2026-12-11",
    "m": {
     "play": 630.0,
@@ -232,6 +478,16 @@
     {
      "date": "20261211",
      "play": 630.0,
+     "fans": 0.0
+    },
+    {
+     "date": "20261214",
+     "play": 631.0,
+     "fans": 0.0
+    },
+    {
+     "date": "20261216",
+     "play": 631.0,
      "fans": 0.0
     }
    ],
@@ -2521,7 +2777,7 @@
    "status": "公开",
    "mature": true,
    "maturity_precision": "ok",
-   "age_days": 4,
+   "age_days": 9,
    "analysis_snapshot": "2026-12-11",
    "m": {
     "play": 187.0,
@@ -2543,6 +2799,16 @@
     {
      "date": "20261211",
      "play": 187.0,
+     "fans": 0.0
+    },
+    {
+     "date": "20261214",
+     "play": 190.0,
+     "fans": 0.0
+    },
+    {
+     "date": "20261216",
+     "play": 190.0,
      "fans": 0.0
     }
    ],
@@ -3370,7 +3636,7 @@
    "status": "公开",
    "mature": true,
    "maturity_precision": "ok",
-   "age_days": 3,
+   "age_days": 8,
    "analysis_snapshot": "2026-12-11",
    "m": {
     "play": 19675.0,
@@ -3392,6 +3658,16 @@
     {
      "date": "20261211",
      "play": 19675.0,
+     "fans": 67.0
+    },
+    {
+     "date": "20261214",
+     "play": 19692.0,
+     "fans": 67.0
+    },
+    {
+     "date": "20261216",
+     "play": 19696.0,
      "fans": 67.0
     }
    ],
@@ -5706,30 +5982,40 @@
    "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记",
    "genre": "1-3min视频",
    "status": "公开",
-   "mature": false,
-   "maturity_precision": "immature",
-   "age_days": 2,
-   "analysis_snapshot": "2026-12-11",
+   "mature": true,
+   "maturity_precision": "ok",
+   "age_days": 7,
+   "analysis_snapshot": "2026-12-14",
    "m": {
-    "play": 2088.0,
+    "play": 2091.0,
     "fans": 2.0,
-    "fans_per_1k": 0.958,
+    "fans_per_1k": 0.956,
     "interactions": 9.0,
-    "interaction_rate": 0.00431,
+    "interaction_rate": 0.004304,
     "home_views": 8.0,
-    "home_view_rate": 0.003831,
+    "home_view_rate": 0.003826,
     "home_conv_rate": null,
     "home_conv_note": "样本不足",
-    "finish_rate": 0.023483,
-    "finish_5s": 0.393019,
-    "jump_2s": 0.300544,
-    "avg_play_sec": 16.903445,
+    "finish_rate": 0.023426,
+    "finish_5s": 0.392954,
+    "jump_2s": 0.301265,
+    "avg_play_sec": 16.876694,
     "cover_ctr": null
    },
    "series": [
     {
      "date": "20261211",
      "play": 2088.0,
+     "fans": 2.0
+    },
+    {
+     "date": "20261214",
+     "play": 2091.0,
+     "fans": 2.0
+    },
+    {
+     "date": "20261216",
+     "play": 2091.0,
      "fans": 2.0
     }
    ],
@@ -7299,19 +7585,19 @@
    "baseline_dropped_other_genre": 1,
    "baseline_status": "基线不足",
    "rel": {
-    "play": 0.2103,
-    "fans_per_1k": 0.5627,
-    "interaction_rate": 0.5725,
-    "home_view_rate": 0.7111,
-    "finish_rate": 0.468,
-    "finish_5s": 1.0221,
-    "jump_2s": 0.9492,
-    "avg_play_sec": 0.9302,
+    "play": 0.2106,
+    "fans_per_1k": 0.5615,
+    "interaction_rate": 0.5717,
+    "home_view_rate": 0.7102,
+    "finish_rate": 0.4668,
+    "finish_5s": 1.022,
+    "jump_2s": 0.9515,
+    "avg_play_sec": 0.9287,
     "fans": 0.0597
    },
    "rel_notes": {},
    "fail_label": null,
-   "fail_reason": "数据未成熟"
+   "fail_reason": "基线不足，不做诊断"
   },
   {
    "publish_time": "2026-12-10 16:16",
@@ -7319,30 +7605,40 @@
    "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
    "genre": "1-3min视频",
    "status": "公开",
-   "mature": false,
-   "maturity_precision": "immature",
-   "age_days": 1,
-   "analysis_snapshot": "2026-12-11",
+   "mature": true,
+   "maturity_precision": "ok",
+   "age_days": 6,
+   "analysis_snapshot": "2026-12-14",
    "m": {
-    "play": 5515.0,
+    "play": 5531.0,
     "fans": 2.0,
-    "fans_per_1k": 0.363,
-    "interactions": 21.0,
-    "interaction_rate": 0.003808,
-    "home_views": 3.0,
-    "home_view_rate": 0.000544,
+    "fans_per_1k": 0.362,
+    "interactions": 22.0,
+    "interaction_rate": 0.003978,
+    "home_views": 13.0,
+    "home_view_rate": 0.00235,
     "home_conv_rate": null,
     "home_conv_note": "样本不足",
-    "finish_rate": 0.023587,
-    "finish_5s": 0.383435,
-    "jump_2s": 0.243418,
-    "avg_play_sec": 16.875676,
+    "finish_rate": 0.024386,
+    "finish_5s": 0.383975,
+    "jump_2s": 0.243843,
+    "avg_play_sec": 17.229969,
     "cover_ctr": null
    },
    "series": [
     {
      "date": "20261211",
      "play": 5515.0,
+     "fans": 2.0
+    },
+    {
+     "date": "20261214",
+     "play": 5531.0,
+     "fans": 2.0
+    },
+    {
+     "date": "20261216",
+     "play": 5532.0,
      "fans": 2.0
     }
    ],
@@ -9017,34 +9313,34 @@
     "note": "留存曲线是 2 秒粒度、同类创作者对比来自平台。这些是发布后数据，只用于单条复盘，不进入基线或任何预测特征。"
    },
    "baseline": {
-    "play": 9931.0,
-    "fans_per_1k": 1.7025,
-    "interaction_rate": 0.007528,
-    "home_view_rate": 0.005387,
-    "finish_rate": 0.050182,
-    "finish_5s": 0.384506,
-    "jump_2s": 0.316626,
-    "avg_play_sec": 18.172443,
-    "fans": 33.5
+    "play": 2091.0,
+    "fans_per_1k": 0.956,
+    "interaction_rate": 0.005348,
+    "home_view_rate": 0.003826,
+    "finish_rate": 0.05,
+    "finish_5s": 0.392954,
+    "jump_2s": 0.301265,
+    "avg_play_sec": 16.876694,
+    "fans": 2.0
    },
-   "baseline_n": 2,
+   "baseline_n": 3,
    "baseline_genre": "1-3min视频",
    "baseline_dropped_other_genre": 1,
    "baseline_status": "基线不足",
    "rel": {
-    "play": 0.5553,
-    "fans_per_1k": 0.2132,
-    "interaction_rate": 0.5058,
-    "home_view_rate": 0.101,
-    "finish_rate": 0.47,
-    "finish_5s": 0.9972,
-    "jump_2s": 0.7688,
-    "avg_play_sec": 0.9286,
-    "fans": 0.0597
+    "play": 2.6451,
+    "fans_per_1k": 0.3787,
+    "interaction_rate": 0.7438,
+    "home_view_rate": 0.6142,
+    "finish_rate": 0.4877,
+    "finish_5s": 0.9771,
+    "jump_2s": 0.8094,
+    "avg_play_sec": 1.0209,
+    "fans": 1.0
    },
    "rel_notes": {},
    "fail_label": null,
-   "fail_reason": "数据未成熟"
+   "fail_reason": "基线不足，不做诊断"
   },
   {
    "publish_time": "2026-12-11 16:06",
@@ -9052,24 +9348,24 @@
    "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日记 #股市日常分享 #股市 #个人炒股日记",
    "genre": "1-3min视频",
    "status": "公开",
-   "mature": false,
-   "maturity_precision": "immature",
-   "age_days": 0,
-   "analysis_snapshot": "2026-12-11",
+   "mature": true,
+   "maturity_precision": "ok",
+   "age_days": 5,
+   "analysis_snapshot": "2026-12-14",
    "m": {
-    "play": 318.0,
-    "fans": 1.0,
-    "fans_per_1k": 3.145,
-    "interactions": 1.0,
-    "interaction_rate": 0.003145,
-    "home_views": 0.0,
-    "home_view_rate": 0.0,
-    "home_conv_rate": null,
-    "home_conv_note": "样本不足",
-    "finish_rate": 0.044068,
-    "finish_5s": 0.455738,
-    "jump_2s": 0.321311,
-    "avg_play_sec": 17.557377,
+    "play": 4253.0,
+    "fans": 5.0,
+    "fans_per_1k": 1.176,
+    "interactions": 18.0,
+    "interaction_rate": 0.004232,
+    "home_views": 22.0,
+    "home_view_rate": 0.005173,
+    "home_conv_rate": 0.2273,
+    "home_conv_note": null,
+    "finish_rate": 0.037995,
+    "finish_5s": 0.462979,
+    "jump_2s": 0.265106,
+    "avg_play_sec": 18.43383,
     "cover_ctr": null
    },
    "series": [
@@ -9077,6 +9373,16 @@
      "date": "20261211",
      "play": 318.0,
      "fans": 1.0
+    },
+    {
+     "date": "20261214",
+     "play": 4253.0,
+     "fans": 5.0
+    },
+    {
+     "date": "20261216",
+     "play": 4256.0,
+     "fans": 5.0
     }
    ],
    "link_status": "linked",
@@ -9827,30 +10133,2503 @@
    "work_id": null,
    "detail": null,
    "baseline": {
-    "play": 9931.0,
-    "fans_per_1k": 1.7025,
-    "interaction_rate": 0.007528,
-    "home_view_rate": 0.005387,
-    "finish_rate": 0.050182,
-    "finish_5s": 0.384506,
-    "jump_2s": 0.316626,
-    "avg_play_sec": 18.172443,
-    "fans": 33.5
+    "play": 3811.0,
+    "fans_per_1k": 0.659,
+    "interaction_rate": 0.004826,
+    "home_view_rate": 0.003088,
+    "finish_rate": 0.037193,
+    "finish_5s": 0.388464,
+    "jump_2s": 0.298837,
+    "avg_play_sec": 17.053331,
+    "fans": 2.0
    },
-   "baseline_n": 2,
+   "baseline_n": 4,
    "baseline_genre": "1-3min视频",
    "baseline_dropped_other_genre": 1,
    "baseline_status": "基线不足",
    "rel": {
-    "play": 0.032,
-    "fans_per_1k": 1.8473,
-    "interaction_rate": 0.4178,
+    "play": 1.116,
+    "fans_per_1k": 1.7845,
+    "interaction_rate": 0.8769,
+    "home_view_rate": 1.6752,
+    "finish_rate": 1.0216,
+    "finish_5s": 1.1918,
+    "jump_2s": 0.8871,
+    "avg_play_sec": 1.081,
+    "fans": 2.5
+   },
+   "rel_notes": {},
+   "fail_label": null,
+   "fail_reason": "基线不足，不做诊断"
+  },
+  {
+   "publish_time": "2026-12-12 17:57",
+   "publish_date": "2026-12-12",
+   "title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+   "genre": "1-3min视频",
+   "status": "公开",
+   "mature": true,
+   "maturity_precision": "ok",
+   "age_days": 4,
+   "analysis_snapshot": "2026-12-16",
+   "m": {
+    "play": 4368.0,
+    "fans": 3.0,
+    "fans_per_1k": 0.687,
+    "interactions": 26.0,
+    "interaction_rate": 0.005952,
+    "home_views": 12.0,
+    "home_view_rate": 0.002747,
+    "home_conv_rate": null,
+    "home_conv_note": "样本不足",
+    "finish_rate": 0.051816,
+    "finish_5s": 0.436937,
+    "jump_2s": 0.295796,
+    "avg_play_sec": 15.848992,
+    "cover_ctr": null
+   },
+   "series": [
+    {
+     "date": "20261214",
+     "play": 4361.0,
+     "fans": 3.0
+    },
+    {
+     "date": "20261216",
+     "play": 4368.0,
+     "fans": 3.0
+    }
+   ],
+   "link_status": "linked",
+   "link_method": "published_at",
+   "video_id": "20261212-01",
+   "backfilled": true,
+   "manifest": {
+    "video_id": "20261212-01",
+    "duration_sec": 85.53,
+    "template_version": "tv-c14ef51f",
+    "style_version": "sv-6ba3fbcf",
+    "visual_style": "延续上期：NYT 风数据图表帧 + 瑞士网格数据帧轮换（frame-data-chart-nyt + frame-pentagram-stat）",
+    "cuts_per_min": 5.61,
+    "screen_text_density": "中",
+    "voice": {
+     "engine": "edge-tts 7.3.1",
+     "voice": "zh-CN-YunjianNeural",
+     "rate": "+8%",
+     "pitch": null,
+     "volume": null,
+     "chars_per_sec": 4.71
+    },
+    "structure": {
+     "hook_type": null,
+     "hook_text": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在过年一个在过关一句话钱没跑就是换了张桌子坐从科技那头搬到消费这头",
+     "first3s_chars": 23,
+     "has_number": true,
+     "has_question": false,
+     "cta_type": null
+    },
+    "topic": {
+     "label": null,
+     "source": null,
+     "core_fit": "adjacent"
+    },
+    "title": {
+     "text": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+     "chars": 33,
+     "has_number": false,
+     "has_question": false,
+     "has_hashtag_count": 3,
+     "style": null
+    },
+    "published_title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+    "labels_source": {
+     "hook_type": "none",
+     "cta_type": "none",
+     "topic": "none",
+     "title_style": "none",
+     "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+    },
+    "backfilled": true,
+    "experiment": {
+     "experiment_id": null,
+     "variant": null,
+     "changed_variable": null
+    },
+    "lineage": {
+     "series_id": null,
+     "parent_video_id": null
+    },
+    "sentences": [
+     {
+      "idx": 0,
+      "text": "家人们",
+      "start_sec": 0.0,
+      "end_sec": 0.75,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 1,
+      "text": "这周大盘看着跟没动一样",
+      "start_sec": 0.75,
+      "end_sec": 2.938,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 2,
+      "text": "拿着消费股和科技股",
+      "start_sec": 2.938,
+      "end_sec": 4.859,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 3,
+      "text": "却是一个在过年",
+      "start_sec": 4.859,
+      "end_sec": 6.375,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 4,
+      "text": "一个在过关",
+      "start_sec": 6.375,
+      "end_sec": 7.556,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 5,
+      "text": "一句话",
+      "start_sec": 7.556,
+      "end_sec": 8.378,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 6,
+      "text": "钱没跑",
+      "start_sec": 8.378,
+      "end_sec": 9.304,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 7,
+      "text": "就是换了张桌子坐",
+      "start_sec": 9.304,
+      "end_sec": 10.866,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 8,
+      "text": "从科技那头",
+      "start_sec": 10.866,
+      "end_sec": 12.116,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 9,
+      "text": "搬到消费这头",
+      "start_sec": 12.116,
+      "end_sec": 13.277,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 10,
+      "text": "三个数",
+      "start_sec": 13.75,
+      "end_sec": 14.481,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 11,
+      "text": "上证一周涨百分之零点二九",
+      "start_sec": 14.481,
+      "end_sec": 16.796,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 12,
+      "text": "创业板跌百分之一点五八",
+      "start_sec": 16.796,
+      "end_sec": 18.902,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 13,
+      "text": "两市成交比上周少了一成二",
+      "start_sec": 18.902,
+      "end_sec": 21.078,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 14,
+      "text": "行业一头一尾差出将近12个点",
+      "start_sec": 21.078,
+      "end_sec": 23.625,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 15,
+      "text": "吃喝玩乐涨了十多个点",
+      "start_sec": 23.625,
+      "end_sec": 25.407,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 16,
+      "text": "芯片电子反而跌了",
+      "start_sec": 25.407,
+      "end_sec": 26.65,
+      "role": "body",
+      "scene_id": "numbers"
+     },
+     {
+      "idx": 17,
+      "text": "涨停的票一周在53到113家之间",
+      "start_sec": 27.12,
+      "end_sec": 30.421,
+      "role": "body",
+      "scene_id": "breadth"
+     },
+     {
+      "idx": 18,
+      "text": "周五还有六成多的票赚钱",
+      "start_sec": 30.421,
+      "end_sec": 32.655,
+      "role": "body",
+      "scene_id": "breadth"
+     },
+     {
+      "idx": 19,
+      "text": "人气没散",
+      "start_sec": 32.655,
+      "end_sec": 33.569,
+      "role": "body",
+      "scene_id": "breadth"
+     },
+     {
+      "idx": 20,
+      "text": "就是钱换地方待着了",
+      "start_sec": 33.569,
+      "end_sec": 35.374,
+      "role": "body",
+      "scene_id": "breadth"
+     },
+     {
+      "idx": 21,
+      "text": "原因就一条线",
+      "start_sec": 35.84,
+      "end_sec": 37.127,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 22,
+      "text": "上面两个大会都把让大家多花钱摆在",
+      "start_sec": 37.127,
+      "end_sec": 40.137,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 23,
+      "text": "最前面",
+      "start_sec": 40.137,
+      "end_sec": 40.982,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 24,
+      "text": "元旦春节马上到",
+      "start_sec": 40.982,
+      "end_sec": 42.463,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 25,
+      "text": "出门旅游",
+      "start_sec": 42.463,
+      "end_sec": 43.435,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 26,
+      "text": "吃饭聚餐",
+      "start_sec": 43.435,
+      "end_sec": 44.581,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 27,
+      "text": "买年货",
+      "start_sec": 44.581,
+      "end_sec": 45.368,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 28,
+      "text": "都是看得见摸得着的生意",
+      "start_sec": 45.368,
+      "end_sec": 47.083,
+      "role": "body",
+      "scene_id": "policy"
+     },
+     {
+      "idx": 29,
+      "text": "另一头",
+      "start_sec": 47.55,
+      "end_sec": 48.315,
+      "role": "body",
+      "scene_id": "fed"
+     },
+     {
+      "idx": 30,
+      "text": "美国利息往上抬了25个基点",
+      "start_sec": 48.315,
+      "end_sec": 50.919,
+      "role": "body",
+      "scene_id": "fed"
+     },
+     {
+      "idx": 31,
+      "text": "科技股一软",
+      "start_sec": 50.919,
+      "end_sec": 52.053,
+      "role": "body",
+      "scene_id": "fed"
+     },
+     {
+      "idx": 32,
+      "text": "涨高的就有人落袋为安",
+      "start_sec": 52.053,
+      "end_sec": 54.194,
+      "role": "body",
+      "scene_id": "fed"
+     },
+     {
+      "idx": 33,
+      "text": "锅里就这么多水",
+      "start_sec": 54.66,
+      "end_sec": 55.978,
+      "role": "turn",
+      "scene_id": "metaphor"
+     },
+     {
+      "idx": 34,
+      "text": "从这个碗倒进那个碗",
+      "start_sec": 55.978,
+      "end_sec": 57.807,
+      "role": "turn",
+      "scene_id": "metaphor"
+     },
+     {
+      "idx": 35,
+      "text": "这叫存量腾挪",
+      "start_sec": 57.807,
+      "end_sec": 59.036,
+      "role": "turn",
+      "scene_id": "metaphor"
+     },
+     {
+      "idx": 36,
+      "text": "下周就盯三件事",
+      "start_sec": 59.51,
+      "end_sec": 61.012,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 37,
+      "text": "15号社零",
+      "start_sec": 61.012,
+      "end_sec": 62.283,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 38,
+      "text": "市场估摸着从百分之零点四",
+      "start_sec": 62.283,
+      "end_sec": 64.733,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 39,
+      "text": "回到百分之一上下",
+      "start_sec": 64.733,
+      "end_sec": 66.271,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 40,
+      "text": "海外几家央行接连开会",
+      "start_sec": 66.271,
+      "end_sec": 68.281,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 41,
+      "text": "21号公布LPR",
+      "start_sec": 68.281,
+      "end_sec": 70.003,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 42,
+      "text": "对了",
+      "start_sec": 70.003,
+      "end_sec": 70.603,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 43,
+      "text": "美国11月物价数据这周已经出了",
+      "start_sec": 70.603,
+      "end_sec": 73.5,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 44,
+      "text": "下周不用再等",
+      "start_sec": 73.5,
+      "end_sec": 74.703,
+      "role": "body",
+      "scene_id": "calendar"
+     },
+     {
+      "idx": 45,
+      "text": "最后抛个问题",
+      "start_sec": 75.17,
+      "end_sec": 76.389,
+      "role": "cta",
+      "scene_id": "question"
+     },
+     {
+      "idx": 46,
+      "text": "15号那个消费数据要是真兑现了",
+      "start_sec": 76.389,
+      "end_sec": 79.375,
+      "role": "cta",
+      "scene_id": "question"
+     },
+     {
+      "idx": 47,
+      "text": "消费这波是能接着往下走",
+      "start_sec": 79.375,
+      "end_sec": 81.528,
+      "role": "cta",
+      "scene_id": "question"
+     },
+     {
+      "idx": 48,
+      "text": "还是就热闹一天",
+      "start_sec": 81.528,
+      "end_sec": 82.975,
+      "role": "cta",
+      "scene_id": "question"
+     },
+     {
+      "idx": 49,
+      "text": "评论区说说你怎么看",
+      "start_sec": 82.975,
+      "end_sec": 84.607,
+      "role": "cta",
+      "scene_id": "question"
+     },
+     {
+      "idx": 50,
+      "text": "我一条条看",
+      "start_sec": 84.607,
+      "end_sec": 85.404,
+      "role": "cta",
+      "scene_id": "question"
+     }
+    ],
+    "scenes": [
+     {
+      "scene_id": "hook",
+      "start_sec": 0.0,
+      "end_sec": 13.4,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "numbers",
+      "start_sec": 13.75,
+      "end_sec": 26.77,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "breadth",
+      "start_sec": 27.12,
+      "end_sec": 35.49,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "policy",
+      "start_sec": 35.84,
+      "end_sec": 47.2,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "fed",
+      "start_sec": 47.55,
+      "end_sec": 54.31,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "metaphor",
+      "start_sec": 54.66,
+      "end_sec": 59.16,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "calendar",
+      "start_sec": 59.51,
+      "end_sec": 74.82,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "question",
+      "start_sec": 75.17,
+      "end_sec": 85.53,
+      "asset_ids": [],
+      "camera_move": "static"
+     }
+    ],
+    "total_chars": 403,
+    "adopted_from_schema": null,
+    "origin_file": null
+   },
+   "source": "pipeline",
+   "work_id": null,
+   "detail": null,
+   "baseline": {
+    "play": 4253.0,
+    "fans_per_1k": 0.956,
+    "interaction_rate": 0.004304,
+    "home_view_rate": 0.003826,
+    "finish_rate": 0.037995,
+    "finish_5s": 0.392954,
+    "jump_2s": 0.29641,
+    "avg_play_sec": 17.229969,
+    "fans": 2.0
+   },
+   "baseline_n": 5,
+   "baseline_genre": "1-3min视频",
+   "baseline_dropped_other_genre": 1,
+   "baseline_status": "ok",
+   "rel": {
+    "play": 1.027,
+    "fans_per_1k": 0.7186,
+    "interaction_rate": 1.3829,
+    "home_view_rate": 0.718,
+    "finish_rate": 1.3638,
+    "finish_5s": 1.1119,
+    "jump_2s": 0.9979,
+    "avg_play_sec": 0.9199,
+    "fans": 1.5
+   },
+   "rel_notes": {},
+   "fail_label": "表现正常或优秀",
+   "fail_reason": "以上均未命中"
+  },
+  {
+   "publish_time": "2026-12-13 21:06",
+   "publish_date": "2026-12-13",
+   "title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+   "genre": "1-3min视频",
+   "status": "公开",
+   "mature": true,
+   "maturity_precision": "ok",
+   "age_days": 3,
+   "analysis_snapshot": "2026-12-16",
+   "m": {
+    "play": 438.0,
+    "fans": 0.0,
+    "fans_per_1k": 0.0,
+    "interactions": 7.0,
+    "interaction_rate": 0.015982,
+    "home_views": 5.0,
+    "home_view_rate": 0.011416,
+    "home_conv_rate": null,
+    "home_conv_note": "样本不足",
+    "finish_rate": 0.048458,
+    "finish_5s": 0.311983,
+    "jump_2s": 0.353306,
+    "avg_play_sec": 11.838843,
+    "cover_ctr": null
+   },
+   "series": [
+    {
+     "date": "20261214",
+     "play": 394.0,
+     "fans": 0.0
+    },
+    {
+     "date": "20261216",
+     "play": 438.0,
+     "fans": 0.0
+    }
+   ],
+   "link_status": "linked",
+   "link_method": "published_at",
+   "video_id": "20261213-02",
+   "backfilled": true,
+   "manifest": {
+    "video_id": "20261213-02",
+    "duration_sec": 81.65,
+    "template_version": "tv-c14ef51f",
+    "style_version": "sv-6ba3fbcf",
+    "visual_style": "NYT 风数据图表帧 + 瑞士网格数据帧轮换",
+    "cuts_per_min": 6.61,
+    "screen_text_density": "中",
+    "voice": {
+     "engine": "edge-tts 7.3.1",
+     "voice": "zh-CN-YunjianNeural",
+     "rate": "+8%",
+     "pitch": null,
+     "volume": null,
+     "chars_per_sec": 4.72
+    },
+    "structure": {
+     "hook_type": null,
+     "hook_text": "这周最难受的不是亏钱是看着别人赚钱",
+     "first3s_chars": 17,
+     "has_number": false,
+     "has_question": false,
+     "cta_type": null
+    },
+    "topic": {
+     "label": null,
+     "source": null,
+     "core_fit": "adjacent"
+    },
+    "title": {
+     "text": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+     "chars": 29,
+     "has_number": false,
+     "has_question": false,
+     "has_hashtag_count": 3,
+     "style": null
+    },
+    "published_title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+    "labels_source": {
+     "hook_type": "none",
+     "cta_type": "none",
+     "topic": "none",
+     "title_style": "none",
+     "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+    },
+    "backfilled": true,
+    "experiment": {
+     "experiment_id": null,
+     "variant": null,
+     "changed_variable": null
+    },
+    "lineage": {
+     "series_id": null,
+     "parent_video_id": null
+    },
+    "sentences": [
+     {
+      "idx": 0,
+      "text": "这周最难受的",
+      "start_sec": 0.0,
+      "end_sec": 1.376,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 1,
+      "text": "不是亏钱",
+      "start_sec": 1.376,
+      "end_sec": 2.337,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 2,
+      "text": "是看着别人赚钱",
+      "start_sec": 2.337,
+      "end_sec": 3.641,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 3,
+      "text": "指数一周没怎么动",
+      "start_sec": 4.11,
+      "end_sec": 5.806,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 4,
+      "text": "上证就涨了百分之零点三",
+      "start_sec": 5.806,
+      "end_sec": 7.878,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 5,
+      "text": "但你打开手机",
+      "start_sec": 7.878,
+      "end_sec": 9.163,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 6,
+      "text": "旅游酒店涨了百分之十六",
+      "start_sec": 9.163,
+      "end_sec": 11.142,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 7,
+      "text": "身边有人在晒收益",
+      "start_sec": 11.142,
+      "end_sec": 12.913,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 8,
+      "text": "你手里的科技还在跌",
+      "start_sec": 12.913,
+      "end_sec": 14.339,
+      "role": "body",
+      "scene_id": "gap"
+     },
+     {
+      "idx": 9,
+      "text": "这种感觉有个名字",
+      "start_sec": 14.81,
+      "end_sec": 16.258,
+      "role": "body",
+      "scene_id": "define"
+     },
+     {
+      "idx": 10,
+      "text": "踏空焦虑",
+      "start_sec": 16.258,
+      "end_sec": 17.393,
+      "role": "body",
+      "scene_id": "define"
+     },
+     {
+      "idx": 11,
+      "text": "它比亏钱更磨人",
+      "start_sec": 17.393,
+      "end_sec": 19.013,
+      "role": "body",
+      "scene_id": "define"
+     },
+     {
+      "idx": 12,
+      "text": "亏钱是你自己的事",
+      "start_sec": 19.013,
+      "end_sec": 20.564,
+      "role": "body",
+      "scene_id": "define"
+     },
+     {
+      "idx": 13,
+      "text": "踏空是别人天天提醒你的事",
+      "start_sec": 20.564,
+      "end_sec": 22.472,
+      "role": "body",
+      "scene_id": "define"
+     },
+     {
+      "idx": 14,
+      "text": "你肯定会想追",
+      "start_sec": 22.94,
+      "end_sec": 24.134,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 15,
+      "text": "但先看钱去哪了",
+      "start_sec": 24.134,
+      "end_sec": 25.5,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 16,
+      "text": "电子板块主力资金",
+      "start_sec": 25.5,
+      "end_sec": 27.131,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 17,
+      "text": "10天流出291亿",
+      "start_sec": 27.131,
+      "end_sec": 29.122,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 18,
+      "text": "旅游酒店",
+      "start_sec": 29.122,
+      "end_sec": 30.152,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 19,
+      "text": "5天涨了百分之十六点五",
+      "start_sec": 30.152,
+      "end_sec": 32.062,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 20,
+      "text": "钱确实搬了家",
+      "start_sec": 32.062,
+      "end_sec": 33.335,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 21,
+      "text": "可你现在追进去",
+      "start_sec": 33.335,
+      "end_sec": 34.84,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 22,
+      "text": "是接第一棒还是最后一棒",
+      "start_sec": 34.84,
+      "end_sec": 36.803,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 23,
+      "text": "没人告诉你",
+      "start_sec": 36.803,
+      "end_sec": 37.706,
+      "role": "body",
+      "scene_id": "chase"
+     },
+     {
+      "idx": 24,
+      "text": "有人说",
+      "start_sec": 38.18,
+      "end_sec": 38.916,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 25,
+      "text": "那买红利躲一躲",
+      "start_sec": 38.916,
+      "end_sec": 40.282,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 26,
+      "text": "红利市盈率",
+      "start_sec": 40.282,
+      "end_sec": 41.428,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 27,
+      "text": "市净率",
+      "start_sec": 41.428,
+      "end_sec": 42.273,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 28,
+      "text": "都在近5年百分之九十七的位置",
+      "start_sec": 42.273,
+      "end_sec": 44.981,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 29,
+      "text": "避风港还在",
+      "start_sec": 44.981,
+      "end_sec": 46.046,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 30,
+      "text": "票价贵了",
+      "start_sec": 46.046,
+      "end_sec": 46.871,
+      "role": "body",
+      "scene_id": "dividend"
+     },
+     {
+      "idx": 31,
+      "text": "市场就是这么设计的",
+      "start_sec": 47.34,
+      "end_sec": 49.155,
+      "role": "turn",
+      "scene_id": "design"
+     },
+     {
+      "idx": 32,
+      "text": "等你觉得安全的时候",
+      "start_sec": 49.155,
+      "end_sec": 50.718,
+      "role": "turn",
+      "scene_id": "design"
+     },
+     {
+      "idx": 33,
+      "text": "安全已经不便宜了",
+      "start_sec": 50.718,
+      "end_sec": 52.073,
+      "role": "turn",
+      "scene_id": "design"
+     },
+     {
+      "idx": 34,
+      "text": "下周看两个数",
+      "start_sec": 52.54,
+      "end_sec": 53.858,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 35,
+      "text": "15号社零",
+      "start_sec": 53.858,
+      "end_sec": 55.119,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 36,
+      "text": "预期从百分之零点四回到百分之一",
+      "start_sec": 55.119,
+      "end_sec": 57.955,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 37,
+      "text": "量能",
+      "start_sec": 57.955,
+      "end_sec": 58.649,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 38,
+      "text": "这周日均1.59万亿",
+      "start_sec": 58.649,
+      "end_sec": 60.848,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 39,
+      "text": "比上周少百分之十八",
+      "start_sec": 60.848,
+      "end_sec": 62.57,
+      "role": "body",
+      "scene_id": "next"
+     },
+     {
+      "idx": 40,
+      "text": "所以今天周日",
+      "start_sec": 63.04,
+      "end_sec": 64.132,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 41,
+      "text": "别急着想周一",
+      "start_sec": 64.132,
+      "end_sec": 65.544,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 42,
+      "text": "这周真正赚到的",
+      "start_sec": 65.544,
+      "end_sec": 67.071,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 43,
+      "text": "不是选对板块的人",
+      "start_sec": 67.071,
+      "end_sec": 68.645,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 44,
+      "text": "是没被焦虑推着走的人",
+      "start_sec": 68.645,
+      "end_sec": 70.555,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 45,
+      "text": "搬家的钱是它的",
+      "start_sec": 70.555,
+      "end_sec": 71.967,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 46,
+      "text": "不是你的",
+      "start_sec": 71.967,
+      "end_sec": 72.847,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 47,
+      "text": "周末好好睡两觉",
+      "start_sec": 72.847,
+      "end_sec": 74.386,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 48,
+      "text": "记住一句话",
+      "start_sec": 74.386,
+      "end_sec": 75.463,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 49,
+      "text": "别人赚钱",
+      "start_sec": 75.463,
+      "end_sec": 76.481,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 50,
+      "text": "不是你亏钱",
+      "start_sec": 76.481,
+      "end_sec": 77.453,
+      "role": "body",
+      "scene_id": "reframe"
+     },
+     {
+      "idx": 51,
+      "text": "这周你是动了",
+      "start_sec": 77.92,
+      "end_sec": 79.142,
+      "role": "cta",
+      "scene_id": "cta"
+     },
+     {
+      "idx": 52,
+      "text": "还是没动",
+      "start_sec": 79.142,
+      "end_sec": 80.08,
+      "role": "cta",
+      "scene_id": "cta"
+     },
+     {
+      "idx": 53,
+      "text": "评论区打个1或者2",
+      "start_sec": 80.08,
+      "end_sec": 81.533,
+      "role": "cta",
+      "scene_id": "cta"
+     }
+    ],
+    "scenes": [
+     {
+      "scene_id": "hook",
+      "start_sec": 0.0,
+      "end_sec": 3.76,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "gap",
+      "start_sec": 4.11,
+      "end_sec": 14.46,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "define",
+      "start_sec": 14.81,
+      "end_sec": 22.59,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "chase",
+      "start_sec": 22.94,
+      "end_sec": 37.83,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "dividend",
+      "start_sec": 38.18,
+      "end_sec": 46.99,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "design",
+      "start_sec": 47.34,
+      "end_sec": 52.19,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "next",
+      "start_sec": 52.54,
+      "end_sec": 62.69,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "reframe",
+      "start_sec": 63.04,
+      "end_sec": 77.57,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "cta",
+      "start_sec": 77.92,
+      "end_sec": 81.65,
+      "asset_ids": [],
+      "camera_move": "static"
+     }
+    ],
+    "total_chars": 385,
+    "adopted_from_schema": null,
+    "origin_file": null
+   },
+   "source": "pipeline",
+   "work_id": null,
+   "detail": null,
+   "baseline": {
+    "play": 4310.5,
+    "fans_per_1k": 0.8215,
+    "interaction_rate": 0.004826,
+    "home_view_rate": 0.003286,
+    "finish_rate": 0.043998,
+    "finish_5s": 0.414946,
+    "jump_2s": 0.296103,
+    "avg_play_sec": 17.053331,
+    "fans": 2.5
+   },
+   "baseline_n": 6,
+   "baseline_genre": "1-3min视频",
+   "baseline_dropped_other_genre": 1,
+   "baseline_status": "ok",
+   "rel": {
+    "play": 0.1016,
+    "fans_per_1k": 0.0,
+    "interaction_rate": 3.3116,
+    "home_view_rate": 3.4736,
+    "finish_rate": 1.1014,
+    "finish_5s": 0.7519,
+    "jump_2s": 1.1932,
+    "avg_play_sec": 0.6942,
+    "fans": 0.0
+   },
+   "rel_notes": {},
+   "fail_label": "没被分发",
+   "fail_reason": "相对播放量 0.10 < 0.5"
+  },
+  {
+   "publish_time": "2026-12-14 16:19",
+   "publish_date": "2026-12-14",
+   "title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+   "genre": "1-3min视频",
+   "status": "公开",
+   "mature": false,
+   "maturity_precision": "immature",
+   "age_days": 2,
+   "analysis_snapshot": "2026-12-16",
+   "m": {
+    "play": 2486.0,
+    "fans": 1.0,
+    "fans_per_1k": 0.402,
+    "interactions": 13.0,
+    "interaction_rate": 0.005229,
+    "home_views": 5.0,
+    "home_view_rate": 0.002011,
+    "home_conv_rate": null,
+    "home_conv_note": "样本不足",
+    "finish_rate": 0.05002,
+    "finish_5s": 0.386912,
+    "jump_2s": 0.254497,
+    "avg_play_sec": 12.734405,
+    "cover_ctr": null
+   },
+   "series": [
+    {
+     "date": "20261216",
+     "play": 2486.0,
+     "fans": 1.0
+    }
+   ],
+   "link_status": "linked",
+   "link_method": "published_at",
+   "video_id": "20261214-01",
+   "backfilled": true,
+   "manifest": {
+    "video_id": "20261214-01",
+    "duration_sec": 83.53,
+    "template_version": "tv-c14ef51f",
+    "style_version": "sv-6ba3fbcf",
+    "visual_style": "NYT 风数据图表帧 + 瑞士网格数据帧轮换",
+    "cuts_per_min": 6.46,
+    "screen_text_density": "中",
+    "voice": {
+     "engine": "edge-tts 7.3.1",
+     "voice": "zh-CN-YunjianNeural",
+     "rate": "+8%",
+     "pitch": null,
+     "volume": null,
+     "chars_per_sec": 4.69
+    },
+    "structure": {
+     "hook_type": null,
+     "hook_text": "先别划走打开你的账户看总盈亏那一栏红的还是绿的我赌是绿的",
+     "first3s_chars": 17,
+     "has_number": true,
+     "has_question": false,
+     "cta_type": null
+    },
+    "topic": {
+     "label": null,
+     "source": null,
+     "core_fit": "adjacent"
+    },
+    "title": {
+     "text": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+     "chars": 170,
+     "has_number": true,
+     "has_question": true,
+     "has_hashtag_count": 5,
+     "style": null
+    },
+    "published_title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+    "labels_source": {
+     "hook_type": "none",
+     "cta_type": "none",
+     "topic": "none",
+     "title_style": "none",
+     "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+    },
+    "backfilled": true,
+    "experiment": {
+     "experiment_id": null,
+     "variant": null,
+     "changed_variable": null
+    },
+    "lineage": {
+     "series_id": null,
+     "parent_video_id": null
+    },
+    "sentences": [
+     {
+      "idx": 0,
+      "text": "先别划走",
+      "start_sec": 0.0,
+      "end_sec": 1.016,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 1,
+      "text": "打开你的账户",
+      "start_sec": 1.016,
+      "end_sec": 2.336,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 2,
+      "text": "看总盈亏那一栏",
+      "start_sec": 2.336,
+      "end_sec": 3.922,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 3,
+      "text": "红的还是绿的",
+      "start_sec": 3.922,
+      "end_sec": 5.299,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 4,
+      "text": "我赌是绿的",
+      "start_sec": 5.299,
+      "end_sec": 6.136,
+      "role": "hook",
+      "scene_id": "hook"
+     },
+     {
+      "idx": 5,
+      "text": "今天A股3743只上涨",
+      "start_sec": 6.61,
+      "end_sec": 9.249,
+      "role": "body",
+      "scene_id": "today"
+     },
+     {
+      "idx": 6,
+      "text": "涨的中位数百分之零点六四",
+      "start_sec": 9.249,
+      "end_sec": 11.656,
+      "role": "body",
+      "scene_id": "today"
+     },
+     {
+      "idx": 7,
+      "text": "但你的账户大概率没感觉",
+      "start_sec": 11.656,
+      "end_sec": 13.716,
+      "role": "body",
+      "scene_id": "today"
+     },
+     {
+      "idx": 8,
+      "text": "因为涨不等于回本",
+      "start_sec": 13.716,
+      "end_sec": 14.937,
+      "role": "body",
+      "scene_id": "today"
+     },
+     {
+      "idx": 9,
+      "text": "今天站上20日均线的股票占到",
+      "start_sec": 15.41,
+      "end_sec": 18.194,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 10,
+      "text": "百分之七十七点四六",
+      "start_sec": 18.194,
+      "end_sec": 19.988,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 11,
+      "text": "是近期高位",
+      "start_sec": 19.988,
+      "end_sec": 21.146,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 12,
+      "text": "可20天前买入",
+      "start_sec": 21.146,
+      "end_sec": 22.639,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 13,
+      "text": "到今天还是赚的比例",
+      "start_sec": 22.639,
+      "end_sec": 24.386,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 14,
+      "text": "只有百分之三十六点三",
+      "start_sec": 24.386,
+      "end_sec": 26.227,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 15,
+      "text": "六成以上的人",
+      "start_sec": 26.227,
+      "end_sec": 27.593,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 16,
+      "text": "在一条往上走的路上",
+      "start_sec": 27.593,
+      "end_sec": 29.209,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 17,
+      "text": "还亏着钱",
+      "start_sec": 29.209,
+      "end_sec": 30.036,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 18,
+      "text": "更扎心的是钱去哪了",
+      "start_sec": 30.51,
+      "end_sec": 32.278,
+      "role": "body",
+      "scene_id": "money"
+     },
+     {
+      "idx": 19,
+      "text": "今天两市只成交1.49万亿",
+      "start_sec": 32.278,
+      "end_sec": 34.882,
+      "role": "body",
+      "scene_id": "money"
+     },
+     {
+      "idx": 20,
+      "text": "比上周五少了百分之十三",
+      "start_sec": 34.882,
+      "end_sec": 36.827,
+      "role": "body",
+      "scene_id": "money"
+     },
+     {
+      "idx": 21,
+      "text": "量在缩",
+      "start_sec": 36.827,
+      "end_sec": 37.683,
+      "role": "body",
+      "scene_id": "money"
+     },
+     {
+      "idx": 22,
+      "text": "但钱在搬家",
+      "start_sec": 37.683,
+      "end_sec": 38.676,
+      "role": "body",
+      "scene_id": "money"
+     },
+     {
+      "idx": 23,
+      "text": "电力板块百分之八十八的股票",
+      "start_sec": 39.15,
+      "end_sec": 41.531,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 24,
+      "text": "站上均线",
+      "start_sec": 41.531,
+      "end_sec": 42.549,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 25,
+      "text": "焦炭百分之一百",
+      "start_sec": 42.549,
+      "end_sec": 44.112,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 26,
+      "text": "锂百分之一百",
+      "start_sec": 44.112,
+      "end_sec": 45.246,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 27,
+      "text": "另一边",
+      "start_sec": 45.246,
+      "end_sec": 45.929,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 28,
+      "text": "集成电路制造只剩百分之十四点三",
+      "start_sec": 45.929,
+      "end_sec": 49.17,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 29,
+      "text": "半导体设备一天掉23个百分点",
+      "start_sec": 49.17,
+      "end_sec": 51.913,
+      "role": "body",
+      "scene_id": "rotation"
+     },
+     {
+      "idx": 30,
+      "text": "所以你没看错市场",
+      "start_sec": 52.38,
+      "end_sec": 54.184,
+      "role": "turn",
+      "scene_id": "misread"
+     },
+     {
+      "idx": 31,
+      "text": "只是你关注的方向",
+      "start_sec": 54.184,
+      "end_sec": 55.642,
+      "role": "turn",
+      "scene_id": "misread"
+     },
+     {
+      "idx": 32,
+      "text": "没分到资金",
+      "start_sec": 55.642,
+      "end_sec": 56.523,
+      "role": "turn",
+      "scene_id": "misread"
+     },
+     {
+      "idx": 33,
+      "text": "看到这",
+      "start_sec": 56.99,
+      "end_sec": 57.811,
+      "role": "turn",
+      "scene_id": "hold"
+     },
+     {
+      "idx": 34,
+      "text": "你肯定想那我是不是该换",
+      "start_sec": 57.811,
+      "end_sec": 59.871,
+      "role": "turn",
+      "scene_id": "hold"
+     },
+     {
+      "idx": 35,
+      "text": "先按住手",
+      "start_sec": 59.871,
+      "end_sec": 60.552,
+      "role": "turn",
+      "scene_id": "hold"
+     },
+     {
+      "idx": 36,
+      "text": "上证今天冲到三千六百四十八",
+      "start_sec": 61.02,
+      "end_sec": 63.902,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 37,
+      "text": "收盘三千六百三十二",
+      "start_sec": 63.902,
+      "end_sec": 65.777,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 38,
+      "text": "连20日均线三千六百三十九都没站住",
+      "start_sec": 65.777,
+      "end_sec": 69.122,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 39,
+      "text": "指数都还在门外",
+      "start_sec": 69.122,
+      "end_sec": 70.615,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 40,
+      "text": "这时候频繁动",
+      "start_sec": 70.615,
+      "end_sec": 71.9,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 41,
+      "text": "容易换错位置",
+      "start_sec": 71.9,
+      "end_sec": 73.172,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 42,
+      "text": "今晚先做一件事",
+      "start_sec": 73.64,
+      "end_sec": 75.17,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 43,
+      "text": "不交易",
+      "start_sec": 75.17,
+      "end_sec": 75.911,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 44,
+      "text": "翻出你拿最久的那只票",
+      "start_sec": 75.911,
+      "end_sec": 77.867,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 45,
+      "text": "算一个数",
+      "start_sec": 77.867,
+      "end_sec": 78.747,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 46,
+      "text": "20天前它的价格",
+      "start_sec": 78.747,
+      "end_sec": 80.251,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 47,
+      "text": "跟今天差多少",
+      "start_sec": 80.251,
+      "end_sec": 81.49,
+      "role": "cta",
+      "scene_id": "task"
+     },
+     {
+      "idx": 48,
+      "text": "把那个百分比打在评论区",
+      "start_sec": 81.49,
+      "end_sec": 83.411,
+      "role": "cta",
+      "scene_id": "task"
+     }
+    ],
+    "scenes": [
+     {
+      "scene_id": "hook",
+      "start_sec": 0.0,
+      "end_sec": 6.26,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "today",
+      "start_sec": 6.61,
+      "end_sec": 15.06,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "divergence",
+      "start_sec": 15.41,
+      "end_sec": 30.16,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "money",
+      "start_sec": 30.51,
+      "end_sec": 38.8,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "rotation",
+      "start_sec": 39.15,
+      "end_sec": 52.03,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "misread",
+      "start_sec": 52.38,
+      "end_sec": 56.64,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "hold",
+      "start_sec": 56.99,
+      "end_sec": 60.67,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "index",
+      "start_sec": 61.02,
+      "end_sec": 73.29,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "task",
+      "start_sec": 73.64,
+      "end_sec": 83.53,
+      "asset_ids": [],
+      "camera_move": "static"
+     }
+    ],
+    "total_chars": 392,
+    "adopted_from_schema": null,
+    "origin_file": null
+   },
+   "source": "pipeline",
+   "work_id": null,
+   "detail": null,
+   "baseline": {
+    "play": 4253.0,
+    "fans_per_1k": 0.687,
+    "interaction_rate": 0.005348,
+    "home_view_rate": 0.003826,
+    "finish_rate": 0.048458,
+    "finish_5s": 0.392954,
+    "jump_2s": 0.29641,
+    "avg_play_sec": 16.876694,
+    "fans": 2.0
+   },
+   "baseline_n": 7,
+   "baseline_genre": "1-3min视频",
+   "baseline_dropped_other_genre": 1,
+   "baseline_status": "ok",
+   "rel": {
+    "play": 0.5845,
+    "fans_per_1k": 0.5852,
+    "interaction_rate": 0.9777,
+    "home_view_rate": 0.5256,
+    "finish_rate": 1.0322,
+    "finish_5s": 0.9846,
+    "jump_2s": 0.8586,
+    "avg_play_sec": 0.7546,
+    "fans": 0.5
+   },
+   "rel_notes": {},
+   "fail_label": null,
+   "fail_reason": "数据未成熟"
+  },
+  {
+   "publish_time": "2026-12-15 16:56",
+   "publish_date": "2026-12-15",
+   "title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+   "genre": "1-3min视频",
+   "status": "公开",
+   "mature": false,
+   "maturity_precision": "immature",
+   "age_days": 1,
+   "analysis_snapshot": "2026-12-16",
+   "m": {
+    "play": 6865.0,
+    "fans": 10.0,
+    "fans_per_1k": 1.457,
+    "interactions": 48.0,
+    "interaction_rate": 0.006992,
+    "home_views": 0.0,
     "home_view_rate": 0.0,
-    "finish_rate": 0.8782,
-    "finish_5s": 1.1853,
-    "jump_2s": 1.0148,
-    "avg_play_sec": 0.9662,
-    "fans": 0.0299
+    "home_conv_rate": null,
+    "home_conv_note": "样本不足",
+    "finish_rate": 0.080996,
+    "finish_5s": 0.453888,
+    "jump_2s": 0.264154,
+    "avg_play_sec": 26.06816,
+    "cover_ctr": null
+   },
+   "series": [
+    {
+     "date": "20261216",
+     "play": 6865.0,
+     "fans": 10.0
+    }
+   ],
+   "link_status": "linked",
+   "link_method": "published_at",
+   "video_id": "20261215-01",
+   "backfilled": true,
+   "manifest": {
+    "video_id": "20261215-01",
+    "duration_sec": 103.95,
+    "template_version": "tv-00e4a0cc",
+    "style_version": "sv-38b45372",
+    "visual_style": null,
+    "cuts_per_min": 6.35,
+    "screen_text_density": "中",
+    "voice": {
+     "engine": "srt+external wav, origin=0.680s",
+     "voice": "user-recording",
+     "rate": "",
+     "pitch": null,
+     "volume": null,
+     "chars_per_sec": 4.99
+    },
+    "structure": {
+     "hook_type": null,
+     "hook_text": "12月15日收盘复盘。一句话：缩量、分化，情绪退潮，指数没大跌，但赚钱效应明显变差。",
+     "first3s_chars": 18,
+     "has_number": true,
+     "has_question": false,
+     "cta_type": null
+    },
+    "topic": {
+     "label": null,
+     "source": null,
+     "core_fit": "adjacent"
+    },
+    "title": {
+     "text": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+     "chars": 35,
+     "has_number": false,
+     "has_question": true,
+     "has_hashtag_count": 4,
+     "style": null
+    },
+    "published_title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+    "labels_source": {
+     "hook_type": "none",
+     "cta_type": "none",
+     "topic": "none",
+     "title_style": "none",
+     "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+    },
+    "backfilled": true,
+    "experiment": {
+     "experiment_id": null,
+     "variant": null,
+     "changed_variable": null
+    },
+    "lineage": {
+     "series_id": null,
+     "parent_video_id": null
+    },
+    "sentences": [
+     {
+      "idx": 0,
+      "text": "12月15日收盘复盘",
+      "start_sec": 0.0,
+      "end_sec": 2.04,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 1,
+      "text": "一句话",
+      "start_sec": 2.04,
+      "end_sec": 2.88,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 2,
+      "text": "缩量、分化",
+      "start_sec": 2.88,
+      "end_sec": 4.12,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 3,
+      "text": "情绪退潮",
+      "start_sec": 4.12,
+      "end_sec": 5.28,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 4,
+      "text": "指数没大跌",
+      "start_sec": 5.28,
+      "end_sec": 6.28,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 5,
+      "text": "但赚钱效应明显变差",
+      "start_sec": 6.28,
+      "end_sec": 8.58,
+      "role": "hook",
+      "scene_id": "conclusion"
+     },
+     {
+      "idx": 6,
+      "text": "上证指数收在3627点",
+      "start_sec": 9.08,
+      "end_sec": 11.16,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 7,
+      "text": "跌0.14%",
+      "start_sec": 11.16,
+      "end_sec": 12.76,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 8,
+      "text": "创业板涨0.28%",
+      "start_sec": 12.76,
+      "end_sec": 14.64,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 9,
+      "text": "科创100涨了1.47%",
+      "start_sec": 14.64,
+      "end_sec": 16.92,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 10,
+      "text": "而上证50跌了0.63%",
+      "start_sec": 16.92,
+      "end_sec": 19.9,
+      "role": "body",
+      "scene_id": "index"
+     },
+     {
+      "idx": 11,
+      "text": "大盘弱小盘和科技强",
+      "start_sec": 20.4,
+      "end_sec": 22.4,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 12,
+      "text": "分化很明显",
+      "start_sec": 22.4,
+      "end_sec": 23.7,
+      "role": "body",
+      "scene_id": "divergence"
+     },
+     {
+      "idx": 13,
+      "text": "成交额1.35万亿",
+      "start_sec": 23.96,
+      "end_sec": 25.44,
+      "role": "body",
+      "scene_id": "volume"
+     },
+     {
+      "idx": 14,
+      "text": "比昨天少了近1400亿",
+      "start_sec": 25.44,
+      "end_sec": 27.28,
+      "role": "body",
+      "scene_id": "volume"
+     },
+     {
+      "idx": 15,
+      "text": "比前五日均量低了将近14%",
+      "start_sec": 27.28,
+      "end_sec": 30.44,
+      "role": "body",
+      "scene_id": "volume"
+     },
+     {
+      "idx": 16,
+      "text": "说明资金没有放量进攻的意思",
+      "start_sec": 30.44,
+      "end_sec": 33.02,
+      "role": "body",
+      "scene_id": "volume"
+     },
+     {
+      "idx": 17,
+      "text": "再看情绪",
+      "start_sec": 33.68,
+      "end_sec": 35.0,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 18,
+      "text": "上涨2000多家",
+      "start_sec": 35.0,
+      "end_sec": 36.16,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 19,
+      "text": "下跌3000多家",
+      "start_sec": 36.16,
+      "end_sec": 37.64,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 20,
+      "text": "跌停从昨天的16家",
+      "start_sec": 37.64,
+      "end_sec": 39.32,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 21,
+      "text": "增加到42家",
+      "start_sec": 39.32,
+      "end_sec": 40.84,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 22,
+      "text": "最高连板从6板降到3板",
+      "start_sec": 40.84,
+      "end_sec": 43.32,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 23,
+      "text": "炸板率34%",
+      "start_sec": 43.32,
+      "end_sec": 45.06,
+      "role": "body",
+      "scene_id": "sentiment"
+     },
+     {
+      "idx": 24,
+      "text": "昨天涨停的股票",
+      "start_sec": 45.36,
+      "end_sec": 46.48,
+      "role": "body",
+      "scene_id": "premium"
+     },
+     {
+      "idx": 25,
+      "text": "今天平均还涨了3%多",
+      "start_sec": 46.48,
+      "end_sec": 49.0,
+      "role": "body",
+      "scene_id": "premium"
+     },
+     {
+      "idx": 26,
+      "text": "说明只有最强的那批票还有溢价",
+      "start_sec": 49.0,
+      "end_sec": 51.84,
+      "role": "body",
+      "scene_id": "premium"
+     },
+     {
+      "idx": 27,
+      "text": "其他的都在退潮",
+      "start_sec": 51.84,
+      "end_sec": 53.5,
+      "role": "body",
+      "scene_id": "premium"
+     },
+     {
+      "idx": 28,
+      "text": "撑住市场的是两条线",
+      "start_sec": 53.96,
+      "end_sec": 56.04,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 29,
+      "text": "第一条是机器人",
+      "start_sec": 56.04,
+      "end_sec": 57.6,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 30,
+      "text": "空心杯电机涨了5.5%",
+      "start_sec": 57.6,
+      "end_sec": 59.76,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 31,
+      "text": "近五天累计涨超10%",
+      "start_sec": 59.76,
+      "end_sec": 62.12,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 32,
+      "text": "今天统计局公布",
+      "start_sec": 62.12,
+      "end_sec": 63.4,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 33,
+      "text": "11月工业机器人产量",
+      "start_sec": 63.4,
+      "end_sec": 64.96,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 34,
+      "text": "同比增长17.2%",
+      "start_sec": 64.96,
+      "end_sec": 67.04,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 35,
+      "text": "算是给了催化",
+      "start_sec": 67.04,
+      "end_sec": 68.22,
+      "role": "body",
+      "scene_id": "robot"
+     },
+     {
+      "idx": 36,
+      "text": "第二条是半导体设备",
+      "start_sec": 68.6,
+      "end_sec": 70.48,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 37,
+      "text": "涨了3.5%",
+      "start_sec": 70.48,
+      "end_sec": 72.64,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 38,
+      "text": "有意思的是",
+      "start_sec": 72.64,
+      "end_sec": 73.6,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 39,
+      "text": "隔夜费城半导体大跌3.1%",
+      "start_sec": 73.6,
+      "end_sec": 76.56,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 40,
+      "text": "A股半导体设备却逆势上涨",
+      "start_sec": 76.56,
+      "end_sec": 79.08,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 41,
+      "text": "说明资金交易的是国产替代",
+      "start_sec": 79.08,
+      "end_sec": 81.08,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 42,
+      "text": "不是跟着外盘走",
+      "start_sec": 81.08,
+      "end_sec": 82.54,
+      "role": "body",
+      "scene_id": "semi"
+     },
+     {
+      "idx": 43,
+      "text": "明天看上证两个位置",
+      "start_sec": 83.04,
+      "end_sec": 84.56,
+      "role": "body",
+      "scene_id": "levels"
+     },
+     {
+      "idx": 44,
+      "text": "上方3636附近是十日线压力",
+      "start_sec": 84.56,
+      "end_sec": 87.4,
+      "role": "body",
+      "scene_id": "levels"
+     },
+     {
+      "idx": 45,
+      "text": "下方3602是二十日线支撑",
+      "start_sec": 87.4,
+      "end_sec": 90.06,
+      "role": "body",
+      "scene_id": "levels"
+     },
+     {
+      "idx": 46,
+      "text": "放量站上压力位",
+      "start_sec": 90.28,
+      "end_sec": 91.72,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 47,
+      "text": "反弹延续",
+      "start_sec": 91.72,
+      "end_sec": 93.0,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 48,
+      "text": "在区间里震荡",
+      "start_sec": 93.0,
+      "end_sec": 94.08,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 49,
+      "text": "继续高低切换",
+      "start_sec": 94.08,
+      "end_sec": 95.56,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 50,
+      "text": "跌破3602",
+      "start_sec": 95.56,
+      "end_sec": 96.92,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 51,
+      "text": "情绪弱的话要小心",
+      "start_sec": 96.92,
+      "end_sec": 98.82,
+      "role": "body",
+      "scene_id": "scenarios"
+     },
+     {
+      "idx": 52,
+      "text": "你觉得这轮机器人和半导体是接力",
+      "start_sec": 99.08,
+      "end_sec": 102.033,
+      "role": "cta",
+      "scene_id": "cta"
+     },
+     {
+      "idx": 53,
+      "text": "还是见顶",
+      "start_sec": 102.033,
+      "end_sec": 103.35,
+      "role": "cta",
+      "scene_id": "cta"
+     },
+     {
+      "idx": 54,
+      "text": "评论区聊聊",
+      "start_sec": 103.35,
+      "end_sec": 103.95,
+      "role": "cta",
+      "scene_id": "cta"
+     }
+    ],
+    "scenes": [
+     {
+      "scene_id": "conclusion",
+      "start_sec": 0.0,
+      "end_sec": 9.08,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "index",
+      "start_sec": 9.08,
+      "end_sec": 20.4,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "divergence",
+      "start_sec": 20.4,
+      "end_sec": 23.96,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "volume",
+      "start_sec": 23.96,
+      "end_sec": 33.68,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "sentiment",
+      "start_sec": 33.68,
+      "end_sec": 45.36,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "premium",
+      "start_sec": 45.36,
+      "end_sec": 53.96,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "robot",
+      "start_sec": 53.96,
+      "end_sec": 68.6,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "semi",
+      "start_sec": 68.6,
+      "end_sec": 83.04,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "levels",
+      "start_sec": 83.04,
+      "end_sec": 90.28,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "scenarios",
+      "start_sec": 90.28,
+      "end_sec": 99.08,
+      "asset_ids": [],
+      "camera_move": "static"
+     },
+     {
+      "scene_id": "cta",
+      "start_sec": 99.08,
+      "end_sec": 103.95,
+      "asset_ids": [],
+      "camera_move": "static"
+     }
+    ],
+    "total_chars": 519,
+    "adopted_from_schema": null,
+    "origin_file": null
+   },
+   "source": "pipeline",
+   "work_id": null,
+   "detail": null,
+   "baseline": {
+    "play": 4253.0,
+    "fans_per_1k": 0.687,
+    "interaction_rate": 0.005348,
+    "home_view_rate": 0.003826,
+    "finish_rate": 0.048458,
+    "finish_5s": 0.392954,
+    "jump_2s": 0.29641,
+    "avg_play_sec": 16.876694,
+    "fans": 2.0
+   },
+   "baseline_n": 7,
+   "baseline_genre": "1-3min视频",
+   "baseline_dropped_other_genre": 1,
+   "baseline_status": "ok",
+   "rel": {
+    "play": 1.6142,
+    "fans_per_1k": 2.1208,
+    "interaction_rate": 1.3074,
+    "home_view_rate": 0.0,
+    "finish_rate": 1.6715,
+    "finish_5s": 1.1551,
+    "jump_2s": 0.8912,
+    "avg_play_sec": 1.5446,
+    "fans": 5.0
    },
    "rel_notes": {},
    "fail_label": null,
@@ -9890,12 +12669,57 @@
      "rel": 1.8153,
      "rel_note": null,
      "low": false
+    },
+    {
+     "publish_time": "2026-12-09 17:36",
+     "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票",
+     "value": 0.004304,
+     "baseline": 0.007528,
+     "rel": 0.5717,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-10 16:16",
+     "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+     "value": 0.003978,
+     "baseline": 0.005348,
+     "rel": 0.7438,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-11 16:06",
+     "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股",
+     "value": 0.004232,
+     "baseline": 0.004826,
+     "rel": 0.8769,
+     "rel_note": null,
+     "low": false
+    },
+    {
+     "publish_time": "2026-12-12 17:57",
+     "title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #",
+     "value": 0.005952,
+     "baseline": 0.004304,
+     "rel": 1.3829,
+     "rel_note": null,
+     "low": false
+    },
+    {
+     "publish_time": "2026-12-13 21:06",
+     "title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #",
+     "value": 0.015982,
+     "baseline": 0.004826,
+     "rel": 3.3116,
+     "rel_note": null,
+     "low": false
     }
    ],
-   "median": 0.005348,
-   "baseline_median": 0.005348,
-   "sample": 3,
-   "note": "样本不足，仅列出数值不做判断"
+   "median": 0.004826,
+   "baseline_median": 0.005087,
+   "sample": 8,
+   "note": null
   },
   {
    "stage": "涨粉",
@@ -9929,12 +12753,57 @@
      "rel": null,
      "rel_note": "基线为0",
      "low": false
+    },
+    {
+     "publish_time": "2026-12-09 17:36",
+     "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票",
+     "value": 0.956,
+     "baseline": 1.7025,
+     "rel": 0.5615,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-10 16:16",
+     "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+     "value": 0.362,
+     "baseline": 0.956,
+     "rel": 0.3787,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-11 16:06",
+     "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股",
+     "value": 1.176,
+     "baseline": 0.659,
+     "rel": 1.7845,
+     "rel_note": null,
+     "low": false
+    },
+    {
+     "publish_time": "2026-12-12 17:57",
+     "title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #",
+     "value": 0.687,
+     "baseline": 0.956,
+     "rel": 0.7186,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-13 21:06",
+     "title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #",
+     "value": 0.0,
+     "baseline": 0.8215,
+     "rel": 0.0,
+     "rel_note": null,
+     "low": true
     }
    ],
-   "median": 0.0,
-   "baseline_median": 0.0,
-   "sample": 3,
-   "note": "样本不足，仅列出数值不做判断"
+   "median": 0.5245,
+   "baseline_median": 0.88875,
+   "sample": 8,
+   "note": null
   },
   {
    "stage": "主页访问",
@@ -9968,30 +12837,317 @@
      "rel": null,
      "rel_note": "基线为0",
      "low": false
+    },
+    {
+     "publish_time": "2026-12-09 17:36",
+     "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票",
+     "value": 0.003826,
+     "baseline": 0.005387,
+     "rel": 0.7102,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-10 16:16",
+     "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+     "value": 0.00235,
+     "baseline": 0.003826,
+     "rel": 0.6142,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-11 16:06",
+     "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股",
+     "value": 0.005173,
+     "baseline": 0.003088,
+     "rel": 1.6752,
+     "rel_note": null,
+     "low": false
+    },
+    {
+     "publish_time": "2026-12-12 17:57",
+     "title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #",
+     "value": 0.002747,
+     "baseline": 0.003826,
+     "rel": 0.718,
+     "rel_note": null,
+     "low": true
+    },
+    {
+     "publish_time": "2026-12-13 21:06",
+     "title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #",
+     "value": 0.011416,
+     "baseline": 0.003286,
+     "rel": 3.4736,
+     "rel_note": null,
+     "low": false
     }
    ],
-   "median": 0.003175,
-   "baseline_median": 0.0,
-   "sample": 3,
-   "note": "样本不足，仅列出数值不做判断"
+   "median": 0.003501,
+   "baseline_median": 0.003556,
+   "sample": 8,
+   "note": null
   }
  ],
  "groups": {
-  "usable_n": 0,
+  "usable_n": 1,
   "unlocked": false,
-  "locked_note": "可分析（成熟且已关联）作品 0 条 < 20 条，分组对比/好坏对比/失败类型分布/A-B 页暂不开放",
-  "by_dimension": {},
-  "best_quartile_cut": null,
-  "worst_quartile_cut": null,
-  "best": [],
-  "worst": [],
+  "locked_note": "可分析（成熟且已关联）作品 1 条 < 20 条，分组对比/好坏对比/失败类型分布/A-B 页暂不开放",
+  "by_dimension": {
+   "hook_type": {
+    "反常识": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "cta_type": {
+    "其他": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "topic_label": {
+    "A股宽度 · 收盘复盘": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "title_style": {
+    "None": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "title_has_number": {
+    "False": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "cuts_per_min": {
+    "None": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "screen_text_density": {
+    "None": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   },
+   "duration_sec": {
+    "108.81": {
+     "n": 1,
+     "fans_per_1k_median": 1.176
+    }
+   }
+  },
+  "best_quartile_cut": 4253.0,
+  "worst_quartile_cut": 4253.0,
+  "best": [
+   {
+    "publish_time": "2026-12-11 16:06",
+    "play": 4253.0,
+    "fans_per_1k": 1.176
+   }
+  ],
+  "worst": [
+   {
+    "publish_time": "2026-12-11 16:06",
+    "play": 4253.0,
+    "fans_per_1k": 1.176
+   }
+  ],
   "fail_label_dist": {
-   "未诊断": 3
+   "未诊断": 6,
+   "表现正常或优秀": 1,
+   "没被分发": 1
   },
   "ab_ready": []
  },
  "pending_manual": [],
  "no_manifest": [],
+ "labels": [
+  {
+   "video_id": "20261206-01",
+   "published_at": "2026-12-06 23:31:00",
+   "duration_sec": 314.04,
+   "published_title": "本周消息面 #个人炒股日记 #周末消息面",
+   "hook_text": "大盘在涨",
+   "full_text": "大盘在涨\n你的账户却在亏\n问题出在哪\n答案藏在三组背离里\n先看宏观\n当前市场有三组拧巴\n出口很强内需很弱\n11月出口增速\n机构测算25%到36%\n口径差异大\n但方向一致\n高技术出口在爆发\n韩国对华出口\n暴增154%\n同期社零\n只增长0.4%\n内需几乎停摆\n第一处拧巴\n外面订单很火\n国内需求很冷\n第二组背离\n上游在涨价\n下游涨不动\n10月PPI上涨5.7%\n创2022年6月新高\n超过预期\n但CPI只有0.7%\n11月预计回落至0.4%附近\n工厂进货贵了\n东西卖不上价\n中游被两头挤\n第三组背离\n工业很强\n投资在塌\n工业增加值增长4.8%\n高技术制造增长17.6%\n装备制造增长10.6%\n结构分化到了极致\n固投累计下降8.6%\n地产下降22%\n11月PMI是49.4\n还在荣枯线下\n社融存量增7.2%\n前10月同比少增2.29万亿\n信用扩张乏力\nM1增4.4%\nM2增7.1%\n资金活化偏弱\n三组背离拼在一起\n解释了今年A股\n结构性行情\n能涨的只有外需加高端制造\n剩下是估值修复或红利防守\n中信叫杠铃中段\n说白了\n中间地带没机会\n底层变量是利率\n中国10年国债1.58%\n美国5.010%\n倒挂343个基点\n这么深倒挂下\n人民币6.66附近偏强\n靠的不是利差\n是出口顺差结汇\n这结构很脆弱\n一旦出口回落\n汇率支撑就松动\n说完宏观看政策\n政策底三层证据\n已经凑齐\n11月27号\n国常会提出\n优化类平准基金\n稳住市场\n首次给平准基金定性\n还点了国家队\n11月30号\n融资保证金下限\n100%降到80%\n当天融资余额增加572.6亿\n去年10月以来最大单日增幅\n央行报告提出\n保持流动性充裕\n增强市场稳定性\n12月1号\n大行下调同业活期利率\n1.4%到1.25%\n接下来还有\n政治局会议\n中央经济工作会议\n要分清\n政策底不等于市场底\n市场底不等于盈利底\n全A26到27年净利润预测\n还在下调\n这是硬约束\n第三块看资金\n三类资金\n方向不一致\n第一类是ETF\n稳定资金\n越跌越买\n专门托底\n10月净申购3900亿\n11月约4000亿\n合计8000亿\n这是9·24以来\n最大的季度流入\n第二类是两融\n杠杆资金\n追涨最脆弱\n融资余额\n2.106万亿升到2.187万亿\n11月27到12月3\n累计增加932亿\n两融占成交额11%\n年内高点\n第三类是外资\n12月首期\n净流入2.9亿美元\n只买银行和食品饮料\n卖电子3240万美元\n还有产业资本\n股东连续三周净增持\n算弱正向\n最关键的一组对冲\n来了\n融资盘加仓电子261.6亿\n通信84.8亿\n外资却在同期卖电子\n杠杆往最贵地方冲\n长线资金却在撤\n典型的顶部特征\n加上4号大跌\n两融大概率转负\n最后一块看海外\nAI叙事出现裂痕\n但还没塌\n英伟达推迟提交10-Q\n撤回内控结论和审计意见\n此前文件全部声明\n不应再被依赖\n董事会调查\n黄仁勋与Megaspeed\n前高管关系\nSEC关注\nOpenAI四季度营收\n低于内部目标20%\n年化500亿美元\nGPT6.2反响平平\n战略从扩用户\n转向短期营收\n为上市铺路\n市场反应很直接\n费城半导体跌6.40%\n韩国综指跌5.01%\n日经跌2.70%\n甲骨文5年CDS\n触及385bp创纪录\nCDS是违约保险\n反转信号出现\n12月5号\n特朗普支持黄仁勋\n美股暗盘\nAI硬科技\n集体拉升\n宏观还有滞胀信号\n11月非农-0.6万\n而市场预期\n是增加9万\n四块拼在一起\n逻辑就清楚了\n宏观是三组背离\n政策在托底\n资金在分歧\n海外叙事松动\n对普通人来说\n记住一句话\n结构性行情里\n涨的从来不是全部\n看清哪头有戏\n比猜指数更重要\n以上是数据梳理\n不构成投资建议",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261207-01",
+   "published_at": "2026-12-07 21:00:00",
+   "duration_sec": 92.27,
+   "published_title": "大盘在涨 你却在亏 #个人炒股日记",
+   "hook_text": "指数没怎么跌",
+   "full_text": "指数没怎么跌\n我却高兴不起来\n为什么\n权重撑住了指数\n上证50只跌\n百分之零点零二\n中证1000跌\n百分之一点四八\n屏幕上的稳\n不是你账户的稳\n个股体感接近\n负百分之一点五\n所以我今天的判断是\n不是恐慌\n也不是见底\n是资金在换位置\n第一个反常\n航展开幕\n飞机制造跌\n百分之五点一四\n风偏收缩的时候\n事件催化容易兑现\n开幕反而成了出货点\n但我不把它当铁律\n只记下这个信号\n第二个反常\n创业板回吐\n百分之五十九\n科创50只回吐\n百分之三十一\n涨得最凶的\n先进入兑现期\n跌得少的\n反而要防补跌\n钱去了哪\n消费\n酒ETF量比2.04\n消费ETF量比2.93\n这是今天少数\n有真实买盘的地方\n但我不追\n低位补涨持续不过三天\n这是交易机会\n不是配置机会\n尾盘宽基ETF放量\n把指数拉回3600\n我的理解是\n它保证收盘好看\n不改变第二天开盘\n所以我今天没动\n三个观察点\n一个都没到\n159995看0.865\n562590看0.759\n粤电看收盘\n能不能进5.00到5.05\n到了先验证\n不到不动\n个人炒股日记\n不构成投资建议",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261208-01",
+   "published_at": "2026-12-08 18:27:00",
+   "duration_sec": 166.95,
+   "published_title": "个人炒股日记 普涨，但没有量 卖方消失，买方没回#个人炒股日记",
+   "hook_text": "今天这根阳线",
+   "full_text": "今天这根阳线\n我越看越不对\n指数涨百分之一点零八\n涨停一百一十一家\n跌停只有九家\n看着极强\n但我盯了一天\n只看到一个事实\n卖方突然消失了\n不是买方回来了\n下跌家数从\n三千五百五十五家\n掉到三百零六家\n成交额只少了\n一百六十六亿\n卖方没了\n买方没多\n更关键的是\n护盘资金今天撤了\n华泰沪深三百ETF\n昨天九十七亿\n量比一点一四\n今天三十五亿\n量比零点四四\n没有护盘\n指数照样涨\n说明今天\n不需要买盘\n只需要没人卖\n跌停从昨天的\n四十九家\n变成今天五家\n跌停不会自己消失\n只会因为卖盘撤单\n而消失\n这就是真空\n这里我要纠正\n自己昨天的判断\n我说航展开幕日\n飞机制造跌\n百分之五点一四\n是事件催化失效\n错了\n那天是\n五千一百只股票\n下跌的贝塔\n无差别砸盘\n单日板块跌幅\n必须先扣掉贝塔\n再归因\n今天飞机制造涨\n百分之六点六三\n两天振幅\n十二个百分点\n昨天涨的今天垫底\n昨天跌的今天领涨\n这不是产业逻辑\n是空头回补\n唯一有宏观逻辑的\n是有色金属\n涨百分之四点零八\n成交四百六十三亿\n全场最大\n对应的是滞胀交易\n上证也是假强\n上证五十两天\n累计跌\n百分之零点零八\n中证一千两天\n涨百分之一点七二\n权重连跌\n指数从三千六百\n涨到三千六百三十九\n涨的是中盘\n机构没进\n外部第一次分家\n美股AI硬件连跌\n英伟达跌\n百分之五点七二\nA股半导体设备\n反而涨\n百分之三点五四\n海外链跟费城半导体走\n国产链跟国内订单走\n两条腿分开了\n技术上\n三道关一道没过\n三千六百七十四\n是十一月三十号高点\n过不去就是双头\n三千七百二十\n是下跌趋势线\n一次没碰\n创业板连二十日均线\n两千三百六十三\n都没收复\n所以我的结论\n这是抛压真空\n不是资金回流\n能涨两天不奇怪\n第三天抛压会\n原封不动回来\n因为没有承接\n明天最关键看量\n放量过三千六百七十四\n性质才改变\n继续缩量\n反弹就到\n三千六百七十四附近\n结束\n我看真实强弱\n只看创业板\n能不能收复\n两千三百六十三\n今天我没动\n这种没人卖才涨\n的行情\n我不追",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261209-01",
+   "published_at": "2026-12-09 17:36:00",
+   "duration_sec": 152.16,
+   "published_title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记",
+   "hook_text": "今天上涨 993 家，下跌 4140 家，活跃度百分之十九，前天这个数字还是百分之九十三。",
+   "full_text": "今天上涨 993 家，下跌 4140 家，活跃度百分之十九，前天这个数字还是百分之九十三。但今天真正该说的，不是“强还是弱”二选一，是两件事同时发生：重心在往下，差距在拉大——又弱，又窄。宽度数的是“多少股票收盘站上自己的均线”。今天站上 20 日线的有百分之三十九点三三，可这个数不能单看——百分之三十九的股票正挤在 20 日线上下百分之二的带里，一分钱就能跨线，换个阈值可以是百分之二十四，也可以是百分之六十三。换一条不带阈值的：站上 60 日线的只有百分之十七点二四，五只里不到一只。再往前看二十个交易日，这条线还在百分之二十六点五。这一个月里始终没回到百分之二十六点五。重心下移，这一条没有口径争议。31 个申万一级行业，今天最宽的计算机百分之六十九，最窄的传媒百分之十四点七，中位数只有百分之三十点九五。标准差 15 个点；去掉最高和最低，差距仍有 46 个点。所以这不是极值行业讲的故事，是整个分布被拉开了。前面全市场宽度和行业宽度，是同一份数据的两个切面，不算两个信源。真正独立的是 ETF 成交。同一个中证500：嘉实那只成交 52 亿、量比 15 倍，南方那只量比 0.76。同一个科创50：易方达 109 亿、量比 2.09，华夏 0.83。而沪深300 华泰只有 21 亿、量比 0.29。成交集中在个别标的上，不是全市场的普遍行为。但成交额不区分买卖，也不回答主体——是大额申赎、期现对冲还是配置盘，得看份额。回到开头：又弱，又窄。弱在只有百分之十七的股票站上 60 日线；窄在强度集中在少数行业，多数还在百分之三十附近。今晚美联储议息。明天验证三件事，都不靠猜：科技行业内部宽度有没有扩散，还是只有几只权重；中证500 和科创50 的ETF 份额有没有续增，份额比成交额更能分清真实申购和套利对倒；过滤掉贴线噪声之后，宽度还稳不稳。一句话：宽度没回到一半之前，别把少数股票的强，当成整个市场的转向。",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261210-01",
+   "published_at": "2026-12-10 16:16:00",
+   "duration_sec": 110.73,
+   "published_title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+   "hook_text": "今天不是反转，是宽而弱。宽度修了，价格没守住。",
+   "full_text": "今天不是反转，是宽而弱。宽度修了，价格没守住。欢喜的是早盘就在场内的人，愁的是把冲高当成突破的人。同一天，两拨人的感受完全相反。看冲高之后：上证从涨百分之一点零五收到百分之零点四九，创业板从百分之三点二八收到百分之一点五二，科创五十从百分之四点一五收到百分之零点四四。芯片ETF盘中零点九四七，收盘零点九一一。那个位置追进去，浮亏百分之三点八。半导体设备，从涨百分之七点八二收到百分之二点八一。盘中冲得多高，收盘就还回去多少。上涨家数，从四千七百六十缩到四千三百六十二；下跌的，从三百八十七增到七百四十七。所以别看涨跌家数热闹。今天真正该记住的，不是有多少人笑，是谁笑到了收盘。二十日均线宽度，严格值百分之六十点九零，单日上升二十一点五七个百分点。看着很猛。但缓冲上界只有百分之三十七点三九。严格值几乎被贴线股决定。一天完成的集体穿线，不是趋势级别的分布平移。再看六十日均线，只有百分之二十点五九，月变化还是负二点四三个百分点。短期热闹，中期没确认。创业板还在两千四百零三点八六下方；上证只是守住三千六百四十一点二七，那不是突破。买点区提示，不等于下单信号。三条件没凑齐之前，别把观察当成扣扳机。宽度是给提前蹲对的人修的，弱是留给午盘追高的人看的。等放量确认，再动手。",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261211-01",
+   "published_at": "2026-12-11 16:06:00",
+   "duration_sec": 108.81,
+   "published_title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日记 #股市日常分享 #股市 #个人炒股日记",
+   "hook_text": "今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。",
+   "full_text": "今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。先给结论：不是崩盘，是退潮。钱在跑，人气没跑。创业板盘中最低跌百分之三点三，收盘只跌百分之零点九六，从低点拉回两点四个点。上证最低三千六百零四，收在三千六百二十九。恐慌盘有没有？有。但低点被接住了。这是退潮，不是踩踏。昨天涨停的五十三只，今天平均还涨百分之二点八二，胜率百分之六十二。前天胜率还有百分之四十四，中位收益负百分之零点五六。两天翻转。按上一个交易日的数据，赚钱效应的两个拐点——涨停溢价连续三天为正，R20 收益回升——第一次同时成立。跌的是指数，活的是人气。但百分之六十八点七的宽度，别当成普涨。它只说明昨天站上线的，今天这点跌幅还没打回线下。票还在线上，钱已经不在场内。宽度测的是价格站在哪儿，不是钱流到哪儿。技术上，上证、创业板、科创五十，昨日关键位今天全部失守。芯片 ETF 跌破十日线，从周四高点下来近七个点。逻辑没错，但逻辑对，不等于现在买对。所以今天不动。人气在、资金退、形态破——三层没对齐，空仓也是一种操作。今天是周五，市场关门两天，你的账户不会跑。周末最好的操作，不是复盘到深夜，是把账户关了，睡两个好觉。人气在慢慢回来，不差这两天。周一它还在，你也还在——这就够了。",
+   "need": [
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261212-01",
+   "published_at": "2026-12-12 17:57:00",
+   "duration_sec": 85.53,
+   "published_title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+   "hook_text": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在过年一个在过关一句话钱没跑就是换了张桌子坐从科技那头搬到消费这头",
+   "full_text": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在过年一个在过关一句话钱没跑就是换了张桌子坐从科技那头搬到消费这头三个数上证一周涨百分之零点二九创业板跌百分之一点五八两市成交比上周少了一成二行业一头一尾差出将近12个点吃喝玩乐涨了十多个点芯片电子反而跌了涨停的票一周在53到113家之间周五还有六成多的票赚钱人气没散就是钱换地方待着了原因就一条线上面两个大会都把让大家多花钱摆在最前面元旦春节马上到出门旅游吃饭聚餐买年货都是看得见摸得着的生意另一头美国利息往上抬了25个基点科技股一软涨高的就有人落袋为安锅里就这么多水从这个碗倒进那个碗这叫存量腾挪下周就盯三件事15号社零市场估摸着从百分之零点四回到百分之一上下海外几家央行接连开会21号公布LPR对了美国11月物价数据这周已经出了下周不用再等最后抛个问题15号那个消费数据要是真兑现了消费这波是能接着往下走还是就热闹一天评论区说说你怎么看我一条条看",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261213-02",
+   "published_at": "2026-12-13 21:06:00",
+   "duration_sec": 81.65,
+   "published_title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+   "hook_text": "这周最难受的不是亏钱是看着别人赚钱",
+   "full_text": "这周最难受的不是亏钱是看着别人赚钱指数一周没怎么动上证就涨了百分之零点三但你打开手机旅游酒店涨了百分之十六身边有人在晒收益你手里的科技还在跌这种感觉有个名字踏空焦虑它比亏钱更磨人亏钱是你自己的事踏空是别人天天提醒你的事你肯定会想追但先看钱去哪了电子板块主力资金10天流出291亿旅游酒店5天涨了百分之十六点五钱确实搬了家可你现在追进去是接第一棒还是最后一棒没人告诉你有人说那买红利躲一躲红利市盈率市净率都在近5年百分之九十七的位置避风港还在票价贵了市场就是这么设计的等你觉得安全的时候安全已经不便宜了下周看两个数15号社零预期从百分之零点四回到百分之一量能这周日均1.59万亿比上周少百分之十八所以今天周日别急着想周一这周真正赚到的不是选对板块的人是没被焦虑推着走的人搬家的钱是它的不是你的周末好好睡两觉记住一句话别人赚钱不是你亏钱这周你是动了还是没动评论区打个1或者2",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261214-01",
+   "published_at": "2026-12-14 16:19:00",
+   "duration_sec": 83.53,
+   "published_title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+   "hook_text": "先别划走打开你的账户看总盈亏那一栏红的还是绿的我赌是绿的",
+   "full_text": "先别划走打开你的账户看总盈亏那一栏红的还是绿的我赌是绿的今天A股3743只上涨涨的中位数百分之零点六四但你的账户大概率没感觉因为涨不等于回本今天站上20日均线的股票占到百分之七十七点四六是近期高位可20天前买入到今天还是赚的比例只有百分之三十六点三六成以上的人在一条往上走的路上还亏着钱更扎心的是钱去哪了今天两市只成交1.49万亿比上周五少了百分之十三量在缩但钱在搬家电力板块百分之八十八的股票站上均线焦炭百分之一百锂百分之一百另一边集成电路制造只剩百分之十四点三半导体设备一天掉23个百分点所以你没看错市场只是你关注的方向没分到资金看到这你肯定想那我是不是该换先按住手上证今天冲到三千六百四十八收盘三千六百三十二连20日均线三千六百三十九都没站住指数都还在门外这时候频繁动容易换错位置今晚先做一件事不交易翻出你拿最久的那只票算一个数20天前它的价格跟今天差多少把那个百分比打在评论区",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  },
+  {
+   "video_id": "20261215-01",
+   "published_at": "2026-12-15 16:56:00",
+   "duration_sec": 103.95,
+   "published_title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+   "hook_text": "12月15日收盘复盘。一句话：缩量、分化，情绪退潮，指数没大跌，但赚钱效应明显变差。",
+   "full_text": "12月15日收盘复盘。一句话：缩量、分化，情绪退潮，指数没大跌，但赚钱效应明显变差。上证指数收在3627点，跌0.14%，创业板涨0.28%，科创100涨了1.47%，而上证50跌了0.63%。大盘弱，小盘和科技强，分化很明显。成交额1.35万亿，比昨天少了近1400亿，比前五日均量低了将近14%，说明资金没有放量进攻的意思。再看情绪。上涨2000多家，下跌3000多家，跌停从昨天的16家增加到42家，最高连板从6板降到3板，炸板率34%。昨天涨停的股票今天平均还涨了3%多，说明只有最强的那批票还有溢价，其他的都在退潮。撑住市场的是两条线。第一条是机器人，空心杯电机涨了5.5%，近五天累计涨超10%，今天统计局公布，11月工业机器人产量同比增长17.2%，算是给了催化。第二条是半导体设备，涨了3.5%。有意思的是，隔夜费城半导体大跌3.1%，A股半导体设备却逆势上涨，说明资金交易的是国产替代，不是跟着外盘走。明天看上证两个位置：上方3636附近是十日线压力，下方3602是二十日线支撑。放量站上压力位，反弹延续；在区间里震荡，继续高低切换；跌破3602，情绪弱的话要小心。你觉得这轮机器人和半导体，是接力还是见顶？评论区聊聊。",
+   "need": [
+    "hook_type",
+    "cta_type",
+    "topic",
+    "title_style"
+   ],
+   "need_sources": [
+    "none"
+   ],
+   "priority": 0
+  }
+ ],
  "events": [
   {
    "date": "2026-12-07",
@@ -10034,26 +13190,55 @@
    "count": 1.0,
    "elapsed": 24.4,
    "error": ""
+  },
+  {
+   "time": "2026-12-14 13:02:11",
+   "status": "需登录",
+   "count": 0.0,
+   "elapsed": 7.7,
+   "error": "页面出现登录界面"
+  },
+  {
+   "time": "2026-12-14 13:04:04",
+   "status": "成功",
+   "count": 69.0,
+   "elapsed": 12.2,
+   "error": ""
+  },
+  {
+   "time": "2026-12-14 13:04:59",
+   "status": "详情页读取",
+   "count": 0.0,
+   "elapsed": 27.9,
+   "error": "失败 2 条"
+  },
+  {
+   "time": "2026-12-16 10:10:14",
+   "status": "成功",
+   "count": 71.0,
+   "elapsed": 15.3,
+   "error": ""
+  },
+  {
+   "time": "2026-12-16 10:11:47",
+   "status": "详情页读取",
+   "count": 2.0,
+   "elapsed": 73.3,
+   "error": "失败 1 条"
   }
  ],
  "upcoming_maturity": [
   {
-   "publish_time": "2026-12-09 17:36",
-   "mature_on": "2026-12-12",
+   "publish_time": "2026-12-14 16:19",
+   "mature_on": "2026-12-17",
    "days_left": 1,
-   "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记"
+   "title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还"
   },
   {
-   "publish_time": "2026-12-10 16:16",
-   "mature_on": "2026-12-13",
+   "publish_time": "2026-12-15 16:56",
+   "mature_on": "2026-12-18",
    "days_left": 2,
-   "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票"
-  },
-  {
-   "publish_time": "2026-12-11 16:06",
-   "mature_on": "2026-12-14",
-   "days_left": 3,
-   "title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日"
+   "title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量"
   }
  ]
 }

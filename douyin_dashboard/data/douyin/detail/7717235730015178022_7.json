@@ -1,0 +1,1839 @@
+{
+ "work_id": "7717235730015178022",
+ "age_target": 7,
+ "age_actual": 7,
+ "captured_at": "2026-12-16 10:11:31",
+ "publish_time": "2026-12-09 17:36:11",
+ "title": "12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记",
+ "duration_text": "02:32",
+ "publish_text": "2026年12月09日 17:36",
+ "source_url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7717235730015178022",
+ "raw_urls": {
+  "search_keyword": "/janus/douyin/creator/data/item_analysis/search/keyword",
+  "play_source": "/janus/douyin/creator/data/item/play/source",
+  "retain": "/janus/douyin/creator/data/realtime/analysis/data_center",
+  "bullet": "/janus/douyin/creator/bff/data/bullet/analysis/v2",
+  "chapter": "/janus/douyin/creator/data/item/chapter",
+  "metrics_trend": "/janus/douyin/creator/data/item_analysis/metrics_trend",
+  "other": "/janus/douyin/creator/data/fans/item/others"
+ },
+ "raw": {
+  "search_keyword": {
+   "id": "7717235730015178022",
+   "inspire_search": [],
+   "show_from": [],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "play_source": {
+   "play_source": [
+    {
+     "app_id": 1128,
+     "history_difference": 0.0017658238323231528,
+     "key": "homepage",
+     "value": 0.0078010726474890294
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0009502213693008381,
+     "key": "familiar",
+     "value": 0.0009751340809361287
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0017962787196628164,
+     "key": "follow",
+     "value": 0.004388103364212579
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0007408643281164432,
+     "key": "other",
+     "value": 0.0029254022428083864
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0028963193598775527,
+     "key": "homepage_hot",
+     "value": 0.9819600195026816
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0002470691097395559,
+     "key": "message",
+     "value": 0.0019502681618722574
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "retain": {
+   "analysis_trend": {
+    "current_item": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:02",
+      "value": 0.6986
+     },
+     {
+      "key": "00:04",
+      "value": 0.4495
+     },
+     {
+      "key": "00:06",
+      "value": 0.3502
+     },
+     {
+      "key": "00:08",
+      "value": 0.2789
+     },
+     {
+      "key": "00:10",
+      "value": 0.2401
+     },
+     {
+      "key": "00:12",
+      "value": 0.2035
+     },
+     {
+      "key": "00:14",
+      "value": 0.1832
+     },
+     {
+      "key": "00:16",
+      "value": 0.1638
+     },
+     {
+      "key": "00:18",
+      "value": 0.1516
+     },
+     {
+      "key": "00:20",
+      "value": 0.1417
+     },
+     {
+      "key": "00:22",
+      "value": 0.1318
+     },
+     {
+      "key": "00:24",
+      "value": 0.1245
+     },
+     {
+      "key": "00:26",
+      "value": 0.1119
+     },
+     {
+      "key": "00:28",
+      "value": 0.1038
+     },
+     {
+      "key": "00:30",
+      "value": 0.0993
+     },
+     {
+      "key": "00:32",
+      "value": 0.0925
+     },
+     {
+      "key": "00:34",
+      "value": 0.0884
+     },
+     {
+      "key": "00:36",
+      "value": 0.0835
+     },
+     {
+      "key": "00:38",
+      "value": 0.0794
+     },
+     {
+      "key": "00:40",
+      "value": 0.0722
+     },
+     {
+      "key": "00:42",
+      "value": 0.0668
+     },
+     {
+      "key": "00:44",
+      "value": 0.0623
+     },
+     {
+      "key": "00:46",
+      "value": 0.0614
+     },
+     {
+      "key": "00:48",
+      "value": 0.0605
+     },
+     {
+      "key": "00:50",
+      "value": 0.0587
+     },
+     {
+      "key": "00:52",
+      "value": 0.0569
+     },
+     {
+      "key": "00:54",
+      "value": 0.0551
+     },
+     {
+      "key": "00:56",
+      "value": 0.0532
+     },
+     {
+      "key": "00:58",
+      "value": 0.0514
+     },
+     {
+      "key": "01:00",
+      "value": 0.0501
+     },
+     {
+      "key": "01:02",
+      "value": 0.0474
+     },
+     {
+      "key": "01:04",
+      "value": 0.0442
+     },
+     {
+      "key": "01:06",
+      "value": 0.0415
+     },
+     {
+      "key": "01:08",
+      "value": 0.0406
+     },
+     {
+      "key": "01:10",
+      "value": 0.0402
+     },
+     {
+      "key": "01:12",
+      "value": 0.0393
+     },
+     {
+      "key": "01:14",
+      "value": 0.0379
+     },
+     {
+      "key": "01:16",
+      "value": 0.0379
+     },
+     {
+      "key": "01:18",
+      "value": 0.0361
+     },
+     {
+      "key": "01:20",
+      "value": 0.0347
+     },
+     {
+      "key": "01:22",
+      "value": 0.0343
+     },
+     {
+      "key": "01:24",
+      "value": 0.0338
+     },
+     {
+      "key": "01:26",
+      "value": 0.0325
+     },
+     {
+      "key": "01:28",
+      "value": 0.032
+     },
+     {
+      "key": "01:30",
+      "value": 0.032
+     },
+     {
+      "key": "01:32",
+      "value": 0.0316
+     },
+     {
+      "key": "01:34",
+      "value": 0.0307
+     },
+     {
+      "key": "01:36",
+      "value": 0.0293
+     },
+     {
+      "key": "01:38",
+      "value": 0.0284
+     },
+     {
+      "key": "01:40",
+      "value": 0.0266
+     },
+     {
+      "key": "01:42",
+      "value": 0.0266
+     },
+     {
+      "key": "01:44",
+      "value": 0.0262
+     },
+     {
+      "key": "01:46",
+      "value": 0.0253
+     },
+     {
+      "key": "01:48",
+      "value": 0.0253
+     },
+     {
+      "key": "01:50",
+      "value": 0.0253
+     },
+     {
+      "key": "01:52",
+      "value": 0.0244
+     },
+     {
+      "key": "01:54",
+      "value": 0.0239
+     },
+     {
+      "key": "01:56",
+      "value": 0.0239
+     },
+     {
+      "key": "01:58",
+      "value": 0.0235
+     },
+     {
+      "key": "02:00",
+      "value": 0.023
+     },
+     {
+      "key": "02:02",
+      "value": 0.023
+     },
+     {
+      "key": "02:04",
+      "value": 0.0226
+     },
+     {
+      "key": "02:06",
+      "value": 0.0217
+     },
+     {
+      "key": "02:08",
+      "value": 0.0217
+     },
+     {
+      "key": "02:10",
+      "value": 0.0212
+     },
+     {
+      "key": "02:12",
+      "value": 0.0203
+     },
+     {
+      "key": "02:14",
+      "value": 0.0203
+     },
+     {
+      "key": "02:16",
+      "value": 0.0199
+     },
+     {
+      "key": "02:18",
+      "value": 0.0199
+     },
+     {
+      "key": "02:20",
+      "value": 0.019
+     },
+     {
+      "key": "02:22",
+      "value": 0.0185
+     },
+     {
+      "key": "02:24",
+      "value": 0.0176
+     },
+     {
+      "key": "02:26",
+      "value": 0.0171
+     },
+     {
+      "key": "02:28",
+      "value": 0.0162
+     },
+     {
+      "key": "02:30",
+      "value": 0.0162
+     },
+     {
+      "key": "02:32",
+      "value": 0.0162
+     }
+    ],
+    "similar_author": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:02",
+      "value": 0.682
+     },
+     {
+      "key": "00:04",
+      "value": 0.4948
+     },
+     {
+      "key": "00:06",
+      "value": 0.4054
+     },
+     {
+      "key": "00:08",
+      "value": 0.3535
+     },
+     {
+      "key": "00:10",
+      "value": 0.3164
+     },
+     {
+      "key": "00:12",
+      "value": 0.2888
+     },
+     {
+      "key": "00:14",
+      "value": 0.2675
+     },
+     {
+      "key": "00:16",
+      "value": 0.2494
+     },
+     {
+      "key": "00:18",
+      "value": 0.232
+     },
+     {
+      "key": "00:20",
+      "value": 0.2186
+     },
+     {
+      "key": "00:22",
+      "value": 0.2078
+     },
+     {
+      "key": "00:24",
+      "value": 0.1987
+     },
+     {
+      "key": "00:26",
+      "value": 0.1905
+     },
+     {
+      "key": "00:28",
+      "value": 0.1834
+     },
+     {
+      "key": "00:30",
+      "value": 0.177
+     },
+     {
+      "key": "00:32",
+      "value": 0.171
+     },
+     {
+      "key": "00:34",
+      "value": 0.1656
+     },
+     {
+      "key": "00:36",
+      "value": 0.1606
+     },
+     {
+      "key": "00:38",
+      "value": 0.1558
+     },
+     {
+      "key": "00:40",
+      "value": 0.1514
+     },
+     {
+      "key": "00:42",
+      "value": 0.1472
+     },
+     {
+      "key": "00:44",
+      "value": 0.1433
+     },
+     {
+      "key": "00:46",
+      "value": 0.1396
+     },
+     {
+      "key": "00:48",
+      "value": 0.1359
+     },
+     {
+      "key": "00:50",
+      "value": 0.1324
+     },
+     {
+      "key": "00:52",
+      "value": 0.1291
+     },
+     {
+      "key": "00:54",
+      "value": 0.1261
+     },
+     {
+      "key": "00:56",
+      "value": 0.1232
+     },
+     {
+      "key": "00:58",
+      "value": 0.1205
+     },
+     {
+      "key": "01:00",
+      "value": 0.1177
+     },
+     {
+      "key": "01:02",
+      "value": 0.1152
+     },
+     {
+      "key": "01:04",
+      "value": 0.1127
+     },
+     {
+      "key": "01:06",
+      "value": 0.1103
+     },
+     {
+      "key": "01:08",
+      "value": 0.108
+     },
+     {
+      "key": "01:10",
+      "value": 0.1058
+     },
+     {
+      "key": "01:12",
+      "value": 0.1037
+     },
+     {
+      "key": "01:14",
+      "value": 0.1016
+     },
+     {
+      "key": "01:16",
+      "value": 0.0996
+     },
+     {
+      "key": "01:18",
+      "value": 0.0977
+     },
+     {
+      "key": "01:20",
+      "value": 0.0957
+     },
+     {
+      "key": "01:22",
+      "value": 0.0938
+     },
+     {
+      "key": "01:24",
+      "value": 0.0919
+     },
+     {
+      "key": "01:26",
+      "value": 0.0901
+     },
+     {
+      "key": "01:28",
+      "value": 0.0882
+     },
+     {
+      "key": "01:30",
+      "value": 0.0863
+     },
+     {
+      "key": "01:32",
+      "value": 0.0844
+     },
+     {
+      "key": "01:34",
+      "value": 0.0825
+     },
+     {
+      "key": "01:36",
+      "value": 0.0807
+     },
+     {
+      "key": "01:38",
+      "value": 0.079
+     },
+     {
+      "key": "01:40",
+      "value": 0.0774
+     },
+     {
+      "key": "01:42",
+      "value": 0.0758
+     },
+     {
+      "key": "01:44",
+      "value": 0.0743
+     },
+     {
+      "key": "01:46",
+      "value": 0.0728
+     },
+     {
+      "key": "01:48",
+      "value": 0.0714
+     },
+     {
+      "key": "01:50",
+      "value": 0.0702
+     },
+     {
+      "key": "01:52",
+      "value": 0.0688
+     },
+     {
+      "key": "01:54",
+      "value": 0.0675
+     },
+     {
+      "key": "01:56",
+      "value": 0.0662
+     },
+     {
+      "key": "01:58",
+      "value": 0.065
+     },
+     {
+      "key": "02:00",
+      "value": 0.0638
+     },
+     {
+      "key": "02:02",
+      "value": 0.0625
+     },
+     {
+      "key": "02:04",
+      "value": 0.0613
+     },
+     {
+      "key": "02:06",
+      "value": 0.0601
+     },
+     {
+      "key": "02:08",
+      "value": 0.0589
+     },
+     {
+      "key": "02:10",
+      "value": 0.0578
+     },
+     {
+      "key": "02:12",
+      "value": 0.0566
+     },
+     {
+      "key": "02:14",
+      "value": 0.0554
+     },
+     {
+      "key": "02:16",
+      "value": 0.054
+     },
+     {
+      "key": "02:18",
+      "value": 0.0526
+     },
+     {
+      "key": "02:20",
+      "value": 0.0512
+     },
+     {
+      "key": "02:22",
+      "value": 0.0497
+     },
+     {
+      "key": "02:24",
+      "value": 0.0483
+     },
+     {
+      "key": "02:26",
+      "value": 0.0467
+     },
+     {
+      "key": "02:28",
+      "value": 0.0448
+     },
+     {
+      "key": "02:30",
+      "value": 0.0422
+     },
+     {
+      "key": "02:32",
+      "value": 0.0383
+     }
+    ]
+   },
+   "status_code": 0,
+   "status_msg": "",
+   "valley_list": {},
+   "valley_related_items": {}
+  },
+  "bullet": {
+   "current_item": [],
+   "similar_author": [],
+   "video_data": null
+  },
+  "chapter": {
+   "chapter_info": {
+    "ChapterDetails": [
+     {
+      "Desc": "市场活跃度",
+      "Detail": "市场活跃度下降，上涨993家，下跌4140家，活跃度19%，重心下移，差距拉大。",
+      "Timestamp": 500
+     },
+     {
+      "Desc": "均线分析",
+      "Detail": "占上20日线的股票占比39.3%，站上60日线的股票占比17.245%，重心下移。",
+      "Timestamp": 16500
+     },
+     {
+      "Desc": "行业宽度",
+      "Detail": "行业宽度差距大，计算机最宽，传媒最窄，中位数30.95%，标准差15个点。",
+      "Timestamp": 56500
+     },
+     {
+      "Desc": "ETF成交",
+      "Detail": "ETF成交集中在个别标的上，成交额不区分买卖，需看份额。",
+      "Timestamp": 79500
+     },
+     {
+      "Desc": "市场现状总结",
+      "Detail": "市场又弱又窄，只有17%的股票站上60日线，强度集中在少数行业。",
+      "Timestamp": 116000
+     },
+     {
+      "Desc": "后续验证",
+      "Detail": "关注科技行业宽度、ETF份额和宽度稳定性，避免误判市场转向。",
+      "Timestamp": 127000
+     }
+    ]
+   },
+   "chapter_top_data": [
+    {
+     "chapter_detail": {
+      "Desc": "行业宽度",
+      "Detail": "行业宽度差距大，计算机最宽，传媒最窄，中位数30.95%，标准差15个点。",
+      "Timestamp": 56500
+     },
+     "click_rate": 0.583
+    },
+    {
+     "chapter_detail": {
+      "Desc": "市场现状总结",
+      "Detail": "市场又弱又窄，只有17%的股票站上60日线，强度集中在少数行业。",
+      "Timestamp": 116000
+     },
+     "click_rate": 0.167
+    },
+    {
+     "chapter_detail": {
+      "Desc": "市场活跃度",
+      "Detail": "市场活跃度下降，上涨993家，下跌4140家，活跃度19%，重心下移，差距拉大。",
+      "Timestamp": 500
+     },
+     "click_rate": 0.084
+    },
+    {
+     "chapter_detail": {
+      "Desc": "均线分析",
+      "Detail": "占上20日线的股票占比39.3%，站上60日线的股票占比17.245%，重心下移。",
+      "Timestamp": 16500
+     },
+     "click_rate": 0.083
+    },
+    {
+     "chapter_detail": {
+      "Desc": "ETF成交",
+      "Detail": "ETF成交集中在个别标的上，成交额不区分买卖，需看份额。",
+      "Timestamp": 79500
+     },
+     "click_rate": 0.083
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "metrics_trend": {
+   "status_code": 0,
+   "status_msg": "",
+   "trend_map": {
+    "subscribe_count": {
+     "0": [
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "2.000000"
+      }
+     ],
+     "1": [
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "2.000000"
+      }
+     ],
+     "3": [
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "0.000000"
+      }
+     ]
+    }
+   }
+  },
+  "other": {
+   "audience_prefer_similar_authors": [
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813_74912afd84b8477b93313cfcf4dab93f",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_74912afd84b8477b93313cfcf4dab93f.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_74912afd84b8477b93313cfcf4dab93f.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_74912afd84b8477b93313cfcf4dab93f.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 3399386,
+     "nickname": "儿童益智动画",
+     "sec_uid": "MS4wLjABAAAAMuxIGcIhJ4DQg1Qe0w1k5ziV_tViuGzd-Q8VUG90H4oRu__Hlz-2KcGdfKR0wsPA",
+     "uid": "3466073644475511"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813_615fc3b07a704565baf6e5952a9383c7",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_615fc3b07a704565baf6e5952a9383c7.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_615fc3b07a704565baf6e5952a9383c7.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_615fc3b07a704565baf6e5952a9383c7.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 23550196,
+     "nickname": "赵丽颖",
+     "sec_uid": "MS4wLjABAAAAlivsVYSkWK3PchpHt1oW9BubM_ykzrxbXtfyiD0aAELW9kWUcZ5hATqM9VTWf8zu",
+     "uid": "3966676391429863"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_6004716d26c756c1cab2cddddfd62f20",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_6004716d26c756c1cab2cddddfd62f20.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_6004716d26c756c1cab2cddddfd62f20.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_6004716d26c756c1cab2cddddfd62f20.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 7446282,
+     "nickname": "米雷-RayDog",
+     "sec_uid": "MS4wLjABAAAAxR83J_cBVuGWm8qju8KhfBz8B-8F1NuHuKS1apaTbR4",
+     "uid": "58334785635"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813_f884d0411e734e08ace6883efb158686",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_f884d0411e734e08ace6883efb158686.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_f884d0411e734e08ace6883efb158686.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_f884d0411e734e08ace6883efb158686.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 9591978,
+     "nickname": "阿巳与小铃铛",
+     "sec_uid": "MS4wLjABAAAAVslc5F1UxMMrjxI-9-lqxdDWaErqex8gqy6GCIdw7EhZRcRRqsrTnuzNvZ1bhugY",
+     "uid": "2291003356086459"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/mosaic-legacy_1732b00045f9095108e7b",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_1732b00045f9095108e7b.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_1732b00045f9095108e7b.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_1732b00045f9095108e7b.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 7056966,
+     "nickname": "楚淇",
+     "sec_uid": "MS4wLjABAAAA374jZh-vL58SkYLZ6mzPNf14UxbIWyJS_jqVJ6TTvak",
+     "uid": "75593578757"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_a837d2d4f643cb089d157b1d6b1467c2",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_a837d2d4f643cb089d157b1d6b1467c2.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_a837d2d4f643cb089d157b1d6b1467c2.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_a837d2d4f643cb089d157b1d6b1467c2.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 9192839,
+     "nickname": "电影哪吒之魔童闹海",
+     "sec_uid": "MS4wLjABAAAA0hzOSaleUsBVVoyEBo_xHXJ3Ru3NQoix1yh0EHJurNloWsD2V8asGdfm3zkcsr6V",
+     "uid": "3038650024339779"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813_53f500142023475c8f718b1804109162",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_53f500142023475c8f718b1804109162.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_53f500142023475c8f718b1804109162.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813_53f500142023475c8f718b1804109162.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 24509665,
+     "nickname": "我是不白吃",
+     "sec_uid": "MS4wLjABAAAAtfJeodbu5kcvsiGuCbJPAbDPg5AwUZ9Fw0HETWfztgQ",
+     "uid": "100061957495"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/mosaic-legacy_2ce3000033780f98a71eb",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_2ce3000033780f98a71eb.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_2ce3000033780f98a71eb.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_2ce3000033780f98a71eb.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 12185529,
+     "nickname": "游小浪Game",
+     "sec_uid": "MS4wLjABAAAAddAVNREsUtLPk1BGCE53tqnPxMslAnDZMPS4lnLWWYA",
+     "uid": "60819538122"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/mosaic-legacy_310e3000a130132511b54",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_310e3000a130132511b54.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_310e3000a130132511b54.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/mosaic-legacy_310e3000a130132511b54.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 20886658,
+     "nickname": "小橙子",
+     "sec_uid": "MS4wLjABAAAAI-lEgbXAy9AcrRR_ujh1DfyWRuh1ZjxLdzmjMD948KY",
+     "uid": "60043717321"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_8c147f591aa0df748b03e94f6cff21d7",
+      "url_list": [
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_8c147f591aa0df748b03e94f6cff21d7.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_8c147f591aa0df748b03e94f6cff21d7.jpeg?from=2956013662",
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_8c147f591aa0df748b03e94f6cff21d7.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 7391874,
+     "nickname": "孟子义",
+     "sec_uid": "MS4wLjABAAAA2S5ky4YymGZUJowIUkxXWtlsC8WCIyVLH2ajoZATSLQ",
+     "uid": "76877773290"
+    }
+   ],
+   "audience_prefer_topic": [
+    {
+     "cha_id": "1745675867494400",
+     "cha_name": "大学生哪有不疯的",
+     "cover_item": {
+      "uri": "image-cut-tos/4ff932563b51b17d9d597b4583f3b5e8.jpg",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/4ff932563b51b17d9d597b4583f3b5e8.jpg?x-expires=1797408000&x-signature=5%2BgjHEEIgtSJ70WnX%2BgGfuu50nI%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/obj/image-cut-tos/4ff932563b51b17d9d597b4583f3b5e8.jpg?x-expires=1797408000&x-signature=eG6YcxkkTdTAw6C3ADFDBXzsqDU%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/4ff932563b51b17d9d597b4583f3b5e8.jpg?x-expires=1797408000&x-signature=peSwvOjtJfu%2Bn%2F9lkXuQbQU8BdU%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "32422968",
+     "score_7d_list": [
+      {
+       "key": "20261210",
+       "value": 3869258
+      },
+      {
+       "key": "20261211",
+       "value": 6759436
+      },
+      {
+       "key": "20261212",
+       "value": 4829308
+      },
+      {
+       "key": "20261213",
+       "value": 3524672
+      },
+      {
+       "key": "20261214",
+       "value": 5513328
+      },
+      {
+       "key": "20261208",
+       "value": 4000528
+      },
+      {
+       "key": "20261209",
+       "value": 3926438
+      }
+     ],
+     "type": 1,
+     "vv_7d": "460384304"
+    },
+    {
+     "cha_id": "7468567090752915507",
+     "cha_name": "即梦ai创作者成长计划",
+     "cover_item": {
+      "uri": "douyin-admin-obj/06cb32a5a26e1f7d135c302b3d016c0b",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/douyin-admin-obj/06cb32a5a26e1f7d135c302b3d016c0b~noop.jpeg?x-expires=1797408000&x-signature=9Q649ru1P4wZB7Qi7Kh0Rj5xKCE%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/douyin-admin-obj/06cb32a5a26e1f7d135c302b3d016c0b~noop.jpeg?x-expires=1797408000&x-signature=ogu384zH8fkPDzcbIkIUuFoc3dI%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/douyin-admin-obj/06cb32a5a26e1f7d135c302b3d016c0b~noop.jpeg?x-expires=1797408000&x-signature=RsHjlMH49j8tDiN0gDnIJOjaAjo%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "90368164",
+     "score_7d_list": [
+      {
+       "key": "20261214",
+       "value": 11131305
+      },
+      {
+       "key": "20261208",
+       "value": 12153845
+      },
+      {
+       "key": "20261209",
+       "value": 14294590
+      },
+      {
+       "key": "20261210",
+       "value": 11820356
+      },
+      {
+       "key": "20261211",
+       "value": 13079743
+      },
+      {
+       "key": "20261212",
+       "value": 14249796
+      },
+      {
+       "key": "20261213",
+       "value": 13638529
+      }
+     ],
+     "type": 1,
+     "vv_7d": "4957296487"
+    },
+    {
+     "cha_id": "7495235888088090635",
+     "cha_name": "媒体原创",
+     "cover_item": {
+      "uri": "tos-cn-i-dy/05d329044d5340108ec4bc2f05f4248b",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/05d329044d5340108ec4bc2f05f4248b~noop.jpeg?x-expires=1797408000&x-signature=KOoTntA2Rijpk6Ic0e1%2FVPKp7J4%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/tos-cn-i-dy/05d329044d5340108ec4bc2f05f4248b~noop.jpeg?x-expires=1797408000&x-signature=ujqfqh31CqlWN665i940YCGf3VY%3D&from=2622231899",
+       "https://p5-sign.douyinpic.com/tos-cn-i-dy/05d329044d5340108ec4bc2f05f4248b~noop.jpeg?x-expires=1797408000&x-signature=RKNVSVYKX3xqu9A4m0nfH7iWOBU%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "71471658",
+     "score_7d_list": [
+      {
+       "key": "20261208",
+       "value": 7653011
+      },
+      {
+       "key": "20261209",
+       "value": 10974153
+      },
+      {
+       "key": "20261210",
+       "value": 12276769
+      },
+      {
+       "key": "20261211",
+       "value": 9969025
+      },
+      {
+       "key": "20261212",
+       "value": 10132116
+      },
+      {
+       "key": "20261213",
+       "value": 11047460
+      },
+      {
+       "key": "20261214",
+       "value": 9419124
+      }
+     ],
+     "type": 1,
+     "vv_7d": "8413176781"
+    },
+    {
+     "cha_id": "1703077258488846",
+     "cha_name": "娱乐评论大赏",
+     "cover_item": {
+      "uri": "douyin-admin-obj/e0ff7beb50b808d3893b66997ed9101a",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/douyin-admin-obj/e0ff7beb50b808d3893b66997ed9101a~noop.jpeg?x-expires=1797408000&x-signature=esVZFOqU5v%2Bh3tmcTTYbxk2vPdQ%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/douyin-admin-obj/e0ff7beb50b808d3893b66997ed9101a~noop.jpeg?x-expires=1797408000&x-signature=Tu%2F79%2BRQcrmbyUMhtGRvNDf5EkA%3D&from=2622231899",
+       "https://p3-sign.douyinpic.com/douyin-admin-obj/e0ff7beb50b808d3893b66997ed9101a~noop.jpeg?x-expires=1797408000&x-signature=8oqBNVHUiDlojHSw3vMAFE6b1gs%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "26400797",
+     "score_7d_list": [
+      {
+       "key": "20261208",
+       "value": 4245334
+      },
+      {
+       "key": "20261209",
+       "value": 3836945
+      },
+      {
+       "key": "20261210",
+       "value": 4233785
+      },
+      {
+       "key": "20261211",
+       "value": 3761047
+      },
+      {
+       "key": "20261212",
+       "value": 3227858
+      },
+      {
+       "key": "20261213",
+       "value": 3282050
+      },
+      {
+       "key": "20261214",
+       "value": 3813778
+      }
+     ],
+     "type": 2,
+     "vv_7d": "863534475"
+    },
+    {
+     "cha_id": "1574635058297869",
+     "cha_name": "外卖小哥",
+     "cover_item": {
+      "uri": "image-cut-tos/246ce07d9554b1d0588606f3a7396cce.jpg",
+      "url_list": [
+       "https://p3-sign.douyinpic.com/obj/image-cut-tos/246ce07d9554b1d0588606f3a7396cce.jpg?x-expires=1797408000&x-signature=9Wz%2BhKSDj6xSpntBQKjhmXTU018%3D&from=2622231899",
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/246ce07d9554b1d0588606f3a7396cce.jpg?x-expires=1797408000&x-signature=vkgsCtLq%2FPQADdW2aCTdYhNGmUQ%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/246ce07d9554b1d0588606f3a7396cce.jpg?x-expires=1797408000&x-signature=S9rKT7NCEUCtUXVjAz6ghnq4Tkc%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "20768650",
+     "score_7d_list": [
+      {
+       "key": "20261211",
+       "value": 2701851
+      },
+      {
+       "key": "20261212",
+       "value": 2841886
+      },
+      {
+       "key": "20261213",
+       "value": 3993496
+      },
+      {
+       "key": "20261214",
+       "value": 2530292
+      },
+      {
+       "key": "20261208",
+       "value": 2913240
+      },
+      {
+       "key": "20261209",
+       "value": 2966444
+      },
+      {
+       "key": "20261210",
+       "value": 2821441
+      }
+     ],
+     "type": 0,
+     "vv_7d": "1027346439"
+    },
+    {
+     "cha_id": "1578595416604685",
+     "cha_name": "爸爸带娃",
+     "cover_item": {
+      "uri": "image-cut-tos/d1e9f240aeebb1232d0a196a2d268e41.jpg",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/d1e9f240aeebb1232d0a196a2d268e41.jpg?x-expires=1797408000&x-signature=p%2B0u6yQrDdMm4HSzdlhAQ13v%2BHc%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/obj/image-cut-tos/d1e9f240aeebb1232d0a196a2d268e41.jpg?x-expires=1797408000&x-signature=ZQs52i1VfnAtxkWQ5g5pLEtjpXw%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/d1e9f240aeebb1232d0a196a2d268e41.jpg?x-expires=1797408000&x-signature=0rAtEDH7Tgfst7yxSLQQc4wtR3Y%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "25839840",
+     "score_7d_list": [
+      {
+       "key": "20261208",
+       "value": 3564176
+      },
+      {
+       "key": "20261209",
+       "value": 3868954
+      },
+      {
+       "key": "20261210",
+       "value": 3944287
+      },
+      {
+       "key": "20261211",
+       "value": 2903047
+      },
+      {
+       "key": "20261212",
+       "value": 3514004
+      },
+      {
+       "key": "20261213",
+       "value": 4303394
+      },
+      {
+       "key": "20261214",
+       "value": 3741978
+      }
+     ],
+     "type": 2,
+     "vv_7d": "1480687528"
+    },
+    {
+     "cha_id": "1777450918919171",
+     "cha_name": "抖音精选app",
+     "cover_item": {
+      "uri": "douyin-admin-obj/6bfd00861f88a1df607cf39b02c714a1",
+      "url_list": [
+       "https://p11-sign.douyinpic.com/douyin-admin-obj/6bfd00861f88a1df607cf39b02c714a1~noop.jpeg?x-expires=1797408000&x-signature=KCijK1E3sPMEUecpVevZ0chtAWM%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/douyin-admin-obj/6bfd00861f88a1df607cf39b02c714a1~noop.jpeg?x-expires=1797408000&x-signature=maInwphXoj4x%2FsWRM9A6eKQQ2UQ%3D&from=2622231899",
+       "https://p9-sign.douyinpic.com/douyin-admin-obj/6bfd00861f88a1df607cf39b02c714a1~noop.jpeg?x-expires=1797408000&x-signature=UPrHuhpfuznMMp3yPNbVfdZQiYc%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "83554240",
+     "score_7d_list": [
+      {
+       "key": "20261209",
+       "value": 12084784
+      },
+      {
+       "key": "20261210",
+       "value": 12137896
+      },
+      {
+       "key": "20261211",
+       "value": 12074144
+      },
+      {
+       "key": "20261212",
+       "value": 12690259
+      },
+      {
+       "key": "20261213",
+       "value": 11553833
+      },
+      {
+       "key": "20261214",
+       "value": 11517781
+      },
+      {
+       "key": "20261208",
+       "value": 11495543
+      }
+     ],
+     "type": 2,
+     "vv_7d": "5482450961"
+    },
+    {
+     "cha_id": "7670164019096848393",
+     "cha_name": "libtv创作者成长计划",
+     "cover_item": {
+      "uri": "tos-cn-i-dy/262b4b458fd2480fb4d285d84869135d",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/262b4b458fd2480fb4d285d84869135d~noop.jpeg?x-expires=1797408000&x-signature=wCRKuLxFI2mj5CbHO%2Bm6buaqq2c%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/tos-cn-i-dy/262b4b458fd2480fb4d285d84869135d~noop.jpeg?x-expires=1797408000&x-signature=OthhrRrKMWxCLUzv795avRrANN0%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/tos-cn-i-dy/262b4b458fd2480fb4d285d84869135d~noop.jpeg?x-expires=1797408000&x-signature=3RPrqPY%2B7%2FALHAkzJL8s9xWWqJc%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "34917025",
+     "score_7d_list": [
+      {
+       "key": "20261214",
+       "value": 4401002
+      },
+      {
+       "key": "20261208",
+       "value": 3244780
+      },
+      {
+       "key": "20261209",
+       "value": 3480763
+      },
+      {
+       "key": "20261210",
+       "value": 7746186
+      },
+      {
+       "key": "20261211",
+       "value": 6211132
+      },
+      {
+       "key": "20261212",
+       "value": 5365899
+      },
+      {
+       "key": "20261213",
+       "value": 4467263
+      }
+     ],
+     "type": 1,
+     "vv_7d": "861735264"
+    },
+    {
+     "cha_id": "1741335147713540",
+     "cha_name": "甲亢哥",
+     "cover_item": {
+      "uri": "image-cut-tos/21e661eda07c5246b20804ae33de8b1e.jpg",
+      "url_list": [
+       "https://p11-sign.douyinpic.com/obj/image-cut-tos/21e661eda07c5246b20804ae33de8b1e.jpg?x-expires=1797408000&x-signature=Sh5F7YbN4BzAVJHmsnz0WjZ92UQ%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/21e661eda07c5246b20804ae33de8b1e.jpg?x-expires=1797408000&x-signature=R7lLpQspTj0CPZRDtPu0nWnDFu8%3D&from=2622231899",
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/21e661eda07c5246b20804ae33de8b1e.jpg?x-expires=1797408000&x-signature=6sPWm6gnA%2B21DoMOmzRBuRza358%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "22237169",
+     "score_7d_list": [
+      {
+       "key": "20261208",
+       "value": 7477304
+      },
+      {
+       "key": "20261209",
+       "value": 3708250
+      },
+      {
+       "key": "20261210",
+       "value": 2957362
+      },
+      {
+       "key": "20261211",
+       "value": 2921452
+      },
+      {
+       "key": "20261212",
+       "value": 2183326
+      },
+      {
+       "key": "20261213",
+       "value": 1782312
+      },
+      {
+       "key": "20261214",
+       "value": 1207163
+      }
+     ],
+     "type": 1,
+     "vv_7d": "1437722340"
+    },
+    {
+     "cha_id": "7393555425842432034",
+     "cha_name": "水豚噜噜",
+     "cover_item": {
+      "uri": "douyin-admin-obj/ec09c7e11a675815e92e8d8849c549ea",
+      "url_list": [
+       "https://p11-sign.douyinpic.com/douyin-admin-obj/ec09c7e11a675815e92e8d8849c549ea~noop.jpeg?x-expires=1797408000&x-signature=HKG8Z4ouEWBveEbKaWTksPa8HpM%3D&from=2622231899",
+       "https://p5-ex-gddgtc-sign.douyinpic.com/douyin-admin-obj/ec09c7e11a675815e92e8d8849c549ea~noop.jpeg?x-expires=1797408000&x-signature=Dc4vTwxXXCivOOSrjgCNNlvOkvs%3D&from=2622231899",
+       "https://p3-sign.douyinpic.com/douyin-admin-obj/ec09c7e11a675815e92e8d8849c549ea~noop.jpeg?x-expires=1797408000&x-signature=XnRay39Kk3T5R%2FrpmGk1B8I94oM%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "54550384",
+     "score_7d_list": [
+      {
+       "key": "20261212",
+       "value": 7184657
+      },
+      {
+       "key": "20261213",
+       "value": 7113059
+      },
+      {
+       "key": "20261214",
+       "value": 8573981
+      },
+      {
+       "key": "20261208",
+       "value": 8407010
+      },
+      {
+       "key": "20261209",
+       "value": 7848343
+      },
+      {
+       "key": "20261210",
+       "value": 8055349
+      },
+      {
+       "key": "20261211",
+       "value": 7367985
+      }
+     ],
+     "type": 2,
+     "vv_7d": "792279525"
+    }
+   ],
+   "audience_preference": {
+    "die_hard_fans_data": {
+     "ratio_data": [],
+     "tgi_data": []
+    },
+    "fans_data": {
+     "ratio_data": [],
+     "tgi_data": []
+    },
+    "total_data": {
+     "ratio_data": [
+      {
+       "key": "随拍",
+       "second_tag_data": [
+        {
+         "key": "生活随拍",
+         "value": 1
+        }
+       ],
+       "value": 1
+      }
+     ],
+     "tgi_data": [
+      {
+       "key": "随拍",
+       "value": 2445.0287392995624
+      }
+     ]
+    }
+   },
+   "audience_search_most_keywords": [
+    {
+     "keywords": "儿歌",
+     "query_7d_list": [
+      {
+       "key": "20261212",
+       "value": 294691
+      },
+      {
+       "key": "20261213",
+       "value": 286878
+      },
+      {
+       "key": "20261214",
+       "value": 261075
+      },
+      {
+       "key": "20261208",
+       "value": 257779
+      },
+      {
+       "key": "20261209",
+       "value": 256452
+      },
+      {
+       "key": "20261210",
+       "value": 255803
+      },
+      {
+       "key": "20261211",
+       "value": 270035
+      }
+     ],
+     "query_cnt_7d": "1882713"
+    },
+    {
+     "keywords": "消费券用券好物",
+     "query_7d_list": [
+      {
+       "key": "20261208",
+       "value": 1367392
+      },
+      {
+       "key": "20261209",
+       "value": 1180090
+      },
+      {
+       "key": "20261210",
+       "value": 1915143
+      },
+      {
+       "key": "20261211",
+       "value": 2087420
+      },
+      {
+       "key": "20261212",
+       "value": 7306612
+      },
+      {
+       "key": "20261213",
+       "value": 2798688
+      },
+      {
+       "key": "20261214",
+       "value": 2224237
+      }
+     ],
+     "query_cnt_7d": "18879582"
+    },
+    {
+     "keywords": "wtt香港总决赛",
+     "query_7d_list": [
+      {
+       "key": "20261211",
+       "value": 442473
+      },
+      {
+       "key": "20261212",
+       "value": 576688
+      },
+      {
+       "key": "20261213",
+       "value": 589463
+      },
+      {
+       "key": "20261214",
+       "value": 55552
+      },
+      {
+       "key": "20261208",
+       "value": 25482
+      },
+      {
+       "key": "20261209",
+       "value": 238985
+      },
+      {
+       "key": "20261210",
+       "value": 222283
+      }
+     ],
+     "query_cnt_7d": "2150926"
+    },
+    {
+     "keywords": "吴克群被罚引起全网声援",
+     "query_7d_list": [
+      {
+       "key": "20261212",
+       "value": 283927
+      },
+      {
+       "key": "20261213",
+       "value": 1922188
+      },
+      {
+       "key": "20261214",
+       "value": 29338
+      }
+     ],
+     "query_cnt_7d": "2235453"
+    },
+    {
+     "keywords": "鞋子",
+     "query_7d_list": [
+      {
+       "key": "20261211",
+       "value": 527783
+      },
+      {
+       "key": "20261212",
+       "value": 605887
+      },
+      {
+       "key": "20261213",
+       "value": 620480
+      },
+      {
+       "key": "20261214",
+       "value": 641003
+      },
+      {
+       "key": "20261208",
+       "value": 542617
+      },
+      {
+       "key": "20261209",
+       "value": 554006
+      },
+      {
+       "key": "20261210",
+       "value": 525233
+      }
+     ],
+     "query_cnt_7d": "4017009"
+    },
+    {
+     "keywords": "卤鹅哥",
+     "query_7d_list": [
+      {
+       "key": "20261214",
+       "value": 687019
+      },
+      {
+       "key": "20261208",
+       "value": 335166
+      },
+      {
+       "key": "20261209",
+       "value": 135030
+      },
+      {
+       "key": "20261210",
+       "value": 88188
+      },
+      {
+       "key": "20261211",
+       "value": 94945
+      },
+      {
+       "key": "20261212",
+       "value": 288904
+      },
+      {
+       "key": "20261213",
+       "value": 275408
+      }
+     ],
+     "query_cnt_7d": "1904660"
+    },
+    {
+     "keywords": "消费券",
+     "query_7d_list": [
+      {
+       "key": "20261211",
+       "value": 5305510
+      },
+      {
+       "key": "20261212",
+       "value": 5633310
+      },
+      {
+       "key": "20261213",
+       "value": 4985089
+      },
+      {
+       "key": "20261214",
+       "value": 1716125
+      },
+      {
+       "key": "20261208",
+       "value": 2990548
+      },
+      {
+       "key": "20261209",
+       "value": 3778370
+      },
+      {
+       "key": "20261210",
+       "value": 4467696
+      }
+     ],
+     "query_cnt_7d": "28876648"
+    },
+    {
+     "keywords": "裤子",
+     "query_7d_list": [
+      {
+       "key": "20261209",
+       "value": 1561420
+      },
+      {
+       "key": "20261210",
+       "value": 1606208
+      },
+      {
+       "key": "20261211",
+       "value": 1571180
+      },
+      {
+       "key": "20261212",
+       "value": 1787943
+      },
+      {
+       "key": "20261213",
+       "value": 1899797
+      },
+      {
+       "key": "20261214",
+       "value": 1654972
+      },
+      {
+       "key": "20261208",
+       "value": 1425620
+      }
+     ],
+     "query_cnt_7d": "11507140"
+    },
+    {
+     "keywords": "牛仔裤",
+     "query_7d_list": [
+      {
+       "key": "20261214",
+       "value": 394808
+      },
+      {
+       "key": "20261208",
+       "value": 365823
+      },
+      {
+       "key": "20261209",
+       "value": 377275
+      },
+      {
+       "key": "20261210",
+       "value": 374261
+      },
+      {
+       "key": "20261211",
+       "value": 375354
+      },
+      {
+       "key": "20261212",
+       "value": 437136
+      },
+      {
+       "key": "20261213",
+       "value": 442940
+      }
+     ],
+     "query_cnt_7d": "2767597"
+    },
+    {
+     "keywords": "围巾",
+     "query_7d_list": [
+      {
+       "key": "20261210",
+       "value": 326700
+      },
+      {
+       "key": "20261211",
+       "value": 348108
+      },
+      {
+       "key": "20261212",
+       "value": 456854
+      },
+      {
+       "key": "20261213",
+       "value": 466610
+      },
+      {
+       "key": "20261214",
+       "value": 445265
+      },
+      {
+       "key": "20261208",
+       "value": 333066
+      },
+      {
+       "key": "20261209",
+       "value": 350518
+      }
+     ],
+     "query_cnt_7d": "2727121"
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  }
+ },
+ "page_text": {
+  "audience": "作品发布 首页 内容管理 数据中心 收入变现 创作服务 首页 AI分身 随变 世界书 造世界 AI工坊 685 数据指标说明 内容管理 02:32 12/09 收盘：又弱，又窄 现在不缺方向，缺的是宽度#股票 #个人炒股日记 2026年12月09日 17:36 作品状态正常 总览 流量分析 观众分析 评论热词 评论管理 观众数据 导出 涨粉量 2 涨粉率 0.10 % 脱粉量 0 脱粉率 0.00 % 不感兴趣量 0 不感兴趣率 0.00 % 涨粉量趋势 累计 新增 每天 每小时 性别分布 年龄分布 地域分布 地区 占比 广东 12.69% 江苏 12.47% 浙江 11.15% 湖北 7.67% 四川 6.24% 上海 5.19% 安徽 4.58% 陕西 4.19% 湖南 4.14% 河南 4.03% 山东 3.70% 江西 3.09% 福建 2.70% 河北 2.43% 山西 2.15% 重庆 2.04% 辽宁 1.43% 云南 1.43% 内蒙古 1.27% 黑龙江 1.16% 甘肃 1.10% 贵州 1.05% 广西 0.88% 天津 0.72% 海南 0.55% 北京 0.44% 新疆 0.44% 吉林 0.39% 宁夏 0.22% 西藏 0.22% 台湾 0.11% 青海 0.11% 受众兴趣分布 兴趣 占比 随拍 100.00% 受众关注热词 兴趣 热度 儿歌 188.3万 消费券用券好物 1888.0万 wtt香港总决赛 215.1万 吴克群被罚引起全网声援 223.5万 鞋子 401.7万 卤鹅哥 190.5万 消费券 2887.7万 裤子 1150.7万 牛仔裤 276.8万 围巾 272.7万 活跃分布"
+ }
+}

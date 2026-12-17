@@ -1,0 +1,471 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.680s",
+  "items": [
+    {
+      "id": "conclusion",
+      "path": "D:/今日头条/recap_1215/audio/conclusion.mp3",
+      "bytes": 146328,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "12月15日收盘复盘。|一句话：|缩量、分化，|情绪退潮，|指数没大跌，|但赚钱效应明显变差。",
+      "original_text": "12月15日收盘复盘。|一句话：|缩量、分化，|情绪退潮，|指数没大跌，|但赚钱效应明显变差。",
+      "duration_sec": 9.08,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 9.08,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 8.58,
+      "tail_pad_sec": 0.5,
+      "boundaries": [
+        {
+          "text": "12月15日收盘复盘。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.61
+        },
+        {
+          "text": "一句话：",
+          "offset_sec": 2.04,
+          "duration_sec": 0.84
+        },
+        {
+          "text": "缩量、分化，",
+          "offset_sec": 2.88,
+          "duration_sec": 1.24
+        },
+        {
+          "text": "情绪退潮，",
+          "offset_sec": 4.12,
+          "duration_sec": 1.1
+        },
+        {
+          "text": "指数没大跌，",
+          "offset_sec": 5.28,
+          "duration_sec": 1.0
+        },
+        {
+          "text": "但赚钱效应明显变差。",
+          "offset_sec": 6.28,
+          "duration_sec": 2.3
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "path": "D:/今日头条/recap_1215/audio/index.mp3",
+      "bytes": 182273,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "上证指数收在3627点，|跌0.14%，|创业板涨0.28%，|科创100涨了1.47%，|而上证50跌了0.63%。",
+      "original_text": "上证指数收在3627点，|跌0.14%，|创业板涨0.28%，|科创100涨了1.47%，|而上证50跌了0.63%。",
+      "duration_sec": 11.32,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 11.32,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 10.82,
+      "tail_pad_sec": 0.5,
+      "boundaries": [
+        {
+          "text": "上证指数收在3627点，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.08
+        },
+        {
+          "text": "跌0.14%，",
+          "offset_sec": 2.08,
+          "duration_sec": 1.6
+        },
+        {
+          "text": "创业板涨0.28%，",
+          "offset_sec": 3.68,
+          "duration_sec": 1.88
+        },
+        {
+          "text": "科创100涨了1.47%，",
+          "offset_sec": 5.56,
+          "duration_sec": 2.28
+        },
+        {
+          "text": "而上证50跌了0.63%。",
+          "offset_sec": 7.84,
+          "duration_sec": 2.98
+        }
+      ]
+    },
+    {
+      "id": "divergence",
+      "path": "D:/今日头条/recap_1215/audio/divergence.mp3",
+      "bytes": 58139,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "大盘弱，小盘和科技强，|分化很明显。",
+      "original_text": "大盘弱，小盘和科技强，|分化很明显。",
+      "duration_sec": 3.56,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 3.56,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 3.3,
+      "tail_pad_sec": 0.26,
+      "boundaries": [
+        {
+          "text": "大盘弱，小盘和科技强，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.0
+        },
+        {
+          "text": "分化很明显。",
+          "offset_sec": 2.0,
+          "duration_sec": 1.3
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "path": "D:/今日头条/recap_1215/audio/volume.mp3",
+      "bytes": 156777,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "成交额1.35万亿，|比昨天少了近1400亿，|比前五日均量低了将近14%，|说明资金没有放量进攻的意思。",
+      "original_text": "成交额1.35万亿，|比昨天少了近1400亿，|比前五日均量低了将近14%，|说明资金没有放量进攻的意思。",
+      "duration_sec": 9.72,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 9.72,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 9.06,
+      "tail_pad_sec": 0.66,
+      "boundaries": [
+        {
+          "text": "成交额1.35万亿，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.48
+        },
+        {
+          "text": "比昨天少了近1400亿，",
+          "offset_sec": 1.48,
+          "duration_sec": 1.84
+        },
+        {
+          "text": "比前五日均量低了将近14%，",
+          "offset_sec": 3.32,
+          "duration_sec": 3.14
+        },
+        {
+          "text": "说明资金没有放量进攻的意思。",
+          "offset_sec": 6.48,
+          "duration_sec": 2.58
+        }
+      ]
+    },
+    {
+      "id": "sentiment",
+      "path": "D:/今日头条/recap_1215/audio/sentiment.mp3",
+      "bytes": 188124,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "再看情绪。|上涨2000多家，|下跌3000多家，|跌停从昨天的16家|增加到42家，|最高连板从6板降到3板，|炸板率34%。",
+      "original_text": "再看情绪。|上涨2000多家，|下跌3000多家，|跌停从昨天的16家|增加到42家，|最高连板从6板降到3板，|炸板率34%。",
+      "duration_sec": 11.68,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 11.68,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 11.38,
+      "tail_pad_sec": 0.3,
+      "boundaries": [
+        {
+          "text": "再看情绪。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.06
+        },
+        {
+          "text": "上涨2000多家，",
+          "offset_sec": 1.32,
+          "duration_sec": 1.16
+        },
+        {
+          "text": "下跌3000多家，",
+          "offset_sec": 2.48,
+          "duration_sec": 1.42
+        },
+        {
+          "text": "跌停从昨天的16家",
+          "offset_sec": 3.96,
+          "duration_sec": 1.68
+        },
+        {
+          "text": "增加到42家，",
+          "offset_sec": 5.64,
+          "duration_sec": 1.46
+        },
+        {
+          "text": "最高连板从6板降到3板，",
+          "offset_sec": 7.16,
+          "duration_sec": 2.48
+        },
+        {
+          "text": "炸板率34%。",
+          "offset_sec": 9.64,
+          "duration_sec": 1.74
+        }
+      ]
+    },
+    {
+      "id": "premium",
+      "path": "D:/今日头条/recap_1215/audio/premium.mp3",
+      "bytes": 138805,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天涨停的股票|今天平均还涨了3%多，|说明只有最强的那批票还有溢价，|其他的都在退潮。",
+      "original_text": "昨天涨停的股票|今天平均还涨了3%多，|说明只有最强的那批票还有溢价，|其他的都在退潮。",
+      "duration_sec": 8.6,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.6,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 8.14,
+      "tail_pad_sec": 0.46,
+      "boundaries": [
+        {
+          "text": "昨天涨停的股票",
+          "offset_sec": 0.0,
+          "duration_sec": 1.12
+        },
+        {
+          "text": "今天平均还涨了3%多，",
+          "offset_sec": 1.12,
+          "duration_sec": 2.3
+        },
+        {
+          "text": "说明只有最强的那批票还有溢价，",
+          "offset_sec": 3.64,
+          "duration_sec": 2.84
+        },
+        {
+          "text": "其他的都在退潮。",
+          "offset_sec": 6.48,
+          "duration_sec": 1.66
+        }
+      ]
+    },
+    {
+      "id": "robot",
+      "path": "D:/今日头条/recap_1215/audio/robot.mp3",
+      "bytes": 235354,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "撑住市场的是两条线。|第一条是机器人，|空心杯电机涨了5.5%，|近五天累计涨超10%，|今天统计局公布，|11月工业机器人产量|同比增长17.2%，|算是给了催化。",
+      "original_text": "撑住市场的是两条线。|第一条是机器人，|空心杯电机涨了5.5%，|近五天累计涨超10%，|今天统计局公布，|11月工业机器人产量|同比增长17.2%，|算是给了催化。",
+      "duration_sec": 14.64,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 14.64,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 14.26,
+      "tail_pad_sec": 0.38,
+      "boundaries": [
+        {
+          "text": "撑住市场的是两条线。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.94
+        },
+        {
+          "text": "第一条是机器人，",
+          "offset_sec": 2.08,
+          "duration_sec": 1.54
+        },
+        {
+          "text": "空心杯电机涨了5.5%，",
+          "offset_sec": 3.64,
+          "duration_sec": 2.16
+        },
+        {
+          "text": "近五天累计涨超10%，",
+          "offset_sec": 5.8,
+          "duration_sec": 2.26
+        },
+        {
+          "text": "今天统计局公布，",
+          "offset_sec": 8.16,
+          "duration_sec": 1.28
+        },
+        {
+          "text": "11月工业机器人产量",
+          "offset_sec": 9.44,
+          "duration_sec": 1.56
+        },
+        {
+          "text": "同比增长17.2%，",
+          "offset_sec": 11.0,
+          "duration_sec": 2.08
+        },
+        {
+          "text": "算是给了催化。",
+          "offset_sec": 13.08,
+          "duration_sec": 1.18
+        }
+      ]
+    },
+    {
+      "id": "semi",
+      "path": "D:/今日头条/recap_1215/audio/semi.mp3",
+      "bytes": 232010,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "第二条是半导体设备，|涨了3.5%。|有意思的是，|隔夜费城半导体大跌3.1%，|A股半导体设备却逆势上涨，|说明资金交易的是国产替代，|不是跟着外盘走。",
+      "original_text": "第二条是半导体设备，|涨了3.5%。|有意思的是，|隔夜费城半导体大跌3.1%，|A股半导体设备却逆势上涨，|说明资金交易的是国产替代，|不是跟着外盘走。",
+      "duration_sec": 14.44,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 14.44,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 13.94,
+      "tail_pad_sec": 0.5,
+      "boundaries": [
+        {
+          "text": "第二条是半导体设备，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.88
+        },
+        {
+          "text": "涨了3.5%。",
+          "offset_sec": 1.88,
+          "duration_sec": 1.54
+        },
+        {
+          "text": "有意思的是，",
+          "offset_sec": 4.04,
+          "duration_sec": 0.96
+        },
+        {
+          "text": "隔夜费城半导体大跌3.1%，",
+          "offset_sec": 5.0,
+          "duration_sec": 2.96
+        },
+        {
+          "text": "A股半导体设备却逆势上涨，",
+          "offset_sec": 7.96,
+          "duration_sec": 2.46
+        },
+        {
+          "text": "说明资金交易的是国产替代，",
+          "offset_sec": 10.48,
+          "duration_sec": 2.0
+        },
+        {
+          "text": "不是跟着外盘走。",
+          "offset_sec": 12.48,
+          "duration_sec": 1.46
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "path": "D:/今日头条/recap_1215/audio/levels.mp3",
+      "bytes": 117071,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "明天看上证两个位置：|上方3636附近是十日线压力，|下方3602是二十日线支撑。",
+      "original_text": "明天看上证两个位置：|上方3636附近是十日线压力，|下方3602是二十日线支撑。",
+      "duration_sec": 7.24,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.24,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.02,
+      "tail_pad_sec": 0.22,
+      "boundaries": [
+        {
+          "text": "明天看上证两个位置：",
+          "offset_sec": -0.0,
+          "duration_sec": 1.52
+        },
+        {
+          "text": "上方3636附近是十日线压力，",
+          "offset_sec": 1.52,
+          "duration_sec": 2.82
+        },
+        {
+          "text": "下方3602是二十日线支撑。",
+          "offset_sec": 4.36,
+          "duration_sec": 2.66
+        }
+      ]
+    },
+    {
+      "id": "scenarios",
+      "path": "D:/今日头条/recap_1215/audio/scenarios.mp3",
+      "bytes": 141731,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "放量站上压力位，|反弹延续；|在区间里震荡，|继续高低切换；|跌破3602，|情绪弱的话要小心。",
+      "original_text": "放量站上压力位，|反弹延续；|在区间里震荡，|继续高低切换；|跌破3602，|情绪弱的话要小心。",
+      "duration_sec": 8.8,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.8,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 8.54,
+      "tail_pad_sec": 0.26,
+      "boundaries": [
+        {
+          "text": "放量站上压力位，",
+          "offset_sec": -0.0,
+          "duration_sec": 1.44
+        },
+        {
+          "text": "反弹延续；",
+          "offset_sec": 1.44,
+          "duration_sec": 1.06
+        },
+        {
+          "text": "在区间里震荡，",
+          "offset_sec": 2.72,
+          "duration_sec": 1.08
+        },
+        {
+          "text": "继续高低切换；",
+          "offset_sec": 3.8,
+          "duration_sec": 1.46
+        },
+        {
+          "text": "跌破3602，",
+          "offset_sec": 5.28,
+          "duration_sec": 1.36
+        },
+        {
+          "text": "情绪弱的话要小心。",
+          "offset_sec": 6.64,
+          "duration_sec": 1.9
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "path": "D:/今日头条/recap_1215/audio/cta.mp3",
+      "bytes": 79037,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "你觉得这轮机器人和半导体，是接力|还是见顶？|评论区聊聊。",
+      "original_text": "你觉得这轮机器人和半导体，是接力|还是见顶？|评论区聊聊。",
+      "duration_sec": 4.87,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 4.87,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.01,
+      "tail_pad_sec": 0.0,
+      "boundaries": [
+        {
+          "text": "你觉得这轮机器人和半导体，是接力",
+          "offset_sec": 0.0,
+          "duration_sec": 2.96
+        },
+        {
+          "text": "还是见顶？",
+          "offset_sec": 2.96,
+          "duration_sec": 1.02
+        },
+        {
+          "text": "评论区聊聊。",
+          "offset_sec": 4.28,
+          "duration_sec": 0.73
+        }
+      ]
+    }
+  ]
+}

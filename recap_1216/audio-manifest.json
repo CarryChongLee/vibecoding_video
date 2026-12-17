@@ -1,0 +1,382 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.240s",
+  "items": [
+    {
+      "id": "hook",
+      "path": "D:/今日头条/recap_1216/audio/hook.mp3",
+      "bytes": 133372,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "放量1.4万亿，|近3700只股票在跌。|今天收盘，|我的第一反应是：|这不像普涨。",
+      "original_text": "放量1.4万亿，|近3700只股票在跌。|今天收盘，|我的第一反应是：|这不像普涨。",
+      "duration_sec": 8.28,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.28,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.598,
+      "tail_pad_sec": 0.682,
+      "boundaries": [
+        {
+          "text": "放量1.4万亿，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.358
+        },
+        {
+          "text": "近3700只股票在跌。",
+          "offset_sec": 1.704,
+          "duration_sec": 2.094
+        },
+        {
+          "text": "今天收盘，",
+          "offset_sec": 4.299,
+          "duration_sec": 0.864
+        },
+        {
+          "text": "我的第一反应是：",
+          "offset_sec": 5.344,
+          "duration_sec": 1.643
+        },
+        {
+          "text": "这不像普涨。",
+          "offset_sec": 6.987,
+          "duration_sec": 0.611
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "path": "D:/今日头条/recap_1216/audio/index.mp3",
+      "bytes": 118325,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "先看指数。|上证收3622，|跌0.15%，|创业板涨1.29%。",
+      "original_text": "先看指数。|上证收3622，|跌0.15%，|创业板涨1.29%。",
+      "duration_sec": 7.324,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.32,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.795,
+      "tail_pad_sec": 0.525,
+      "boundaries": [
+        {
+          "text": "先看指数。",
+          "offset_sec": 0.0,
+          "duration_sec": 0.896
+        },
+        {
+          "text": "上证收3622，",
+          "offset_sec": 1.34,
+          "duration_sec": 1.955
+        },
+        {
+          "text": "跌0.15%，",
+          "offset_sec": 3.44,
+          "duration_sec": 1.178
+        },
+        {
+          "text": "创业板涨1.29%。",
+          "offset_sec": 4.906,
+          "duration_sec": 1.889
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "path": "D:/今日头条/recap_1216/audio/volume.mp3",
+      "bytes": 160957,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "成交额1.4万亿，|比昨天多了500亿，|但还是低于五日均量。|权重和科技硬件把指数撑住了，|个股在退。",
+      "original_text": "成交额1.4万亿，|比昨天多了500亿，|但还是低于五日均量。|权重和科技硬件把指数撑住了，|个股在退。",
+      "duration_sec": 9.994,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 9.99,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 9.355,
+      "tail_pad_sec": 0.635,
+      "boundaries": [
+        {
+          "text": "成交额1.4万亿，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.577
+        },
+        {
+          "text": "比昨天多了500亿，",
+          "offset_sec": 1.784,
+          "duration_sec": 1.336
+        },
+        {
+          "text": "但还是低于五日均量。",
+          "offset_sec": 3.351,
+          "duration_sec": 1.75
+        },
+        {
+          "text": "权重和科技硬件把指数撑住了，",
+          "offset_sec": 5.678,
+          "duration_sec": 2.552
+        },
+        {
+          "text": "个股在退。",
+          "offset_sec": 8.454,
+          "duration_sec": 0.901
+        }
+      ]
+    },
+    {
+      "id": "breadth",
+      "path": "D:/今日头条/recap_1216/audio/breadth.mp3",
+      "bytes": 93247,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "再看情绪。|上涨1416家，|下跌3699家。",
+      "original_text": "再看情绪。|上涨1416家，|下跌3699家。",
+      "duration_sec": 5.762,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.76,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.228,
+      "tail_pad_sec": 0.532,
+      "boundaries": [
+        {
+          "text": "再看情绪。",
+          "offset_sec": 0.0,
+          "duration_sec": 0.942
+        },
+        {
+          "text": "上涨1416家，",
+          "offset_sec": 1.344,
+          "duration_sec": 1.869
+        },
+        {
+          "text": "下跌3699家。",
+          "offset_sec": 3.303,
+          "duration_sec": 1.925
+        }
+      ]
+    },
+    {
+      "id": "sentiment",
+      "path": "D:/今日头条/recap_1216/audio/sentiment.mp3",
+      "bytes": 276732,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天涨停的股票，|今天平均溢价转负，|胜率只有38%，|最高连板只有3板，|创新低的个股从42只增加到74只。|这几个数放在一起，|就是退潮第二天，|别把修复想得太早。",
+      "original_text": "昨天涨停的股票，|今天平均溢价转负，|胜率只有38%，|最高连板只有3板，|创新低的个股从42只增加到74只。|这几个数放在一起，|就是退潮第二天，|别把修复想得太早。",
+      "duration_sec": 17.227,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 17.23,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 16.506,
+      "tail_pad_sec": 0.724,
+      "boundaries": [
+        {
+          "text": "昨天涨停的股票，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.24
+        },
+        {
+          "text": "今天平均溢价转负，",
+          "offset_sec": 1.371,
+          "duration_sec": 1.908
+        },
+        {
+          "text": "胜率只有38%，",
+          "offset_sec": 3.493,
+          "duration_sec": 1.592
+        },
+        {
+          "text": "最高连板只有3板，",
+          "offset_sec": 5.376,
+          "duration_sec": 1.611
+        },
+        {
+          "text": "创新低的个股从42只增加到74只。",
+          "offset_sec": 7.38,
+          "duration_sec": 3.605
+        },
+        {
+          "text": "这几个数放在一起，",
+          "offset_sec": 11.535,
+          "duration_sec": 1.399
+        },
+        {
+          "text": "就是退潮第二天，",
+          "offset_sec": 13.115,
+          "duration_sec": 1.439
+        },
+        {
+          "text": "别把修复想得太早。",
+          "offset_sec": 14.792,
+          "duration_sec": 1.714
+        }
+      ]
+    },
+    {
+      "id": "sectors",
+      "path": "D:/今日头条/recap_1216/audio/sectors.mp3",
+      "bytes": 245385,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "板块上，124个二级行业只有14个收红。|科技硬件和资源在抱团，|消费全线杀跌，|红利防御也失效了。|所以我最怕的错觉，|是把创业板反弹当成全面回暖。",
+      "original_text": "板块上，124个二级行业只有14个收红。|科技硬件和资源在抱团，|消费全线杀跌，|红利防御也失效了。|所以我最怕的错觉，|是把创业板反弹当成全面回暖。",
+      "duration_sec": 15.26,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 15.26,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 14.529,
+      "tail_pad_sec": 0.731,
+      "boundaries": [
+        {
+          "text": "板块上，124个二级行业只有14个收红。",
+          "offset_sec": -0.0,
+          "duration_sec": 3.766
+        },
+        {
+          "text": "科技硬件和资源在抱团，",
+          "offset_sec": 4.2,
+          "duration_sec": 1.933
+        },
+        {
+          "text": "消费全线杀跌，",
+          "offset_sec": 6.321,
+          "duration_sec": 1.491
+        },
+        {
+          "text": "红利防御也失效了。",
+          "offset_sec": 7.987,
+          "duration_sec": 1.666
+        },
+        {
+          "text": "所以我最怕的错觉，",
+          "offset_sec": 10.216,
+          "duration_sec": 1.484
+        },
+        {
+          "text": "是把创业板反弹当成全面回暖。",
+          "offset_sec": 11.826,
+          "duration_sec": 2.703
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "path": "D:/今日头条/recap_1216/audio/checklist.mp3",
+      "bytes": 216545,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "明天我只盯三个确认：|量能能不能回到1.5万亿；|跌停能不能继续减少；|上证能不能收复十日线3632。|三个没确认之前，|我只把它当结构性抱团。",
+      "original_text": "明天我只盯三个确认：|量能能不能回到1.5万亿；|跌停能不能继续减少；|上证能不能收复十日线3632。|三个没确认之前，|我只把它当结构性抱团。",
+      "duration_sec": 13.459,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 13.46,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 13.058,
+      "tail_pad_sec": 0.402,
+      "boundaries": [
+        {
+          "text": "明天我只盯三个确认：",
+          "offset_sec": 0.0,
+          "duration_sec": 2.073
+        },
+        {
+          "text": "量能能不能回到1.5万亿；",
+          "offset_sec": 2.073,
+          "duration_sec": 1.771
+        },
+        {
+          "text": "跌停能不能继续减少；",
+          "offset_sec": 4.294,
+          "duration_sec": 1.699
+        },
+        {
+          "text": "上证能不能收复十日线3632。",
+          "offset_sec": 6.34,
+          "duration_sec": 2.783
+        },
+        {
+          "text": "三个没确认之前，",
+          "offset_sec": 9.664,
+          "duration_sec": 1.351
+        },
+        {
+          "text": "我只把它当结构性抱团。",
+          "offset_sec": 11.158,
+          "duration_sec": 1.9
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "path": "D:/今日头条/recap_1216/audio/risk.mp3",
+      "bytes": 188124,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "如果上证跌破二十日线3603，|跌停又回到30家以上，|我的纪律是先控制回撤。|这只是我自己的预案，|不是说市场一定这样。",
+      "original_text": "如果上证跌破二十日线3603，|跌停又回到30家以上，|我的纪律是先控制回撤。|这只是我自己的预案，|不是说市场一定这样。",
+      "duration_sec": 11.683,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 11.68,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 11.055,
+      "tail_pad_sec": 0.625,
+      "boundaries": [
+        {
+          "text": "如果上证跌破二十日线3603，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.915
+        },
+        {
+          "text": "跌停又回到30家以上，",
+          "offset_sec": 3.23,
+          "duration_sec": 1.904
+        },
+        {
+          "text": "我的纪律是先控制回撤。",
+          "offset_sec": 5.37,
+          "duration_sec": 2.044
+        },
+        {
+          "text": "这只是我自己的预案，",
+          "offset_sec": 7.907,
+          "duration_sec": 1.38
+        },
+        {
+          "text": "不是说市场一定这样。",
+          "offset_sec": 9.546,
+          "duration_sec": 1.509
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "path": "D:/今日头条/recap_1216/audio/cta.mp3",
+      "bytes": 69006,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "你觉得今天是退潮第二天，|还是反弹前的最后一杀？",
+      "original_text": "你觉得今天是退潮第二天，|还是反弹前的最后一杀？",
+      "duration_sec": 4.251,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 4.25,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 4.405,
+      "tail_pad_sec": 0.0,
+      "boundaries": [
+        {
+          "text": "你觉得今天是退潮第二天，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.918
+        },
+        {
+          "text": "还是反弹前的最后一杀？",
+          "offset_sec": 2.087,
+          "duration_sec": 2.318
+        }
+      ]
+    }
+  ]
+}

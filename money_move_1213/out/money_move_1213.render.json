@@ -1,0 +1,42 @@
+{
+ "version": "2.0.0",
+ "profile": "balanced",
+ "quality": "1080p",
+ "fps": 30,
+ "size": [
+  1080,
+  1920
+ ],
+ "viewport": [
+  1080,
+  1920
+ ],
+ "scale": 1,
+ "shutter": 0,
+ "samples": 1,
+ "adaptive_samples": false,
+ "motion_hold_px": null,
+ "shutter_scenes": null,
+ "shutter_frames": 0,
+ "motion_holds": 0,
+ "shot_mode": "png-fast",
+ "shutter_flush_bytes": null,
+ "shutter_flushes": null,
+ "shutter_peak_bytes": null,
+ "parallel": "browsers",
+ "workers": 4,
+ "crf": 18,
+ "preset": "medium",
+ "frames": 2104,
+ "rendered": 2104,
+ "captures": 2104,
+ "still_frames": 0,
+ "frame_retries": 0,
+ "audio": "audio/narration-full.mp3",
+ "seconds": {
+  "capture": 121.89,
+  "integrate": 0,
+  "total": 261.43
+ },
+ "preview": false
+}

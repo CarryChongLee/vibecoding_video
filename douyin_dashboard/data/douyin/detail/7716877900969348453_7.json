@@ -1,0 +1,1779 @@
+{
+ "work_id": "7716877900969348453",
+ "age_target": 7,
+ "age_actual": 8,
+ "captured_at": "2026-12-16 10:10:58",
+ "publish_time": "2026-12-08 18:27:29",
+ "title": "个人炒股日记 普涨，但没有量 卖方消失，买方没回#个人炒股日记",
+ "duration_text": "02:47",
+ "publish_text": "2026年12月08日 18:27",
+ "source_url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7716877900969348453",
+ "raw_urls": {
+  "chapter": "/janus/douyin/creator/data/item/chapter",
+  "play_source": "/janus/douyin/creator/data/item/play/source",
+  "retain": "/janus/douyin/creator/data/realtime/analysis/data_center",
+  "search_keyword": "/janus/douyin/creator/data/item_analysis/search/keyword",
+  "bullet": "/janus/douyin/creator/bff/data/bullet/analysis/v2",
+  "metrics_trend": "/janus/douyin/creator/data/item_analysis/metrics_trend",
+  "other": "/janus/douyin/creator/data/fans/item/portrait"
+ },
+ "raw": {
+  "chapter": {
+   "chapter_info": {},
+   "chapter_top_data": [],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "play_source": {
+   "play_source": [
+    {
+     "app_id": 1128,
+     "history_difference": 0.006281104216322442,
+     "key": "homepage_hot",
+     "value": 0.9911374430788816
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0008429498975808566,
+     "key": "message",
+     "value": 0.002546148949713558
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0006064330494171496,
+     "key": "other",
+     "value": 0.0027909709641090927
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 2.3876673056791967e-05,
+     "key": "fresh",
+     "value": 9.792880575821377e-05
+    },
+    {
+     "app_id": 568863,
+     "history_difference": 3.5815009585187985e-05,
+     "key": "yumme_vv_all",
+     "value": 0.00014689320863732068
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0030973846424194634,
+     "key": "homepage",
+     "value": 0.002937864172746413
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.00037147172027263196,
+     "key": "search",
+     "value": 0.00014689320863732068
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0017294978387205392,
+     "key": "familiar",
+     "value": 0.00019585761151642755
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "retain": {
+   "analysis_trend": {
+    "current_item": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:02",
+      "value": 0.7032
+     },
+     {
+      "key": "00:04",
+      "value": 0.5142
+     },
+     {
+      "key": "00:06",
+      "value": 0.4549
+     },
+     {
+      "key": "00:08",
+      "value": 0.4214
+     },
+     {
+      "key": "00:10",
+      "value": 0.3984
+     },
+     {
+      "key": "00:12",
+      "value": 0.3722
+     },
+     {
+      "key": "00:14",
+      "value": 0.351
+     },
+     {
+      "key": "00:16",
+      "value": 0.334
+     },
+     {
+      "key": "00:18",
+      "value": 0.3078
+     },
+     {
+      "key": "00:20",
+      "value": 0.2921
+     },
+     {
+      "key": "00:22",
+      "value": 0.2789
+     },
+     {
+      "key": "00:24",
+      "value": 0.2674
+     },
+     {
+      "key": "00:26",
+      "value": 0.2592
+     },
+     {
+      "key": "00:28",
+      "value": 0.252
+     },
+     {
+      "key": "00:30",
+      "value": 0.243
+     },
+     {
+      "key": "00:32",
+      "value": 0.2326
+     },
+     {
+      "key": "00:34",
+      "value": 0.2234
+     },
+     {
+      "key": "00:36",
+      "value": 0.2145
+     },
+     {
+      "key": "00:38",
+      "value": 0.209
+     },
+     {
+      "key": "00:40",
+      "value": 0.2041
+     },
+     {
+      "key": "00:42",
+      "value": 0.1989
+     },
+     {
+      "key": "00:44",
+      "value": 0.1846
+     },
+     {
+      "key": "00:46",
+      "value": 0.1766
+     },
+     {
+      "key": "00:48",
+      "value": 0.1711
+     },
+     {
+      "key": "00:50",
+      "value": 0.1654
+     },
+     {
+      "key": "00:52",
+      "value": 0.1612
+     },
+     {
+      "key": "00:54",
+      "value": 0.1545
+     },
+     {
+      "key": "00:56",
+      "value": 0.1488
+     },
+     {
+      "key": "00:58",
+      "value": 0.1418
+     },
+     {
+      "key": "01:00",
+      "value": 0.1355
+     },
+     {
+      "key": "01:02",
+      "value": 0.1309
+     },
+     {
+      "key": "01:04",
+      "value": 0.1251
+     },
+     {
+      "key": "01:06",
+      "value": 0.1197
+     },
+     {
+      "key": "01:08",
+      "value": 0.1149
+     },
+     {
+      "key": "01:10",
+      "value": 0.1088
+     },
+     {
+      "key": "01:12",
+      "value": 0.1054
+     },
+     {
+      "key": "01:14",
+      "value": 0.1012
+     },
+     {
+      "key": "01:16",
+      "value": 0.0975
+     },
+     {
+      "key": "01:18",
+      "value": 0.0942
+     },
+     {
+      "key": "01:20",
+      "value": 0.0917
+     },
+     {
+      "key": "01:22",
+      "value": 0.0895
+     },
+     {
+      "key": "01:24",
+      "value": 0.0876
+     },
+     {
+      "key": "01:26",
+      "value": 0.0849
+     },
+     {
+      "key": "01:28",
+      "value": 0.0818
+     },
+     {
+      "key": "01:30",
+      "value": 0.0794
+     },
+     {
+      "key": "01:32",
+      "value": 0.0771
+     },
+     {
+      "key": "01:34",
+      "value": 0.0755
+     },
+     {
+      "key": "01:36",
+      "value": 0.0726
+     },
+     {
+      "key": "01:38",
+      "value": 0.0691
+     },
+     {
+      "key": "01:40",
+      "value": 0.0664
+     },
+     {
+      "key": "01:42",
+      "value": 0.065
+     },
+     {
+      "key": "01:44",
+      "value": 0.063
+     },
+     {
+      "key": "01:46",
+      "value": 0.0616
+     },
+     {
+      "key": "01:48",
+      "value": 0.06
+     },
+     {
+      "key": "01:50",
+      "value": 0.0587
+     },
+     {
+      "key": "01:52",
+      "value": 0.0568
+     },
+     {
+      "key": "01:54",
+      "value": 0.0544
+     },
+     {
+      "key": "01:56",
+      "value": 0.0528
+     },
+     {
+      "key": "01:58",
+      "value": 0.0515
+     },
+     {
+      "key": "02:00",
+      "value": 0.0506
+     },
+     {
+      "key": "02:02",
+      "value": 0.0493
+     },
+     {
+      "key": "02:04",
+      "value": 0.0482
+     },
+     {
+      "key": "02:06",
+      "value": 0.0471
+     },
+     {
+      "key": "02:08",
+      "value": 0.0464
+     },
+     {
+      "key": "02:10",
+      "value": 0.0453
+     },
+     {
+      "key": "02:12",
+      "value": 0.0446
+     },
+     {
+      "key": "02:14",
+      "value": 0.0434
+     },
+     {
+      "key": "02:16",
+      "value": 0.0429
+     },
+     {
+      "key": "02:18",
+      "value": 0.0419
+     },
+     {
+      "key": "02:20",
+      "value": 0.0414
+     },
+     {
+      "key": "02:22",
+      "value": 0.0408
+     },
+     {
+      "key": "02:24",
+      "value": 0.0402
+     },
+     {
+      "key": "02:26",
+      "value": 0.0394
+     },
+     {
+      "key": "02:28",
+      "value": 0.0387
+     },
+     {
+      "key": "02:30",
+      "value": 0.0381
+     },
+     {
+      "key": "02:32",
+      "value": 0.0369
+     },
+     {
+      "key": "02:34",
+      "value": 0.0358
+     },
+     {
+      "key": "02:36",
+      "value": 0.035
+     },
+     {
+      "key": "02:38",
+      "value": 0.0339
+     },
+     {
+      "key": "02:40",
+      "value": 0.0326
+     },
+     {
+      "key": "02:42",
+      "value": 0.0308
+     },
+     {
+      "key": "02:44",
+      "value": 0.0294
+     },
+     {
+      "key": "02:46",
+      "value": 0.0284
+     },
+     {
+      "key": "02:47",
+      "value": 0
+     }
+    ],
+    "similar_author": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:02",
+      "value": 0.7613
+     },
+     {
+      "key": "00:04",
+      "value": 0.5955
+     },
+     {
+      "key": "00:06",
+      "value": 0.5072
+     },
+     {
+      "key": "00:08",
+      "value": 0.4646
+     },
+     {
+      "key": "00:10",
+      "value": 0.4323
+     },
+     {
+      "key": "00:12",
+      "value": 0.4075
+     },
+     {
+      "key": "00:14",
+      "value": 0.3895
+     },
+     {
+      "key": "00:16",
+      "value": 0.3724
+     },
+     {
+      "key": "00:18",
+      "value": 0.3587
+     },
+     {
+      "key": "00:20",
+      "value": 0.3484
+     },
+     {
+      "key": "00:22",
+      "value": 0.3385
+     },
+     {
+      "key": "00:24",
+      "value": 0.3286
+     },
+     {
+      "key": "00:26",
+      "value": 0.3205
+     },
+     {
+      "key": "00:28",
+      "value": 0.3131
+     },
+     {
+      "key": "00:30",
+      "value": 0.3064
+     },
+     {
+      "key": "00:32",
+      "value": 0.2999
+     },
+     {
+      "key": "00:34",
+      "value": 0.2936
+     },
+     {
+      "key": "00:36",
+      "value": 0.2881
+     },
+     {
+      "key": "00:38",
+      "value": 0.2833
+     },
+     {
+      "key": "00:40",
+      "value": 0.2787
+     },
+     {
+      "key": "00:42",
+      "value": 0.2737
+     },
+     {
+      "key": "00:44",
+      "value": 0.2665
+     },
+     {
+      "key": "00:46",
+      "value": 0.2609
+     },
+     {
+      "key": "00:48",
+      "value": 0.2554
+     },
+     {
+      "key": "00:50",
+      "value": 0.25
+     },
+     {
+      "key": "00:52",
+      "value": 0.2453
+     },
+     {
+      "key": "00:54",
+      "value": 0.2403
+     },
+     {
+      "key": "00:56",
+      "value": 0.236
+     },
+     {
+      "key": "00:58",
+      "value": 0.2322
+     },
+     {
+      "key": "01:00",
+      "value": 0.2287
+     },
+     {
+      "key": "01:02",
+      "value": 0.2249
+     },
+     {
+      "key": "01:04",
+      "value": 0.2208
+     },
+     {
+      "key": "01:06",
+      "value": 0.2165
+     },
+     {
+      "key": "01:08",
+      "value": 0.2126
+     },
+     {
+      "key": "01:10",
+      "value": 0.2089
+     },
+     {
+      "key": "01:12",
+      "value": 0.2055
+     },
+     {
+      "key": "01:14",
+      "value": 0.2026
+     },
+     {
+      "key": "01:16",
+      "value": 0.1998
+     },
+     {
+      "key": "01:18",
+      "value": 0.1974
+     },
+     {
+      "key": "01:20",
+      "value": 0.1951
+     },
+     {
+      "key": "01:22",
+      "value": 0.1927
+     },
+     {
+      "key": "01:24",
+      "value": 0.1903
+     },
+     {
+      "key": "01:26",
+      "value": 0.1876
+     },
+     {
+      "key": "01:28",
+      "value": 0.185
+     },
+     {
+      "key": "01:30",
+      "value": 0.1825
+     },
+     {
+      "key": "01:32",
+      "value": 0.1802
+     },
+     {
+      "key": "01:34",
+      "value": 0.1778
+     },
+     {
+      "key": "01:36",
+      "value": 0.1754
+     },
+     {
+      "key": "01:38",
+      "value": 0.1727
+     },
+     {
+      "key": "01:40",
+      "value": 0.1675
+     },
+     {
+      "key": "01:42",
+      "value": 0.161
+     },
+     {
+      "key": "01:44",
+      "value": 0.1558
+     },
+     {
+      "key": "01:46",
+      "value": 0.1515
+     },
+     {
+      "key": "01:48",
+      "value": 0.1477
+     },
+     {
+      "key": "01:50",
+      "value": 0.1444
+     },
+     {
+      "key": "01:52",
+      "value": 0.1413
+     },
+     {
+      "key": "01:54",
+      "value": 0.1386
+     },
+     {
+      "key": "01:56",
+      "value": 0.1362
+     },
+     {
+      "key": "01:58",
+      "value": 0.1338
+     },
+     {
+      "key": "02:00",
+      "value": 0.1316
+     },
+     {
+      "key": "02:02",
+      "value": 0.1295
+     },
+     {
+      "key": "02:04",
+      "value": 0.1275
+     },
+     {
+      "key": "02:06",
+      "value": 0.1256
+     },
+     {
+      "key": "02:08",
+      "value": 0.1238
+     },
+     {
+      "key": "02:10",
+      "value": 0.1222
+     },
+     {
+      "key": "02:12",
+      "value": 0.1206
+     },
+     {
+      "key": "02:14",
+      "value": 0.1191
+     },
+     {
+      "key": "02:16",
+      "value": 0.1176
+     },
+     {
+      "key": "02:18",
+      "value": 0.1161
+     },
+     {
+      "key": "02:20",
+      "value": 0.1147
+     },
+     {
+      "key": "02:22",
+      "value": 0.1132
+     },
+     {
+      "key": "02:24",
+      "value": 0.1116
+     },
+     {
+      "key": "02:26",
+      "value": 0.1101
+     },
+     {
+      "key": "02:28",
+      "value": 0.1084
+     },
+     {
+      "key": "02:30",
+      "value": 0.1069
+     },
+     {
+      "key": "02:32",
+      "value": 0.1054
+     },
+     {
+      "key": "02:34",
+      "value": 0.104
+     },
+     {
+      "key": "02:36",
+      "value": 0.1026
+     },
+     {
+      "key": "02:38",
+      "value": 0.1011
+     },
+     {
+      "key": "02:40",
+      "value": 0.0992
+     },
+     {
+      "key": "02:42",
+      "value": 0.096
+     },
+     {
+      "key": "02:44",
+      "value": 0.0925
+     },
+     {
+      "key": "02:46",
+      "value": 0.0872
+     },
+     {
+      "key": "02:47",
+      "value": 0
+     }
+    ]
+   },
+   "status_code": 0,
+   "status_msg": "",
+   "valley_list": {
+    "1": [
+     {
+      "end": "44",
+      "start": "42"
+     }
+    ],
+    "2": [
+     {
+      "end": "4",
+      "start": "2"
+     }
+    ]
+   },
+   "valley_related_items": {}
+  },
+  "search_keyword": {
+   "id": "7716877900969348453",
+   "inspire_search": [],
+   "show_from": [],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "bullet": {
+   "current_item": [
+    {
+     "key": "3",
+     "value": 0
+    },
+    {
+     "key": "9",
+     "value": 0
+    },
+    {
+     "key": "15",
+     "value": 0
+    },
+    {
+     "key": "21",
+     "value": 0
+    },
+    {
+     "key": "27",
+     "value": 0
+    },
+    {
+     "key": "33",
+     "value": 0
+    },
+    {
+     "key": "39",
+     "value": 0
+    },
+    {
+     "key": "45",
+     "value": 1
+    },
+    {
+     "key": "51",
+     "value": 0
+    },
+    {
+     "key": "57",
+     "value": 0
+    },
+    {
+     "key": "63",
+     "value": 0
+    },
+    {
+     "key": "69",
+     "value": 0
+    },
+    {
+     "key": "75",
+     "value": 0
+    },
+    {
+     "key": "81",
+     "value": 0
+    },
+    {
+     "key": "87",
+     "value": 0
+    },
+    {
+     "key": "93",
+     "value": 0
+    },
+    {
+     "key": "99",
+     "value": 0
+    },
+    {
+     "key": "105",
+     "value": 0
+    },
+    {
+     "key": "111",
+     "value": 0
+    },
+    {
+     "key": "117",
+     "value": 0
+    },
+    {
+     "key": "123",
+     "value": 0
+    },
+    {
+     "key": "129",
+     "value": 0
+    },
+    {
+     "key": "135",
+     "value": 0
+    },
+    {
+     "key": "141",
+     "value": 0
+    },
+    {
+     "key": "147",
+     "value": 0
+    },
+    {
+     "key": "153",
+     "value": 0
+    },
+    {
+     "key": "159",
+     "value": 0
+    },
+    {
+     "key": "165",
+     "value": 0
+    }
+   ],
+   "similar_author": [
+    {
+     "key": "3",
+     "value": 2
+    },
+    {
+     "key": "9",
+     "value": 2
+    },
+    {
+     "key": "15",
+     "value": 4
+    },
+    {
+     "key": "21",
+     "value": 2
+    },
+    {
+     "key": "27",
+     "value": 3
+    },
+    {
+     "key": "33",
+     "value": 2
+    },
+    {
+     "key": "39",
+     "value": 2
+    },
+    {
+     "key": "45",
+     "value": 5
+    },
+    {
+     "key": "51",
+     "value": 9
+    },
+    {
+     "key": "57",
+     "value": 9
+    },
+    {
+     "key": "63",
+     "value": 10
+    },
+    {
+     "key": "69",
+     "value": 3
+    },
+    {
+     "key": "75",
+     "value": 5
+    },
+    {
+     "key": "81",
+     "value": 3
+    },
+    {
+     "key": "87",
+     "value": 5
+    },
+    {
+     "key": "93",
+     "value": 2
+    },
+    {
+     "key": "99",
+     "value": 3
+    },
+    {
+     "key": "105",
+     "value": 8
+    },
+    {
+     "key": "111",
+     "value": 8
+    },
+    {
+     "key": "117",
+     "value": 7
+    },
+    {
+     "key": "123",
+     "value": 3
+    },
+    {
+     "key": "129",
+     "value": 1
+    },
+    {
+     "key": "135",
+     "value": 2
+    },
+    {
+     "key": "141",
+     "value": 5
+    },
+    {
+     "key": "147",
+     "value": 3
+    },
+    {
+     "key": "153",
+     "value": 2
+    },
+    {
+     "key": "159",
+     "value": 1
+    },
+    {
+     "key": "165",
+     "value": 2
+    }
+   ],
+   "video_data": {
+    "BaseResp": {
+     "Extra": {},
+     "StatusCode": 0,
+     "StatusMessage": ""
+    },
+    "frames": [
+     {
+      "cut_time": "3",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/f1bd2fbd0b547181d0c8f9f2d8b7e738~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=97&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=R%2B5Vdg1EsogqrVH9I7eLAYPXta4%3D"
+     },
+     {
+      "cut_time": "9",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/9c78176e4de00f7faa3fe9be534aff8a~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=274&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=jwo2ygxlFP6W7cQVsBVnWY2r4Ls%3D"
+     },
+     {
+      "cut_time": "15",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/ee791c6b57e3c73a28a1196b22395245~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=451&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=GuSCd8YkWZgL6fDKuEPcOgGSK%2F4%3D"
+     },
+     {
+      "cut_time": "21",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/b89b518008741e726692fcaa0981a729~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=628&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=D5AQPmEDFxPLHyEsC59RGGs3xkw%3D"
+     },
+     {
+      "cut_time": "27",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/72ca928faca83fb960757bc7ab8a6a83~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=805&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=QkS0KMtDq03ekqCboe2bZFY%2BEZY%3D"
+     },
+     {
+      "cut_time": "33",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/1c2a5e246e793d722e87d926edb4bd22~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=997&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=dLVEcH9mq8GEw2vYrDYuAOXXrVI%3D"
+     },
+     {
+      "cut_time": "39",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/9c8bb20c0682b4c5b181dd348b1bae31~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=1174&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=RKwowj1y%2Bfok%2FwaIHdelmzWE86E%3D"
+     },
+     {
+      "cut_time": "45",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/1b9acecee83a6fb7eb050e0081fb3290~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=1352&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=RIrGpxsiyY0f%2By55manbKvkghTk%3D"
+     },
+     {
+      "cut_time": "51",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/5b8ae4e8e34403de7a9a2268b5339e6a~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=1529&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=uQFaszcwY9FFfEr7w2TmIPh6NNY%3D"
+     },
+     {
+      "cut_time": "57",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/a4562cec9e6db3b6c632cfaec0e7cda2~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=1706&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=qMTR7U%2FvRGlGsiAtiWUhw7OMNoc%3D"
+     },
+     {
+      "cut_time": "63",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/dbbc40e5259f771bb0fa119a5b6509d5~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=1885&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=lmrFrjWbCufewWkKbO678L34jFc%3D"
+     },
+     {
+      "cut_time": "69",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/9fead9c03feef92f7cb0a09dda44d156~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2077&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=aMk0VToZW2j4PS54lDnrH7bhrqI%3D"
+     },
+     {
+      "cut_time": "75",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/f89f452c5ebfb7f2c73737a880680e66~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2254&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=RFDyly2wIZYRuVCA5v30mSPXdZs%3D"
+     },
+     {
+      "cut_time": "81",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/eada23e68fc3ff3bcbae711cc2077472~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2432&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=nj8z4R2%2Bt2%2FC2z8ikovSVS9isB8%3D"
+     },
+     {
+      "cut_time": "87",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/9411b5a36464d2466108b720a43b6ce1~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2609&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=By6id661r2eCFqRYifb9FPeY9U8%3D"
+     },
+     {
+      "cut_time": "93",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/e19e71d4f79ad47ef87ddf0d094fd355~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2786&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=Ra6GtS8uZcS2%2Fm6yymWG0F0RNyI%3D"
+     },
+     {
+      "cut_time": "99",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/3d94972a76cba4afc9271648ea1be4a0~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=2978&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=zNbHpas50r272aue5q9dqC4csTc%3D"
+     },
+     {
+      "cut_time": "105",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/344636fe6e289c20a3afac84d9a24249~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=3155&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=JZntIBdwYj782rIFor0NCuNKtLw%3D"
+     },
+     {
+      "cut_time": "111",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/0735a4bc004fa4fb690030f6201ba727~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=3332&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=25rGt7XlGxDKVnmtLs5SK4XJKAQ%3D"
+     },
+     {
+      "cut_time": "117",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/b8053a8aefab9fbdc4796d993d1c3290~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=3510&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=Ck363WKF4raHub5z52Jhi7JyReY%3D"
+     },
+     {
+      "cut_time": "123",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/d681a9d21355976f7c35a0cf3618213b~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=3688&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=ZTUwhkKSlYVxJ2UUxkl9a6HhhS0%3D"
+     },
+     {
+      "cut_time": "129",
+      "frame_url": "https://p11-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/2c8d3b5de01838e636cf6c1d2bf1227b~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=3865&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=UcwgbtKk9W4jrVHJBCJE73YEMQw%3D"
+     },
+     {
+      "cut_time": "135",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/ab72319b57b2e2710ad62ffb7be8def0~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4057&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=kQihK1XlxXZGVf3BqjGYoPYI5p0%3D"
+     },
+     {
+      "cut_time": "141",
+      "frame_url": "https://p3-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/7cf9ef7e92cc412b8c85fccb46040760~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4234&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=lnk%2BF8VPDoPqPf%2BVSEubwW4RmVg%3D"
+     },
+     {
+      "cut_time": "147",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/7bd4ae29885d1c2c656b77668d09af29~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4412&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=0J0SZjGaBAxchVH0O7qcUmX3lug%3D"
+     },
+     {
+      "cut_time": "153",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/9114c9a60e3c46021ae410603940b697~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4589&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=yG%2Fm18q8Jl61brYIMIM9qfjkmOs%3D"
+     },
+     {
+      "cut_time": "159",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/ae290a9e327d0eb8a280b6bd4f4bd9c0~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4767&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=T8pHpTC%2FxQkV89JoKd%2BV0m6zYt4%3D"
+     },
+     {
+      "cut_time": "165",
+      "frame_url": "https://p26-douyin-creator-video-sreenshot-sign.byteimg.com/tos-cn-vfp-0015c004/5ff0184bc1ea2b20c625748f1b8a8d81~tplv-noop.image?caller=douyin.creator.item&category=0000_0&frame_no=4944&lk3s=8a5d8099&provider=aweme&rc=QGlqbWtycTlyNndmMzNsaTM0QGEjcmktMjJkY2pfYS0tZC1ic3M%3D&session=frame_cut&sgw_caller=douyin.creator.item&vf_create_time=1796725654&x-expires=1799979040&x-signature=6fEx8n8Twn3HHyUjJO2n539X1bg%3D"
+     }
+    ],
+    "height": 640,
+    "play_addr": "https://v5-ex-wha.douyinvod.com/cc1c31247fc67ae2c6066dc6c75c1b23/6b2201d7/video/tos/cn/tos-cn-ve-15c000-ce/o4E3QfzgBEIriMEAGXi2enI6FCeEL9aw3X9W2A/?a=1128&ch=73&cr=3&dr=0&lr=all&cd=0%7C0%7C0%7C3&cv=1&br=205&bt=205&cs=0&ds=6&ft=vwbdHCJrBBkq8ZmoYE8X._vjVQWw&mime_type=video_mp4&qs=0&rc=aTgzOTozNGc6ZzYzOTtpN0Bpam1rcnE5cjZ3ZjMzbGkzNEA0Y2EzLV9eNV8xNC9jYjYxYSNyaS0yMmRjal9hLS1kLWJzcw%3D%3D&btag=c0010e000a8200&cquery=103Q_103R_103S_100b_10hz&dy_q=1797387040&feature_id=f5241e7604dff1d9d6c943fd20bd51a2&l=202612161010399966C7E1AD4E6DCB73A6",
+    "width": 360
+   }
+  },
+  "metrics_trend": {
+   "status_code": 0,
+   "status_msg": "",
+   "trend_map": {
+    "subscribe_count": {
+     "0": [
+      {
+       "date_time": "2026-12-08 00:00:00",
+       "value": "55.000000"
+      },
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "67.000000"
+      }
+     ],
+     "1": [
+      {
+       "date_time": "2026-12-08 00:00:00",
+       "value": "55.000000"
+      },
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "67.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "67.000000"
+      }
+     ],
+     "3": [
+      {
+       "date_time": "2026-12-08 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-09 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "0.000000"
+      }
+     ]
+    }
+   }
+  },
+  "other": {
+   "active": [
+    {
+     "key": "1",
+     "value": 0.0007103436970657341
+    },
+    {
+     "key": "2",
+     "value": 0.0076498551991694445
+    },
+    {
+     "key": "3",
+     "value": 0.08458554177367357
+    },
+    {
+     "key": "4",
+     "value": 0.8801158406644446
+    },
+    {
+     "key": "-1",
+     "value": 0.026938418665646686
+    }
+   ],
+   "age": {
+    "ratio_list": [
+     {
+      "key": "50-",
+      "value": 0.018417424869037774
+     },
+     {
+      "key": "-18",
+      "value": 0.0004962779156327543
+     },
+     {
+      "key": "18-23",
+      "value": 0.04913151364764268
+     },
+     {
+      "key": "24-30",
+      "value": 0.30730631375792666
+     },
+     {
+      "key": "31-40",
+      "value": 0.5080231596360628
+     },
+     {
+      "key": "41-50",
+      "value": 0.11662531017369727
+     }
+    ],
+    "tgi_list": [
+     {
+      "key": "50-",
+      "value": 10.995790253191567
+     },
+     {
+      "key": "-18",
+      "value": 1.2218281210216508
+     },
+     {
+      "key": "18-23",
+      "value": 26.285989972364323
+     },
+     {
+      "key": "24-30",
+      "value": 177.92583237212696
+     },
+     {
+      "key": "31-40",
+      "value": 173.90396250395466
+     },
+     {
+      "key": "41-50",
+      "value": 83.22581617590485
+     }
+    ]
+   },
+   "career": [
+    {
+     "key": "finance",
+     "value": 0.012494354960108384
+    },
+    {
+     "key": "inhouse_student",
+     "value": 0.11696522655426765
+    },
+    {
+     "key": "teacher",
+     "value": 0.00699984946560289
+    },
+    {
+     "key": "agriculture",
+     "value": 0.015730844497967786
+    },
+    {
+     "key": "blue_collar_industry",
+     "value": 0.23498419388830347
+    },
+    {
+     "key": "it",
+     "value": 0.024085503537558332
+    },
+    {
+     "key": "public_servant",
+     "value": 0.03311756736414271
+    },
+    {
+     "key": "not_work",
+     "value": 0.014752370916754479
+    },
+    {
+     "key": "repair_worker",
+     "value": 0.013322294144211953
+    },
+    {
+     "key": "restaurant",
+     "value": 0.02498870992021677
+    },
+    {
+     "key": "delivery_man",
+     "value": 0.018816799638717446
+    },
+    {
+     "key": "driver",
+     "value": 0.018741532440162578
+    },
+    {
+     "key": "medical_staff",
+     "value": 0.006623513472828541
+    },
+    {
+     "key": "retail",
+     "value": 0.02852626825229565
+    },
+    {
+     "key": "white_collar",
+     "value": 0.22647900045160319
+    },
+    {
+     "key": "blue_collar_service",
+     "value": 0.1856089116363089
+    },
+    {
+     "key": "building_worker",
+     "value": 0.01776305885894927
+    }
+   ],
+   "city_level": {
+    "ratio_list": [
+     {
+      "key": "四线",
+      "value": 0.10159893404397069
+     },
+     {
+      "key": "一线",
+      "value": 0.16827670441927603
+     },
+     {
+      "key": "五线",
+      "value": 0.0500777259604708
+     },
+     {
+      "key": "六线及以下",
+      "value": 0.0040528536531201425
+     },
+     {
+      "key": "新一线",
+      "value": 0.2981345769487009
+     },
+     {
+      "key": "特区",
+      "value": 0.00011103708638685321
+     },
+     {
+      "key": "三线",
+      "value": 0.1663335554075061
+     },
+     {
+      "key": "二线",
+      "value": 0.2114146124805685
+     }
+    ],
+    "tgi_list": [
+     {
+      "key": "四线",
+      "value": 57.04349692349709
+     },
+     {
+      "key": "一线",
+      "value": 233.8561421765902
+     },
+     {
+      "key": "五线",
+      "value": 37.89806080059449
+     },
+     {
+      "key": "六线及以下",
+      "value": 43.07347826525547
+     },
+     {
+      "key": "新一线",
+      "value": 162.90698529370275
+     },
+     {
+      "key": "特区",
+      "value": 10.359889275711621
+     },
+     {
+      "key": "三线",
+      "value": 71.00953555513154
+     },
+     {
+      "key": "二线",
+      "value": 115.60886814664919
+     }
+    ]
+   },
+   "gender": {
+    "ratio_list": [
+     {
+      "key": "female",
+      "value": 0.055907812758449575
+     },
+     {
+      "key": "male",
+      "value": 0.9440921872415504
+     }
+    ],
+    "tgi_list": [
+     {
+      "key": "female",
+      "value": 12.622128270742516
+     },
+     {
+      "key": "male",
+      "value": 169.47610031784987
+     }
+    ]
+   },
+   "new_user": [
+    {
+     "key": "新用户",
+     "value": 0.00010931351114997814
+    },
+    {
+     "key": "老用户",
+     "value": 0.99989068648885
+    }
+   ],
+   "province": {
+    "ratio_list": [
+     {
+      "key": "江苏",
+      "value": 0.10118221679524893
+     },
+     {
+      "key": "浙江",
+      "value": 0.10179275129044792
+     },
+     {
+      "key": "湖北",
+      "value": 0.06005439307320864
+     },
+     {
+      "key": "湖南",
+      "value": 0.03507798190597769
+     },
+     {
+      "key": "甘肃",
+      "value": 0.006549370039407226
+     },
+     {
+      "key": "香港",
+      "value": 0.00011100627185435977
+     },
+     {
+      "key": "四川",
+      "value": 0.0598878836654271
+     },
+     {
+      "key": "新疆",
+      "value": 0.00471776655381029
+     },
+     {
+      "key": "辽宁",
+      "value": 0.017261475273352943
+     },
+     {
+      "key": "陕西",
+      "value": 0.02836210245878892
+     },
+     {
+      "key": "广西",
+      "value": 0.016040406282954986
+     },
+     {
+      "key": "河北",
+      "value": 0.021646223011600154
+     },
+     {
+      "key": "山东",
+      "value": 0.039684742187933615
+     },
+     {
+      "key": "河南",
+      "value": 0.03846367319753566
+     },
+     {
+      "key": "青海",
+      "value": 0.0016095909418882167
+     },
+     {
+      "key": "台湾",
+      "value": 5.5503135927179885e-05
+     },
+     {
+      "key": "宁夏",
+      "value": 0.0021646223011600155
+     },
+     {
+      "key": "内蒙古",
+      "value": 0.007270910806460565
+     },
+     {
+      "key": "北京",
+      "value": 0.002386634844868735
+     },
+     {
+      "key": "安徽",
+      "value": 0.04190486762502081
+     },
+     {
+      "key": "山西",
+      "value": 0.013043236942887273
+     },
+     {
+      "key": "江西",
+      "value": 0.0284176055947161
+     },
+     {
+      "key": "贵州",
+      "value": 0.009213520563911861
+     },
+     {
+      "key": "上海",
+      "value": 0.06388410945218405
+     },
+     {
+      "key": "云南",
+      "value": 0.013320752622523172
+     },
+     {
+      "key": "黑龙江",
+      "value": 0.007659432757950824
+     },
+     {
+      "key": "天津",
+      "value": 0.010323583282455459
+     },
+     {
+      "key": "重庆",
+      "value": 0.022034744963090415
+     },
+     {
+      "key": "西藏",
+      "value": 0.0017761003496697563
+     },
+     {
+      "key": "吉林",
+      "value": 0.006715879447188766
+     },
+     {
+      "key": "福建",
+      "value": 0.04090581117833158
+     },
+     {
+      "key": "海南",
+      "value": 0.005217294777154909
+     },
+     {
+      "key": "广东",
+      "value": 0.19126380640506188
+     }
+    ],
+    "tgi_list": [
+     {
+      "key": "江苏",
+      "value": 145.0630918946823
+     },
+     {
+      "key": "浙江",
+      "value": 169.78898114618224
+     },
+     {
+      "key": "湖北",
+      "value": 138.42567661348363
+     },
+     {
+      "key": "湖南",
+      "value": 97.60290517446768
+     },
+     {
+      "key": "甘肃",
+      "value": 45.56206957416571
+     },
+     {
+      "key": "香港",
+      "value": 12.340556348951605
+     },
+     {
+      "key": "四川",
+      "value": 121.79246367094811
+     },
+     {
+      "key": "新疆",
+      "value": 19.324986451879603
+     },
+     {
+      "key": "辽宁",
+      "value": 84.76819783115856
+     },
+     {
+      "key": "陕西",
+      "value": 75.80918619127975
+     },
+     {
+      "key": "广西",
+      "value": 54.89256132207831
+     },
+     {
+      "key": "河北",
+      "value": 46.573941751123215
+     },
+     {
+      "key": "山东",
+      "value": 60.6359483624953
+     },
+     {
+      "key": "河南",
+      "value": 52.24211308608205
+     },
+     {
+      "key": "青海",
+      "value": 47.29035758850906
+     },
+     {
+      "key": "宁夏",
+      "value": 44.5848198986517
+     },
+     {
+      "key": "内蒙古",
+      "value": 55.32985600007286
+     },
+     {
+      "key": "北京",
+      "value": 13.05299973421098
+     },
+     {
+      "key": "安徽",
+      "value": 92.08033589758166
+     },
+     {
+      "key": "山西",
+      "value": 52.1353867141851
+     },
+     {
+      "key": "江西",
+      "value": 105.27263038792574
+     },
+     {
+      "key": "贵州",
+      "value": 31.13887100591602
+     },
+     {
+      "key": "上海",
+      "value": 328.1101244460042
+     },
+     {
+      "key": "云南",
+      "value": 35.22049254190271
+     },
+     {
+      "key": "黑龙江",
+      "value": 59.576877247758844
+     },
+     {
+      "key": "天津",
+      "value": 98.27849524268069
+     },
+     {
+      "key": "重庆",
+      "value": 116.13477353044699
+     },
+     {
+      "key": "西藏",
+      "value": 29.62172358346448
+     },
+     {
+      "key": "吉林",
+      "value": 61.84055485712566
+     },
+     {
+      "key": "福建",
+      "value": 140.77317530218338
+     },
+     {
+      "key": "海南",
+      "value": 57.481130595116134
+     },
+     {
+      "key": "广东",
+      "value": 190.77111874440914
+     }
+    ]
+   },
+   "status_code": 0,
+   "status_msg": ""
+  }
+ },
+ "page_text": {
+  "audience": "作品发布 首页 内容管理 数据中心 收入变现 创作服务 首页 AI分身 随变 世界书 造世界 AI工坊 685 通知中心搬到这里啦！ 覆盖更多平台、审核、创作动态等重要消息，随时点击小铃铛进行查看 知道了 数据指标说明 内容管理 02:47 个人炒股日记 普涨，但没有量 卖方消失，买方没回#个人炒股日记 2026年12月08日 18:27 作品状态正常 总览 流量分析 观众分析 评论热词 评论管理 观众数据 导出 涨粉量 67 涨粉率 0.34 % 脱粉量 0 脱粉率 0.00 % 不感兴趣量 5 不感兴趣率 0.03 % 涨粉量趋势 累计 新增 每天 每小时 性别分布 年龄分布 地域分布 地区 占比 广东 19.13% 浙江 10.18% 江苏 10.12% 上海 6.39% 湖北 6.01% 四川 5.99% 安徽 4.19% 福建 4.09% 山东 3.97% 河南 3.85% 湖南 3.51% 江西 2.84% 陕西 2.84% 重庆 2.20% 河北 2.16% 辽宁 1.73% 广西 1.60% 云南 1.33% 山西 1.30% 天津 1.03% 贵州 0.92% 黑龙江 0.77% 内蒙古 0.73% 吉林 0.67% 甘肃 0.65% 海南 0.52% 新疆 0.47% 北京 0.24% 宁夏 0.22% 西藏 0.18% 青海 0.16% 香港 0.01% 台湾 0.01% 受众兴趣分布 兴趣 占比 随拍 25.71% 生活家居 8.57% 未分类（投稿数不足） 5.71% 游戏 5.71% 财经 5.71% 动物 5.71% 体育 5.71% 职场 2.86% 生活记录 2.86% 三农 2.86% 摄影摄像 2.86% 旅行 2.86% 音乐 2.86% 颜值 2.86% 情感 2.86% 二次元 2.86% 科技 2.86% 汽车 2.86% 美食 2.86% 科普 2.86% 受众关注热词 兴趣 热度 陈泽 1022.0万 消费券 2887.7万 裤子 1150.7万 助眠 602.4万 甲亢哥 650.1万 王甜心 584.2万 羽绒服 1415.0万 消费券用券好物 1888.0万 与辉同行 573.4万 今日金价 1799.1万 活跃分布 点这里进入评论管理 知道了"
+ }
+}

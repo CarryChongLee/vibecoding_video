@@ -238,6 +238,23 @@ douyin_dashboard/
 
 补建的 manifest 默认**不进入分组对比**（`CONFIG["include_backfilled_in_groups"]`）。
 
+### `labels_source` 的四个取值
+
+判断类标签（`hook_type` / `cta_type` / `topic` / `title.style`）逐项记来源，取值只有四个：
+
+| 值 | 含义 | 写入方 | 进人工复核队列 |
+|---|---|---|---|
+| `none` | 判断类标签从没写过，人工从未介入 | `backfill_manifest.py`（补建分支）、`adopt_cloud_manifest.py` | 是（优先级 0） |
+| `write` | 机器已写入、待人工复核 | `hyperframes` factory 的 m4 | 是（优先级 1） |
+| `original` | 写稿阶段人工填的原值（标题被修正、标签仍有效） | `backfill_manifest.py`（非补建分支） | 否 |
+| `hindsight` | 事后人工补标 | 人工复核后手改 | 否 |
+
+- `none` 与 `write` 都进 `scripts/make_labels_review.py` 的队列，**`none` 优先**：先把从没写过标签的补上，再复核机器写的。
+- `write` 不等于「可信」——它只说明标签由脚本真值写入，仍需人工确认；复核后改成 `hindsight`。
+- `original` 的例外是 `title.style`：标题按抖音实际值重算后该项记 `none`，等人工重标。
+- 队列判定只维护在 `make_labels_review.py` 的 `NEED_PRIORITY` 一处；新增取值先改那里。
+- manifest 里没有 `labels_source` 字段、或某项缺失时，该项不进队列，也不会被推断。
+
 ### 标题变化导致失效的字段
 `title.*` 一律以抖音实际发布标题重算并覆盖计划值。`title_source` 记 `douyin_actual`。
 实际标题与计划标题差得越远，说明发布环节偏离流水线越多——这本身就是一个信号。

@@ -1,0 +1,543 @@
+{
+  "video_id": "20261214-01",
+  "created_at": "2026-12-14T16:02:29+08:00",
+  "template_version": "tv-c14ef51f",
+  "analytics": true,
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": "adjacent"
+  },
+  "published_title": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+  "title": {
+    "text": "3743只股票在涨，为什么你的账户还是绿 3743 只股票在涨，为什么你的账户还是绿的？ 今天两市成交 1.49 万亿，比上周五少了 13%。量在缩，但钱在搬家——电力 88% 站上均线，焦炭 100%，半导体设备一天掉了 23 个百分点。 今晚别交易，翻出你拿最久的那只票，算一下 20 天前的价格和今天差多少，把百分比打在评论区。 #A股 #财经 #投资理财 #股市 #散户",
+    "chars": 170,
+    "has_number": true,
+    "has_question": true,
+    "has_hashtag_count": 5,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": null,
+    "parent_video_id": null
+  },
+  "duration_sec": 83.53,
+  "script": {
+    "full_text": "先别划走打开你的账户看总盈亏那一栏红的还是绿的我赌是绿的今天A股3743只上涨涨的中位数百分之零点六四但你的账户大概率没感觉因为涨不等于回本今天站上20日均线的股票占到百分之七十七点四六是近期高位可20天前买入到今天还是赚的比例只有百分之三十六点三六成以上的人在一条往上走的路上还亏着钱更扎心的是钱去哪了今天两市只成交1.49万亿比上周五少了百分之十三量在缩但钱在搬家电力板块百分之八十八的股票站上均线焦炭百分之一百锂百分之一百另一边集成电路制造只剩百分之十四点三半导体设备一天掉23个百分点所以你没看错市场只是你关注的方向没分到资金看到这你肯定想那我是不是该换先按住手上证今天冲到三千六百四十八收盘三千六百三十二连20日均线三千六百三十九都没站住指数都还在门外这时候频繁动容易换错位置今晚先做一件事不交易翻出你拿最久的那只票算一个数20天前它的价格跟今天差多少把那个百分比打在评论区",
+    "total_chars": 392,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "先别划走",
+        "start_sec": 0.0,
+        "end_sec": 1.016,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "打开你的账户",
+        "start_sec": 1.016,
+        "end_sec": 2.336,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "看总盈亏那一栏",
+        "start_sec": 2.336,
+        "end_sec": 3.922,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "红的还是绿的",
+        "start_sec": 3.922,
+        "end_sec": 5.299,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "我赌是绿的",
+        "start_sec": 5.299,
+        "end_sec": 6.136,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 5,
+        "text": "今天A股3743只上涨",
+        "start_sec": 6.61,
+        "end_sec": 9.249,
+        "role": "body",
+        "scene_id": "today"
+      },
+      {
+        "idx": 6,
+        "text": "涨的中位数百分之零点六四",
+        "start_sec": 9.249,
+        "end_sec": 11.656,
+        "role": "body",
+        "scene_id": "today"
+      },
+      {
+        "idx": 7,
+        "text": "但你的账户大概率没感觉",
+        "start_sec": 11.656,
+        "end_sec": 13.716,
+        "role": "body",
+        "scene_id": "today"
+      },
+      {
+        "idx": 8,
+        "text": "因为涨不等于回本",
+        "start_sec": 13.716,
+        "end_sec": 14.937,
+        "role": "body",
+        "scene_id": "today"
+      },
+      {
+        "idx": 9,
+        "text": "今天站上20日均线的股票占到",
+        "start_sec": 15.41,
+        "end_sec": 18.194,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 10,
+        "text": "百分之七十七点四六",
+        "start_sec": 18.194,
+        "end_sec": 19.988,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 11,
+        "text": "是近期高位",
+        "start_sec": 19.988,
+        "end_sec": 21.146,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 12,
+        "text": "可20天前买入",
+        "start_sec": 21.146,
+        "end_sec": 22.639,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 13,
+        "text": "到今天还是赚的比例",
+        "start_sec": 22.639,
+        "end_sec": 24.386,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 14,
+        "text": "只有百分之三十六点三",
+        "start_sec": 24.386,
+        "end_sec": 26.227,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 15,
+        "text": "六成以上的人",
+        "start_sec": 26.227,
+        "end_sec": 27.593,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 16,
+        "text": "在一条往上走的路上",
+        "start_sec": 27.593,
+        "end_sec": 29.209,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 17,
+        "text": "还亏着钱",
+        "start_sec": 29.209,
+        "end_sec": 30.036,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 18,
+        "text": "更扎心的是钱去哪了",
+        "start_sec": 30.51,
+        "end_sec": 32.278,
+        "role": "body",
+        "scene_id": "money"
+      },
+      {
+        "idx": 19,
+        "text": "今天两市只成交1.49万亿",
+        "start_sec": 32.278,
+        "end_sec": 34.882,
+        "role": "body",
+        "scene_id": "money"
+      },
+      {
+        "idx": 20,
+        "text": "比上周五少了百分之十三",
+        "start_sec": 34.882,
+        "end_sec": 36.827,
+        "role": "body",
+        "scene_id": "money"
+      },
+      {
+        "idx": 21,
+        "text": "量在缩",
+        "start_sec": 36.827,
+        "end_sec": 37.683,
+        "role": "body",
+        "scene_id": "money"
+      },
+      {
+        "idx": 22,
+        "text": "但钱在搬家",
+        "start_sec": 37.683,
+        "end_sec": 38.676,
+        "role": "body",
+        "scene_id": "money"
+      },
+      {
+        "idx": 23,
+        "text": "电力板块百分之八十八的股票",
+        "start_sec": 39.15,
+        "end_sec": 41.531,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 24,
+        "text": "站上均线",
+        "start_sec": 41.531,
+        "end_sec": 42.549,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 25,
+        "text": "焦炭百分之一百",
+        "start_sec": 42.549,
+        "end_sec": 44.112,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 26,
+        "text": "锂百分之一百",
+        "start_sec": 44.112,
+        "end_sec": 45.246,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 27,
+        "text": "另一边",
+        "start_sec": 45.246,
+        "end_sec": 45.929,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 28,
+        "text": "集成电路制造只剩百分之十四点三",
+        "start_sec": 45.929,
+        "end_sec": 49.17,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 29,
+        "text": "半导体设备一天掉23个百分点",
+        "start_sec": 49.17,
+        "end_sec": 51.913,
+        "role": "body",
+        "scene_id": "rotation"
+      },
+      {
+        "idx": 30,
+        "text": "所以你没看错市场",
+        "start_sec": 52.38,
+        "end_sec": 54.184,
+        "role": "turn",
+        "scene_id": "misread"
+      },
+      {
+        "idx": 31,
+        "text": "只是你关注的方向",
+        "start_sec": 54.184,
+        "end_sec": 55.642,
+        "role": "turn",
+        "scene_id": "misread"
+      },
+      {
+        "idx": 32,
+        "text": "没分到资金",
+        "start_sec": 55.642,
+        "end_sec": 56.523,
+        "role": "turn",
+        "scene_id": "misread"
+      },
+      {
+        "idx": 33,
+        "text": "看到这",
+        "start_sec": 56.99,
+        "end_sec": 57.811,
+        "role": "turn",
+        "scene_id": "hold"
+      },
+      {
+        "idx": 34,
+        "text": "你肯定想那我是不是该换",
+        "start_sec": 57.811,
+        "end_sec": 59.871,
+        "role": "turn",
+        "scene_id": "hold"
+      },
+      {
+        "idx": 35,
+        "text": "先按住手",
+        "start_sec": 59.871,
+        "end_sec": 60.552,
+        "role": "turn",
+        "scene_id": "hold"
+      },
+      {
+        "idx": 36,
+        "text": "上证今天冲到三千六百四十八",
+        "start_sec": 61.02,
+        "end_sec": 63.902,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 37,
+        "text": "收盘三千六百三十二",
+        "start_sec": 63.902,
+        "end_sec": 65.777,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 38,
+        "text": "连20日均线三千六百三十九都没站住",
+        "start_sec": 65.777,
+        "end_sec": 69.122,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 39,
+        "text": "指数都还在门外",
+        "start_sec": 69.122,
+        "end_sec": 70.615,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 40,
+        "text": "这时候频繁动",
+        "start_sec": 70.615,
+        "end_sec": 71.9,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 41,
+        "text": "容易换错位置",
+        "start_sec": 71.9,
+        "end_sec": 73.172,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 42,
+        "text": "今晚先做一件事",
+        "start_sec": 73.64,
+        "end_sec": 75.17,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 43,
+        "text": "不交易",
+        "start_sec": 75.17,
+        "end_sec": 75.911,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 44,
+        "text": "翻出你拿最久的那只票",
+        "start_sec": 75.911,
+        "end_sec": 77.867,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 45,
+        "text": "算一个数",
+        "start_sec": 77.867,
+        "end_sec": 78.747,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 46,
+        "text": "20天前它的价格",
+        "start_sec": 78.747,
+        "end_sec": 80.251,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 47,
+        "text": "跟今天差多少",
+        "start_sec": 80.251,
+        "end_sec": 81.49,
+        "role": "cta",
+        "scene_id": "task"
+      },
+      {
+        "idx": 48,
+        "text": "把那个百分比打在评论区",
+        "start_sec": 81.49,
+        "end_sec": 83.411,
+        "role": "cta",
+        "scene_id": "task"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "先别划走打开你的账户看总盈亏那一栏红的还是绿的我赌是绿的",
+    "first3s_chars": 17,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.69
+  },
+  "visual": {
+    "style": "NYT 风数据图表帧 + 瑞士网格数据帧轮换",
+    "style_version": "sv-6ba3fbcf",
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 6.26,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "today",
+        "start_sec": 6.61,
+        "end_sec": 15.06,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "divergence",
+        "start_sec": 15.41,
+        "end_sec": 30.16,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "money",
+        "start_sec": 30.51,
+        "end_sec": 38.8,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "rotation",
+        "start_sec": 39.15,
+        "end_sec": 52.03,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "misread",
+        "start_sec": 52.38,
+        "end_sec": 56.64,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "hold",
+        "start_sec": 56.99,
+        "end_sec": 60.67,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "index",
+        "start_sec": 61.02,
+        "end_sec": 73.29,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "task",
+        "start_sec": 73.64,
+        "end_sec": 83.53,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 6.46,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "up_not_breakeven_1214",
+  "_project_dir": "D:/今日头条/up_not_breakeven_1214",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-14 16:19:00",
+  "title_source": "douyin_actual",
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "douyin": {
+    "publish_time": "2026-12-14 16:19",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261216.csv"
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>dest</title>
+<link rel="stylesheet" href="../theme.css"><style>*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);
+  font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;
+  color:var(--text);-webkit-font-smoothing:antialiased}
+.bg{position:absolute;inset:0;background:var(--bg-radial)}
+.grid{position:absolute;inset:0;opacity:.5;background-image:
+  linear-gradient(var(--line-soft) 1px,transparent 1px),
+  linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:90px 90px}
+.kicker{position:absolute;left:80px;top:210px;font-size:26px;font-weight:800;letter-spacing:.24em;color:var(--signal)}
+.chap{position:absolute;right:150px;top:212px;font-size:21px;letter-spacing:.16em;color:var(--text-faint)}
+.stage{position:absolute;left:80px;right:150px;top:330px;bottom:570px;display:flex;flex-direction:column;justify-content:center;gap:30px}
+.hero{font-size:168px;font-weight:900;line-height:1;letter-spacing:-.045em}
+.huge{font-size:96px;font-weight:900;line-height:1.16}
+.big{font-size:52px;font-weight:800;line-height:1.34}
+.sub{font-size:30px;color:var(--text-dim);line-height:1.55}
+.note{font-size:26px;color:var(--text-faint);line-height:1.5;border-left:4px solid var(--signal);padding-left:20px}
+.hr{height:4px;width:300px;background:var(--signal);transform-origin:left center}
+.up{color:var(--up)}.down{color:var(--down)}.em{color:var(--signal)}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:20px;background:var(--card-bg);
+  border:1px solid var(--line);border-radius:14px;padding:20px 28px}
+.row b{font-size:64px;font-weight:900;line-height:1}
+.row span{font-size:28px;color:var(--text-dim);text-align:right}
+.card{background:var(--card-bg);border:1px solid var(--line);border-left:5px solid var(--signal);
+  border-radius:14px;padding:22px 28px;display:flex;flex-direction:column;gap:8px}
+.card b{font-size:58px;font-weight:900;line-height:1.1}
+.card span{font-size:27px;color:var(--text-dim)}
+.chain{display:flex;flex-direction:column;gap:18px}
+.node{background:var(--card-bg);border:1px solid var(--line);border-radius:14px;padding:20px 28px;
+  display:flex;gap:22px;align-items:center}
+.node i{font-style:normal;font-size:28px;color:var(--signal);font-weight:900}
+.node span{font-size:32px;line-height:1.35}
+.bowls{position:relative;height:340px;display:flex;align-items:flex-end;justify-content:space-between}
+.bowl{width:300px;height:190px;border:6px solid var(--accent-border);border-top:0;border-radius:0 0 150px 150px;
+  position:relative;overflow:hidden}
+.bowl u{position:absolute;left:0;right:0;bottom:0;height:70px;background:var(--accent-soft);text-decoration:none}
+.bowl b{position:absolute;width:100%;bottom:-70px;text-align:center;font-size:30px;color:var(--text-dim)}
+.flow{position:absolute;top:70px;left:50%;width:180px;height:8px;background:var(--signal);transform-origin:left center}
+.cal{display:flex;flex-direction:column;gap:16px}
+.day{display:flex;align-items:center;gap:24px;background:var(--card-bg);border:1px solid var(--line);
+  border-radius:14px;padding:18px 26px}
+.day b{font-size:52px;color:var(--signal);font-weight:900;min-width:120px}
+.day span{font-size:29px;line-height:1.4}
+.done{opacity:.55}
+
+.arrow{font-size:110px;line-height:1;color:var(--signal)}
+.flowbar{height:6px;background:linear-gradient(90deg,var(--down),var(--signal));transform-origin:left center}
+.pill{display:inline-block;border:2px solid var(--signal);border-radius:999px;padding:12px 28px;font-size:34px;color:var(--signal);font-weight:800}
+</style></head>
+<body>
+<div class="bg"></div><div class="grid"></div>
+<div class="kicker">变量一 · 搬去哪</div><div class="chap">04 / 旅游酒店</div>
+<div class="stage"><div class="big r1">旅游酒店</div>
+<div class="row r2"><b class="up" data-k="hotel_gain">16.5%</b><span><span data-k="hotel_days">5天</span>涨了</span></div>
+<div class="arrow r3">↓</div><div class="big up r4">主力资金净流入</div>
+<div class="flowbar r5"></div><div class="sub r6">钱从科技挪到消费 · 资金流给的证据</div></div>
+<script src="../assets/gsap.min.js"></script><script src="dest.beats.js"></script>
+<script>
+(function(){if(!window.gsap)return;var tl=gsap.timeline({paused:true});
+tl.fromTo('.kicker,.chap',{opacity:0,x:-22},{opacity:1,x:0,duration:.5,ease:'power3.out'},0.05);
+tl.fromTo('.stage',{opacity:0},{opacity:1,duration:.28,ease:'power2.out'},0);
+tl.to('.stage',{opacity:0,duration:.28,ease:'power2.in'},Math.max(0,window.__SEG__.speech_end-0.20));
+tl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('旅游酒店'));
+tl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('5天涨了百分之十六点五'));
+tl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('主力资金反过来净流入'));
+tl.fromTo('.r6',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('钱从科技挪到消费'));
+window.__tl=tl;if(!window.__MG_RENDER__)requestAnimationFrame(function(){requestAnimationFrame(function(){tl.play(0);});});
+})();
+</script></body></html>

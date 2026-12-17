@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>risk</title>
+<link rel="stylesheet" href="../theme.css"><style>*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);
+  font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;
+  color:var(--text);-webkit-font-smoothing:antialiased}
+.bg{position:absolute;inset:0;background:var(--bg-radial)}
+.grid{position:absolute;inset:0;opacity:.5;background-image:
+  linear-gradient(var(--line-soft) 1px,transparent 1px),
+  linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:90px 90px}
+.kicker{position:absolute;left:80px;top:210px;font-size:26px;font-weight:800;letter-spacing:.24em;color:var(--signal)}
+.chap{position:absolute;right:150px;top:212px;font-size:21px;letter-spacing:.16em;color:var(--text-faint)}
+.stage{position:absolute;left:80px;right:150px;top:330px;bottom:570px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.hero{font-size:168px;font-weight:900;line-height:1;letter-spacing:-.045em}
+.hero.sm{font-size:100px}
+.huge{font-size:96px;font-weight:900;line-height:1.16}
+.big{font-size:52px;font-weight:800;line-height:1.34}
+.sub{font-size:30px;color:var(--text-dim);line-height:1.55}
+.note{font-size:26px;color:var(--text-faint);line-height:1.5;border-left:4px solid var(--signal);padding-left:20px}
+.hr{height:4px;width:300px;background:var(--signal);transform-origin:left center}
+.up{color:var(--up)}.down{color:var(--down)}.em{color:var(--signal)}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:20px;background:var(--card-bg);
+  border:1px solid var(--line);border-radius:14px;padding:20px 28px}
+.row b{font-size:64px;font-weight:900;line-height:1}
+.row span{font-size:28px;color:var(--text-dim);text-align:right}
+.row.xl b{font-size:88px}
+.node{background:var(--card-bg);border:1px solid var(--line);border-radius:14px;padding:20px 28px;
+  display:flex;gap:22px;align-items:center}
+.node i{font-style:normal;font-size:28px;color:var(--signal);font-weight:900;min-width:52px}
+.node span{font-size:34px;line-height:1.35}
+.node b{font-weight:900}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<div class="kicker">回撤纪律</div><div class="chap">08 / 触发条件</div>
+<div class="stage">
+<div class="big r1">如果出现这两个信号</div>
+<div class="row r2"><b class="down" data-k="r1">3603</b><span>上证跌破 · 二十日线</span></div>
+<div class="row r3"><b class="down" data-k="r2">30家+</b><span>跌停又回到</span></div>
+<div class="big em r4" style="margin-top:14px">先控制回撤</div>
+<div class="note r5">这只是我自己的预案，不是说市场一定这样</div>
+</div>
+<script src="../assets/gsap.min.js"></script><script src="risk.beats.js"></script><script>
+(function(){if(!window.gsap)return;var tl=gsap.timeline({paused:true});
+tl.fromTo('.kicker,.chap',{opacity:0,x:-22},{opacity:1,x:0,duration:.5,ease:'power3.out'},0.05);
+tl.fromTo('.stage',{opacity:0},{opacity:1,duration:.28,ease:'power2.out'},0);
+tl.to('.stage',{opacity:0,duration:.28,ease:'power2.in'},Math.max(0,window.__SEG__.speech_end-0.20));
+tl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('如果上证跌破二十日线3603'));
+tl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('如果上证跌破二十日线3603'));
+tl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('跌停又回到30家以上'));
+tl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('我的纪律是先控制回撤'));
+tl.fromTo('.r5',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('这只是我自己的预案'));
+window.__tl=tl;if(!window.__MG_RENDER__)requestAnimationFrame(function(){requestAnimationFrame(function(){tl.play(0);});});
+})();</script></body></html>

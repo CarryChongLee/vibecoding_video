@@ -1,0 +1,171 @@
+# 【daily.py】每日视频流水线总控：拉数→读上期承诺生成写稿简报→读稿判定B-roll截图。
+"""用法：
+python D:/今日头条/pipeline/daily.py pull 20261217      # 拉盘面+股评情绪
+python D:/今日头条/pipeline/daily.py brief 20261217     # 读上期稿提承诺，出写稿简报
+python D:/今日头条/pipeline/daily.py broll 20261217     # 读当日voice_prompt，判B-roll并截图
+python D:/今日头条/pipeline/daily.py all 20261217       # pull + brief
+
+写稿由模型完成，落盘到 D:/今日头条/output/voice_prompt_YYYYMMDD.md，
+脚本不写稿，只读稿判定画面。
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import subprocess
+import sys
+from datetime import datetime
+
+ROOT = r"D:/今日头条"
+PIPE = os.path.join(ROOT, "pipeline")
+DATA = os.path.join(ROOT, "data")
+OUT = os.path.join(ROOT, "output")
+PY = sys.executable
+
+# B-roll 判定规则：稿子里出现这些词 → 截对应模块
+BRULE = [
+    ("s02_baidu_breadth", ["涨跌", "上涨", "下跌", "家", "跌停", "涨停", "红", "绿"]),
+    ("s03_baidu_flow", ["资金", "净流入", "净流出", "主力", "抱团"]),
+    ("s04_baidu_boards", ["行业", "板块", "消费", "科技", "分化"]),
+    ("s05_baidu_rank", ["接力", "连板", "排名", "热搜"]),
+]
+# 上期承诺提取关键词
+PROMISE = ["盯", "看", "确认", "明天", "下周", "我判", "跌破", "站上", "观察", "我就"]
+
+
+def run(script, day):
+    p = subprocess.run([PY, os.path.join(PIPE, script), day], capture_output=True,
+                       text=True, encoding="utf-8", errors="ignore")
+    return {"script": script, "rc": p.returncode,
+            "tail": (p.stdout or p.stderr).strip().splitlines()[-3:]}
+
+
+def prev_script(day):
+    """找最近一期已写的稿：优先 voice_prompt_*.md，退回各工程的 narration.json。"""
+    mds = sorted(glob.glob(os.path.join(OUT, "voice_prompt_*.md")))
+    mds = [m for m in mds if os.path.basename(m)[13:21] < day]
+    if mds:
+        p = mds[-1]
+        return os.path.basename(p)[13:21], open(p, encoding="utf-8").read(), "voice_prompt"
+    cands = []
+    for p in glob.glob(os.path.join(ROOT, "*", "narration.json")):
+        d = re.search(r"(\d{4})", os.path.basename(os.path.dirname(p)))
+        if d:
+            cands.append((d.group(1), p))
+    cands = [(d, p) for d, p in cands if d < day]
+    if not cands:
+        return None, "", None
+    d, p = max(cands)
+    j = json.load(open(p, encoding="utf-8"))
+    txt = "\n".join(x.get("text", "") for x in j) if isinstance(j, list) else json.dumps(j, ensure_ascii=False)
+    return d, txt, "narration"
+
+
+def promises(text):
+    """从旧稿里抽出含承诺/判断的句子。"""
+    lines = re.split(r"[。！？\n]", text)
+    out = []
+    for ln in lines:
+        s = ln.strip().strip('"“”| ').replace("|", "")
+        if 6 <= len(s) <= 90 and any(k in s for k in PROMISE):
+            out.append(s)
+    return out[:10]
+
+
+def cmd_pull(day):
+    r = [run("pull_close.py", day), run("pull_sentiment.py", day)]
+    print(json.dumps({"stage": "pull", "date": day, "results": r}, ensure_ascii=False, indent=1))
+    return 0 if all(x["rc"] == 0 for x in r) else 2
+
+
+def cmd_brief(day):
+    cl = os.path.join(DATA, "close_%s.json" % day)
+    se = os.path.join(DATA, "sentiment_%s.json" % day)
+    if not (os.path.exists(cl) and os.path.exists(se)):
+        print("缺数据，先跑 pull"); return 2
+    c = json.load(open(cl, encoding="utf-8"))
+    s = json.load(open(se, encoding="utf-8"))
+    pd, ptxt, pkind = prev_script(day)
+    idx = {x["name"]: x for x in c.get("index", [])}
+    act = {x["item"]: x["value"] for x in c.get("activity", [])}
+    brief = {
+        "date": day,
+        "pull_time": c.get("pull_time"),
+        "market": {
+            "指数": {k: {"点位": idx[k]["price"], "涨跌%": idx[k]["pct"]}
+                   for k in ["上证指数", "深证成指", "创业板指"] if k in idx},
+            "均线": c.get("ma_sh"),
+            "涨跌家数": {"上涨": act.get("上涨"), "下跌": act.get("下跌"), "活跃度": act.get("活跃度")},
+            "涨停跌停": {"涨停": act.get("涨停"), "跌停": act.get("跌停")},
+            "接力": c.get("zt_prev"), "今日涨停": c.get("zt_today"),
+            "时间戳": act.get("统计日期"),
+        },
+        "sentiment": {
+            "词频": s.get("kw_hits"),
+            "高赞原话": [p for v in s.get("posts", {}).values() for p in v][:40],
+        },
+        "上一期": {"日期": pd, "来源": pkind, "承诺与判断": promises(ptxt)},
+        "写稿硬规则": [
+            "第一句抛论点，不铺垫", "必须回执上一期的承诺/判断，兑现或认事实",
+            "情绪来自股评高赞，不自己编", "引入现实世界的生活细节",
+            "鸡腿是信号灯（能吃=好，吃不着=亏），可出现可不出现，说法每次换",
+            "每天现写，句式结构全随机，不套模板", "说一半，不下满结论",
+            "短句+句末标点制造气口，不手写斜杠", "不点具体标的/代码",
+        ],
+        "输出位置": os.path.join(OUT, "voice_prompt_%s.md" % day),
+    }
+    p = os.path.join(DATA, "brief_%s.json" % day)
+    json.dump(brief, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps({"brief": p, "上一期": pd, "承诺数": len(brief["上一期"]["承诺与判断"]),
+                      "承诺": brief["上一期"]["承诺与判断"], "词频": brief["sentiment"]["词频"]},
+                     ensure_ascii=False, indent=1))
+    return 0
+
+
+def cmd_broll(day):
+    md = os.path.join(OUT, "voice_prompt_%s.md" % day)
+    if not os.path.exists(md):
+        print("缺当日稿，先写 voice_prompt_%s.md" % day); return 2
+    from broll_interfaces import INTERFACES
+    text = open(md, encoding="utf-8").read()
+    body = re.sub(r"\[[^\]]*\]\s*\([^)]*\)\s*", "", text)
+    hit = []
+    for it in INTERFACES:
+        n = sum(body.count(w) for w in it["稿中触发词"])
+        if n:
+            hit.append({"id": it["id"], "name": it["name"], "hits": n})
+    hit.sort(key=lambda x: -x["hits"])
+    primary = [x["id"] for x in hit[:2]] or ["breadth"]
+    # 手机模式一次截齐全部界面（清单驱动）
+    r = subprocess.run([PY, os.path.join(PIPE, "shot_broll_all.py"), day],
+                       capture_output=True, text=True, encoding="utf-8", errors="ignore")
+    p = os.path.join(DATA, "broll_%s.json" % day)
+    json.dump({"date": day, "稿命中": hit, "主用界面": primary,
+               "截图": "shots/mobile/%s/" % day,
+               "result": (r.stdout or r.stderr).strip()[-1200:]},
+              open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(json.dumps({"稿": md, "命中": hit, "主用": primary,
+                      "截图目录": "shots/mobile/%s/" % day}, ensure_ascii=False, indent=1))
+    return r.returncode
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("stage", choices=["pull", "brief", "broll", "all"])
+    ap.add_argument("date", nargs="?", default=datetime.now().strftime("%Y%m%d"))
+    a = ap.parse_args()
+    if a.stage == "pull":
+        return cmd_pull(a.date)
+    if a.stage == "brief":
+        return cmd_brief(a.date)
+    if a.stage == "broll":
+        return cmd_broll(a.date)
+    rc = cmd_pull(a.date)
+    if rc == 0:
+        rc = cmd_brief(a.date)
+    return rc
+
+
+if __name__ == "__main__":
+    sys.exit(main())

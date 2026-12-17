@@ -1,0 +1,34 @@
+{
+ "date": "20261217",
+ "mode": "mobile CDP 390x844 DPR3",
+ "interfaces": [
+  {
+   "id": "breadth",
+   "name": "涨跌家数与指数",
+   "file": "D:/今日头条/shots/mobile/20261217\\breadth.png",
+   "bytes": 317151,
+   "text_len": 2304
+  },
+  {
+   "id": "industry_rank",
+   "name": "行业板块涨幅榜",
+   "file": "D:/今日头条/shots/mobile/20261217\\industry_rank.png",
+   "bytes": 271881,
+   "text_len": 3217
+  },
+  {
+   "id": "concept_rank",
+   "name": "概念板块涨幅榜",
+   "file": "D:/今日头条/shots/mobile/20261217\\concept_rank.png",
+   "bytes": 274061,
+   "text_len": 2204
+  },
+  {
+   "id": "flow_rank",
+   "name": "行业资金净流入榜",
+   "file": "D:/今日头条/shots/mobile/20261217\\flow_rank.png",
+   "bytes": 281605,
+   "text_len": 3207
+  }
+ ]
+}

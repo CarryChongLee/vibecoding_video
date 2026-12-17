@@ -1,0 +1,1562 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "duplicate_media_discovery_risk",
+        "severity": "warning",
+        "message": "Detected 2 matching img entries with the same source/start/duration (src=\"assets/breadth_crop.png\", data-start=\"\", data-duration=\"\").",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\今日头条\\hf_sample_5s\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation."
+      },
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 33 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "D:\\今日头条\\hf_sample_5s\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "timed_element_missing_clip_class",
+        "severity": "warning",
+        "message": "<div id=\"bar\"> has timing attributes but no class=\"clip\". The runtime still hides it outside its time range, but Studio and the GSAP clip-ownership rules use .clip to recognise a clip, so leaving it off makes the element harder to edit and to lint.",
+        "selector": "#bar",
+        "dataAttributes": {},
+        "sourceFile": "D:\\今日头条\\hf_sample_5s\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add class=\"clip\" to the element so Studio and the linter can recognise it as a clip."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"broll1\"> is a timeline element that contains nested <img>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#broll1",
+        "dataAttributes": {},
+        "sourceFile": "D:\\今日头条\\hf_sample_5s\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"broll1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"broll2\"> is a timeline element that contains nested <img>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#broll2",
+        "dataAttributes": {},
+        "sourceFile": "D:\\今日头条\\hf_sample_5s\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"broll2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"voice\" is 63.79s but its slot (data-duration) is 64.34s — the slot is shortened to the media length when rendered. Set data-duration to ~63.79s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "64.34",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 8,
+    "infoCount": 0,
+    "findings": [
+      {
+        "selector": "#brand",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "64.34"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 64,
+          "y": 150,
+          "width": 429.73,
+          "height": 44
+        },
+        "time": 3.574,
+        "rect": {
+          "left": 64,
+          "top": 150,
+          "right": 493.73,
+          "bottom": 194,
+          "width": 429.73,
+          "height": 44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "个人炒股日记 · 12/17 收盘",
+        "message": "<div> \"个人炒股日记 · 12/17 收盘\" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.574,
+        "lastSeen": 64.307,
+        "occurrences": 10,
+        "heldMs": 0,
+        "times": [
+          3.574,
+          10.723,
+          17.872,
+          25.021,
+          32.17,
+          39.319,
+          46.468,
+          53.617,
+          60.766,
+          64.307
+        ]
+      },
+      {
+        "selector": "#sub01",
+        "dataAttributes": {
+          "data-start": "0.80",
+          "data-duration": "3.94",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 72,
+          "y": 1150,
+          "width": 936,
+          "height": 75
+        },
+        "time": 3.574,
+        "rect": {
+          "left": 72,
+          "top": 1150,
+          "right": 1008,
+          "bottom": 1225,
+          "width": 936,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "家人们，今天这盘，就俩字——卡住了。",
+        "message": "<div> \"家人们，今天这盘，就俩字——卡住了。\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.574,
+        "lastSeen": 3.574,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.574
+        ]
+      },
+      {
+        "selector": "#foot",
+        "dataAttributes": {
+          "data-start": "0",
+          "data-duration": "64.34"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 435,
+          "y": 1696,
+          "width": 210,
+          "height": 44
+        },
+        "time": 3.574,
+        "rect": {
+          "left": 435,
+          "top": 1696,
+          "right": 645,
+          "bottom": 1740,
+          "width": 210,
+          "height": 44
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "不构成投资建议",
+        "message": "<div> \"不构成投资建议\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 3.574,
+        "lastSeen": 64.307,
+        "occurrences": 10,
+        "heldMs": 0,
+        "times": [
+          3.574,
+          10.723,
+          17.872,
+          25.021,
+          32.17,
+          39.319,
+          46.468,
+          53.617,
+          60.766,
+          64.307
+        ]
+      },
+      {
+        "selector": "#sub07",
+        "dataAttributes": {
+          "data-start": "16.72",
+          "data-duration": "4.74",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 85.75,
+          "y": 1150,
+          "width": 908.5,
+          "height": 150.39
+        },
+        "time": 17.872,
+        "rect": {
+          "left": 85.75,
+          "top": 1150,
+          "right": 994.25,
+          "bottom": 1300.39,
+          "width": 908.5,
+          "height": 150.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "说好的1.5万亿没到。三件事，就兑现一件。",
+        "message": "<div> \"说好的1.5万亿没到。三件事，就兑现一件。\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 17.872,
+        "lastSeen": 17.872,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.872
+        ]
+      },
+      {
+        "selector": "#sub09",
+        "dataAttributes": {
+          "data-start": "23.68",
+          "data-duration": "2.02",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 267.75,
+          "y": 1150,
+          "width": 544.5,
+          "height": 75
+        },
+        "time": 25.021,
+        "rect": {
+          "left": 267.75,
+          "top": 1150,
+          "right": 812.25,
+          "bottom": 1225,
+          "width": 544.5,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "今天平均还赚2.8个点，",
+        "message": "<div> \"今天平均还赚2.8个点，\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.021,
+        "lastSeen": 25.021,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.021
+        ]
+      },
+      {
+        "selector": "#sub16",
+        "dataAttributes": {
+          "data-start": "37.24",
+          "data-duration": "2.18",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 202,
+          "y": 1150,
+          "width": 676,
+          "height": 75
+        },
+        "time": 39.319,
+        "rect": {
+          "left": 202,
+          "top": 1150,
+          "right": 878,
+          "bottom": 1225,
+          "width": 676,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "也有人说今天又亏了一百多。",
+        "message": "<div> \"也有人说今天又亏了一百多。\" is outside the safe area: TikTok (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 39.319,
+        "lastSeen": 39.319,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          39.319
+        ]
+      },
+      {
+        "selector": "#sub24",
+        "dataAttributes": {
+          "data-start": "52.44",
+          "data-duration": "2.38",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 98,
+          "y": 1150,
+          "width": 884,
+          "height": 75
+        },
+        "time": 53.617,
+        "rect": {
+          "left": 98,
+          "top": 1150,
+          "right": 982,
+          "bottom": 1225,
+          "width": 884,
+          "height": 75
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "往往是明天发帖问“怎么办”的那个。",
+        "message": "<div> \"往往是明天发帖问“怎么办”的那个。\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 53.617,
+        "lastSeen": 53.617,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.617
+        ]
+      },
+      {
+        "selector": "#sub27",
+        "dataAttributes": {
+          "data-start": "59.68",
+          "data-duration": "4.26",
+          "data-track-index": "3"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 89.67,
+          "y": 1150,
+          "width": 900.64,
+          "height": 150.39
+        },
+        "time": 60.766,
+        "rect": {
+          "left": 89.67,
+          "top": 1150,
+          "right": 990.31,
+          "bottom": 1300.39,
+          "width": 900.64,
+          "height": 150.39
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3632站不上、量回不来，我就当它是门口的假动作。",
+        "message": "<div> \"3632站不上、量回不来，我就当它是门口的假动作。\" is outside the safe area: TikTok (left and right and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (right and bottom edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 60.766,
+        "lastSeen": 60.766,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          60.766
+        ]
+      }
+    ],
+    "duration": 64.34,
+    "samples": [
+      3.574,
+      10.723,
+      17.872,
+      25.021,
+      32.17,
+      39.319,
+      46.468,
+      53.617,
+      60.766,
+      64.307
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.574,
+      17.872,
+      32.17,
+      46.468,
+      60.766
+    ],
+    "checked": 14,
+    "passed": 14
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 14,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.62 s (1.12–4.75 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 1.124,
+        "seconds": 3.623,
+        "floorSeconds": 3,
+        "until": 4.747
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"昨天我让你们盯三件事。\" (8 words) is on screen 1.73 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "昨天我让你们盯三件事。",
+        "selector": "#sub02",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 254,
+          "y": 1150.47,
+          "width": 572,
+          "height": 75
+        },
+        "time": 5.302,
+        "words": 8,
+        "seconds": 1.733,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 4.997,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.122,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.247,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 5.372,
+            "opacity": 0.97,
+            "heightPx": 75
+          },
+          {
+            "time": 5.497,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 5.622,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 5.747,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.621,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.746,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.871,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 6.996,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 7.121,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.246,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 7.371,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"这个算兑现了；\" (4 words) is on screen 1.20 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "这个算兑现了；",
+        "selector": "#sub04",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 358,
+          "y": 1157.32,
+          "width": 364,
+          "height": 75
+        },
+        "time": 9.37,
+        "words": 4,
+        "seconds": 1.202,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 8.995,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.12,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.245,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 9.37,
+            "opacity": 0.59,
+            "heightPx": 75
+          },
+          {
+            "time": 9.495,
+            "opacity": 0.99,
+            "heightPx": 75
+          },
+          {
+            "time": 9.62,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 9.745,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 10.119,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 10.244,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 10.369,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 10.494,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 10.619,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.744,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 10.869,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 3.87 s (12.74–16.62 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 12.743,
+        "seconds": 3.873,
+        "floorSeconds": 3,
+        "until": 16.616
+      },
+      {
+        "code": "dead_stretch",
+        "severity": "warning",
+        "message": "Nothing on screen changes for 4.37 s (16.99–21.36 s): start the next move within 3 s, or put data-hold on the element whose stillness is deliberate; see references/motion.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 16.991,
+        "seconds": 4.372,
+        "floorSeconds": 3,
+        "until": 21.363
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"昨天涨停那批，\" (4 words) is on screen 1.13 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "昨天涨停那批，",
+        "selector": "#sub08",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 358,
+          "y": 1153.09,
+          "width": 364,
+          "height": 75
+        },
+        "time": 22.574,
+        "words": 4,
+        "seconds": 1.132,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 22.238,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.363,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.488,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 22.613,
+            "opacity": 0.83,
+            "heightPx": 75
+          },
+          {
+            "time": 22.738,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 22.863,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 22.987,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 23.237,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 23.362,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 23.487,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 23.612,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 23.737,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.862,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 23.987,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"接力的人是赚到了——\" (6 words) is on screen 1.37 s (±0.01 s), under its 1.72 s floor: hold it about 0.5 s + 0.3 s a word (2.30 s here) before it leaves or changes; see references/motion.md.",
+        "text": "接力的人是赚到了——",
+        "selector": "#sub11",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 280,
+          "y": 1152.01,
+          "width": 520,
+          "height": 75
+        },
+        "time": 27.704,
+        "words": 6,
+        "seconds": 1.366,
+        "floorSeconds": 1.725,
+        "measured": [
+          {
+            "time": 27.36,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.485,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.61,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 27.735,
+            "opacity": 0.89,
+            "heightPx": 75
+          },
+          {
+            "time": 27.86,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 27.985,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 28.11,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 28.609,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 28.734,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 28.859,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 28.984,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 29.109,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.234,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 29.359,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"连跌20多天；\" (5 words) is on screen 1.26 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "连跌20多天；",
+        "selector": "#sub15",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 379.83,
+          "y": 1150.67,
+          "width": 320.33,
+          "height": 75
+        },
+        "time": 35.536,
+        "words": 5,
+        "seconds": 1.265,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 35.231,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.356,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.481,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 35.606,
+            "opacity": 0.96,
+            "heightPx": 75
+          },
+          {
+            "time": 35.731,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 35.855,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 35.98,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 36.355,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 36.48,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 36.605,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 36.73,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 36.855,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 36.98,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.105,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"也有人说今天又亏了一百多。\" (8 words) is on screen 2.14 s (±0.01 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.",
+        "text": "也有人说今天又亏了一百多。",
+        "selector": "#sub16",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 202,
+          "y": 1152.01,
+          "width": 676,
+          "height": 75
+        },
+        "time": 37.3,
+        "words": 8,
+        "seconds": 2.14,
+        "floorSeconds": 2.175,
+        "measured": [
+          {
+            "time": 36.98,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.105,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.23,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 37.355,
+            "opacity": 0.89,
+            "heightPx": 75
+          },
+          {
+            "time": 37.48,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 37.605,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 37.729,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 38.979,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 39.104,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 39.229,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 39.354,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 39.479,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.603,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 39.728,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"我就知道，\" (3 words) is on screen 0.84 s (±0.01 s), under its 1.05 s floor: hold it about 0.5 s + 0.3 s a word (1.40 s here) before it leaves or changes; see references/motion.md.",
+        "text": "我就知道，",
+        "selector": "#sub21",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 410,
+          "y": 1150.91,
+          "width": 260,
+          "height": 75
+        },
+        "time": 48.77,
+        "words": 3,
+        "seconds": 0.836,
+        "floorSeconds": 1.05,
+        "measured": [
+          {
+            "time": 48.474,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.599,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.723,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 48.848,
+            "opacity": 0.95,
+            "heightPx": 75
+          },
+          {
+            "time": 48.973,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.098,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.223,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.348,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.473,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.598,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 49.723,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.848,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.973,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"量没跟上的时候，\" (5 words) is on screen 1.41 s (±0.01 s), under its 1.50 s floor: hold it about 0.5 s + 0.3 s a word (2.00 s here) before it leaves or changes; see references/motion.md.",
+        "text": "量没跟上的时候，",
+        "selector": "#sub22",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 332,
+          "y": 1153.75,
+          "width": 416,
+          "height": 75
+        },
+        "time": 49.801,
+        "words": 5,
+        "seconds": 1.405,
+        "floorSeconds": 1.5,
+        "measured": [
+          {
+            "time": 49.473,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.598,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.723,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 49.848,
+            "opacity": 0.79,
+            "heightPx": 75
+          },
+          {
+            "time": 49.973,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 50.098,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 50.223,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 50.722,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 50.847,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 50.972,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 51.097,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 51.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.347,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.472,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"冲进去的那个，\" (4 words) is on screen 1.20 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "冲进去的那个，",
+        "selector": "#sub23",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 358,
+          "y": 1150.31,
+          "width": 364,
+          "height": 75
+        },
+        "time": 51.269,
+        "words": 4,
+        "seconds": 1.202,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 50.972,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.097,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 51.347,
+            "opacity": 0.98,
+            "heightPx": 75
+          },
+          {
+            "time": 51.472,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 51.597,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 51.722,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 51.972,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.097,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.222,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.347,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.471,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.596,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.721,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"往往是明天发帖问“怎么办”的那个。\" (9 words) is on screen 2.33 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.",
+        "text": "往往是明天发帖问“怎么办”的那个。",
+        "selector": "#sub24",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 98,
+          "y": 1150.47,
+          "width": 884,
+          "height": 75
+        },
+        "time": 52.502,
+        "words": 9,
+        "seconds": 2.335,
+        "floorSeconds": 2.4,
+        "measured": [
+          {
+            "time": 52.222,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.347,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 52.471,
+            "opacity": 0.38,
+            "heightPx": 75
+          },
+          {
+            "time": 52.596,
+            "opacity": 0.97,
+            "heightPx": 75
+          },
+          {
+            "time": 52.721,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.846,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 52.971,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 54.345,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 54.47,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 54.595,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 54.72,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 54.845,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 54.97,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 55.095,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"明天我还盯那三个数，\" (7 words) is on screen 1.53 s (±0.01 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.",
+        "text": "明天我还盯那三个数，",
+        "selector": "#sub25",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 280,
+          "y": 1150.91,
+          "width": 520,
+          "height": 75
+        },
+        "time": 56.774,
+        "words": 7,
+        "seconds": 1.53,
+        "floorSeconds": 1.95,
+        "measured": [
+          {
+            "time": 56.469,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 56.594,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 56.719,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 56.844,
+            "opacity": 0.95,
+            "heightPx": 75
+          },
+          {
+            "time": 56.969,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 57.094,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 57.219,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 57.844,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 57.968,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 58.093,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 58.218,
+            "opacity": 1,
+            "heightPx": 75
+          },
+          {
+            "time": 58.343,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.468,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 58.593,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 515
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

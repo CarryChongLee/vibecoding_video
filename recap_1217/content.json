@@ -1,0 +1,13 @@
+{
+  "_note": "数字配置层；改完跑 python scripts/sync_content.py（画面用）。配音字幕源在 narration.json/SRT，换数字必须同步改 SRT/解说词",
+  "ld": "37 → 25",
+  "sh": "3616",
+  "ma10": "3632",
+  "vol": "1.35万亿",
+  "vt": "1.5万亿",
+  "delivered": "1",
+  "avg": "+2.8个点",
+  "win": "59%",
+  "days": "20多天",
+  "loss": "一百多"
+}

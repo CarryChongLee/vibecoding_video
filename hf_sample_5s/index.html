@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  :root {
+    --ground:#0d1117; --ink:#f5f6f8; --sub:#e9edf2; --up:#e8483f; --down:#22a06b;
+    --font:"Microsoft YaHei","PingFang SC",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--ground)}
+  #root{width:100%;height:100%;position:relative;font-family:var(--font);color:var(--ink)}
+  .clip{position:absolute}
+  .broll{top:340px;left:0;width:1080px;height:618px;overflow:hidden;border:2px solid #2b3440;border-radius:8px}
+  .broll img{width:1080px;height:618px;object-fit:cover;display:block}
+  .bar{top:0;left:0;width:1080px;height:10px;background:var(--up);opacity:.85}
+  .brand{top:150px;left:64px;font-size:30px;color:#7b8794;letter-spacing:.12em}
+  .rule{position:absolute;top:1040px;left:470px;width:140px;height:3px;background:var(--up);opacity:.7}
+  .sub{top:1150px;left:70px;width:940px;text-align:center;font-size:52px;font-weight:600;
+       line-height:1.45;color:var(--sub);text-shadow:0 4px 24px rgba(0,0,0,.6)}
+  .foot{bottom:180px;left:0;width:1080px;text-align:center;font-size:30px;color:#5c6672}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="64.34" data-width="1080" data-height="1920">
+  <div id="bar" class="bar" data-start="0" data-duration="64.34" style="position:absolute"></div>
+  <div id="brand" class="clip brand" data-start="0" data-duration="64.34" style="position:absolute">个人炒股日记 · 12/17 收盘</div>
+      <div id="broll1" class="clip broll" data-start="0.80" data-duration="4.44" data-track-index="1"><img src="assets/breadth_crop.png" alt="指数与涨跌家数" /></div>
+      <div id="broll2" class="clip broll" data-start="59.48" data-duration="4.86" data-track-index="1"><img src="assets/breadth_crop.png" alt="指数与涨跌家数" /></div>
+  <div id="rule" class="clip rule" data-start="0" data-duration="64.34" style="position:absolute"></div>
+      <div id="sub01" class="clip sub" data-start="0.80" data-duration="3.94" data-track-index="3">家人们，今天这盘，就俩字——卡住了。</div>
+      <div id="sub02" class="clip sub" data-start="5.24" data-duration="1.78" data-track-index="3">昨天我让你们盯三件事。</div>
+      <div id="sub03" class="clip sub" data-start="7.36" data-duration="1.96" data-track-index="3">跌停从37掉到25，</div>
+      <div id="sub04" class="clip sub" data-start="9.32" data-duration="1.22" data-track-index="3">这个算兑现了；</div>
+      <div id="sub05" class="clip sub" data-start="10.92" data-duration="1.56" data-track-index="3">上证3616，</div>
+      <div id="sub06" class="clip sub" data-start="12.48" data-duration="4.18" data-track-index="3">十日线3632还是没站上；量能1.35万亿，</div>
+      <div id="sub07" class="clip sub" data-start="16.72" data-duration="4.74" data-track-index="3">说好的1.5万亿没到。三件事，就兑现一件。</div>
+      <div id="sub08" class="clip sub" data-start="22.52" data-duration="1.16" data-track-index="3">昨天涨停那批，</div>
+      <div id="sub09" class="clip sub" data-start="23.68" data-duration="2.02" data-track-index="3">今天平均还赚2.8个点，</div>
+      <div id="sub10" class="clip sub" data-start="25.76" data-duration="1.42" data-track-index="3">胜率59%。</div>
+      <div id="sub11" class="clip sub" data-start="27.64" data-duration="1.40" data-track-index="3">接力的人是赚到了——</div>
+      <div id="sub12" class="clip sub" data-start="29.04" data-duration="2.50" data-track-index="3">可指数，它就是不往上走。</div>
+      <div id="sub13" class="clip sub" data-start="32.16" data-duration="1.10" data-track-index="3">我翻评论，</div>
+      <div id="sub14" class="clip sub" data-start="33.36" data-duration="2.12" data-track-index="3">有人说每天温水煮青蛙，</div>
+      <div id="sub15" class="clip sub" data-start="35.48" data-duration="1.30" data-track-index="3">连跌20多天；</div>
+      <div id="sub16" class="clip sub" data-start="37.24" data-duration="2.18" data-track-index="3">也有人说今天又亏了一百多。</div>
+      <div id="sub17" class="clip sub" data-start="39.72" data-duration="2.74" data-track-index="3">另一边喊——大胆买入，起飞咯。</div>
+      <div id="sub18" class="clip sub" data-start="43.12" data-duration="1.46" data-track-index="3">同一个盘，</div>
+      <div id="sub19" class="clip sub" data-start="44.76" data-duration="1.70" data-track-index="3">有人怕，有人冲。</div>
+      <div id="sub20" class="clip sub" data-start="46.72" data-duration="1.46" data-track-index="3">我不评判谁对。</div>
+      <div id="sub21" class="clip sub" data-start="48.72" data-duration="0.86" data-track-index="3">我就知道，</div>
+      <div id="sub22" class="clip sub" data-start="49.76" data-duration="1.42" data-track-index="3">量没跟上的时候，</div>
+      <div id="sub23" class="clip sub" data-start="51.20" data-duration="1.24" data-track-index="3">冲进去的那个，</div>
+      <div id="sub24" class="clip sub" data-start="52.44" data-duration="2.38" data-track-index="3">往往是明天发帖问“怎么办”的那个。</div>
+      <div id="sub25" class="clip sub" data-start="56.72" data-duration="1.58" data-track-index="3">明天我还盯那三个数，</div>
+      <div id="sub26" class="clip sub" data-start="58.40" data-duration="0.94" data-track-index="3">一个没变。</div>
+      <div id="sub27" class="clip sub" data-start="59.68" data-duration="4.26" data-track-index="3">3632站不上、量回不来，我就当它是门口的假动作。</div>
+  <div id="foot" class="clip foot" data-start="0" data-duration="64.34" style="position:absolute">不构成投资建议</div>
+  <audio id="voice" src="assets/voice.wav" data-has-audio="true" data-start="0" data-duration="64.34" preload="auto"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+      tl.fromTo("#sub01",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},0.80);
+      tl.fromTo("#sub02",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},5.24);
+      tl.fromTo("#sub03",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},7.36);
+      tl.fromTo("#sub04",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},9.32);
+      tl.fromTo("#sub05",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},10.92);
+      tl.fromTo("#sub06",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},12.48);
+      tl.fromTo("#sub07",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},16.72);
+      tl.fromTo("#sub08",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},22.52);
+      tl.fromTo("#sub09",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},23.68);
+      tl.fromTo("#sub10",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},25.76);
+      tl.fromTo("#sub11",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},27.64);
+      tl.fromTo("#sub12",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},29.04);
+      tl.fromTo("#sub13",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},32.16);
+      tl.fromTo("#sub14",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},33.36);
+      tl.fromTo("#sub15",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},35.48);
+      tl.fromTo("#sub16",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},37.24);
+      tl.fromTo("#sub17",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},39.72);
+      tl.fromTo("#sub18",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},43.12);
+      tl.fromTo("#sub19",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},44.76);
+      tl.fromTo("#sub20",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},46.72);
+      tl.fromTo("#sub21",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},48.72);
+      tl.fromTo("#sub22",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},49.76);
+      tl.fromTo("#sub23",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},51.20);
+      tl.fromTo("#sub24",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},52.44);
+      tl.fromTo("#sub25",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},56.72);
+      tl.fromTo("#sub26",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},58.40);
+      tl.fromTo("#sub27",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},59.68);
+window.__timelines["main"]=tl;
+tl.seek(0);
+</script>
+</body>
+</html>

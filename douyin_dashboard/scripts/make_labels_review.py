@@ -2,7 +2,8 @@
 硬约束：页面上只出现口播稿全文与标签取值定义，绝不出现播放量/粉丝/完播率等任何数据。
 原因：先看到数据再打标签，人会不自觉地往「好结果」的解释上靠，标签就废了。
 
-只处理 labels_source 里存在 "none" 的 manifest（即判断类标签从没写过的那些）。
+只处理判断类标签待人工复核的 manifest：labels_source 为 "none"（从没写过）或
+"write"（机器已写入、待人工复核）。两者都进队列，"none" 优先。
 
 用法：
   python scripts/make_labels_review.py
@@ -18,12 +19,9 @@ import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WORKSPACE = os.path.dirname(ROOT)
 
-# analytics 过滤的唯一判定入口（见 douyin_dashboard/analytics_gate.py）。
-# 口径与 pipeline.scan_manifests 完全一致，只保留这一份实现。
-sys.path.insert(0, os.path.dirname(ROOT))
-from douyin_dashboard.analytics_gate import is_analytics_enabled
+# 待标注队列的筛选口径（labels_source 词表 / analytics 过滤）已收敛到
+# pipeline.build_labels()，本脚本只消费 latest.json 的 labels 节点，不再自行扫描。
 
 DEFS = [
     ("hook_type", "钩子类型", "提问 / 反常识 / 数字 / 故事 / 其他",
@@ -38,34 +36,30 @@ DEFS = [
 
 
 def load_manifests():
-    """扫需要补判断标签的 manifest。
+    """读取待标注队列。
 
-    analytics 过滤与 pipeline.scan_manifests 保持同一口径：
-      analytics 明确为 false 的不纳入，连标注表也不出现；
-      缺省视为纳入（.get 默认 True），老 manifest 不受影响。
-      判定走 analytics_gate.is_analytics_enabled，全项目只此一份。
+    队列口径唯一来源是 pipeline.build_labels() 写进 latest.json 的 labels 节点，
+    本脚本不再自行扫 manifest（避免两处筛选逻辑漂移）。
+    先跑：python pipeline.py --emit-both
     """
+    p = os.path.join(ROOT, "latest.json")
+    if not os.path.exists(p):
+        raise SystemExit(f"找不到 {p}，请先运行 python pipeline.py --emit-both")
+    latest = json.load(open(p, encoding="utf-8"))
     out = []
-    for root, dirs, files in os.walk(WORKSPACE):
-        dirs[:] = [d for d in dirs if d not in {".workbuddy", "node_modules", "render",
-                                                "__pycache__", ".obsidian"}]
-        for fn in files:
-            if not fn.endswith(".manifest.json"):
-                continue
-            p = os.path.join(root, fn)
-            try:
-                m = json.load(open(p, encoding="utf-8"))
-            except Exception:
-                continue
-            if not is_analytics_enabled(m):
-                continue
-            ls = m.get("labels_source") or {}
-            need = [k for k in ("hook_type", "cta_type", "topic", "title_style")
-                    if ls.get(k) == "none"]
-            if need:
-                m["_need"] = need
-                out.append(m)
-    out.sort(key=lambda m: m.get("published_at") or m.get("created_at") or "")
+    for it in (latest.get("labels") or []):
+        out.append({
+            "video_id": it.get("video_id"),
+            "published_at": it.get("published_at"),
+            "duration_sec": it.get("duration_sec"),
+            "published_title": it.get("published_title"),
+            "script": {"full_text": it.get("full_text") or ""},
+            "structure": {"hook_text": it.get("hook_text") or ""},
+            "title": {},
+            "_need": it.get("need") or [],
+            "_need_sources": it.get("need_sources") or [],
+            "_need_priority": it.get("priority", 0),
+        })
     return out
 
 
@@ -95,6 +89,8 @@ def main():
         text = (m.get("script") or {}).get("full_text") or ""
         hook = st.get("hook_text") or ""
         need = set(m["_need"])
+        badge = (' <span class="badge">机器写入 · 待复核</span>'
+                 if "write" in (m.get("_need_sources") or []) else "")
         rows = []
         for key, name, vals, desc in DEFS:
             k = {"topic_label": "topic"}.get(key, key)
@@ -105,7 +101,7 @@ def main():
         return f"""
 <section>
   <div class="hd">
-    <span class="vid">{html.escape(m.get('video_id') or '')}</span>
+    <span class="vid">{html.escape(m.get('video_id') or '')}</span>{badge}
     <span class="meta">{html.escape((m.get('published_at') or m.get('created_at') or '')[:16])}
       · 时长 {m.get('duration_sec')}s</span>
   </div>
@@ -153,6 +149,9 @@ def main():
   td.d{{color:var(--tx2)}}
   code{{background:var(--bg);padding:1px 6px;border-radius:4px;font-size:12px;white-space:pre-wrap}}
   .done{{color:#2f8f6f;font-weight:400;font-size:11.5px}}
+  .badge{{display:inline-block;padding:1px 7px;border-radius:999px;font-size:11px;
+    background:#eef4ff;color:#2a5bd7;border:1px solid #cddcff}}
+  @media(prefers-color-scheme:dark){{.badge{{background:#1b2440;color:#9ab4ff;border-color:#2f3f6b}}}}
 </style></head><body><div class="wrap">
 <h1>口播稿标注清单</h1>
 <div style="font-size:12.5px;color:var(--tx3)">共 {len(ms)} 条待标注 · 生成于 {__import__('datetime').datetime.now().strftime('%Y-%m-%d %H:%M')}</div>
@@ -161,7 +160,7 @@ def main():
   先看到数据再打标签，人会不自觉地往「好结果」的解释上靠，标签就失去意义了。<br>
   填好后把结果写进 <code>data/labels_todo.csv</code>（或直接回填对应 manifest 的
   <code>structure.hook_type</code> / <code>structure.cta_type</code> / <code>topic.label</code> /
-  <code>title.style</code>），并把 <code>labels_source</code> 从 <code>none</code> 改成 <code>hindsight</code>。
+  <code>title.style</code>），并把 <code>labels_source</code> 从 <code>none</code> 或 <code>write</code> 改成 <code>hindsight</code>。
 </div>
 {''.join(block(m) for m in ms)}
 </div></body></html>

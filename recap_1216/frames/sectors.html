@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><title>sectors</title>
+<link rel="stylesheet" href="../theme.css"><style>*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);
+  font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;
+  color:var(--text);-webkit-font-smoothing:antialiased}
+.bg{position:absolute;inset:0;background:var(--bg-radial)}
+.grid{position:absolute;inset:0;opacity:.5;background-image:
+  linear-gradient(var(--line-soft) 1px,transparent 1px),
+  linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:90px 90px}
+.kicker{position:absolute;left:80px;top:210px;font-size:26px;font-weight:800;letter-spacing:.24em;color:var(--signal)}
+.chap{position:absolute;right:150px;top:212px;font-size:21px;letter-spacing:.16em;color:var(--text-faint)}
+.stage{position:absolute;left:80px;right:150px;top:330px;bottom:570px;display:flex;flex-direction:column;justify-content:center;gap:28px}
+.hero{font-size:168px;font-weight:900;line-height:1;letter-spacing:-.045em}
+.hero.sm{font-size:100px}
+.huge{font-size:96px;font-weight:900;line-height:1.16}
+.big{font-size:52px;font-weight:800;line-height:1.34}
+.sub{font-size:30px;color:var(--text-dim);line-height:1.55}
+.note{font-size:26px;color:var(--text-faint);line-height:1.5;border-left:4px solid var(--signal);padding-left:20px}
+.hr{height:4px;width:300px;background:var(--signal);transform-origin:left center}
+.up{color:var(--up)}.down{color:var(--down)}.em{color:var(--signal)}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:20px;background:var(--card-bg);
+  border:1px solid var(--line);border-radius:14px;padding:20px 28px}
+.row b{font-size:64px;font-weight:900;line-height:1}
+.row span{font-size:28px;color:var(--text-dim);text-align:right}
+.row.xl b{font-size:88px}
+.node{background:var(--card-bg);border:1px solid var(--line);border-radius:14px;padding:20px 28px;
+  display:flex;gap:22px;align-items:center}
+.node i{font-style:normal;font-size:28px;color:var(--signal);font-weight:900;min-width:52px}
+.node span{font-size:34px;line-height:1.35}
+.node b{font-weight:900}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<div class="kicker">板块</div><div class="chap">06 / 124个二级行业</div>
+<div class="stage">
+<div class="big r1">124 个二级行业</div>
+<div class="hero r2"><span class="em" data-k="red">14</span> 个收红</div>
+<div class="hr r3"></div>
+<div class="node r4"><i>抱团</i><span>科技硬件 · 资源</span></div>
+<div class="node r5"><i>杀跌</i><span>消费全线</span></div>
+<div class="node r6"><i>失效</i><span>红利防御</span></div>
+<div class="note r7">最怕的错觉：把创业板反弹当全面回暖</div>
+</div>
+<script src="../assets/gsap.min.js"></script><script src="sectors.beats.js"></script><script>
+(function(){if(!window.gsap)return;var tl=gsap.timeline({paused:true});
+tl.fromTo('.kicker,.chap',{opacity:0,x:-22},{opacity:1,x:0,duration:.5,ease:'power3.out'},0.05);
+tl.fromTo('.stage',{opacity:0},{opacity:1,duration:.28,ease:'power2.out'},0);
+tl.to('.stage',{opacity:0,duration:.28,ease:'power2.in'},Math.max(0,window.__SEG__.speech_end-0.20));
+tl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('板块上124个二级行业只有14个收红'));
+tl.fromTo('.r2',{opacity:0,scale:.92},{opacity:1,scale:1,duration:.6,ease:'back.out(1.6)'},B('板块上124个二级行业只有14个收红')+0.25);
+tl.fromTo('.r3',{scaleX:0},{scaleX:1,duration:.45,ease:'power2.out'},B('板块上124个二级行业只有14个收红')+0.55);
+tl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('科技硬件和资源在抱团'));
+tl.fromTo('.r5',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('消费全线杀跌'));
+tl.fromTo('.r6',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('红利防御也失效了'));
+tl.fromTo('.r7',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('是把创业板反弹当成全面回暖'));
+window.__tl=tl;if(!window.__MG_RENDER__)requestAnimationFrame(function(){requestAnimationFrame(function(){tl.play(0);});});
+})();</script></body></html>

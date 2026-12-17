@@ -1,0 +1,53 @@
+{
+  "conclusion": {
+    "start_sec": 0.0,
+    "duration_sec": 9.08
+  },
+  "index": {
+    "start_sec": 9.08,
+    "duration_sec": 11.32
+  },
+  "divergence": {
+    "start_sec": 20.4,
+    "duration_sec": 3.56
+  },
+  "volume": {
+    "start_sec": 23.96,
+    "duration_sec": 9.72
+  },
+  "sentiment": {
+    "start_sec": 33.68,
+    "duration_sec": 11.68
+  },
+  "premium": {
+    "start_sec": 45.36,
+    "duration_sec": 8.6
+  },
+  "robot": {
+    "start_sec": 53.96,
+    "duration_sec": 14.64
+  },
+  "semi": {
+    "start_sec": 68.6,
+    "duration_sec": 14.44
+  },
+  "levels": {
+    "start_sec": 83.04,
+    "duration_sec": 7.24
+  },
+  "scenarios": {
+    "start_sec": 90.28,
+    "duration_sec": 8.8
+  },
+  "cta": {
+    "start_sec": 99.08,
+    "duration_sec": 4.87
+  },
+  "_total": {
+    "audio_duration_sec": 103.95,
+    "video_duration_sec": 103.95,
+    "gap_sec": 0.0,
+    "fps": 30,
+    "total_frames": 3118
+  }
+}

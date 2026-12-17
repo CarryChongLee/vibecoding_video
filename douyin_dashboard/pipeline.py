@@ -648,6 +648,50 @@ def load_fetch_log():
     return out
 
 
+# ---------------- 口播稿标注队列 ----------------
+# labels_source 词表（与 scripts/make_labels_review.py 同口径，判定只此一份）：
+#   none     = 判断类标签从没写过（人工从未介入）            -> 进队列，优先级 0
+#   write    = 机器已写入、待人工复核（factory 产出）        -> 进队列，优先级 1
+#   original = 写稿阶段人工填的原值                          -> 不复核
+#   hindsight= 事后人工补标                                  -> 不复核
+LABEL_KEYS = ("hook_type", "cta_type", "topic", "title_style")
+LABEL_NEED_PRIORITY = {"none": 0, "write": 1}
+
+
+def build_labels(manifests, linked=None):
+    """输出待人工标注/复核的口播稿队列。只含稿件内容，不含任何播放/涨粉数据。
+
+    linked：只保留已关联到公开作品的 manifest（link_works 的返回值）。
+    EXTRA_WORKSPACES 里没对应作品的孤儿 manifest（如 hyperframes 侧）不进队列，
+    避免把看板里根本不参与分析的项目混进标注待办。
+    """
+    allowed = None
+    if linked is not None:
+        allowed = {m.get("video_id") for m in linked.values() if m}
+    out = []
+    for m in manifests:
+        if allowed is not None and m.get("video_id") not in allowed:
+            continue
+        ls = m.get("labels_source") or {}
+        need = [k for k in LABEL_KEYS if ls.get(k) in LABEL_NEED_PRIORITY]
+        if not need:
+            continue
+        st = m.get("structure") or {}
+        out.append({
+            "video_id": m.get("video_id"),
+            "published_at": m.get("published_at") or m.get("created_at"),
+            "duration_sec": m.get("duration_sec"),
+            "published_title": m.get("published_title"),
+            "hook_text": st.get("hook_text") or "",
+            "full_text": (m.get("script") or {}).get("full_text") or "",
+            "need": need,
+            "need_sources": sorted({ls[k] for k in need}),
+            "priority": min(LABEL_NEED_PRIORITY[ls[k]] for k in need),
+        })
+    out.sort(key=lambda x: (x["priority"], x.get("published_at") or ""))
+    return out
+
+
 # ---------------- 主流程 ----------------
 def build(cfg):
     works, snap_files = load_snapshots()
@@ -843,6 +887,7 @@ def build(cfg):
         "groups": groups,
         "pending_manual": pending,
         "no_manifest": no_manifest,
+        "labels": build_labels(manifests, linked),
         "events": events,
         "fetch_log": load_fetch_log(),
         "upcoming_maturity": upcoming,

@@ -1,0 +1,223 @@
+{
+  "version": "2.0",
+  "generator": "style_director.py",
+  "seed": "money_shift_1212|",
+  "brief": {
+    "topic": null,
+    "mood": "auto",
+    "pace": "auto",
+    "audience": "general",
+    "aspect": "16:9"
+  },
+  "global": {
+    "distinct_styles": 4,
+    "max_styles": 4,
+    "styles": [
+      "frame-build-minimal",
+      "frame-data-chart-nyt",
+      "frame-liquid-bg-hero",
+      "frame-logo-outro"
+    ],
+    "opener_variant": "light-leak-rise",
+    "diversity_notes": [
+      "多样性：breadth 的 frame-warm-grain → frame-build-minimal（同类合并，评分 −7.5）"
+    ],
+    "theme_hint": {
+      "accent_suggest": [
+        "#FAFAF8",
+        "#7C5CFF",
+        "#1A1A18"
+      ],
+      "note": "建议值；主题配色仍由 make_theme.py --topic 决定"
+    }
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "role": "opener",
+      "role_zh": "开场钩子",
+      "duration_sec": 13.4,
+      "pace": "medium",
+      "motion_intensity": 0.72,
+      "primary": "frame-pentagram-stat",
+      "primary_name": "瑞士网格数据帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#1e1b4b #fafaf8 #a78bfa #7c5cff #ec4899",
+      "why": [
+        "类别 marketing 命中角色「开场钩子」首选",
+        "子类别 hero 命中角色「开场钩子」画面语法（+14）",
+        "时长 13.4s 偏离风格区间 4–12s（−6）",
+        "单文件 + CSS keyframes，改编成本低"
+      ],
+      "text_head": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在"
+    },
+    {
+      "id": "numbers",
+      "role": "data",
+      "role_zh": "数据",
+      "duration_sec": 13.92,
+      "pace": "medium",
+      "motion_intensity": 0.52,
+      "primary": "frame-data-chart-nyt",
+      "primary_name": "NYT 风数据图表帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#f7f5ee #1a1a1a #a91d1d",
+      "why": [
+        "类别 data-viz 命中角色「数据」首选",
+        "子类别 bar-chart 命中角色「数据」画面语法（+14）",
+        "时长 13.9s 落在风格区间 5–20s 内",
+        "单文件 + CSS keyframes，改编成本低"
+      ],
+      "text_head": "三个数上证一周涨029%创业板跌158%两市成交比上周少"
+    },
+    {
+      "id": "breadth",
+      "role": "statement",
+      "role_zh": "陈述",
+      "duration_sec": 8.37,
+      "pace": "medium",
+      "motion_intensity": 0.5,
+      "primary": "frame-pentagram-stat",
+      "primary_name": "瑞士网格数据帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#FAFAF8 #1A1A18 #CBC7C0 #B0ACA4 #D4A574",
+      "why": [
+        "多样性合并（同类 presentation）：frame-warm-grain → frame-build-minimal，评分仅降 7.5",
+        "类别 presentation 命中角色「陈述」首选",
+        "子类别 hero 命中角色「陈述」画面语法（+14）",
+        "时长 8.4s 落在风格区间 3–30s 内"
+      ],
+      "text_head": "涨停的票一周在53到113家之间周五还有六成多的票赚钱人"
+    },
+    {
+      "id": "policy",
+      "role": "data",
+      "role_zh": "数据",
+      "duration_sec": 11.36,
+      "pace": "medium",
+      "motion_intensity": 0.58,
+      "primary": "frame-data-chart-nyt",
+      "primary_name": "NYT 风数据图表帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#f7f5ee #1a1a1a #a91d1d",
+      "why": [
+        "类别 data-viz 命中角色「数据」首选",
+        "子类别 bar-chart 命中角色「数据」画面语法（+14）",
+        "时长 11.4s 落在风格区间 5–20s 内",
+        "单文件 + CSS keyframes，改编成本低"
+      ],
+      "text_head": "原因就一条线上面两个大会都把让大家多花钱摆在最前面元旦春"
+    },
+    {
+      "id": "fed",
+      "role": "statement",
+      "role_zh": "陈述",
+      "duration_sec": 6.76,
+      "pace": "medium",
+      "motion_intensity": 0.5,
+      "primary": "frame-pentagram-stat",
+      "primary_name": "瑞士网格数据帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#FAFAF8 #1A1A18 #CBC7C0 #B0ACA4 #D4A574",
+      "why": [
+        "类别 presentation 命中角色「陈述」首选",
+        "子类别 hero 命中角色「陈述」画面语法（+14）",
+        "时长 6.8s 落在风格区间 4–7s 内",
+        "目录推荐度高（7）"
+      ],
+      "text_head": "另一头美国利息往上抬了25个基点科技股一软涨高的就有人落"
+    },
+    {
+      "id": "metaphor",
+      "role": "statement",
+      "role_zh": "陈述",
+      "duration_sec": 4.5,
+      "pace": "medium",
+      "motion_intensity": 0.5,
+      "primary": "frame-data-chart-nyt",
+      "primary_name": "NYT 风数据图表帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#FAFAF8 #1A1A18 #CBC7C0 #B0ACA4 #D4A574",
+      "why": [
+        "容差带内 3 个候选（≤5 分差），按主题哈希选中（同题材换期=换画面语法）",
+        "类别 presentation 命中角色「陈述」首选",
+        "子类别 hero 命中角色「陈述」画面语法（+14）",
+        "时长 4.5s 落在风格区间 4–7s 内"
+      ],
+      "text_head": "锅里就这么多水从这个碗倒进那个碗这叫存量腾挪"
+    },
+    {
+      "id": "calendar",
+      "role": "data",
+      "role_zh": "数据",
+      "duration_sec": 15.3,
+      "pace": "medium",
+      "motion_intensity": 0.52,
+      "primary": "frame-pentagram-stat",
+      "primary_name": "瑞士网格数据帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#f7f5ee #1a1a1a #a91d1d",
+      "why": [
+        "类别 data-viz 命中角色「数据」首选",
+        "子类别 bar-chart 命中角色「数据」画面语法（+14）",
+        "时长 15.3s 落在风格区间 5–20s 内",
+        "单文件 + CSS keyframes，改编成本低"
+      ],
+      "text_head": "下周就盯三件事15号社零市场估摸着从04%回到1%上下海"
+    },
+    {
+      "id": "question",
+      "role": "outro",
+      "role_zh": "结尾落版",
+      "duration_sec": 10.36,
+      "pace": "medium",
+      "motion_intensity": 0.46,
+      "primary": "frame-pentagram-stat",
+      "primary_name": "瑞士网格数据帧",
+      "accent": null,
+      "accent_use": null,
+      "transition_out": "fade-through-black",
+      "engine": "hyperframes",
+      "colors": "#1a1535 #08090c #f5f5f7 #7c5cff",
+      "why": [
+        "类别 intro-outro 命中角色「结尾落版」首选",
+        "子类别 outro 命中角色「结尾落版」画面语法（+14）",
+        "时长 10.4s 偏离风格区间 3–10s（−1）",
+        "目录推荐度高（8）"
+      ],
+      "text_head": "最后抛个问题15号那个消费数据要是真兑现了消费这波是能接"
+    }
+  ],
+  "_motion": {
+    "hook": 0.72,
+    "numbers": 0.52,
+    "breadth": 0.5,
+    "policy": 0.58,
+    "fed": 0.5,
+    "metaphor": 0.5,
+    "calendar": 0.52,
+    "question": 0.46
+  },
+  "_note": "风格按用户拍板（延续上期 NYT + 瑞士网格），覆盖自动编排建议；transition_out 原为文档字段、渲染器不读，真实转场已在 8 个 frames/*.html 内用 GSAP 实现（0.28s 淡入 + 语音结束前淡出）。"
+}
