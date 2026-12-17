@@ -16,7 +16,7 @@ REFS = ROOT / "references"      # 批次1: analysis 迁入
 ENGINES = ROOT / "engines"      # 批次1: hf_* 迁入
 DOCS = ROOT / "docs"            # 批次1: .miora 迁入
 EPISODES = ROOT / "episodes"    # 批次3: 日期工程迁入
-ARCHIVE = ROOT                  # 将来 → ROOT / "archive"
+ARCHIVE = ROOT / "archive"      # 批次5: frames/cloud_history/finance-video 迁入
 
 # ── 状态文件 ──────────────────────────────────────────────────────────
 LATEST = ROOT / "latest.json"

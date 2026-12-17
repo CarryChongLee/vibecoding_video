@@ -1,5 +1,5 @@
 # 【make_sample.py】用真实网页截图做 B-roll、口播配音和字幕，合成一条竖版样片。
-"""用法：python D:/今日头条/pipeline/make_sample.py --date 20261217
+"""用法：python pipeline/make_sample.py --date 20261217
 配音用 edge-tts（免费临时音色）；豆包 Key 配好后可直接替换 audio 目录里的 mp3。
 """
 import argparse

@@ -1,5 +1,5 @@
 # 【shot_broll_all.py】按 broll_interfaces 清单批量截全部 B-roll 界面（手机模式）。
-"""用法：python D:/今日头条/pipeline/shot_broll_all.py [YYYYMMDD]
+"""用法：python pipeline/shot_broll_all.py [YYYYMMDD]
 输出 shots/mobile/<date>/<id>.png + manifest.json
 """
 import base64

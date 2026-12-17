@@ -22,10 +22,12 @@ import re
 import shutil
 from datetime import datetime
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # D:/今日头条
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "config"))
+from paths import ROOT, ARCHIVE
 DASH = os.path.join(ROOT, "douyin_dashboard")
 SNAPSHOT = os.path.join(DASH, "data", "douyin", "snapshot_20261211.csv")
-OUT_ROOT = os.path.join(ROOT, "cloud_history")
+OUT_ROOT = str(ARCHIVE / "cloud_history")
 
 HASHTAG = re.compile(r"#[^\s#]{1,30}")
 DIGIT = re.compile(r"\d")

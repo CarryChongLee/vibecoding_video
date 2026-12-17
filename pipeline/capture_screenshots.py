@@ -1,7 +1,7 @@
 # 【capture_screenshots.py】按日期目录批量截取真实行情网页，输出带浏览器窗口的截图、页面截图与校验清单。
 """用法：
-python D:/今日头条/pipeline/capture_screenshots.py --date 20261217
-python D:/今日头条/pipeline/capture_screenshots.py --only s02_breadth_legu
+python pipeline/capture_screenshots.py --date 20261217
+python pipeline/capture_screenshots.py --only s02_breadth_legu
 """
 import argparse
 import json

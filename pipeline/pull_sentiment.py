@@ -1,6 +1,6 @@
 # 【pull_sentiment.py】抓东财热门个股吧的散户原话，生成当日股民情绪样本。
-"""用法：python D:/今日头条/pipeline/pull_sentiment.py 20261217
-输出：D:/今日头条/data/sentiment_YYYYMMDD.json
+"""用法：python pipeline/pull_sentiment.py 20261217
+输出：data/sentiment_YYYYMMDD.json
 依赖可见 Edge 已开调试端口 9222（capture_screenshots.py 会自动拉起）。
 """
 import json

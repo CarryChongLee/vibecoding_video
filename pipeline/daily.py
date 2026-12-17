@@ -1,11 +1,11 @@
 # 【daily.py】每日视频流水线总控：拉数→读上期承诺生成写稿简报→读稿判定B-roll截图。
 """用法：
-python D:/今日头条/pipeline/daily.py pull 20261217      # 拉盘面+股评情绪
-python D:/今日头条/pipeline/daily.py brief 20261217     # 读上期稿提承诺，出写稿简报
-python D:/今日头条/pipeline/daily.py broll 20261217     # 读当日voice_prompt，判B-roll并截图
-python D:/今日头条/pipeline/daily.py all 20261217       # pull + brief
+python pipeline/daily.py pull 20261217      # 拉盘面+股评情绪
+python pipeline/daily.py brief 20261217     # 读上期稿提承诺，出写稿简报
+python pipeline/daily.py broll 20261217     # 读当日voice_prompt，判B-roll并截图
+python pipeline/daily.py all 20261217       # pull + brief
 
-写稿由模型完成，落盘到 D:/今日头条/output/voice_prompt_YYYYMMDD.md，
+写稿由模型完成，落盘到 output/voice_prompt_YYYYMMDD.md，
 脚本不写稿，只读稿判定画面。
 """
 import argparse

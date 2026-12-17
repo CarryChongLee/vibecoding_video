@@ -1,5 +1,5 @@
 # 【pull_close.py】收盘一次性拉数：指数/成交/情绪/涨停溢价/外盘，落盘为当日快照。
-"""用法：python D:/今日头条/pipeline/pull_close.py 20261217
+"""用法：python pipeline/pull_close.py 20261217
 15:00 后跑一次；之后全链路只用这份快照，不再读实时页面。
 """
 import json

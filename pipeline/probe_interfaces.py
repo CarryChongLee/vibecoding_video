@@ -1,5 +1,5 @@
 # 【probe_interfaces.py】批量探测并截图东财 wap 各候选界面，供确认 B-roll 界面清单。
-"""用法：python D:/今日头条/pipeline/probe_interfaces.py
+"""用法：python pipeline/probe_interfaces.py
 输出 shots/mobile/probe_*.png + 每张的页面文字
 """
 import base64

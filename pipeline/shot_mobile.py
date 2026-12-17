@@ -1,5 +1,5 @@
 # 【shot_mobile.py】用 CDP 手机模式截东方财富 wap 行情页，字大、贴短视频口径。
-"""用法：python D:/今日头条/pipeline/shot_mobile.py [输出名] [url] [滚动y]
+"""用法：python pipeline/shot_mobile.py [输出名] [url] [滚动y]
 默认：https://wap.eastmoney.com/quote/index.html
 """
 import base64

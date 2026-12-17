@@ -5,10 +5,10 @@
 ## 命令
 
 ```bash
-python D:/今日头条/pipeline/daily.py pull 20261217   # 拉盘面+股评情绪
-python D:/今日头条/pipeline/daily.py brief 20261217  # 读上期稿提承诺，出写稿简报
-python D:/今日头条/pipeline/daily.py broll 20261217  # 读当日稿判B-roll并截图
-python D:/今日头条/pipeline/daily.py all 20261217    # pull + brief
+python pipeline/daily.py pull 20261217   # 拉盘面+股评情绪
+python pipeline/daily.py brief 20261217  # 读上期稿提承诺，出写稿简报
+python pipeline/daily.py broll 20261217  # 读当日稿判B-roll并截图
+python pipeline/daily.py all 20261217    # pull + brief
 ```
 
 ## 产出文件
