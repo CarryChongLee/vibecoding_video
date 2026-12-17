@@ -18,7 +18,6 @@ EPISODES = ROOT / "episodes"    # 批次3: 日期工程迁入
 ARCHIVE = ROOT / "archive"      # 批次5: frames/cloud_history/finance-video 迁入
 
 # ── 状态文件 ──────────────────────────────────────────────────────────
-LATEST = ROOT / "latest.json"
 VOICE_PROMPT = OUTPUT / "voice_prompt_{date}.md"
 
 # ── 期目录：episode_dir(date, slug) ────────────────────────────────────
