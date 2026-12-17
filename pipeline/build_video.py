@@ -1,5 +1,5 @@
 # 【build_video.py】把 SRT 字幕 + 音频 + B-roll 装配成 HyperFrames index.html。
-"""用法：python D:/今日头条/pipeline/build_video.py <工程目录> <字幕json> <音频> <broll图>
+"""用法：python pipeline/build_video.py <工程目录> <字幕json> <音频> <broll图>
 规则：字幕逐句跟SRT时间；B-roll只在句1和句27出现；深色底/红涨绿跌/克制动画。
 """
 import json
@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import paths
 
-PROJ = sys.argv[1] if len(sys.argv) > 1 else str(paths.ROOT / "hf_sample_5s")
+PROJ = sys.argv[1] if len(sys.argv) > 1 else str(paths.ENGINES / "hyperframes_sample")
 SUBS_JSON = sys.argv[2] if len(sys.argv) > 2 else os.path.join(PROJ, "assets/subs.json")
 WAV = sys.argv[3] if len(sys.argv) > 3 else "assets/voice.wav"
 BROLL = sys.argv[4] if len(sys.argv) > 4 else "assets/breadth_crop.png"

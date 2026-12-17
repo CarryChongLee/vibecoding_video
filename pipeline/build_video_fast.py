@@ -1,6 +1,6 @@
 # 【build_video_fast.py】高频切镜版：每句字幕配一张证据图，按语义硬切。
 """学参考视频的剪辑节奏：平均3-4秒一镜，60%镜头<4秒，每镜配一张证据图。
-用法：python D:/今日头条/pipeline/build_video_fast.py <工程目录>
+用法：python pipeline/build_video_fast.py <工程目录>
 """
 import json
 import os
@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import paths
 
-PROJ = sys.argv[1] if len(sys.argv) > 1 else str(paths.ROOT / "hf_fast")
+PROJ = sys.argv[1] if len(sys.argv) > 1 else str(paths.ENGINES / "hyperframes_fast")
 A = os.path.join(PROJ, "assets")
 subs = json.load(open(os.path.join(A, "subs.json"), encoding="utf-8"))
 

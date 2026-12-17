@@ -12,9 +12,9 @@ PIPELINE = ROOT / "pipeline"
 DATA = ROOT / "data"
 OUTPUT = ROOT / "output"
 BROLL = ROOT / "shots"          # 将来 → ROOT / "assets" / "broll"
-REFS = ROOT / "analysis"        # 将来 → ROOT / "references"
-ENGINES = ROOT                  # 将来 → ROOT / "engines"（hf_* 目前还在根）
-DOCS = ROOT                     # 将来 → ROOT / "docs"（.miora 目前还在根）
+REFS = ROOT / "references"      # 批次1: analysis 迁入
+ENGINES = ROOT / "engines"      # 批次1: hf_* 迁入
+DOCS = ROOT / "docs"            # 批次1: .miora 迁入
 EPISODES = ROOT                 # 将来 → ROOT / "episodes"
 ARCHIVE = ROOT                  # 将来 → ROOT / "archive"
 
