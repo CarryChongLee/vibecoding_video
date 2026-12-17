@@ -3,7 +3,9 @@
 python pipeline/daily.py pull 20261217      # 拉盘面+股评情绪
 python pipeline/daily.py brief 20261217     # 读上期稿提承诺，出写稿简报
 python pipeline/daily.py broll 20261217     # 读当日voice_prompt，判B-roll并截图
+python pipeline/daily.py new 20261218       # 只建期目录骨架+从上一期复制 groups/scenes
 python pipeline/daily.py all 20261217       # pull + brief
+python pipeline/daily.py check 20261217     # 只做路径/文件/上期解析检查，不拉数不渲染
 
 写稿由模型完成，落盘到 output/voice_prompt_YYYYMMDD.md，
 脚本不写稿，只读稿判定画面。
@@ -13,6 +15,7 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from datetime import datetime
@@ -155,6 +158,50 @@ def cmd_broll(day):
     return r.returncode
 
 
+SKELETON_DIRS = ["data", "audio", "script", "out"]
+TEMPLATE_FILES = ["groups.json", "scenes.json"]
+
+
+def _latest_episode_before(day, slug="recap"):
+    """扫描 episodes/<YYYYMMDD>_<slug>，返回 date<day 的最近一期 (date, dir)，无则 (None, None)。"""
+    cands = []
+    for d in glob.glob(os.path.join(str(paths.EPISODES), "*")):
+        m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(d))
+        if m and m.group(2) == slug and m.group(1) < day and os.path.isdir(d):
+            cands.append((m.group(1), d))
+    if not cands:
+        return None, None
+    return max(cands)
+
+
+def cmd_new(day):
+    """只创建期目录骨架（data/ audio/ script/ out/），并从上一期复制 groups.json、scenes.json 作起点。
+    期目录已存在则不覆盖。"""
+    ep = paths.episode_dir(day)
+    if ep.exists():
+        print(json.dumps({"date": day, "episode": str(ep), "状态": "已存在，未覆盖"},
+                         ensure_ascii=False, indent=1))
+        return 0
+    made = []
+    for sub in SKELETON_DIRS:
+        (ep / sub).mkdir(parents=True, exist_ok=True)
+        made.append(sub + "/")
+    prev_date, prev_dir = _latest_episode_before(day)
+    copied, missing = [], []
+    if prev_dir:
+        for fn in TEMPLATE_FILES:
+            src = os.path.join(prev_dir, fn)
+            if os.path.exists(src):
+                shutil.copy2(src, os.path.join(str(ep), fn))
+                copied.append(fn)
+            else:
+                missing.append(fn)
+    print(json.dumps({"date": day, "episode": str(ep), "状态": "已创建", "目录": made,
+                      "模板来源": prev_dir, "已复制": copied, "缺失模板": missing},
+                     ensure_ascii=False, indent=1))
+    return 0
+
+
 def cmd_check(day):
     """只解析路径、检查必需目录/文件、中文读写自测。不拉数、不渲染。"""
     ok, fail = [], []
@@ -172,6 +219,17 @@ def cmd_check(day):
     # 必需数据文件
     for f in paths.required_files(day):
         (ok if f.exists() else fail).append("数据 %s %s" % ("OK" if f.exists() else "缺失", f.name))
+    # new 子命令检查：本期（作为下一期 new 的模板来源）应有 groups.json / scenes.json
+    tpl_hit = [f for f in TEMPLATE_FILES if (ep / f).exists()]
+    if len(tpl_hit) == len(TEMPLATE_FILES):
+        ok.append("new 骨架模板 OK %s (%s)" % (day, ", ".join(tpl_hit)))
+    else:
+        pd_t, pd_dir = _latest_episode_before(day)
+        alt = pd_dir and all(os.path.exists(os.path.join(pd_dir, f)) for f in TEMPLATE_FILES)
+        if alt:
+            ok.append("new 骨架模板 OK 上期 %s (%s)" % (pd_t, ", ".join(TEMPLATE_FILES)))
+        else:
+            fail.append("new 骨架模板 缺失 groups.json/scenes.json（本期与上期都没有）")
     # 上期稿解析（动态扫描 episodes/<date>_recap/narration.json）
     pd, _, pk = prev_script(day)
     if pd and str(pd) < day:
@@ -190,11 +248,13 @@ def cmd_check(day):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["pull", "brief", "broll", "all", "check"])
+    ap.add_argument("stage", choices=["pull", "brief", "broll", "all", "check", "new"])
     ap.add_argument("date", nargs="?", default=datetime.now().strftime("%Y%m%d"))
     a = ap.parse_args()
     if a.stage == "check":
         return cmd_check(a.date)
+    if a.stage == "new":
+        return cmd_new(a.date)
     if a.stage == "pull":
         return cmd_pull(a.date)
     if a.stage == "brief":
