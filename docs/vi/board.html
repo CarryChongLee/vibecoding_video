@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=1080, initial-scale=1"/>
+<title>个人炒股日记 · VI 可执行规范 v1.1</title>
+<style>
+  :root{
+    --ground:#14161A; --ink:#F4F1EA; --accent:#FFB400; --muted:#8A8F98;
+    --up:#E24B4A; --down:#3D9B7A;
+    --line:rgba(244,241,234,.14); --line-soft:rgba(244,241,234,.08);
+    --card:rgba(244,241,234,.05);
+    --font:"Source Han Sans SC","Noto Sans SC","思源黑体","Microsoft YaHei","PingFang SC",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:var(--ground);color:var(--ink);font-family:var(--font)}
+  .page{width:1080px;margin:0 auto;padding:88px 60px 120px}
+  .hero .kicker{font-size:24px;font-weight:700;letter-spacing:.18em;color:var(--accent)}
+  .hero h1{font-size:84px;font-weight:900;line-height:1.15;margin-top:20px;letter-spacing:.01em}
+  .hero p{font-size:30px;color:var(--muted);margin-top:18px;font-weight:400}
+  .hero .meta{font-size:24px;color:var(--muted);margin-top:10px}
+  .sec{padding-top:96px}
+  .sec .kicker{font-size:24px;font-weight:700;letter-spacing:.16em;color:var(--muted)}
+  .sec h2{font-size:64px;font-weight:900;margin-top:10px;line-height:1.25}
+  .sec .desc{font-size:30px;color:var(--muted);margin-top:12px;line-height:1.5}
+  .rule{width:120px;height:6px;background:var(--accent);border-radius:999px;margin-top:24px}
+
+  /* 色板 */
+  .swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+  .sw{border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--card)}
+  .sw .chip{height:132px}
+  .sw .info{padding:18px 20px 22px}
+  .sw .name{font-size:28px;font-weight:700}
+  .sw .hex{font-size:24px;color:var(--muted);letter-spacing:.04em;margin-top:4px}
+  .sw .role{font-size:24px;color:var(--muted);margin-top:10px;line-height:1.45}
+  .sw .role b{color:var(--ink);font-weight:700}
+  .tagline{margin-top:22px;display:inline-block;font-size:26px;color:var(--muted);border-left:4px solid var(--accent);padding-left:16px;line-height:1.5}
+
+  /* 字体 */
+  .type-list{margin-top:36px;border-top:1px solid var(--line)}
+  .trow{display:flex;align-items:baseline;gap:28px;padding:26px 0;border-bottom:1px solid var(--line-soft)}
+  .trow .lab{flex:0 0 240px;font-size:24px;color:var(--muted);font-weight:400}
+  .trow .sample{flex:1}
+  .d112{font-size:112px;font-weight:900;line-height:1.12}
+  .d84{font-size:84px;font-weight:900;line-height:1.18}
+  .d64{font-size:64px;font-weight:900;line-height:1.25}
+  .d52{font-size:52px;font-weight:700;line-height:1.45}
+  .d40{font-size:40px;font-weight:700;line-height:1.5}
+  .d30{font-size:30px;font-weight:700}
+  .d24{font-size:24px;font-weight:700;letter-spacing:.12em;color:var(--muted)}
+  em{font-style:normal;color:var(--accent)}
+
+  /* 通用舞台 */
+  .stage{position:relative;overflow:hidden;margin-top:40px;border:1px solid var(--line);
+         border-radius:24px;background:var(--ground);padding:44px}
+  .stage.sm{padding:36px}
+  .st-cap{font-size:24px;color:var(--muted);margin-top:14px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+  /* 字幕条组件 */
+  .submock{position:relative;height:420px}
+  .submock .bar{height:10px;background:var(--accent);border-radius:0 0 6px 6px}
+  .submock .brand{font-size:24px;font-weight:700;color:var(--muted);letter-spacing:.12em;margin-top:26px;padding-left:6px}
+  .submock .r{width:140px;height:3px;background:var(--accent);margin:112px auto 0;opacity:.95}
+  .submock .cap{font-size:52px;font-weight:700;line-height:1.45;text-align:center;padding:28px 0 0}
+  .submock .foot{font-size:24px;color:var(--muted);text-align:center;margin-top:26px}
+
+  /* 信息卡 */
+  .callout{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--accent);
+           border-radius:18px;padding:32px 36px}
+  .callout .t{font-size:24px;font-weight:700;letter-spacing:.14em;color:var(--accent)}
+  .callout .h{font-size:44px;font-weight:900;line-height:1.3;margin-top:12px}
+  .callout .b{font-size:30px;color:var(--muted);line-height:1.55;margin-top:12px}
+
+  /* 数据大字 */
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 34px}
+  .stat .n{font-size:84px;font-weight:900;line-height:1.08;letter-spacing:-.01em;white-space:nowrap}
+  .stat .n.sm{font-size:70px}
+  .stat .l{font-size:26px;color:var(--muted);margin-top:12px}
+  .num-up{color:var(--up)} .num-down{color:var(--down)} .num-ac{color:var(--accent)}
+
+  /* 对比条 */
+  .cmp .row{display:flex;align-items:center;gap:20px;margin-top:22px}
+  .cmp .nm{flex:0 0 78px;font-size:30px;font-weight:700}
+  .cmp .track{flex:1;height:26px;background:var(--line-soft);border-radius:999px;overflow:hidden}
+  .cmp .fill{height:100%;border-radius:999px}
+  .cmp .v{flex:0 0 150px;text-align:right;font-size:32px;font-weight:900}
+  .fill-up{background:var(--up)} .fill-down{background:var(--down)}
+
+  /* 柱状图 */
+  .bars{position:relative;height:300px;display:flex;align-items:flex-end;justify-content:space-between;
+        padding:0 8px;border-bottom:2px solid var(--line)}
+  .bars .col{width:15%;display:flex;flex-direction:column;align-items:center;gap:10px}
+  .bars .v{font-size:24px;font-weight:700;color:var(--muted)}
+  .bars .b{width:100%;border-radius:10px 10px 0 0;background:rgba(244,241,234,.16)}
+  .bars .b.hi{background:var(--accent)}
+  .bars .x{display:flex;justify-content:space-between;padding:14px 8px 0;font-size:24px;color:var(--muted)}
+  .bars .col.hi .v{color:var(--accent)}
+  .barlab{display:flex;justify-content:space-between;padding:14px 8px 0;font-size:24px;color:var(--muted)}
+
+  /* 时间线 */
+  .tl{position:relative;padding-top:8px}
+  .tl .line{height:2px;background:var(--line);margin:34px 8px 0}
+  .tl .nodes{display:flex;justify-content:space-between;margin-top:-9px}
+  .tl .node{width:23%}
+  .tl .dot{width:16px;height:16px;border-radius:50%;background:var(--accent);margin:0 auto}
+  .tl .node .tt{font-size:32px;font-weight:900;text-align:center;margin-top:18px}
+  .tl .node .dd{font-size:24px;color:var(--muted);text-align:center;margin-top:6px;line-height:1.4}
+
+  /* 列表卡 */
+  .list{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .list .row{display:flex;align-items:center;padding:22px 30px;border-bottom:1px solid var(--line-soft)}
+  .list .row:last-child{border-bottom:0}
+  .list .rk{flex:0 0 70px;font-size:26px;font-weight:900;color:var(--muted)}
+  .list .nm{flex:1;font-size:32px;font-weight:700}
+  .list .vl{font-size:32px;font-weight:900}
+
+  /* 封面/片尾 phone */
+  .phones{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .phone{aspect-ratio:9/16;border-radius:26px;border:1px solid var(--line);position:relative;overflow:hidden;
+         background:radial-gradient(120% 80% at 50% 0%,rgba(255,180,0,.10),transparent 60%),var(--ground)}
+  .phone .tag{position:absolute;top:36px;left:32px;font-size:22px;font-weight:700;letter-spacing:.14em;color:var(--muted)}
+  .phone .t{position:absolute;left:32px;right:32px;top:120px;font-size:56px;font-weight:900;line-height:1.22}
+  .phone .st{position:absolute;left:32px;bottom:44px;font-size:24px;color:var(--muted)}
+  .phone .ask{position:absolute;left:32px;top:150px;font-size:62px;font-weight:900;color:var(--accent)}
+  .phone .sub2{position:absolute;left:32px;top:260px;font-size:34px;font-weight:700}
+  .covermark{position:absolute;right:32px;bottom:40px;width:96px;height:96px;border-radius:50%;
+            border:6px solid var(--accent);display:flex;align-items:center;justify-content:center;
+            font-size:26px;font-weight:900;color:var(--accent)}
+
+  /* 安全区 */
+  .safe-wrap{display:flex;gap:56px;align-items:center;margin-top:36px}
+  .phone-o{position:relative;flex:0 0 360px;height:640px;border-radius:30px;border:2px solid var(--line);overflow:hidden;background:#0e1013}
+  .phone-o .band{position:absolute;left:0;right:0;background:rgba(255,180,0,.16);border-color:var(--accent);border-style:dashed;border-width:0;
+                 display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--accent);font-weight:700}
+  .phone-o .top{top:0;height:53px;border-bottom-width:1px}
+  .phone-o .bot{bottom:0;height:127px;border-top-width:1px}
+  .phone-o .rail{position:absolute;right:0;top:180px;width:47px;height:220px;background:rgba(226,75,74,.20);
+                 border-left:1px dashed var(--up);display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--up);writing-mode:vertical-rl}
+  .phone-o .safe{margin:53px 20px 127px;height:460px;border:1px dashed var(--accent);border-radius:12px;
+                 display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--muted);text-align:center;line-height:1.7}
+  .safe-nums li{list-style:none;font-size:28px;line-height:1.9}
+  .safe-nums li b{font-size:44px;font-weight:900;color:var(--accent);margin-right:10px}
+  .safe-nums .note{font-size:24px;color:var(--muted);margin-top:14px;line-height:1.6}
+
+  /* 动效表 */
+  .tbl{margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .tbl .r{display:grid;grid-template-columns:200px 1fr 300px;gap:16px;padding:22px 28px;border-bottom:1px solid var(--line-soft);font-size:25px}
+  .tbl .r:last-child{border-bottom:0}
+  .tbl .r.h{font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.08em;background:var(--card)}
+  .tbl .r .c{color:var(--muted)}
+  .foot{margin-top:96px;padding-top:28px;border-top:1px solid var(--line);font-size:24px;color:var(--muted);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hero">
+    <div class="kicker">CHANNEL VI · v1.1</div>
+    <h1>个人炒股日记<br/>视觉规范（可执行版）</h1>
+    <p>抖音 / 视频号 · 竖屏 9:16 · 1080 × 1920 · 30fps</p>
+    <div class="meta">基于「基础规范 v1」选定；新增 A 股语义色（涨红 / 跌绿）。本页所有值来自 pipeline/config/vi.py。</div>
+    <div class="rule"></div>
+  </div>
+
+  <!-- 色彩 -->
+  <section class="sec">
+    <div class="kicker">01 / COLOR</div>
+    <h2>色彩 · 4 个品牌色 + 2 个语义色</h2>
+    <div class="desc">品牌色不再增加；语义色只属于涨跌数字与方向，不拿去当强调色用。</div>
+
+    <div class="swatches">
+      <div class="sw"><div class="chip" style="background:#14161A"></div>
+        <div class="info"><div class="name">墨黑</div><div class="hex">#14161A</div>
+        <div class="role"><b>主背景</b> · 全片底色</div></div></div>
+      <div class="sw"><div class="chip" style="background:#F4F1EA"></div>
+        <div class="info"><div class="name">米白</div><div class="hex">#F4F1EA</div>
+        <div class="role"><b>主文字</b> · 标题 / 字幕</div></div></div>
+      <div class="sw"><div class="chip" style="background:#FFB400"></div>
+        <div class="info"><div class="name">琥珀黄</div><div class="hex">#FFB400</div>
+        <div class="role"><b>唯一强调色</b> · 关键词 / 关键数据 / 贴片</div></div></div>
+      <div class="sw"><div class="chip" style="background:#8A8F98"></div>
+        <div class="info"><div class="name">中灰</div><div class="hex">#8A8F98</div>
+        <div class="role"><b>次要信息</b> · 仅深底使用</div></div></div>
+      <div class="sw"><div class="chip" style="background:#E24B4A"></div>
+        <div class="info"><div class="name">涨红</div><div class="hex">#E24B4A</div>
+        <div class="role"><b>语义色</b> · 涨跌数字 / 方向 / 对比条</div></div></div>
+      <div class="sw"><div class="chip" style="background:#3D9B7A"></div>
+        <div class="info"><div class="name">跌绿</div><div class="hex">#3D9B7A</div>
+        <div class="role"><b>语义色</b> · 涨跌数字 / 方向 / 对比条</div></div></div>
+    </div>
+    <div class="tagline">用法红线：琥珀黄 ≠ 涨跌；涨跌一律红绿。<em>关键数据</em>用琥珀贴片时，数据本身仍按涨跌着色，贴片只做底。</div>
+  </section>
+
+  <!-- 字体 -->
+  <section class="sec">
+    <div class="kicker">02 / TYPE</div>
+    <h2>字体 · 思源黑体</h2>
+    <div class="desc">标题 Heavy（900），字幕 / 正文 Bold（700）。全片只用这一个家族，字号按 7 级取用。</div>
+    <div class="type-list">
+      <div class="trow"><div class="lab">display / 112 / Heavy</div><div class="sample d112">2.84%</div></div>
+      <div class="trow"><div class="lab">h1 / 84 / Heavy</div><div class="sample d84">卡住了</div></div>
+      <div class="trow"><div class="lab">h2 / 64 / Heavy</div><div class="sample d64">昨天的判断，<em>今天认一半</em></div></div>
+      <div class="trow"><div class="lab">lead / 52 / Bold</div><div class="sample d52">跌停从 37 家掉到 <em>20 家</em></div></div>
+      <div class="trow"><div class="lab">body / 40 / Bold</div><div class="sample d40">三个确认里，今天兑现了一个。</div></div>
+      <div class="trow"><div class="lab">caption / 30 / Bold</div><div class="sample d30">个人炒股日记 · 12/18 收盘</div></div>
+      <div class="trow"><div class="lab">micro / 24 / Bold</div><div class="sample d24">不构成投资建议</div></div>
+    </div>
+  </section>
+
+  <!-- 组件 -->
+  <section class="sec">
+    <div class="kicker">03 / COMPONENTS</div>
+    <h2>组件库 · 8 个</h2>
+    <div class="desc">每期复用，直接换数据。示例中数字为示意，不是当日行情。</div>
+
+    <!-- 1 字幕条 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C1 · 字幕条（lower third）</div>
+      <div class="submock">
+        <div class="bar"></div>
+        <div class="brand">个人炒股日记 · 12/18 收盘</div>
+        <div class="r"></div>
+        <div class="cap">昨天这个判断，今天得<em>认一半</em>。</div>
+        <div class="foot">不构成投资建议</div>
+      </div>
+      <div class="st-cap">结构：顶部 10px 琥珀条 ｜ 品牌行（中灰·左上）｜ 短金线 ｜ 字幕 52 Bold·关键词琥珀 ｜ 页脚中灰</div>
+    </div>
+
+    <!-- 2 信息卡 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C2 · 信息卡（callout）</div>
+      <div class="callout" style="margin-top:28px">
+        <div class="t">TODAY'S TAKE</div>
+        <div class="h">昨天判“退潮第二天”，今天看，判早了。</div>
+        <div class="b">指标在修，价格没跟上。三个确认只兑现一个。</div>
+      </div>
+      <div class="st-cap">左 6px 琥珀竖条 + 卡片底 5% 米白 + 1px 线。标题 Heavy，说明中灰。</div>
+    </div>
+
+    <!-- 3 数据大字 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C3 · 数据大字</div>
+      <div class="stats" style="margin-top:28px">
+        <div class="stat"><div class="n num-up">+2.84%</div><div class="l">昨涨停今日均值（涨=红）</div></div>
+        <div class="stat"><div class="n num-down">−0.17%</div><div class="l">上证（跌=绿）</div></div>
+        <div class="stat"><div class="n num-ac sm">1.35万亿</div><div class="l">中性总量（琥珀）</div></div>
+        <div class="stat"><div class="n" style="color:var(--ink)">59.4%</div><div class="l">胜率（中性·米白）</div></div>
+      </div>
+      <div class="st-cap">只选一个视觉主角。涨跌数字必用红绿；中性数据可米白或琥珀；一屏最多两个。</div>
+    </div>
+
+    <!-- 4 对比条 + 5 柱状图 -->
+    <div class="grid2" style="margin-top:40px">
+      <div class="stage sm" style="margin-top:0">
+        <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C4 · 对比条</div>
+        <div class="cmp" style="margin-top:16px">
+          <div class="row"><div class="nm" style="color:var(--up)">涨</div>
+            <div class="track"><div class="fill fill-up" style="width:51%"></div></div>
+            <div class="v num-up">2551</div></div>
+          <div class="row"><div class="nm" style="color:var(--down)">跌</div>
+            <div class="track"><div class="fill fill-down" style="width:49%"></div></div>
+            <div class="v num-down">2451</div></div>
+        </div>
+        <div class="st-cap">基数写 0，条长=占比。</div>
+      </div>
+      <div class="stage sm" style="margin-top:0">
+        <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C5 · 柱状图</div>
+        <div class="bars" style="height:190px;margin-top:24px">
+          <div class="col" style="height:100%;justify-content:flex-end"><span class="v">38</span><div class="b" style="height:42%"></div></div>
+          <div class="col" style="height:100%;justify-content:flex-end"><span class="v">37</span><div class="b" style="height:40%"></div></div>
+          <div class="col" style="height:100%;justify-content:flex-end"><span class="v">49</span><div class="b" style="height:62%"></div></div>
+          <div class="col hi" style="height:100%;justify-content:flex-end"><span class="v">49</span><div class="b hi" style="height:62%"></div></div>
+        </div>
+        <div class="barlab"><span>12/14</span><span>12/15</span><span>12/16</span><span>12/17</span></div>
+        <div class="st-cap">灰柱为对照，琥珀只高亮当前值。</div>
+      </div>
+    </div>
+
+    <!-- 6 时间线 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C6 · 时间线</div>
+      <div class="tl">
+        <div class="line"></div>
+        <div class="nodes">
+          <div class="node"><div class="dot"></div><div class="tt">09:30</div><div class="dd">开盘放量</div></div>
+          <div class="node"><div class="dot"></div><div class="tt">11:30</div><div class="dd">半场缩量</div></div>
+          <div class="node"><div class="dot"></div><div class="tt">14:00</div><div class="dd">再次回落</div></div>
+          <div class="node"><div class="dot"></div><div class="tt">15:00</div><div class="dd">收 1.35万亿</div></div>
+        </div>
+      </div>
+      <div class="st-cap">4 节点为上限；只用琥珀圆点 + 米白字 + 中灰说明，不加箭头动画。</div>
+    </div>
+
+    <!-- 7 列表卡 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C7 · 列表卡（榜单）</div>
+      <div class="list" style="margin-top:28px">
+        <div class="row"><div class="rk">01</div><div class="nm">消费电子</div><div class="vl num-up">+2.45%</div></div>
+        <div class="row"><div class="rk">02</div><div class="nm">通信设备</div><div class="vl num-up">+1.81%</div></div>
+        <div class="row"><div class="rk">03</div><div class="nm">贵金属</div><div class="vl num-up">+1.69%</div></div>
+      </div>
+      <div class="st-cap">3 行封顶；序号中灰，名称米白，涨幅红绿。收盘涨跌颜色不反。</div>
+    </div>
+
+    <!-- 8 封面 / 片尾 -->
+    <div class="stage">
+      <div class="kicker" style="font-size:24px;color:var(--muted);font-weight:700;letter-spacing:.12em">C8 · 封面 / 片尾</div>
+      <div class="phones" style="margin-top:28px">
+        <div class="phone">
+          <div class="tag">封面 · 3:4 主体区</div>
+          <div class="t">卡在门口，<br/>算不算破？</div>
+          <div class="st">个人炒股日记</div>
+          <div class="covermark">12/18</div>
+        </div>
+        <div class="phone">
+          <div class="tag">片尾 · 固定结构</div>
+          <div class="ask">你怎么看？</div>
+          <div class="sub2">关注，下期继续</div>
+          <div class="st">不构成投资建议</div>
+        </div>
+      </div>
+      <div class="st-cap">主体信息只放 3:4 裁切区内；片尾句式不变，措辞随内容变。</div>
+    </div>
+  </section>
+
+  <!-- 安全区 -->
+  <section class="sec">
+    <div class="kicker">04 / SAFE AREA</div>
+    <h2>安全区 · 保守值（待真机校准）</h2>
+    <div class="safe-wrap">
+      <div class="phone-o">
+        <div class="band top">页签区 160</div>
+        <div class="band bot">文案 / 交互区 380</div>
+        <div class="rail">右侧交互栏</div>
+        <div class="safe">内容安全区<br/>940 × 1380</div>
+      </div>
+      <ul class="safe-nums">
+        <li><b>160</b>顶部遮挡</li>
+        <li><b>380</b>底部遮挡</li>
+        <li><b>60</b>左右边距</li>
+        <li><b>140</b>右侧交互栏</li>
+        <li class="note">按 1080×1920 像素计。<br/>当前 build_video 的实测位置：品牌行 top 150、<br/>金线 1040、字幕 1150、页脚 bottom 180。<br/>下一步：发一条测试视频，按真实遮挡回填。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 动效 -->
+  <section class="sec">
+    <div class="kicker">05 / MOTION</div>
+    <h2>动效 · 克制到几乎不动</h2>
+    <div class="tbl">
+      <div class="r h"><div>元素</div><div>规则</div><div>参数</div></div>
+      <div class="r"><div>字幕入场</div><div>淡入上移，逐句换</div><div class="c">180ms · power2.out</div></div>
+      <div class="r"><div>信息卡入场</div><div>同上，幅度更小</div><div class="c">240ms · power2.out</div></div>
+      <div class="r"><div>切 B-roll</div><div>硬切，无转场</div><div class="c">0ms（cut）</div></div>
+      <div class="r"><div>关键词高亮</div><div>静态琥珀色，不闪烁</div><div class="c">—</div></div>
+      <div class="r"><div>数据大字</div><div>不出数字滚动，不弹跳</div><div class="c">—</div></div>
+    </div>
+    <div class="st-cap">B-roll 边框 2px，用线色；禁止闪烁、缩放特效、花字描边。</div>
+  </section>
+
+  <div class="foot">
+    <span>个人炒股日记 · VI v1.1 · 2026-12-18</span>
+    <span>令牌源：pipeline/config/vi.py</span>
+  </div>
+</div>
+</body>
+</html>

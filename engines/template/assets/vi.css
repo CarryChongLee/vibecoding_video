@@ -1,0 +1,5 @@
+:root{
+  /* 由 pipeline/config/vi.py 生成（同源）；本地手写 HyperFrames 工程时可引用本文件 */
+  --ground:#14161A;--ink:#F4F1EA;--accent:#FFB400;--muted:#8A8F98;--up:#E24B4A;--down:#3D9B7A;--line:rgba(244,241,234,.14);--font:"Source Han Sans SC","Noto Sans SC","思源黑体","Microsoft YaHei","PingFang SC",sans-serif;
+  --line:rgba(244,241,234,.14); --line-soft:rgba(244,241,234,.08); --card:rgba(244,241,234,.05);
+}

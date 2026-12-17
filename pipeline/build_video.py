@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from config import paths, guards, hf
+from config import paths, guards, hf, vi
 from config.brand import BRAND
 
 
@@ -122,22 +122,20 @@ def main():
 <meta name="viewport" content="width=1080, height=1920" />
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
 <style>
-  :root {
-    --ground:#0d1117; --ink:#f5f6f8; --sub:#e9edf2; --up:#e8483f; --down:#22a06b;
-    --font:"Microsoft YaHei","PingFang SC",sans-serif;
-  }
+  :root { __VARS__ }
+  :root{ --sub:var(--ink); }
   *{margin:0;padding:0;box-sizing:border-box}
   html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--ground)}
   #root{width:100%;height:100%;position:relative;font-family:var(--font);color:var(--ink)}
   .clip{position:absolute}
-  .broll{top:340px;left:0;width:1080px;height:618px;overflow:hidden;border:2px solid #2b3440;border-radius:8px}
+  .broll{top:340px;left:0;width:1080px;height:618px;overflow:hidden;border:2px solid var(--line);border-radius:8px}
   .broll img{width:1080px;height:618px;object-fit:cover;display:block}
-  .bar{top:0;left:0;width:1080px;height:10px;background:var(--up);opacity:.85}
-  .brand{top:150px;left:64px;font-size:30px;color:#7b8794;letter-spacing:.12em}
-  .rule{position:absolute;top:1040px;left:470px;width:140px;height:3px;background:var(--up);opacity:.7}
-  .sub{top:1150px;left:70px;width:940px;text-align:center;font-size:52px;font-weight:600;
+  .bar{top:0;left:0;width:1080px;height:10px;background:var(--accent);opacity:.95}
+  .brand{top:150px;left:64px;font-size:30px;font-weight:700;color:var(--muted);letter-spacing:.12em}
+  .rule{position:absolute;top:1040px;left:470px;width:140px;height:3px;background:var(--accent);opacity:.95}
+  .sub{top:1150px;left:70px;width:940px;text-align:center;font-size:52px;font-weight:700;
        line-height:1.45;color:var(--sub);text-shadow:0 4px 24px rgba(0,0,0,.6)}
-  .foot{bottom:180px;left:0;width:1080px;text-align:center;font-size:30px;color:#5c6672}
+  .foot{bottom:180px;left:0;width:1080px;text-align:center;font-size:30px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -165,7 +163,8 @@ tl.seek(0);
            .replace("__SUBS__", "\n".join(html_clips))
            .replace("__ANIM__", "\n".join(anim))
            .replace("__WAV__", WAV)
-           .replace("__BRAND__", brand_line))
+           .replace("__BRAND__", brand_line)
+           .replace("__VARS__", vi.css_vars()))
     p = os.path.join(str(project), "index.html")
     open(p, "w", encoding="utf-8").write(out)
     print(json.dumps({"index": p, "date": args.date, "duration": DUR, "subs": len(subs),
