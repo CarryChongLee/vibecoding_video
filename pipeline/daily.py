@@ -44,18 +44,21 @@ def run(script, day):
 
 
 def prev_script(day):
-    """找最近一期已写的稿：优先 voice_prompt_*.md，退回各工程的 narration.json。"""
+    """找最近一期已写的稿：优先 voice_prompt_*.md，退回 episodes/<date>_recap/narration.json。
+
+    episodes 目录名约定 <YYYYMMDD>_<slug>；只取 slug=="recap"（排除 sample 等），
+    且日期严格早于 day，取最近一期。
+    """
     mds = sorted(glob.glob(os.path.join(OUT, "voice_prompt_*.md")))
     mds = [m for m in mds if os.path.basename(m)[13:21] < day]
     if mds:
         p = mds[-1]
         return os.path.basename(p)[13:21], open(p, encoding="utf-8").read(), "voice_prompt"
     cands = []
-    for p in glob.glob(os.path.join(ROOT, "*", "narration.json")):
-        d = re.search(r"(\d{4})", os.path.basename(os.path.dirname(p)))
-        if d:
-            cands.append((d.group(1), p))
-    cands = [(d, p) for d, p in cands if d < day]
+    for p in glob.glob(os.path.join(str(paths.EPISODES), "*", "narration.json")):
+        m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(os.path.dirname(p)))
+        if m and m.group(2) == "recap" and m.group(1) < day:
+            cands.append((m.group(1), p))
     if not cands:
         return None, "", None
     d, p = max(cands)
@@ -169,6 +172,12 @@ def cmd_check(day):
     # 必需数据文件
     for f in paths.required_files(day):
         (ok if f.exists() else fail).append("数据 %s %s" % ("OK" if f.exists() else "缺失", f.name))
+    # 上期稿解析（动态扫描 episodes/<date>_recap/narration.json）
+    pd, _, pk = prev_script(day)
+    if pd and str(pd) < day:
+        ok.append("上期稿解析 OK %s (%s)" % (pd, pk))
+    else:
+        fail.append("上期稿解析 失败 未找到早于 %s 的 recap 稿" % day)
     # 最新稿（可选）
     vp = paths.VOICE_PROMPT.with_name(paths.VOICE_PROMPT.name.format(date=day))
     (ok if vp.exists() else ok).append("口播稿 %s %s" % ("存在" if vp.exists() else "未写(正常)", vp))

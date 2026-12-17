@@ -164,7 +164,11 @@ def main():
     snap = load_snapshot(a.snapshot)
     snap_name = os.path.basename(a.snapshot)
     if a.all:
-        projs = sorted(p for p in glob.glob(os.path.join(a.workspace, "*"))
+        cand = glob.glob(os.path.join(a.workspace, "*"))
+        ep_dir = os.path.join(a.workspace, "episodes")
+        if os.path.isdir(ep_dir):
+            cand += glob.glob(os.path.join(ep_dir, "*"))
+        projs = sorted(p for p in cand
                        if os.path.isdir(os.path.join(p, "out"))
                        and os.path.exists(os.path.join(p, "layout.json")))
     else:
