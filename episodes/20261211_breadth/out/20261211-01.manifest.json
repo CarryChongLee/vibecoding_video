@@ -742,7 +742,7 @@
   },
   "_schema_version": "3",
   "_project_slug": "breadth_1211",
-  "_project_dir": "D:/今日头条/breadth_1211",
+  "_project_dir": "D:/今日头条/episodes/20261211_breadth",
   "_duration_source": "layout.json._total.video_duration_sec",
   "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
   "published_at": "2026-12-11 16:06:00",

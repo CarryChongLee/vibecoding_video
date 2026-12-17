@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "hook",
-      "path": "D:/今日头条/recap_1216/audio/hook.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/hook.mp3",
       "bytes": 133372,
       "voice": "user-recording",
       "rate": "",
@@ -49,7 +49,7 @@
     },
     {
       "id": "index",
-      "path": "D:/今日头条/recap_1216/audio/index.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/index.mp3",
       "bytes": 118325,
       "voice": "user-recording",
       "rate": "",
@@ -86,7 +86,7 @@
     },
     {
       "id": "volume",
-      "path": "D:/今日头条/recap_1216/audio/volume.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/volume.mp3",
       "bytes": 160957,
       "voice": "user-recording",
       "rate": "",
@@ -128,7 +128,7 @@
     },
     {
       "id": "breadth",
-      "path": "D:/今日头条/recap_1216/audio/breadth.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/breadth.mp3",
       "bytes": 93247,
       "voice": "user-recording",
       "rate": "",
@@ -160,7 +160,7 @@
     },
     {
       "id": "sentiment",
-      "path": "D:/今日头条/recap_1216/audio/sentiment.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/sentiment.mp3",
       "bytes": 276732,
       "voice": "user-recording",
       "rate": "",
@@ -217,7 +217,7 @@
     },
     {
       "id": "sectors",
-      "path": "D:/今日头条/recap_1216/audio/sectors.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/sectors.mp3",
       "bytes": 245385,
       "voice": "user-recording",
       "rate": "",
@@ -264,7 +264,7 @@
     },
     {
       "id": "checklist",
-      "path": "D:/今日头条/recap_1216/audio/checklist.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/checklist.mp3",
       "bytes": 216545,
       "voice": "user-recording",
       "rate": "",
@@ -311,7 +311,7 @@
     },
     {
       "id": "risk",
-      "path": "D:/今日头条/recap_1216/audio/risk.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/risk.mp3",
       "bytes": 188124,
       "voice": "user-recording",
       "rate": "",
@@ -353,7 +353,7 @@
     },
     {
       "id": "cta",
-      "path": "D:/今日头条/recap_1216/audio/cta.mp3",
+      "path": "D:/今日头条/episodes/20261216_recap/audio/cta.mp3",
       "bytes": 69006,
       "voice": "user-recording",
       "rate": "",

@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "conclusion",
-      "path": "D:/今日头条/recap_1215/audio/conclusion.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/conclusion.mp3",
       "bytes": 146328,
       "voice": "user-recording",
       "rate": "",
@@ -54,7 +54,7 @@
     },
     {
       "id": "index",
-      "path": "D:/今日头条/recap_1215/audio/index.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/index.mp3",
       "bytes": 182273,
       "voice": "user-recording",
       "rate": "",
@@ -96,7 +96,7 @@
     },
     {
       "id": "divergence",
-      "path": "D:/今日头条/recap_1215/audio/divergence.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/divergence.mp3",
       "bytes": 58139,
       "voice": "user-recording",
       "rate": "",
@@ -123,7 +123,7 @@
     },
     {
       "id": "volume",
-      "path": "D:/今日头条/recap_1215/audio/volume.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/volume.mp3",
       "bytes": 156777,
       "voice": "user-recording",
       "rate": "",
@@ -160,7 +160,7 @@
     },
     {
       "id": "sentiment",
-      "path": "D:/今日头条/recap_1215/audio/sentiment.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/sentiment.mp3",
       "bytes": 188124,
       "voice": "user-recording",
       "rate": "",
@@ -212,7 +212,7 @@
     },
     {
       "id": "premium",
-      "path": "D:/今日头条/recap_1215/audio/premium.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/premium.mp3",
       "bytes": 138805,
       "voice": "user-recording",
       "rate": "",
@@ -249,7 +249,7 @@
     },
     {
       "id": "robot",
-      "path": "D:/今日头条/recap_1215/audio/robot.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/robot.mp3",
       "bytes": 235354,
       "voice": "user-recording",
       "rate": "",
@@ -306,7 +306,7 @@
     },
     {
       "id": "semi",
-      "path": "D:/今日头条/recap_1215/audio/semi.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/semi.mp3",
       "bytes": 232010,
       "voice": "user-recording",
       "rate": "",
@@ -358,7 +358,7 @@
     },
     {
       "id": "levels",
-      "path": "D:/今日头条/recap_1215/audio/levels.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/levels.mp3",
       "bytes": 117071,
       "voice": "user-recording",
       "rate": "",
@@ -390,7 +390,7 @@
     },
     {
       "id": "scenarios",
-      "path": "D:/今日头条/recap_1215/audio/scenarios.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/scenarios.mp3",
       "bytes": 141731,
       "voice": "user-recording",
       "rate": "",
@@ -437,7 +437,7 @@
     },
     {
       "id": "cta",
-      "path": "D:/今日头条/recap_1215/audio/cta.mp3",
+      "path": "D:/今日头条/episodes/20261215_recap/audio/cta.mp3",
       "bytes": 79037,
       "voice": "user-recording",
       "rate": "",

@@ -7,7 +7,7 @@
   "items": [
     {
       "id": "hook",
-      "path": "D:/今日头条/recap_1217/audio/hook.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/hook.mp3",
       "bytes": 71932,
       "voice": "user-recording",
       "rate": "",
@@ -29,7 +29,7 @@
     },
     {
       "id": "review",
-      "path": "D:/今日头条/recap_1217/audio/review.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/review.mp3",
       "bytes": 277567,
       "voice": "user-recording",
       "rate": "",
@@ -76,7 +76,7 @@
     },
     {
       "id": "relay",
-      "path": "D:/今日头条/recap_1217/audio/relay.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/relay.mp3",
       "bytes": 155523,
       "voice": "user-recording",
       "rate": "",
@@ -118,7 +118,7 @@
     },
     {
       "id": "comments",
-      "path": "D:/今日头条/recap_1217/audio/comments.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/comments.mp3",
       "bytes": 176421,
       "voice": "user-recording",
       "rate": "",
@@ -160,7 +160,7 @@
     },
     {
       "id": "contrast",
-      "path": "D:/今日头条/recap_1217/audio/contrast.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/contrast.mp3",
       "bytes": 90740,
       "voice": "user-recording",
       "rate": "",
@@ -192,7 +192,7 @@
     },
     {
       "id": "rule",
-      "path": "D:/今日头条/recap_1217/audio/rule.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/rule.mp3",
       "bytes": 129192,
       "voice": "user-recording",
       "rate": "",
@@ -229,7 +229,7 @@
     },
     {
       "id": "tomorrow",
-      "path": "D:/今日头条/recap_1217/audio/tomorrow.mp3",
+      "path": "D:/今日头条/episodes/20261217_recap/audio/tomorrow.mp3",
       "bytes": 114145,
       "voice": "user-recording",
       "rate": "",

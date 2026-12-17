@@ -115,7 +115,7 @@
   "checks": {
     "latest": {
       "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
-      "id": "aa44ed5a-a856-4753-87ff-fc19ce591703"
+      "id": "05ede59e-9ae0-4f43-bc1d-e88c43017c84"
     },
     "revisions": {
       "31f1bf0f-2cd3-415e-8ffb-28e8e0613a6a": [
@@ -232,9 +232,9 @@
       ],
       "73fff9d1-1465-4783-a953-42eab62efe00": [
         {
-          "id": "aa44ed5a-a856-4753-87ff-fc19ce591703",
+          "id": "05ede59e-9ae0-4f43-bc1d-e88c43017c84",
           "scope": "project",
-          "report": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\checks\\aa44ed5a-a856-4753-87ff-fc19ce591703.json",
+          "report": "D:\\今日头条\\engines\\hyperframes_sample\\.hyperframes\\artifacts\\checks\\05ede59e-9ae0-4f43-bc1d-e88c43017c84.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -259,8 +259,8 @@
               "includeUnmounted": false
             }
           },
-          "createdAt": 1797492793569,
-          "contentHash": "8fe17d00a59eb91772399fff765bf1b545e1d0929f478fb43713cb46ec95d1da",
+          "createdAt": 1797515872416,
+          "contentHash": "e75dccf786ec3ff38fbdbb7af5204d25531a246d2b8bf78f5384b40497c22148",
           "revision": "73fff9d1-1465-4783-a953-42eab62efe00",
           "inputFingerprint": "61b1eb84dad65080d0ada1a87ee80b951d5bfc43e305a05c8d3fbb9ffb5c0dfa",
           "inputScope": "local-project-files",
@@ -268,43 +268,7 @@
         }
       ]
     },
-    "unversioned": [
-      {
-        "id": "5a3ec2f1-fa6a-4022-a8de-a44d670760f2",
-        "scope": "project",
-        "report": "D:\\今日头条\\hf_sample_5s\\.hyperframes\\artifacts\\checks\\5a3ec2f1-fa6a-4022-a8de-a44d670760f2.json",
-        "metadata": {
-          "ok": true,
-          "browserSkipped": false,
-          "options": {
-            "samples": 9,
-            "atTransitions": false,
-            "maxIssues": 80,
-            "collapseStatic": true,
-            "tolerance": 2,
-            "timeout": 45000,
-            "cache": true,
-            "contrast": true,
-            "craft": true,
-            "strict": false,
-            "snapshots": false,
-            "safeZones": [
-              "tiktok",
-              "reels",
-              "shorts"
-            ],
-            "browserGpuMode": "auto",
-            "includeUnmounted": false
-          }
-        },
-        "createdAt": 1797489855182,
-        "contentHash": "7cc9666f4cf854119158d5c1c9c39aadebd4953dc730a2e4b767207a3029a2ed",
-        "revision": null,
-        "inputFingerprint": "6cee6d993e475b8fc176311484bf984f4bbb4fba1db4a5bbd1ca25f8bb0a96d7",
-        "inputScope": "local-project-files",
-        "attribution": "unversioned"
-      }
-    ]
+    "unversioned": []
   },
   "snapshots": {
     "latest": {
@@ -588,9 +552,9 @@
   },
   "renders": {
     "latest": {
-      "id": "7b8c92af-e1cc-4f89-aa37-552cb95a012b",
-      "completedAt": 1797492937266,
-      "output": "D:\\今日头条\\hf_sample_5s\\close_1217.mp4",
+      "id": "94096265-9b9a-422f-9366-0f1926279f37",
+      "completedAt": 1797516058095,
+      "output": "D:\\今日头条\\.workbuddy\\tmp\\render_check\\sample_check.mp4",
       "status": "completed",
       "revision": "73fff9d1-1465-4783-a953-42eab62efe00"
     },
