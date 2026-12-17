@@ -15,7 +15,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import paths
 import capture_screenshots as cs
 
-BASE = str(paths.DATA)
 PORT = 9222
 HOT_BARS = ["000001", "600519", "300750", "002594", "601318", "600036",
             "000858", "002230", "300308", "688256", "000977", "601012"]
@@ -51,7 +50,7 @@ def grab(code):
 
 def main():
     day = sys.argv[1] if len(sys.argv) > 1 else datetime.now().strftime("%Y%m%d")
-    os.makedirs(BASE, exist_ok=True)
+    os.makedirs(paths.episode_data(day), exist_ok=True)
     cs.ensure_edge(PORT)
     posts = {}
     for c in HOT_BARS:
@@ -68,7 +67,7 @@ def main():
     res = {"date": day, "pull_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
            "source": "东方财富个股吧公开帖（可见Edge/CDP）", "bars": HOT_BARS,
            "n_posts": len(allp), "kw_hits": hits, "posts": posts, "sample": allp[:120]}
-    p = os.path.join(BASE, "sentiment_%s.json" % day)
+    p = str(paths.data_file(day, "sentiment"))
     json.dump(res, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", p, "posts", len(allp))
     print("kw", json.dumps(hits, ensure_ascii=False))

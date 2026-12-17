@@ -20,10 +20,6 @@ ARCHIVE = ROOT                  # 将来 → ROOT / "archive"
 
 # ── 状态文件 ──────────────────────────────────────────────────────────
 LATEST = ROOT / "latest.json"
-CLOSE_JSON = DATA / "close_{date}.json"
-SENTIMENT_JSON = DATA / "sentiment_{date}.json"
-BRIEF_JSON = DATA / "brief_{date}.json"
-BROLL_JSON = DATA / "broll_{date}.json"
 VOICE_PROMPT = OUTPUT / "voice_prompt_{date}.md"
 
 # ── 期目录：episode_dir(date, slug) ────────────────────────────────────
@@ -33,6 +29,16 @@ def episode_dir(date, slug="recap"):
     return EPISODES / f"{date}_{slug}"
 
 
+def episode_data(date, slug="recap"):
+    """某期的数据目录（批次4: json 从根 data/ 迁入 episodes/<期>/data）。"""
+    return episode_dir(date, slug) / "data"
+
+
+def data_file(date, kind, slug="recap"):
+    """某期的数据文件：kind ∈ close/sentiment/brief/broll/guba_ranked。"""
+    return episode_data(date, slug) / f"{kind}_{date}.json"
+
+
 def fmt(day):
     """YYYYMMDD → 紧凑日期（用于旧工程名 1217）。"""
     return str(day)[-4:]
@@ -40,13 +46,12 @@ def fmt(day):
 
 def all_dirs():
     """--check 用：需要存在的目录。"""
-    return [PIPELINE, DATA, OUTPUT, BROLL, REFS]
+    return [PIPELINE, OUTPUT, BROLL, REFS]
 
 
 def required_files(date):
     """--check 用：某期至少需要的文件。"""
-    return [CLOSE_JSON.with_name(CLOSE_JSON.name.format(date=date)),
-            SENTIMENT_JSON.with_name(SENTIMENT_JSON.name.format(date=date))]
+    return [data_file(date, "close"), data_file(date, "sentiment")]
 
 
 def ensure_sys_path():

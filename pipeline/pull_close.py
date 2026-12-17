@@ -14,7 +14,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from config import paths
 
-BASE = str(paths.DATA)
 IDX = ["sh000001", "sz399001", "sz399006", "sh000688", "sh000300", "sh000905", "sh000852", "hkHSI"]
 ctx = ssl.create_default_context()
 ctx.check_hostname = False
@@ -56,7 +55,7 @@ def ma(code):
 
 def main():
     day = sys.argv[1] if len(sys.argv) > 1 else datetime.now().strftime("%Y%m%d")
-    os.makedirs(BASE, exist_ok=True)
+    os.makedirs(paths.episode_data(day), exist_ok=True)
     res = {"date": day, "pull_time": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
            "source": "腾讯 qt.gtimg.cn / akshare 乐咕·东财"}
     q = rt(IDX)
@@ -77,7 +76,7 @@ def main():
             res[key] = proc(fn())
         except Exception as e:
             res[key + "_err"] = str(e)[:120]
-    p = os.path.join(BASE, "close_%s.json" % day)
+    p = str(paths.data_file(day, "close"))
     json.dump(res, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("saved", p)
     print(json.dumps(res, ensure_ascii=False, indent=1)[:4000])

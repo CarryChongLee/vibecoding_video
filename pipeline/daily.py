@@ -22,7 +22,6 @@ from config import paths
 
 ROOT = str(paths.ROOT)
 PIPE = str(paths.PIPELINE)
-DATA = str(paths.DATA)
 OUT = str(paths.OUTPUT)
 PY = sys.executable
 
@@ -83,8 +82,8 @@ def cmd_pull(day):
 
 
 def cmd_brief(day):
-    cl = os.path.join(DATA, "close_%s.json" % day)
-    se = os.path.join(DATA, "sentiment_%s.json" % day)
+    cl = str(paths.data_file(day, "close"))
+    se = str(paths.data_file(day, "sentiment"))
     if not (os.path.exists(cl) and os.path.exists(se)):
         print("缺数据，先跑 pull"); return 2
     c = json.load(open(cl, encoding="utf-8"))
@@ -118,7 +117,7 @@ def cmd_brief(day):
         ],
         "输出位置": os.path.join(OUT, "voice_prompt_%s.md" % day),
     }
-    p = os.path.join(DATA, "brief_%s.json" % day)
+    p = str(paths.data_file(day, "brief"))
     json.dump(brief, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"brief": p, "上一期": pd, "承诺数": len(brief["上一期"]["承诺与判断"]),
                       "承诺": brief["上一期"]["承诺与判断"], "词频": brief["sentiment"]["词频"]},
@@ -143,7 +142,7 @@ def cmd_broll(day):
     # 手机模式一次截齐全部界面（清单驱动）
     r = subprocess.run([PY, os.path.join(PIPE, "shot_broll_all.py"), day],
                        capture_output=True, text=True, encoding="utf-8", errors="ignore")
-    p = os.path.join(DATA, "broll_%s.json" % day)
+    p = str(paths.data_file(day, "broll"))
     json.dump({"date": day, "稿命中": hit, "主用界面": primary,
                "截图": "shots/mobile/%s/" % day,
                "result": (r.stdout or r.stderr).strip()[-1200:]},
@@ -167,6 +166,9 @@ def cmd_check(day):
     # 期目录
     ep = paths.episode_dir(day)
     (ok if ep.exists() else fail).append("期目录 %s %s" % ("OK" if ep.exists() else "缺失", ep))
+    # 必需数据文件
+    for f in paths.required_files(day):
+        (ok if f.exists() else fail).append("数据 %s %s" % ("OK" if f.exists() else "缺失", f.name))
     # 最新稿（可选）
     vp = paths.VOICE_PROMPT.with_name(paths.VOICE_PROMPT.name.format(date=day))
     (ok if vp.exists() else ok).append("口播稿 %s %s" % ("存在" if vp.exists() else "未写(正常)", vp))
