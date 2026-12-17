@@ -13,9 +13,10 @@ render_169_backup/
 # frames/ 下的逐帧图（22 GB）同样是产物，可由 tools/frame.mjs、render-s01.mjs 等重建。
 # 注意：只排 output/ 任意层级的 frames/ 与根 frames/ 下的逐帧图，
 # 不排 breadth_*/frames/*.html（那是看板 density 计算读的一手材料，只有几 KB）。
-frames/
-# 例外：各期 frames/ 下的 density 看板 html 是一手材料，保留。
-!episodes/*/frames/*.html
+# 排除 frames/ 下所有文件，但保留 density 看板 html（一手材料）。
+# 注意：不能写 frames/（排除整个目录），否则 ! 无法重新包含其中文件。
+**/frames/*
+!**/frames/*.html
 
 # ── 构建产物 ───────────────────────────────────────────────────────────
 dist/
