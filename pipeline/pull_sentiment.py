@@ -9,11 +9,13 @@ import re
 import sys
 import time
 from datetime import datetime
+from pathlib import Path
 
-sys.path.insert(0, r"D:/今日头条/pipeline")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
 import capture_screenshots as cs
 
-BASE = r"D:/今日头条/data"
+BASE = str(paths.DATA)
 PORT = 9222
 HOT_BARS = ["000001", "600519", "300750", "002594", "601318", "600036",
             "000858", "002230", "300308", "688256", "000977", "601012"]

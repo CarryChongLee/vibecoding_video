@@ -10,14 +10,16 @@ import time
 import urllib.request
 
 import websocket
+from pathlib import Path
 
-sys.path.insert(0, r"D:/今日头条/pipeline")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
 import capture_screenshots as cs
 
 PORT = 9222
 UA = ("Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 "
       "(KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1")
-OUT = r"D:/今日头条/shots/mobile"
+OUT = str(paths.BROLL / "mobile")
 URL = "https://wap.eastmoney.com/quote/index.html"
 
 

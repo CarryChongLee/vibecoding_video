@@ -9,13 +9,17 @@ import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 import imageio_ffmpeg
 from PIL import Image, ImageDraw, ImageFont
 
-ROOT = r"D:/今日头条"
-SHOTS = os.path.join(ROOT, "shots")
-OUT = os.path.join(ROOT, "sample_1216")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
+
+ROOT = str(paths.ROOT)
+SHOTS = str(paths.BROLL)
+OUT = str(paths.episode_dir("20261216", "sample"))
 W, H = 1080, 1920
 VOICE = "zh-CN-YunxiNeural"
 FPS = 30

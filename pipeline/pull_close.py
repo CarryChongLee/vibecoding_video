@@ -9,8 +9,12 @@ import sys
 import time
 import urllib.request
 from datetime import datetime
+from pathlib import Path
 
-BASE = r"D:/今日头条/data"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
+
+BASE = str(paths.DATA)
 IDX = ["sh000001", "sz399001", "sz399006", "sh000688", "sh000300", "sh000905", "sh000852", "hkHSI"]
 ctx = ssl.create_default_context()
 ctx.check_hostname = False

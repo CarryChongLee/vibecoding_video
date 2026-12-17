@@ -17,10 +17,13 @@ import subprocess
 import sys
 from datetime import datetime
 
-ROOT = r"D:/今日头条"
-PIPE = os.path.join(ROOT, "pipeline")
-DATA = os.path.join(ROOT, "data")
-OUT = os.path.join(ROOT, "output")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from config import paths
+
+ROOT = str(paths.ROOT)
+PIPE = str(paths.PIPELINE)
+DATA = str(paths.DATA)
+OUT = str(paths.OUTPUT)
 PY = sys.executable
 
 # B-roll 判定规则：稿子里出现这些词 → 截对应模块
@@ -150,11 +153,37 @@ def cmd_broll(day):
     return r.returncode
 
 
+def cmd_check(day):
+    """只解析路径、检查必需目录/文件、中文读写自测。不拉数、不渲染。"""
+    ok, fail = [], []
+    # 目录
+    for d in paths.all_dirs():
+        (ok if d.exists() else fail).append("目录 %s %s" % ("OK" if d.exists() else "缺失", d))
+    # 脚本
+    for s in ["pull_close.py", "pull_sentiment.py", "capture_screenshots.py",
+              "shot_broll_all.py", "shot_mobile.py", "build_video.py"]:
+        p = paths.PIPELINE / s
+        (ok if p.exists() else fail).append("脚本 %s %s" % ("OK" if p.exists() else "缺失", s))
+    # 期目录
+    ep = paths.episode_dir(day)
+    (ok if ep.exists() else fail).append("期目录 %s %s" % ("OK" if ep.exists() else "缺失", ep))
+    # 最新稿（可选）
+    vp = paths.VOICE_PROMPT.with_name(paths.VOICE_PROMPT.name.format(date=day))
+    (ok if vp.exists() else ok).append("口播稿 %s %s" % ("存在" if vp.exists() else "未写(正常)", vp))
+    # 中文读写自测
+    (ok if paths.selftest() else fail).append("中文路径读写 %s" % ("OK" if paths.selftest() else "失败"))
+    print(json.dumps({"date": day, "root": str(paths.ROOT), "通过": ok, "失败": fail,
+                      "结论": "PASS" if not fail else "FAIL"}, ensure_ascii=False, indent=1))
+    return 0 if not fail else 2
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["pull", "brief", "broll", "all"])
+    ap.add_argument("stage", choices=["pull", "brief", "broll", "all", "check"])
     ap.add_argument("date", nargs="?", default=datetime.now().strftime("%Y%m%d"))
     a = ap.parse_args()
+    if a.stage == "check":
+        return cmd_check(a.date)
     if a.stage == "pull":
         return cmd_pull(a.date)
     if a.stage == "brief":

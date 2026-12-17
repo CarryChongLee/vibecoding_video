@@ -12,7 +12,10 @@ import sys
 import time
 import urllib.request
 from datetime import datetime
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
 import websocket
 import win32api
 import win32con
@@ -23,7 +26,7 @@ NODE = r"C:/Users/HUAWEI/.workbuddy/binaries/node/versions/24.14.0/node"
 CDP = r"C:/Users/HUAWEI/.workbuddy/skills/edge-visible-control/scripts/cdp.mjs"
 EDGE = r"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe"
 USERDATA = r"C:/temp/edge_scs"
-ROOT = r"D:/今日头条/shots"
+ROOT = str(paths.BROLL)
 
 BAIDU = "https://finance.baidu.com/"
 SHOTS = [

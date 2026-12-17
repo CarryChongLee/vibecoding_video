@@ -6,8 +6,12 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
 
-PROJ = sys.argv[1] if len(sys.argv) > 1 else r"D:/今日头条/hf_fast"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
+
+PROJ = sys.argv[1] if len(sys.argv) > 1 else str(paths.ROOT / "hf_fast")
 A = os.path.join(PROJ, "assets")
 subs = json.load(open(os.path.join(A, "subs.json"), encoding="utf-8"))
 

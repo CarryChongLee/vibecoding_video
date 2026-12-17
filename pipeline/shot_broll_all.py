@@ -10,8 +10,10 @@ import time
 import urllib.request
 
 import websocket
+from pathlib import Path
 
-sys.path.insert(0, r"D:/今日头条/pipeline")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
 import capture_screenshots as cs
 from broll_interfaces import INTERFACES
 
@@ -44,7 +46,7 @@ def send(ws, mid, m, p, s=None):
 
 def main():
     day = sys.argv[1] if len(sys.argv) > 1 else time.strftime("%Y%m%d")
-    outdir = r"D:/今日头条/shots/mobile/%s" % day
+    outdir = str(paths.BROLL / "mobile" / day)
     os.makedirs(outdir, exist_ok=True)
     cs.ensure_edge(PORT)
     ws = conn()

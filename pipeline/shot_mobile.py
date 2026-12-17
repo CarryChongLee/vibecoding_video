@@ -10,8 +10,10 @@ import time
 import urllib.request
 
 import websocket
+from pathlib import Path
 
-sys.path.insert(0, r"D:/今日头条/pipeline")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from config import paths
 import capture_screenshots as cs
 
 PORT = 9222
@@ -83,7 +85,7 @@ def main():
     data = r.get("result", {}).get("data")
     if not data:
         print("截图失败", json.dumps(r, ensure_ascii=False)[:300]); return 2
-    outdir = r"D:/今日头条/shots/mobile"
+    outdir = str(paths.BROLL / "mobile")
     os.makedirs(outdir, exist_ok=True)
     path = os.path.join(outdir, name + ".png")
     open(path, "wb").write(base64.b64decode(data))
