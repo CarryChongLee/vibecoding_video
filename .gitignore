@@ -17,6 +17,8 @@ render_169_backup/
 # 注意：不能写 frames/（排除整个目录），否则 ! 无法重新包含其中文件。
 **/frames/*
 !**/frames/*.html
+# beats.js 是 scenes 动画的节拍引用（原本由 subs.py 生成，但 subs.py 不在库里、不可再生成）
+!**/frames/*.beats.js
 
 # ── 构建产物 ───────────────────────────────────────────────────────────
 dist/

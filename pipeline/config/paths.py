@@ -9,7 +9,6 @@ ROOT = Path(__file__).resolve().parents[2]
 
 # ── 当前目录位置（搬家后只改这里）─────────────────────────────────────
 PIPELINE = ROOT / "pipeline"
-DATA = ROOT / "data"
 OUTPUT = ROOT / "output"
 BROLL = ROOT / "assets" / "broll"  # 批次2: shots 迁入
 REFS = ROOT / "references"      # 批次1: analysis 迁入
@@ -64,7 +63,7 @@ def ensure_sys_path():
 
 def selftest():
     """中文路径读写自测（--check 调用）。"""
-    t = DATA / ".paths_selftest.tmp"
+    t = OUTPUT / ".paths_selftest.tmp"
     try:
         t.write_text("路径自测", encoding="utf-8")
         ok = t.read_text(encoding="utf-8") == "路径自测"
