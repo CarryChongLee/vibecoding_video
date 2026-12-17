@@ -1,6 +1,6 @@
 """【export.py】流水线最后一步：渲染 → 混流 → 自动生成 manifest.json。
 用法：
-  python pipeline/export.py --project D:/今日头条/breadth_1211
+  python pipeline/export.py --project episodes/20261211_breadth
   python pipeline/export.py --project ... --mux-only      # 帧已渲好，只补混流
   python pipeline/export.py --project ... --manifest-only # 只重算 manifest
 成片与 manifest 同目录、同名：out/<slug>.mp4 + out/<video_id>.manifest.json

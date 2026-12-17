@@ -10,7 +10,7 @@
 历史项目当时没写进 meta.json，事后按规则推断等于编造。一律留 null，等人工标注。
 
 用法：
-  python pipeline/backfill_manifest.py --project breadth_1209 --snapshot data/douyin/snapshot_20261211.csv
+  python pipeline/backfill_manifest.py --project episodes/20261209_breadth --snapshot data/douyin/snapshot_20261211.csv
   python pipeline/backfill_manifest.py --all --snapshot data/douyin/snapshot_20261211.csv --dry
 """
 import argparse
@@ -33,14 +33,14 @@ Q_WORDS = ("？", "?", "吗", "呢", "怎么", "为什么", "多少", "是不是
 # 依据：标题内容与口播稿互证 + 体裁桶一致（见 README「关联与人工确认」）。
 # 没有写在这里的项目不会被自动回写发布时间，必须走 title_map.csv 人工确认。
 PUBLISHED_AT = {
-    "breadth_1209": "2026-12-09 17:36",
-    "breadth_1210": "2026-12-10 16:16",
-    "breadth_1211": "2026-12-11 16:06",
+    "20261209_breadth": "2026-12-09 17:36",
+    "20261210_breadth": "2026-12-10 16:16",
+    "20261211_breadth": "2026-12-11 16:06",
     # 2026-12-16 补：自制视频四期（依据：标题与口播稿互证 + 发布时间唯一对应快照行）
     "money_shift_1212": "2026-12-12 17:57",
-    "fomo_anxiety_1213": "2026-12-13 21:06",
-    "up_not_breakeven_1214": "2026-12-14 16:19",
-    "recap_1215": "2026-12-15 16:56",
+    "20261213_fomo_anxiety": "2026-12-13 21:06",
+    "20261214_up_not_breakeven": "2026-12-14 16:19",
+    "20261215_recap": "2026-12-15 16:56",
 }
 
 

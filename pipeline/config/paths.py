@@ -15,7 +15,7 @@ BROLL = ROOT / "assets" / "broll"  # 批次2: shots 迁入
 REFS = ROOT / "references"      # 批次1: analysis 迁入
 ENGINES = ROOT / "engines"      # 批次1: hf_* 迁入
 DOCS = ROOT / "docs"            # 批次1: .miora 迁入
-EPISODES = ROOT                 # 将来 → ROOT / "episodes"
+EPISODES = ROOT / "episodes"    # 批次3: 日期工程迁入
 ARCHIVE = ROOT                  # 将来 → ROOT / "archive"
 
 # ── 状态文件 ──────────────────────────────────────────────────────────
@@ -26,26 +26,10 @@ BRIEF_JSON = DATA / "brief_{date}.json"
 BROLL_JSON = DATA / "broll_{date}.json"
 VOICE_PROMPT = OUTPUT / "voice_prompt_{date}.md"
 
-# ── 期目录映射：episode_dir(date, slug) ────────────────────────────────
-# 暂时返回现有位置；搬家后改成 EPISODES / f"{date}_{slug}"。
-_EPISODE_MAP = {
-    ("20261209", "breadth"): "breadth_1209",
-    ("20261210", "breadth"): "breadth_1210",
-    ("20261211", "breadth"): "breadth_1211",
-    ("20261213", "fomo_anxiety"): "fomo_anxiety_1213",
-    ("20261214", "up_not_breakeven"): "up_not_breakeven_1214",
-    ("20261215", "recap"): "recap_1215",
-    ("20261216", "recap"): "recap_1216",
-    ("20261217", "recap"): "recap_1217",
-    ("20261216", "sample"): "sample_1216",
-}
-
-
+# ── 期目录：episode_dir(date, slug) ────────────────────────────────────
+# 批次3: 统一命名为 episodes/<date>_<slug>，slug 默认 recap。
 def episode_dir(date, slug="recap"):
-    """返回某期工程目录。搬家后只改这里。"""
-    date = str(date)
-    if (date, slug) in _EPISODE_MAP:
-        return ROOT / _EPISODE_MAP[(date, slug)]
+    """返回某期工程目录。日更系列 slug 固定 recap。"""
     return EPISODES / f"{date}_{slug}"
 
 

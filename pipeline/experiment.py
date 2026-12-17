@@ -1,6 +1,6 @@
 """【experiment.py】A/B 实验入口：同一条视频生成 A、B 两个 manifest，并自动校验单变量。
 用法：
-  python pipeline/experiment.py --project D:/今日头条/breadth_1211 \
+  python pipeline/experiment.py --project episodes/20261211_breadth \
       --id EXP-20261211-01 --variable title.text \
       --a "12/11 钱在跑，人气没跑：指数全线跌，宽度反创新高" \
       --b "12/11 指数跌了，人气反而涨了：68.7% 的股票还在线上"
