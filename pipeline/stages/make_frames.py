@@ -10,6 +10,10 @@
 import argparse
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import guards
 
 
 def load_scenes(path):
@@ -97,8 +101,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--project', default='.')
     ap.add_argument('--scenes', default=None, help='场景 JSON（默认 <project>/scenes.json）')
+    ap.add_argument('--force', action='store_true', help='绕过 scenes 相同拦截')
     args = ap.parse_args()
     root = os.path.abspath(args.project)
+    if guards.episode_meta(root)[0]:
+        cmp = guards.compare_with_prev(root, ['scenes.json', 'groups.json', 'content.json'])
+        if cmp.get('scenes.json') is True:
+            msg = '防旧稿拦截：%s 的 scenes.json 与上一期 recap 完全相同' % os.path.basename(root)
+            if not args.force:
+                print(msg + '；确认已改文案再加 --force')
+                return 2
+            print('⚠⚠ --force 已忽略：' + msg)
+        for n in ('groups.json', 'content.json'):
+            if cmp.get(n) is True:
+                print('⚠ 提示：%s 与上一期 recap 相同（可能未改）' % n)
     fr = os.path.join(root, 'frames')
     os.makedirs(fr, exist_ok=True)
     scenes, cover = load_scenes(args.scenes or os.path.join(root, 'scenes.json'))
@@ -110,7 +126,8 @@ def main():
     with open(os.path.join(fr, 'cover_916.html'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(cover)
     print('cover_916')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

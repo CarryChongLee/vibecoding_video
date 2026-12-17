@@ -19,9 +19,10 @@ import shutil
 import subprocess
 import sys
 from datetime import datetime
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import paths
+from config import paths, guards
 
 ROOT = str(paths.ROOT)
 PIPE = str(paths.PIPELINE)
@@ -150,16 +151,16 @@ def cmd_broll(day):
                        capture_output=True, text=True, encoding="utf-8", errors="ignore")
     p = str(paths.data_file(day, "broll"))
     json.dump({"date": day, "稿命中": hit, "主用界面": primary,
-               "截图": "shots/mobile/%s/" % day,
+               "截图": "assets/broll/mobile/%s/" % day,
                "result": (r.stdout or r.stderr).strip()[-1200:]},
               open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"稿": md, "命中": hit, "主用": primary,
-                      "截图目录": "shots/mobile/%s/" % day}, ensure_ascii=False, indent=1))
+                      "截图目录": "assets/broll/mobile/%s/" % day}, ensure_ascii=False, indent=1))
     return r.returncode
 
 
 SKELETON_DIRS = ["data", "audio", "script", "out"]
-TEMPLATE_FILES = ["groups.json", "scenes.json"]
+TEMPLATE_FILES = ["groups.json", "scenes.json", "content.json"]
 
 
 def _latest_episode_before(day, slug="recap"):
@@ -210,7 +211,8 @@ def cmd_check(day):
         (ok if d.exists() else fail).append("目录 %s %s" % ("OK" if d.exists() else "缺失", d))
     # 脚本
     for s in ["pull_close.py", "pull_sentiment.py", "capture_screenshots.py",
-              "shot_broll_all.py", "shot_mobile.py", "build_video.py"]:
+              "shot_broll_all.py", "shot_mobile.py", "build_video.py",
+              "stages/prep_hf.py"]:
         p = paths.PIPELINE / s
         (ok if p.exists() else fail).append("脚本 %s %s" % ("OK" if p.exists() else "缺失", s))
     # 期目录
@@ -229,7 +231,20 @@ def cmd_check(day):
         if alt:
             ok.append("new 骨架模板 OK 上期 %s (%s)" % (pd_t, ", ".join(TEMPLATE_FILES)))
         else:
-            fail.append("new 骨架模板 缺失 groups.json/scenes.json（本期与上期都没有）")
+            fail.append("new 骨架模板 缺失（groups.json/scenes.json/content.json 本期与上期都没有）")
+    # 文案是否改过（仅提示，不判 FAIL）：与上一期 recap 的 groups/scenes/content 比字节
+    prev_day, prev_dir = _latest_episode_before(day)
+    if prev_dir:
+        prev_dir = Path(prev_dir)
+        same = [fn for fn in ("groups.json", "scenes.json", "content.json")
+                if (ep / fn).is_file() and (prev_dir / fn).is_file()
+                and (ep / fn).read_bytes() == (prev_dir / fn).read_bytes()]
+        if same:
+            ok.append("提示 文案未改（与上一期 %s 相同）: %s" % (prev_day, ", ".join(same)))
+        else:
+            ok.append("提示 文案已改（groups/scenes/content 与上一期不同）")
+    else:
+        ok.append("提示 无上一期 recap 可比（跳过文案改动提示）")
     # 上期稿解析（动态扫描 episodes/<date>_recap/narration.json）
     pd, _, pk = prev_script(day)
     if pd and str(pd) < day:

@@ -21,6 +21,10 @@ import re
 import subprocess
 
 import imageio_ffmpeg
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from config import guards
 
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 
@@ -64,9 +68,22 @@ def main():
     ap.add_argument('--fps', type=int, default=30)
     ap.add_argument('--groups', default=None, help='场景分组 JSON（默认 <project>/groups.json）')
     ap.add_argument('--slug', default=None, help='project.json slug（默认从期目录名推导）')
+    ap.add_argument('--force', action='store_true', help='绕过 scenes 相同拦截')
     args = ap.parse_args()
 
     ROOT = os.path.abspath(args.project)
+    # 防旧稿（旧线）：scenes.json 与上一期 recap 相同 → 中止；groups/content 相同 → 仅警告
+    if guards.episode_meta(ROOT)[0]:
+        cmp = guards.compare_with_prev(ROOT, ['scenes.json', 'groups.json', 'content.json'])
+        if cmp.get('scenes.json') is True:
+            msg = '防旧稿拦截：%s 的 scenes.json 与上一期 recap 完全相同' % os.path.basename(ROOT)
+            if not args.force:
+                print(msg + '；确认已改文案再加 --force')
+                return 2
+            print('⚠⚠ --force 已忽略：' + msg)
+        for n in ('groups.json', 'content.json'):
+            if cmp.get(n) is True:
+                print('⚠ 提示：%s 与上一期 recap 相同（可能未改）' % n)
     GROUPS = load_groups(args.groups or os.path.join(ROOT, 'groups.json'))
     slug = args.slug or derive_slug(ROOT)
 
@@ -150,7 +167,8 @@ def main():
     for nid in layout:
         if nid != '_total':
             print(f'  {nid:<12} start {layout[nid]["start_sec"]:>7.3f}  dur {layout[nid]["duration_sec"]:>6.3f}')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

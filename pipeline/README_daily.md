@@ -1,79 +1,87 @@
 # 每日视频流水线 · 脚本接口
 
-整理后的结构：脚本 `pipeline/`（总控 `daily.py`、stage 脚本 `pipeline/stages/`）、
+整理后的结构：`pipeline/`（总控 `daily.py`、stage 脚本 `pipeline/stages/`、配置 `pipeline/config/`）、
 期工程 `episodes/<YYYYMMDD>_<slug>/`、B-roll 截图 `assets/broll/`、
-HyperFrames 工程 `engines/`、参考 `references/`、归档 `archive/`。
+HyperFrames 模板 `engines/template/`（引擎目录只放模板）、参考 `references/`、归档 `archive/`。
 路径统一从 `pipeline/config/paths.py` 取。
 
-## 新一期操作顺序
+## 新一期操作顺序（主线：HyperFrames 成片）
 
 ```bash
-# 1) 建期目录骨架（data/ audio/ script/ out/）+ 从上一期复制 groups.json、scenes.json 作起点；已存在则不覆盖
+# 1) 建期目录骨架（data/ audio/ script/ out/）+ 从上一期复制 groups.json、scenes.json、content.json（作起点，不覆盖）
 python pipeline/daily.py new 20261218
 # 2) 拉盘面 + 股评情绪 → episodes/20261218_recap/data/
 python pipeline/daily.py pull 20261218
 # 3) 读上期稿提承诺，出写稿简报 → episodes/20261218_recap/data/brief_20261218.json
 python pipeline/daily.py brief 20261218
 # 4) 模型读简报写稿 → output/voice_prompt_20261218.md（脚本不写稿）
-# 5) 用户用豆包配音（seedvoice1.0）→ wav + SRT（人工提供）
+# 5) 用户配音（豆包 seedvoice1.0）→ wav + SRT（人工提供）
 # 6) 读稿判 B-roll 并截图 → assets/broll/mobile/20261218/
 python pipeline/daily.py broll 20261218
-# 7) 装配 + 渲染成片：
-#    a. python pipeline/build_video.py <期工程>  → 生成 engines/hyperframes_sample/index.html
-#    b. 在 engines/hyperframes_sample 里用 hyperframes render 出 MP4
-# 8) 任意时点校验路径/文件/上期解析：python pipeline/daily.py check 20261218
+# 7) 备成片素材 → episodes/20261218_recap/hf/assets/{subs.json, voice.wav, breadth_crop.png}
+python pipeline/stages/prep_hf.py --date 20261218 --srt <SRT> --wav <WAV> --breadth <breadth截图.png>
+# 8) 装配 HyperFrames index.html → episodes/20261218_recap/hf/index.html
+python pipeline/build_video.py --date 20261218
+# 9) 渲染（在期工程 hf 目录下跑）
+cd episodes/20261218_recap/hf
+npx --yes hyperframes@0.10.46 check
+npx --yes hyperframes@0.10.46 render --quality looks --output ../../out/close_1218.mp4
+# 10) 任意时点校验（目录/脚本/期目录/数据/上期稿解析/文案提示），不拉数不渲染
+python pipeline/daily.py check 20261218
 ```
 
-`all <date>` = pull + brief。`check <date>` 只检查、不拉数不渲染。
+- `all <date>` = pull + brief。`check <date>` 只检查。
+- `--date` 必须显式传入；`build_video.py` 拒绝在 `engines/` 之下运行（engines/ 只放 template）。
 
-## 阶段脚本（pipeline/stages/，均已参数化）
+## 每期人工提供 / 修改的文件（主线只需三项人工素材）
+
+| 项 | 说明 |
+|---|---|
+| **SRT** | 豆包导出字幕（`00:00:00,800 --> ...` 格式；`prep_hf` 直接转 subs.json 并打印条数） |
+| **wav** | 豆包 seedvoice1.0 录音（`prep_hf` 复制为 `hf/assets/voice.wav`） |
+| **截图** | breadth 手机行情截图（`assets/broll/mobile/<date>/breadth.png`；`prep_hf` 裁顶部 670px 去掉下方个股名，`--crop-h` 可调） |
+
+模型/人工写：`output/voice_prompt_<date>.md`（口播稿）。
+
+> `new` 复制的 `groups.json` / `scenes.json` / `content.json` 是**旧线（stages）**用的起点，主线 HyperFrames 不读它们；
+> 若直接跑旧线必须先按本期改写（见下方防旧稿规则）。
+
+## 防旧稿规则
+
+- **`build_video.py`（主线）**：本期 `hf/assets/subs.json`、`voice.wav` 与上一期 recap 任一**哈希相同即中止**（防旧稿）；另校验 `voice.wav` 时长 vs `subs.json` 末条结束时间（默认容差 1 秒，`--tol` 可调）。
+- **`build_from_srt.py` / `make_frames.py`（旧线）**：`scenes.json` 与上一期 recap 完全相同 → 中止；`groups.json`、`content.json` 相同 → 仅警告。
+- 所有拦截都可用 `--force` 绕过（打印「⚠⚠ --force 已忽略拦截」醒目警告）。
+- `daily.py check`：对「文案是否改过」**只输出提示、不判 FAIL**；`new` 骨架模板缺 `groups/scenes/content` 才判 FAIL。
+
+## 遗留线（stages，不维护）
+
+`build_from_srt.py → make_frames.py → sync_content.py → fit_subs.py`（素白场景帧）。
+需要 segments 版 `subs.json` 与 `frames/*.beats.js`，其生成器（subs.py）已不在仓库；**不维护**，仅保留脚本。
+所有脚本已参数化：`--project <期目录>`（`build_from_srt` 另需 `--srt --wav [--groups]`，`make_frames` 用 `<期>/scenes.json`）。
+
+## 阶段脚本（pipeline/stages/）
 
 | 脚本 | 作用 | 用法 |
 |---|---|---|
-| `build_from_srt.py` | 外部录音+SRT 对齐：分段音频、narration、project、layout | `--project <期目录> --srt <srt> --wav <wav> --groups <groups.json>` |
-| `make_frames.py` | 按 `<期>/scenes.json` 生成 `frames/*.html` 与 `cover_916.html` | `--project <期目录> --scenes <scenes.json>` |
-| `sync_content.py` | 按 `content.json` 把数字写回 frames 的 `data-k` 元素 | `--project <期目录>` |
-| `fit_subs.py` | 按字幕块长度重设 `subs.json` 字号 | `--project <期目录>` |
-
-## 每期目录
-
-```
-episodes/<YYYYMMDD>_<slug>/
-  data/      close_*.json, sentiment_*.json, brief_*.json, broll_*.json
-  audio/     分段 mp3（build_from_srt 产出）
-  script/    期相关手动产物（如 storyboard.md）
-  out/       SRT/VTT、manifest、报告
-  assets/ frames/ render/ theme.css subs.json content.json groups.json scenes.json ...
-```
+| `prep_hf.py` | SRT→subs.json、复制 wav、裁 breadth 截图 → `episodes/<期>/hf/assets/` | `--date <date> --srt <srt> --wav <wav> --breadth <png> [--crop-h 670]` |
+| `build_from_srt.py` | 旧线：外部录音+SRT 对齐（分段音频/narration/project/layout） | `--project <期目录> --srt <srt> --wav <wav> [--groups groups.json] [--force]` |
+| `make_frames.py` | 旧线：按 `scenes.json` 生成 `frames/*.html`、`cover_916.html` | `--project <期目录> [--scenes scenes.json] [--force]` |
+| `sync_content.py` | 旧线：按 `content.json` 把数字写回 frames 的 `data-k` | `--project <期目录>` |
+| `fit_subs.py` | 旧线：按块长重设 `subs.json` 字号 | `--project <期目录>` |
 
 ## 产出文件
 
-| 阶段 | 文件 | 内容 |
+| 步骤 | 文件 | 内容 |
 |---|---|---|
-| pull | `episodes/<期>/data/close_<date>.json` | 指数/均线/涨跌家数/涨停跌停/接力 |
-| pull | `episodes/<期>/data/sentiment_<date>.json` | 股吧原话、词频 |
-| brief | `episodes/<期>/data/brief_<date>.json` | 写稿简报：市场+情绪+上期承诺+写稿规则 |
+| new | `episodes/<期>/{data,audio,script,out}/` + 复制 `groups/scenes/content.json` | 期骨架 |
+| pull | `episodes/<期>/data/close_<date>.json`、`sentiment_<date>.json` | 盘面/情绪快照 |
+| brief | `episodes/<期>/data/brief_<date>.json` | 写稿简报（市场+情绪+上期承诺+写稿规则） |
 | 模型写稿 | `output/voice_prompt_<date>.md` | 论点+论据+voice-prompt |
-| broll | `episodes/<期>/data/broll_<date>.json` | B-roll 命中词与截图结果 |
-| broll | `assets/broll/mobile/<date>/` | 手机模式截图 |
-
-## 每期需要人工提供 / 修改的文件
-
-**人工提供（脚本不生成）**
-- 配音 `wav` 与 `SRT`：豆包 seedvoice1.0 出音频+字幕（用户提供）
-
-**模型 / 人工写（每期按当期改）**
-- `output/voice_prompt_<YYYYMMDD>.md`：当天口播稿（模型写）
-- `episodes/<期>/groups.json`：SRT cue 分场索引（`new` 从上一期复制，**必须按当期 SRT 改**）
-- `episodes/<期>/scenes.json`：每场文案 / 封面 HTML（`new` 从上一期复制，**必须按当期改**）
-- `episodes/<期>/content.json`：可替换数字表（`data-k` 的键值，按当期数据改）
-- `episodes/<期>/theme.css`：主题样式（素白，可改）
-- B-roll 命中/截图确认：`broll <date>` 跑完看 `assets/broll/mobile/<date>/`
-
-**脚本自动生成（无需手改）**
-- `audio/*.mp3`、`audio-manifest.json`、`narration.json`、`project.json`、`layout.json`（build_from_srt）
-- `frames/*.html`、`frames/cover_916.html`（make_frames）
-- `subs.json`（字幕分块/字号）、`out/*.srt/.vtt/.manifest.json`、`交付说明.md`
+| broll | `episodes/<期>/data/broll_<date>.json`；`assets/broll/mobile/<date>/*.png` + `*.txt` + `manifest.json` | 命中词与截图 |
+| prep_hf | `episodes/<期>/hf/assets/{subs.json, voice.wav, breadth_crop.png}` | 成片素材 |
+| build_video | `episodes/<期>/hf/index.html`（含 `package.json`/`hyperframes.json` 模板骨架） | 成片工程 |
+| render | `episodes/<期>/out/close_<date>.mp4` | 成片 |
+| check | stdout JSON（通过/失败清单） | 校验 |
 
 ## 写稿规则（模型读 brief 后必须遵守）
 
@@ -118,5 +126,4 @@ episodes/<YYYYMMDD>_<slug>/
 
 ## 待办
 
-- `pipeline/build_video.py`、`pipeline/build_video_fast.py` 缺少 `if __name__ == "__main__":` 保护，import 即执行装配逻辑，后续需修。
 - `20261216_recap` 无 sentiment 数据（历史缺口，不补，见该期 `NOTE.md`）。
