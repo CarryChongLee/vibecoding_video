@@ -135,10 +135,10 @@
   .phone-o .band{position:absolute;left:0;right:0;background:rgba(255,180,0,.16);border-color:var(--accent);border-style:dashed;border-width:0;
                  display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--accent);font-weight:700}
   .phone-o .top{top:0;height:53px;border-bottom-width:1px}
-  .phone-o .bot{bottom:0;height:127px;border-top-width:1px}
-  .phone-o .rail{position:absolute;right:0;top:180px;width:47px;height:220px;background:rgba(226,75,74,.20);
+  .phone-o .bot{bottom:0;height:133px;border-top-width:1px}
+  .phone-o .rail{position:absolute;right:0;top:180px;width:50px;height:220px;background:rgba(226,75,74,.20);
                  border-left:1px dashed var(--up);display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--up);writing-mode:vertical-rl}
-  .phone-o .safe{margin:53px 20px 127px;height:460px;border:1px dashed var(--accent);border-radius:12px;
+  .phone-o .safe{margin:53px 50px 133px 20px;height:460px;border:1px dashed var(--accent);border-radius:12px;
                  display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--muted);text-align:center;line-height:1.7}
   .safe-nums li{list-style:none;font-size:28px;line-height:1.9}
   .safe-nums li b{font-size:44px;font-weight:900;color:var(--accent);margin-right:10px}
@@ -157,10 +157,10 @@
 <div class="page">
 
   <div class="hero">
-    <div class="kicker">CHANNEL VI · v1.1</div>
-    <h1>个人炒股日记<br/>视觉规范（可执行版）</h1>
+    <div class="kicker">CHANNEL VI · 基础方案 · 琥珀黄（四套之一）</div>
+    <h1>个人炒股日记<br/>视觉规范 · 琥珀黄</h1>
     <p>抖音 / 视频号 · 竖屏 9:16 · 1080 × 1920 · 30fps</p>
-    <div class="meta">基于「基础规范 v1」选定；新增 A 股语义色（涨红 / 跌绿）。本页所有值来自 pipeline/config/vi.py。</div>
+    <div class="meta">四套主题之一：基础·琥珀黄；A 墨金 / B 纸笺 / C 终端 见 docs/vi/README.md。令牌源 pipeline/config/vi.py。A 股语义色（涨红/跌绿）四套共用。</div>
     <div class="rule"></div>
   </div>
 
@@ -328,20 +328,20 @@
   <!-- 安全区 -->
   <section class="sec">
     <div class="kicker">04 / SAFE AREA</div>
-    <h2>安全区 · 保守值（待真机校准）</h2>
+    <h2>安全区 · 初始值（上160 右150 下400 左60）</h2>
     <div class="safe-wrap">
       <div class="phone-o">
         <div class="band top">页签区 160</div>
-        <div class="band bot">文案 / 交互区 380</div>
+        <div class="band bot">文案 / 交互区 400</div>
         <div class="rail">右侧交互栏</div>
-        <div class="safe">内容安全区<br/>940 × 1380</div>
+        <div class="safe">内容安全区<br/>870 × 1360</div>
       </div>
       <ul class="safe-nums">
         <li><b>160</b>顶部遮挡</li>
-        <li><b>380</b>底部遮挡</li>
-        <li><b>60</b>左右边距</li>
-        <li><b>140</b>右侧交互栏</li>
-        <li class="note">按 1080×1920 像素计。<br/>当前 build_video 的实测位置：品牌行 top 150、<br/>金线 1040、字幕 1150、页脚 bottom 180。<br/>下一步：发一条测试视频，按真实遮挡回填。</li>
+        <li><b>400</b>底部遮挡</li>
+        <li><b>60</b>左侧边距</li>
+        <li><b>150</b>右侧交互栏</li>
+        <li class="note">按 1080×1920 像素计；手册 2026-12-18 初始值（status=initial）。<br/>当前 build_video 未改：品牌行 top 150、金线 1040、<br/>字幕 1150、页脚 bottom 180（均待按安全区修正）。<br/>下一步：发测试视频按真实遮挡校准。</li>
       </ul>
     </div>
   </section>
@@ -362,7 +362,7 @@
   </section>
 
   <div class="foot">
-    <span>个人炒股日记 · VI v1.1 · 2026-12-18</span>
+    <span>个人炒股日记 · VI v2.0 · 四套主题 · 基础方案看板</span>
     <span>令牌源：pipeline/config/vi.py</span>
   </div>
 </div>
