@@ -1,13 +1,17 @@
 # -*- coding: utf-8 -*-
-"""频道 VI 设计规范 · 四套主题令牌（来源：短视频频道 VI 手册 2026-12-18 更新版）。
+"""【vi.py】频道 VI 主题库：4 套可渲染 + 6 套骨架（来源：VI 手册 2026-12-18 版 + 评审报告）。
 
-四套并存、按频道选用（后期不同频道各用一套，勿混用）：
-  amber    基础 · 琥珀黄   黑底米白 + 琥珀黄，思源黑体（现役默认）
-  ink_gold A · 墨金        墨绿黑 + 暖纸白 + 古金，思源宋体（财经杂志式克制质感）
-  paper    B · 纸笺        宣纸 + 浓墨 + 朱砂，标题马善政楷书（日记账/手写感）
-  terminal C · 终端        夜黑 + 冷白 + 薄荷霓虹，思源黑体 + JetBrains Mono（数据感/科技感）
+主题库并存、按频道选用（同一频道同时只生效一套）：
+  ready（可渲染）
+    amber      基础 · 琥珀黄   黑底米白 + 琥珀黄，思源黑体（现役默认）
+    ink_gold   A · 墨金        墨绿黑 + 暖纸白 + 古金，思源宋体
+    paper      B · 纸笺        宣纸 + 浓墨 + 朱砂，马善政楷书
+    terminal   C · 终端        夜黑 + 冷白 + 薄荷霓虹，思源黑体 + JetBrains Mono
+  skeleton（骨架，仅记录评审报告原文信息，缺色值/字号标"待补"，不可直接渲染）
+    newspaper  D · 报刊 / minimal E · 极简白 / warm F · 暖光
+    aurora     G · 极光 / film H · 胶片 / manifesto I · 宣言
 
-切换：环境变量 VI_THEME=<key>，或改 DEFAULT_THEME；未识别的 key 回落 amber 并告警。
+切换：环境变量 VI_THEME=<key>；未识别或骨架 key 回落 amber 并告警。
 渲染脚本只读本文件取色/字/规则，不写死。
 """
 
@@ -135,9 +139,95 @@ THEMES = {
             "forbid": "新增颜色 · 更换字体 · 移动字幕位置 · 拉伸或换色标志",
         },
     },
+    # ── 以下 6 套为评审报告提到的风格卡骨架：只记录报告原文给出的信息，
+    #    缺失项一律写"待补"，不推测色值/字号；status=skeleton 不可直接渲染。 ──
+    "newspaper": {
+        "mark": "D", "name": "报刊", "en": "Newspaper",
+        "status": "skeleton", "renderable": False,
+        "desc": "报头双线 + 衬线粗标（纸78/墨18/红4）。评审结论：降级为封面版式参考，浅底与图表冲突。",
+        "colors": {"ground": "待补", "ink": "待补", "accent": "待补", "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 900, "label": "衬线粗标（未给字体名）"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "纸 78% · 墨 18% · 红 4%（评审报告口径）",
+                  "subtitle_bar": "待补", "keyword": "待补", "corner_tag": "待补",
+                  "logo": "A1·深度 版位（未给坐标）", "cover": "报头双线，仅作封面版式参考",
+                  "type": "待补", "forbid": "浅底：与 deep-dark 图表冲突，禁用于内页图表帧",
+                  "review": "降级为封面版式参考"},
+        "missing": ["ground", "ink", "accent", "muted", "字体", "坐标", "字号"],
+    },
+    "minimal": {
+        "mark": "E", "name": "极简白", "en": "Minimal White",
+        "status": "skeleton", "renderable": False,
+        "desc": "超大字号 + 大留白 + 克莱因蓝。评审结论：淘汰（不适合信息密度高、多图多表）；“超大字号+留白”思路可吸收进标题区规则。",
+        "colors": {"ground": "待补（浅底）", "ink": "待补",
+                   "accent": "待补（克莱因蓝，报告未给 hex）", "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 900, "label": "超大字号（未给字体名）"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "待补", "subtitle_bar": "待补", "keyword": "待补",
+                  "corner_tag": "待补", "logo": "待补", "cover": "待补", "type": "待补",
+                  "forbid": "慎用于信息密度极高、多图多表", "review": "淘汰；思路可吸收进标题区规则"},
+        "missing": ["ground", "ink", "accent", "muted", "字体", "字号", "坐标"],
+    },
+    "warm": {
+        "mark": "F", "name": "暖光", "en": "Warm Light",
+        "status": "skeleton", "renderable": False,
+        "desc": "奶油便签 + 手写批注 + 圆角胶囊；育儿/美食情感向。评审结论：淘汰（强调色面积 6% 超标）。",
+        "colors": {"ground": "待补", "ink": "待补", "accent": "待补", "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 700, "label": "手写批注（未给字体名）"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "强调色 6%（报告：超标，>5% 上限）", "subtitle_bar": "待补",
+                  "keyword": "待补", "corner_tag": "待补", "logo": "待补", "cover": "待补",
+                  "type": "待补", "forbid": "便签弹入过冲 4px / 逐笔出现（无关键帧定义）",
+                  "review": "淘汰：情感向，与财经数据频道不符"},
+        "missing": ["ground", "ink", "accent", "muted", "字体", "关键帧", "坐标"],
+    },
+    "aurora": {
+        "mark": "G", "name": "极光", "en": "Aurora",
+        "status": "skeleton", "renderable": False,
+        "desc": "渐变光斑 + 玻璃卡（夜84/字12/渐变4）。评审结论：淘汰——#7CF7E0 与既有 #61DDAA 同类、星紫 #A26BFF 造成双强调、渐变污染图表。",
+        "colors": {"ground": "待补（夜色 84%）", "ink": "待补",
+                   "accent": "待补（报告给 #7CF7E0；另提星紫 #A26BFF，双强调未裁决）",
+                   "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 900, "label": "渐变填充标题（无色标）"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "夜 84% · 字 12% · 渐变 4%", "subtitle_bar": "待补",
+                  "keyword": "薄荷霓虹 #7CF7E0（与 #61DDAA 冲突）", "corner_tag": "玻璃卡（模糊半径/透明度未给）",
+                  "logo": "待补", "cover": "待补", "type": "待补",
+                  "forbid": "双强调色；光斑 12s 循环干扰数据读数", "review": "淘汰；未来感由 C 终端承担"},
+        "missing": ["ground", "ink", "accent 单值裁决", "渐变色标", "字体", "模糊半径", "坐标"],
+    },
+    "film": {
+        "mark": "H", "name": "胶片", "en": "Film",
+        "status": "skeleton", "renderable": False,
+        "desc": "齿孔 + 时间码 + 暖调颗粒（暗80/暖字16/橙4）。评审结论：淘汰——颗粒降低图表可读性、暖橙 #E8873A 与 #61DDAA 冲突。",
+        "colors": {"ground": "待补（暗调 80%）", "ink": "待补",
+                   "accent": "待补（报告提暖橙 #E8873A，未确认角色）", "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 900, "label": "待补"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "暗 80% · 暖字 16% · 橙 4%", "subtitle_bar": "待补",
+                  "keyword": "暖橙 #E8873A", "corner_tag": "齿孔 + 时间码（00:01:24 / 00:00:08 两种写法并存）",
+                  "logo": "待补", "cover": "待补", "type": "待补",
+                  "forbid": "慎用数据密集；颗粒强度未给", "review": "淘汰"},
+        "missing": ["ground", "ink", "accent", "颗粒强度", "时间码唯一格式", "字体", "坐标"],
+    },
+    "manifesto": {
+        "mark": "I", "name": "宣言", "en": "Manifesto",
+        "status": "skeleton", "renderable": False,
+        "desc": "超大斜体 -6° + 红色硬边块（黑78/白18/红4）。评审结论：淘汰——情绪向、斜体与结论式标题冲突；#FF3B1F 只能作警示色。",
+        "colors": {"ground": "待补", "ink": "待补",
+                   "accent": "待补（报告提 #FF3B1F，注明不可作强调）", "muted": "待补"},
+        "fonts": {"title": {"stack": "待补", "weight": 900, "label": "超大斜体 -6°（未给字体名）"},
+                  "subtitle": {"stack": "待补", "weight": 700, "label": "待补"}},
+        "rules": {"ratio": "黑 78% · 白 18% · 红 4%", "subtitle_bar": "待补",
+                  "keyword": "#FF3B1F（仅警示）", "corner_tag": "待补", "logo": "待补",
+                  "cover": "待补", "type": "待补", "forbid": "2 帧白闪（无实现定义）",
+                  "review": "淘汰；硬切与色块思路可吸收进转场"},
+        "missing": ["ground", "ink", "accent", "字体", "白闪关键帧", "坐标"],
+    },
 }
 
-ORDER = ["amber", "ink_gold", "paper", "terminal"]
+ORDER = ["amber", "ink_gold", "paper", "terminal",
+         "newspaper", "minimal", "warm", "aurora", "film", "manifesto"]
 DEFAULT_THEME = "amber"
 
 
@@ -145,6 +235,10 @@ def active_name():
     n = os.environ.get("VI_THEME", DEFAULT_THEME).strip().lower()
     if n not in THEMES:
         print("[vi] 未知 VI_THEME=%r，回落 %s（可选：%s）" % (n, DEFAULT_THEME, ", ".join(ORDER)))
+        return DEFAULT_THEME
+    if THEMES[n].get("status") == "skeleton":
+        print("[vi] VI_THEME=%s 是骨架（不可直接渲染；缺 %s），回落 %s"
+              % (n, ", ".join(THEMES[n]["missing"]), DEFAULT_THEME))
         return DEFAULT_THEME
     return n
 
@@ -181,8 +275,11 @@ MOTION = {"fade_ms": 180, "card_in_ms": 240, "ease": "power2.out", "cut": "hard"
 
 
 def css_vars(theme=None):
-    """build_video 内联 :root 用；未指定用当前主题。"""
+    """build_video 内联 :root 用；未指定用当前主题。骨架主题拒绝渲染。"""
     t = get_theme(theme) if isinstance(theme, str) else (theme or _T)
+    if t.get("status") == "skeleton":
+        raise ValueError("主题 %s 为骨架（缺 %s），不可渲染；补齐令牌后再切换"
+                         % (t["name"], ", ".join(t["missing"])))
     c = t["colors"]
     lc = _line_colors(t)
     sub = t["fonts"]["subtitle"]["stack"]
