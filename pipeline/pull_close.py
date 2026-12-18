@@ -47,7 +47,7 @@ def rt(codes):
 
 
 def ma(code):
-    j = json.loads(g("https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=%s,day,,,80,qfq" % code, H, "utf-8"))
+    j = json.loads(g("https://ifzq.gtimg.cn/appstock/app/fqkline/get?param=%s,day,,,80,qfq" % code, H, "utf-8"))
     rows = j["data"][code].get("qfqday") or j["data"][code].get("day")
     cl = [float(r[2]) for r in rows]
     return {m: round(sum(cl[-m:]) / m, 2) for m in (5, 10, 20, 60)}
