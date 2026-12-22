@@ -1,0 +1,199 @@
+{
+ "schema": "daily-recap.align/1",
+ "date": "20261222",
+ "status": "aligned",
+ "fps": 30,
+ "durationInFrames": 2042,
+ "audio": {
+  "durationMs": 68066,
+  "sampleRate": 44100,
+  "channels": 2,
+  "probe": "wave",
+  "path": "assets/voice.wav",
+  "sha256": "c47f2298f982eeaa2ebcaa144a980f135971df67a301402b9efdded75c5941b3"
+ },
+ "srt": {
+  "path": "assets/voice.srt",
+  "cueCount": 9,
+  "firstStartMs": 0,
+  "lastEndMs": 68066,
+  "sha256": "0bfc6e872b66ea5abd00e13b7b5bc630256bc47e235b2379ac2854b55bf2bcfc"
+ },
+ "checks": {
+  "sentenceCountMatch": true,
+  "scriptCount": 9,
+  "srtCueCount": 9,
+  "alignCount": 9,
+  "zeroOverlap": true,
+  "frameAdjacent": true,
+  "cueTimelineMonotonic": true,
+  "cueOverlapMs": 0,
+  "cueOverlapToleranceMs": 50,
+  "durationDiffMs": 0,
+  "durationDiffLimitMs": 200,
+  "frameCoverage": true,
+  "passed": true,
+  "checkedAt": "2026-12-22T00:39:13+08:00"
+ },
+ "sentences": [
+  {
+   "index": 0,
+   "id": "s01",
+   "text": "指数装睡，个股装死",
+   "startMs": 0,
+   "endMs": 7562,
+   "fromFrame": 0,
+   "toFrame": 227,
+   "srtCueIndex": 1,
+   "breath": "随口，像刚坐下来跟人聊天",
+   "role": "thesis",
+   "sceneId": "sc01"
+  },
+  {
+   "index": 1,
+   "id": "s02",
+   "text": "昨天那三个数，我就记，我认",
+   "startMs": 7562,
+   "endMs": 15125,
+   "fromFrame": 227,
+   "toFrame": 454,
+   "srtCueIndex": 2,
+   "breath": "轻吸气",
+   "role": "receipt",
+   "sceneId": "sc01"
+  },
+  {
+   "index": 2,
+   "id": "s03",
+   "text": "下班路上刷手机，手又痒了",
+   "startMs": 15125,
+   "endMs": 22688,
+   "fromFrame": 454,
+   "toFrame": 681,
+   "srtCueIndex": 3,
+   "breath": "短吸气",
+   "role": "life",
+   "sceneId": "sc01"
+  },
+  {
+   "index": 3,
+   "id": "s04",
+   "text": "跌停22家，量还没回来",
+   "startMs": 22688,
+   "endMs": 30251,
+   "fromFrame": 681,
+   "toFrame": 908,
+   "srtCueIndex": 4,
+   "breath": "",
+   "role": "data",
+   "sceneId": "sc02"
+  },
+  {
+   "index": 4,
+   "id": "s05",
+   "text": "我今天割肉了，你涨吧",
+   "startMs": 30251,
+   "endMs": 37814,
+   "fromFrame": 908,
+   "toFrame": 1134,
+   "srtCueIndex": 5,
+   "breath": "随口接",
+   "role": "quote",
+   "sceneId": "sc02"
+  },
+  {
+   "index": 5,
+   "id": "s06",
+   "text": "说白了都是吐槽，我懂",
+   "startMs": 37814,
+   "endMs": 45377,
+   "fromFrame": 1134,
+   "toFrame": 1361,
+   "srtCueIndex": 6,
+   "breath": "叹气",
+   "role": "emotion",
+   "sceneId": "sc02"
+  },
+  {
+   "index": 6,
+   "id": "s07",
+   "text": "说一半",
+   "startMs": 45377,
+   "endMs": 52940,
+   "fromFrame": 1361,
+   "toFrame": 1588,
+   "srtCueIndex": 7,
+   "breath": "",
+   "role": "meme",
+   "sceneId": "sc03"
+  },
+  {
+   "index": 7,
+   "id": "s08",
+   "text": "周末翻完账户，咱们接着聊",
+   "startMs": 52940,
+   "endMs": 60503,
+   "fromFrame": 1588,
+   "toFrame": 1815,
+   "srtCueIndex": 8,
+   "breath": "",
+   "role": "hook",
+   "sceneId": "sc03"
+  },
+  {
+   "index": 8,
+   "id": "s09",
+   "text": "就到这儿，散了",
+   "startMs": 60503,
+   "endMs": 68066,
+   "fromFrame": 1815,
+   "toFrame": 2042,
+   "srtCueIndex": 9,
+   "breath": "放空停顿",
+   "role": "end",
+   "sceneId": "sc03"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sc01",
+   "fromFrame": 0,
+   "toFrame": 681,
+   "sentenceIndices": [
+    0,
+    1,
+    2
+   ],
+   "brollId": null
+  },
+  {
+   "id": "sc02",
+   "fromFrame": 681,
+   "toFrame": 1361,
+   "sentenceIndices": [
+    3,
+    4,
+    5
+   ],
+   "brollId": null
+  },
+  {
+   "id": "sc03",
+   "fromFrame": 1361,
+   "toFrame": 2042,
+   "sentenceIndices": [
+    6,
+    7,
+    8
+   ],
+   "brollId": null
+  }
+ ],
+ "anchors": {
+  "firstFrame": 0,
+  "receiptFrame": 227,
+  "quoteFrame": 908,
+  "hookFrame": 1588,
+  "lastFrame": 2042
+ }
+}

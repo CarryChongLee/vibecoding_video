@@ -1,0 +1,68 @@
+{
+ "date": "20261222",
+ "note": "冒烟验收期（非真实发布期）：行情/情绪取 1218 只读基线，wav 与截图复制自历史期，SRT 按稿句数合成；仅用于验证端到端链路与 10 秒样片。台账已恢复初始种子态。",
+ "stages": {
+  "pull": {
+   "status": "ok",
+   "at": "2026-12-22T00:15:00+08:00",
+   "detail": "基线数据由 1218 只读期复制并改写日期/口径"
+  },
+  "sentiment": {
+   "status": "ok",
+   "at": "2026-12-22T00:15:00+08:00",
+   "detail": "基线数据；top_quotes 由 pull_sentiment 清洗/打标函数生成"
+  },
+  "brief": {
+   "status": "ok",
+   "at": "2026-12-22T00:15:20+08:00",
+   "detail": "data/brief_20261222.json"
+  },
+  "script": {
+   "status": "ok",
+   "at": "2026-12-22T00:15:30+08:00",
+   "detail": "R1–R9 全通过；9 句"
+  },
+  "approve": {
+   "status": "ok",
+   "at": "2026-12-22T00:16:10+08:00",
+   "detail": "稿 status=approved；审批与台账原子提交、备份、幂等均已实测；验收后台账恢复种子态"
+  },
+  "broll": {
+   "status": "ok",
+   "at": "2026-12-22T00:16:20+08:00",
+   "detail": "3 张期私有截图（复制历史真实截图），broll 清单句帧号已回填"
+  },
+  "align": {
+   "status": "ok",
+   "at": "2026-12-22T00:35:30+08:00",
+   "detail": " \"outputs\": [ |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\data\\\\align.json\", |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\data\\\\subs.json\", |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\data\\\\anchors.json\" |  ] | }"
+  },
+  "props": {
+   "status": "ok",
+   "at": "2026-12-22T00:35:31+08:00",
+   "detail": " \"sample\": { |   \"enabled\": true, |   \"fromFrame\": 0, |   \"toFrame\": 300 |  } | }"
+  },
+  "sample": {
+   "status": "ok",
+   "at": "2026-12-22T00:40:24+08:00",
+   "detail": "D:\\今日头条\\projects\\daily-recap\\episodes\\20261222_recap\\out\\sample_10s.mp4"
+  },
+  "full": {
+   "status": "ok",
+   "at": "2026-12-22T00:47:57+08:00",
+   "detail": "D:\\今日头条\\projects\\daily-recap\\episodes\\20261222_recap\\out\\video.mp4 + D:\\今日头条\\projects\\daily-recap\\episodes\\20261222_recap\\out\\cover.png"
+  },
+  "pack": {
+   "status": "ok",
+   "at": "2026-12-22T00:47:57+08:00",
+   "detail": "  \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\out\\\\cover.png\", |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\out\\\\title.txt\", |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\out\\\\body.txt\", |   \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\out\\\\tag.txt\" |  ] | }"
+  },
+  "qc": {
+   "status": "ok",
+   "at": "2026-12-22T00:48:05+08:00",
+   "detail": "{ |  \"pass\": 19, |  \"fail\": 0, |  \"warn\": 0, |  \"report\": \"D:\\\\����ͷ��\\\\projects\\\\daily-recap\\\\episodes\\\\20261222_recap\\\\out\\\\qc_report.md\" | }"
+  }
+ },
+ "updatedAt": "2026-12-22T00:48:05+08:00",
+ "stage": "qc"
+}

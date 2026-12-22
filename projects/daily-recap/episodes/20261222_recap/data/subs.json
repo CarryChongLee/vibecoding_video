@@ -1,0 +1,110 @@
+[
+ {
+  "start": 0.0,
+  "end": 7.562,
+  "text": "指数装睡，个股装死",
+  "startMs": 0,
+  "endMs": 7562,
+  "fromFrame": 0,
+  "toFrame": 227,
+  "srtCueIndex": 1,
+  "breath": "随口，像刚坐下来跟人聊天",
+  "role": "thesis"
+ },
+ {
+  "start": 7.562,
+  "end": 15.125,
+  "text": "昨天那三个数，我就记，我认",
+  "startMs": 7562,
+  "endMs": 15125,
+  "fromFrame": 227,
+  "toFrame": 454,
+  "srtCueIndex": 2,
+  "breath": "轻吸气",
+  "role": "receipt"
+ },
+ {
+  "start": 15.125,
+  "end": 22.688,
+  "text": "下班路上刷手机，手又痒了",
+  "startMs": 15125,
+  "endMs": 22688,
+  "fromFrame": 454,
+  "toFrame": 681,
+  "srtCueIndex": 3,
+  "breath": "短吸气",
+  "role": "life"
+ },
+ {
+  "start": 22.688,
+  "end": 30.251,
+  "text": "跌停22家，量还没回来",
+  "startMs": 22688,
+  "endMs": 30251,
+  "fromFrame": 681,
+  "toFrame": 908,
+  "srtCueIndex": 4,
+  "breath": "",
+  "role": "data"
+ },
+ {
+  "start": 30.251,
+  "end": 37.814,
+  "text": "我今天割肉了，你涨吧",
+  "startMs": 30251,
+  "endMs": 37814,
+  "fromFrame": 908,
+  "toFrame": 1134,
+  "srtCueIndex": 5,
+  "breath": "随口接",
+  "role": "quote"
+ },
+ {
+  "start": 37.814,
+  "end": 45.377,
+  "text": "说白了都是吐槽，我懂",
+  "startMs": 37814,
+  "endMs": 45377,
+  "fromFrame": 1134,
+  "toFrame": 1361,
+  "srtCueIndex": 6,
+  "breath": "叹气",
+  "role": "emotion"
+ },
+ {
+  "start": 45.377,
+  "end": 52.94,
+  "text": "说一半",
+  "startMs": 45377,
+  "endMs": 52940,
+  "fromFrame": 1361,
+  "toFrame": 1588,
+  "srtCueIndex": 7,
+  "breath": "",
+  "role": "meme"
+ },
+ {
+  "start": 52.94,
+  "end": 60.503,
+  "text": "周末翻完账户，咱们接着聊",
+  "startMs": 52940,
+  "endMs": 60503,
+  "fromFrame": 1588,
+  "toFrame": 1815,
+  "srtCueIndex": 8,
+  "breath": "",
+  "role": "hook"
+ },
+ {
+  "start": 60.503,
+  "end": 68.066,
+  "text": "就到这儿，散了",
+  "startMs": 60503,
+  "endMs": 68066,
+  "fromFrame": 1815,
+  "toFrame": 2042,
+  "srtCueIndex": 9,
+  "breath": "放空停顿",
+  "role": "end"
+ }
+]

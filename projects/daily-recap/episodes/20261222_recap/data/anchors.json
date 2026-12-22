@@ -1,0 +1,46 @@
+{
+ "date": "20261222",
+ "status": "aligned",
+ "anchors": {
+  "firstFrame": 0,
+  "receiptFrame": 227,
+  "quoteFrame": 908,
+  "hookFrame": 1588,
+  "lastFrame": 2042
+ },
+ "scenes": [
+  {
+   "id": "sc01",
+   "fromFrame": 0,
+   "toFrame": 681,
+   "sentenceIndices": [
+    0,
+    1,
+    2
+   ],
+   "brollId": null
+  },
+  {
+   "id": "sc02",
+   "fromFrame": 681,
+   "toFrame": 1361,
+   "sentenceIndices": [
+    3,
+    4,
+    5
+   ],
+   "brollId": null
+  },
+  {
+   "id": "sc03",
+   "fromFrame": 1361,
+   "toFrame": 2042,
+   "sentenceIndices": [
+    6,
+    7,
+    8
+   ],
+   "brollId": null
+  }
+ ]
+}

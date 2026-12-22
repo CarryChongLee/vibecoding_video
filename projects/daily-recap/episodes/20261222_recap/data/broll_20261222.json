@@ -1,0 +1,41 @@
+{
+ "date": "20261222",
+ "scriptPath": "assets/script_20261222.md",
+ "shots": [
+  {
+   "id": "s02_baidu_breadth",
+   "label": "涨跌家数与指数",
+   "file": "assets/screenshots/s02_baidu_breadth/page.png",
+   "sourceUrl": "https://finance.baidu.com/",
+   "capturedAt": "2026-12-22T15:34:02+08:00",
+   "scriptSentenceIndex": 0,
+   "fromFrame": 0,
+   "toFrame": 681,
+   "hits": 4
+  },
+  {
+   "id": "s03_baidu_flow",
+   "label": "A股主力净流入",
+   "file": "assets/screenshots/s03_baidu_flow/page.png",
+   "sourceUrl": "https://finance.baidu.com/",
+   "capturedAt": "2026-12-22T15:35:02+08:00",
+   "scriptSentenceIndex": 3,
+   "fromFrame": 681,
+   "toFrame": 1361,
+   "hits": 0
+  },
+  {
+   "id": "s04_baidu_boards",
+   "label": "A股热门板块",
+   "file": "assets/screenshots/s04_baidu_boards/page.png",
+   "sourceUrl": "https://finance.baidu.com/",
+   "capturedAt": "2026-12-22T15:36:02+08:00",
+   "scriptSentenceIndex": 6,
+   "fromFrame": 1361,
+   "toFrame": 2042,
+   "hits": 0
+  }
+ ],
+ "count": 3,
+ "note": "fromFrame/toFrame 由 build_props.py 从 align.json 句帧号回填，禁止按秒硬分"
+}

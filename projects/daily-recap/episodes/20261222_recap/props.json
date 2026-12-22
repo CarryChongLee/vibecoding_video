@@ -1,0 +1,154 @@
+{
+ "template": "recap",
+ "theme": "amber",
+ "brand": "个人炒股日记",
+ "date": "20261222",
+ "projectId": "daily-recap",
+ "slug": "20261222_recap",
+ "audioSrc": "daily-recap/20261222_recap/assets/voice.wav",
+ "alignStatus": "aligned",
+ "durationInFrames": 2042,
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "sample": {
+  "enabled": true,
+  "fromFrame": 0,
+  "toFrame": 300
+ },
+ "cover": {
+  "headline": "指数装睡个股装死",
+  "dateLabel": "12/22 收盘",
+  "sourceNote": "腾讯 qt.gtimg.cn / 东方财富资金流 / 雪球 · 东财股吧"
+ },
+ "framing": {
+  "projectBar": "个人炒股日记 · 收盘复盘",
+  "episodeLabel": "20261222",
+  "aiMark": false,
+  "aiMarkText": "",
+  "disclaimer": "不构成投资建议",
+  "sourceCard": "数据来源：腾讯 qt.gtimg.cn / 东方财富资金流 / 雪球 · 东财股吧"
+ },
+ "captions": [
+  {
+   "text": "指数装睡，个股装死",
+   "startMs": 0,
+   "endMs": 7562,
+   "fromFrame": 0,
+   "toFrame": 227
+  },
+  {
+   "text": "昨天那三个数，我就记，我认",
+   "startMs": 7562,
+   "endMs": 15125,
+   "fromFrame": 227,
+   "toFrame": 454
+  },
+  {
+   "text": "下班路上刷手机，手又痒了",
+   "startMs": 15125,
+   "endMs": 22688,
+   "fromFrame": 454,
+   "toFrame": 681
+  },
+  {
+   "text": "跌停22家，量还没回来",
+   "startMs": 22688,
+   "endMs": 30251,
+   "fromFrame": 681,
+   "toFrame": 908
+  },
+  {
+   "text": "我今天割肉了，你涨吧",
+   "startMs": 30251,
+   "endMs": 37814,
+   "fromFrame": 908,
+   "toFrame": 1134
+  },
+  {
+   "text": "说白了都是吐槽，我懂",
+   "startMs": 37814,
+   "endMs": 45377,
+   "fromFrame": 1134,
+   "toFrame": 1361
+  },
+  {
+   "text": "说一半",
+   "startMs": 45377,
+   "endMs": 52940,
+   "fromFrame": 1361,
+   "toFrame": 1588
+  },
+  {
+   "text": "周末翻完账户，咱们接着聊",
+   "startMs": 52940,
+   "endMs": 60503,
+   "fromFrame": 1588,
+   "toFrame": 1815
+  },
+  {
+   "text": "就到这儿，散了",
+   "startMs": 60503,
+   "endMs": 68066,
+   "fromFrame": 1815,
+   "toFrame": 2042
+  }
+ ],
+ "scenes": [
+  {
+   "id": "sc01",
+   "type": "recap.data",
+   "startMs": 0,
+   "endMs": 22688,
+   "fromFrame": 0,
+   "toFrame": 681,
+   "headline": "指数装睡个股装死",
+   "visual": "daily-recap/20261222_recap/assets/screenshots/s02_baidu_breadth/page.png",
+   "brollId": "s02_baidu_breadth",
+   "metric": {
+    "label": "上证指数",
+    "value": "0.10%",
+    "tone": "up"
+   },
+   "sourceNote": "腾讯 qt.gtimg.cn · 15:00 / 雪球 · 东财股吧"
+  },
+  {
+   "id": "sc02",
+   "type": "recap.quote",
+   "startMs": 22688,
+   "endMs": 45377,
+   "fromFrame": 681,
+   "toFrame": 1361,
+   "headline": "股民怎么说",
+   "visual": "daily-recap/20261222_recap/assets/screenshots/s03_baidu_flow/page.png",
+   "brollId": "s03_baidu_flow",
+   "metric": {
+    "label": "上证指数",
+    "value": "0.10%",
+    "tone": "up"
+   },
+   "quote": {
+    "text": "我今天割肉了，你涨吧",
+    "source": "东方财富股吧"
+   },
+   "sourceNote": "腾讯 qt.gtimg.cn · 15:00 / 雪球 · 东财股吧"
+  },
+  {
+   "id": "sc03",
+   "type": "recap.data",
+   "startMs": 45377,
+   "endMs": 68066,
+   "fromFrame": 1361,
+   "toFrame": 2042,
+   "headline": "盘面说了什么",
+   "visual": "daily-recap/20261222_recap/assets/screenshots/s04_baidu_boards/page.png",
+   "brollId": "s04_baidu_boards",
+   "metric": {
+    "label": "上证指数",
+    "value": "0.10%",
+    "tone": "up"
+   },
+   "sourceNote": "腾讯 qt.gtimg.cn · 15:00 / 雪球 · 东财股吧"
+  }
+ ]
+}
