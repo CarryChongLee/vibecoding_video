@@ -93,3 +93,6 @@ projects/*/kit/*.bak.json
 **/out/_frames_v4/
 **/out/_silent_v4.mp4
 **/out/_beat_v4.wav
+out/_frames_gongkai/
+out/_silent_gongkai.mp4
+out/_beat_gongkai.wav

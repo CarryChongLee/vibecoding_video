@@ -166,3 +166,20 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 - voice-prompt 是**长句卡**，SRT / `align.json` 是**短 cue**：素材需求单的 `cue.index` 对齐长句卡序号，下游帧号回填要按 `cue.text` 前缀映射，别直接当 SRT 序号用。
 - `engines/hyperframes/` 旧线已退役，历史只读保留；`apps/douyin_dashboard/` 是独立工具。
 - 第三方素材（新闻配图、媒体图表、官方 press kit）授权另行登记，本仓库开源不等于这些素材可商用。
+
+---
+
+## 七、外部参考复现 · Flash 式动态分镜
+
+把用户提供的《公开承诺》25 镜分镜总览（外部参考，1920×1080 / 30fps / 60.50s 成片的场景切点代表帧）复现成**会动的**分镜，验证「不用文生视频也能让位图动起来」：
+
+- `references/gongkai-chengno/shot_spec.json`：25 镜 a–b 切点、字幕、动效 kind、region 归一化矩形；注明原片与拼版不入库
+- `pipeline/make_dynamic_storyboard.py`：从总览图 5×5 网格裁出 25 张代表帧当舞台位图，输出 960×540 / 24fps / 60.50s / 1452 帧带音成片
+- 发布在[动态分镜复现页](https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/)，主编台顶栏有入口
+
+**实现 = 没有 Flash 的 Flash**：时间轴播放头 → 关键帧 `ease(u)` 插值出 scale/位移/alpha → 遮罩 hole 做区域压暗与句首 ≤6 帧揭示 → 星尘元件相位横移与明灭 → 光晕节拍呼吸 → 切点短转场 → 离线算完每帧再烘焙 H.264。装帧层（左上「人性定律◆第十一期」、右上「十月Archive」）与代表帧内嵌字幕常驻不动，动效层不读字幕、不新增文字。动效种类 `pushIn / slowPush / reveal / dim / draw / flow / glowPulse / colorShift / frame`，与 `engines/remotion/src/motion/` 的 `EmphasisStage` 六种 `MotionKind` 同构。
+
+**位图无图层的对策**取自 `projects/china-industry-map/kit/分镜动效系统-架构设计.md` Q1 裁决：矩形分区 + 遮罩 hole，不依赖分层图；局部裁剪层 ≤1.06 倍（Q3）。音轨为克制的程序化 120 BPM 节拍，只为让卡点可见，可替换。
+
+抽样 75 对镜内相邻帧，74 对存在像素变化（平均差 1.262），1 对接近静止（相位节点）。
+
