@@ -130,6 +130,99 @@ def draw_region(base, reg, prog, color):
     return np.asarray(im.convert('RGB'), dtype=np.float32)
 
 
+# ---------------- 对象实例层：人物 / 小物件独立运动 ----------------
+def heal(base, x0, y0, x1, y1):
+    """原区域背景修补：局部高斯模糊 + 压暗，抹掉被抠走的物件，避免残影。"""
+    pad = 18
+    bx0, by0 = max(0, x0 - pad), max(0, y0 - pad)
+    bx1, by1 = min(W, x1 + pad), min(H, y1 + pad)
+    patch = Image.fromarray(np.clip(base[by0:by1, bx0:bx1], 0, 255).astype(np.uint8))
+    patch = patch.filter(ImageFilter.GaussianBlur(7))
+    pa = np.asarray(patch, dtype=np.float32)
+    base[y0:y1, x0:x1] = pa[y0-by0:y1-by0, x0-bx0:x1-bx0] * 0.96
+
+
+def object_params(o, t, u, tile_i):
+    """逐实例独立变换参数：无随机、无时钟，全部由 t 与镜内进度 u 派生。"""
+    period = o.get('period', 2.4)
+    ph = tile_i * 0.55
+    s = np.sin(2 * np.pi * t / period + ph)
+    c = np.cos(2 * np.pi * t / period + ph)
+    amp = o['amp']; kind = o['kind']
+    dx = dy = rot = bright = 0.0; kx = ky = 1.0; op = 1.0
+    if kind == 'sway':            # 人物微侧身 / 头部轻转
+        rot = 2.4 * s; dx = amp * 0.30 * s
+    elif kind == 'bob':           # 相机、杯子、电表轻微上下
+        dy = amp * s; rot = 0.8 * c
+    elif kind == 'drift':         # 排屋、金框、纸张缓慢漂浮
+        dx = amp * s; dy = amp * 0.35 * c; rot = 1.0 * s
+    elif kind == 'fall':          # 纸片持续下落 + 旋转 + 明灭
+        cyc = (t / period + ph / 6.2832) % 1.0
+        dy = amp * (cyc - 0.5) * 2; rot = 30 * cyc; op = 0.72 + 0.28 * np.sin(np.pi * cyc)
+    elif kind == 'flip':          # 日历翻页：横向压缩再展开 + 一道亮
+        tri = abs(((t / period + ph / 6.2832) % 1.0) * 2 - 1)
+        e = tri * tri * (3 - 2 * tri)
+        kx = 1 - 0.84 * (1 - e); bright = 0.10 * (1 - tri)
+    elif kind == 'glow':          # 窗格 / 蜡烛 / 卡片依次亮
+        g = 0.5 + 0.5 * s
+        op = 0.60 + 0.40 * g; bright = 0.17 * g
+    elif kind == 'orbit':         # 便签 / 表盘绕小圈
+        dx = amp * c; dy = amp * 0.6 * s; rot = 14 * s
+    elif kind == 'reveal':        # 门 / 相框局部生长
+        ky = 0.86 + 0.14 * ease(clamp(u / 0.5)); op = 0.92
+    return dx, dy, rot, kx, ky, op, bright
+
+
+def render_objects(base, sh, t, u):
+    """从当前舞台位图按 region 抠出软边实例 → 修补背景 → 逐实例独立变换 → 贴回。
+
+    两阶段：先全部抠出并 heal，再统一贴回，保证 region 重叠的实例不会互相抹掉。
+    tiles 把区域横向等分成 n 个 stagger 实例（Flash 元件/实例语义）。
+    """
+    picked = []
+    for o in sh.get('objects', []):
+        x, y, w, h = o['region']; tiles = max(1, int(o.get('tiles', 1)))
+        for i in range(tiles):
+            sx = x + w * i / tiles; sw = w / tiles
+            x0, y0 = int(sx * W), int(y * H)
+            x1, y1 = int((sx + sw) * W), int((y + h) * H)
+            if x1 - x0 < 8 or y1 - y0 < 8: continue
+            crop = base[y0:y1, x0:x1].copy()
+            heal(base, x0, y0, x1, y1)
+            picked.append((o, i, crop, x0, y0, x1 - x0, y1 - y0, tiles))
+    for (o, i, crop, x0, y0, cw, ch, tiles) in picked:
+        dx, dy, rot, kx, ky, op, bright = object_params(o, t, u, i)
+        yy, xx = np.mgrid[0:ch, 0:cw].astype(np.float32)
+        fe = max(4, min(cw, ch) * 0.16)
+        # tiles 内侧不羽化，避免相邻实例之间出现暗缝；只在整体区域外缘柔化
+        fl = np.clip(xx / fe, 0, 1); fr = np.clip((cw - 1 - xx) / fe, 0, 1)
+        if i > 0: fl = np.ones_like(fl)
+        if i < tiles - 1: fr = np.ones_like(fr)
+        fx = np.minimum(fl, fr)
+        fy = np.clip(np.minimum(yy, ch - 1 - yy) / fe, 0, 1)
+        ex = fx * fx * (3 - 2 * fx); ey = fy * fy * (3 - 2 * fy)
+        alpha = np.clip(ex * ey * op, 0, 1)
+        rgb = np.clip(crop + bright * WARM[None, None, :], 0, 255).astype(np.uint8)
+        inst = Image.fromarray(rgb, 'RGB').convert('RGBA')
+        inst.putalpha(Image.fromarray((alpha * 255).astype(np.uint8), 'L'))
+        if kx != 1.0 or ky != 1.0:
+            nw, nh = max(2, int(cw * kx)), max(2, int(ch * ky))
+            inst = inst.resize((nw, nh), Image.BILINEAR)
+            cv = Image.new('RGBA', (cw, ch), (0, 0, 0, 0))
+            cv.paste(inst, ((cw - nw) // 2, (ch - nh) // 2)); inst = cv
+        if rot != 0.0:
+            inst = inst.rotate(float(rot), resample=Image.BILINEAR, expand=False)
+        arr = np.asarray(inst, dtype=np.float32)
+        a = arr[:, :, 3:4] / 255.0; rr = arr[:, :, :3]
+        px, py = x0 + int(dx * W), y0 + int(dy * H)
+        tx0, ty0, tx1, ty1 = max(0, px), max(0, py), min(W, px + cw), min(H, py + ch)
+        if tx1 <= tx0 or ty1 <= ty0: continue
+        sx0, sy0 = tx0 - px, ty0 - py
+        aa = a[sy0:sy0 + (ty1 - ty0), sx0:sx0 + (tx1 - tx0)]
+        block = rr[sy0:sy0 + (ty1 - ty0), sx0:sx0 + (tx1 - tx0)]
+        base[ty0:ty1, tx0:tx1] = block * aa + base[ty0:ty1, tx0:tx1] * (1 - aa)
+
+
 def frame_no(t):
     i = 0
     for k, sh in enumerate(SHOTS):
@@ -159,8 +252,7 @@ def render(t):
         kk = 1.0 + 0.028 * ease(u)
         base = scaled(base, kk, dx=-0.003 * ease(u))
     else:
-        # 基线缓推：保证没有显式推镜的镜头也每帧有几何变化（≤1.06 局部裁剪层）
-        base = scaled(base, 1.0 + 0.014 * ease(u), dx=0.0015 * ease(u))
+        pass  # 无显式推镜的镜头保持静止，运动全部交给对象实例层
 
     # ---- 2. reveal 转场：句首 ≤6 帧遮罩揭示 ----
     reveal = clamp(lf / 6.0) if 'reveal' in ms else 1.0
@@ -182,6 +274,9 @@ def render(t):
     if 'draw' in ms:
         prog = clamp((lf - 2) / 12.0)
         base = draw_region(base, reg, prog, BLUE if 'colorShift' in ms else GOLD)
+
+    # ---- 4.5 对象实例层：人物与小物件各自位移 / 旋转 / 翻页 / 明灭 ----
+    render_objects(base, sh, t, u)
 
     # ---- 5. glowPulse：光晕呼吸 + 局部提亮（关键词高亮用 region 内提亮，不新增文字） ----
     if 'glowPulse' in ms:

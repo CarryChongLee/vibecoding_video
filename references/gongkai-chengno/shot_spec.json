@@ -6,7 +6,7 @@
   "source": "视频号《公开承诺》成片 1920x1080 / 30fps / 60.50s；按场景切点抽代表帧，合并 0.25s 内重复切点后 25 镜",
   "reference": "外部参考复现，仅作动效层实验；代表帧从用户提供的分镜总览图按 5x5 网格裁出，不入库原片",
   "fps": 24,
-  "runtime": 60.50,
+  "runtime": 60.5,
   "width": 960,
   "height": 540,
   "grid": "5x5 atlas, 每格画面区 494x254，裁出后统一 960x540",
@@ -17,38 +17,1118 @@
     "通用层：星尘粒子（相位横移 + 明灭）、节拍脉冲",
     "转场层：句首 ≤6 帧短转场（reveal / displace）"
   ],
-  "motionKinds": ["pushIn", "slowPush", "reveal", "dim", "draw", "flow", "glowPulse", "colorShift", "frame"],
+  "motionKinds": [
+    "pushIn",
+    "slowPush",
+    "reveal",
+    "dim",
+    "draw",
+    "flow",
+    "glowPulse",
+    "colorShift",
+    "frame"
+  ],
   "shots": [
-    {"id":"S01","a":0.00,"b":2.30,"caption":"答应了却一直拖？","motions":["pushIn","flow","glowPulse"],"region":[0.30,0.18,0.42,0.62]},
-    {"id":"S02","a":2.30,"b":5.93,"caption":"你将要使用：","motions":["reveal","draw","flow"],"region":[0.18,0.22,0.64,0.50]},
-    {"id":"S03","a":5.93,"b":6.83,"caption":"你将要使用：","motions":["pushIn","glowPulse"],"region":[0.28,0.18,0.44,0.64]},
-    {"id":"S04","a":6.83,"b":9.60,"caption":"熟人借走你相机","motions":["reveal","flow"],"region":[0.32,0.10,0.40,0.78]},
-    {"id":"S05","a":9.60,"b":11.40,"caption":"用完这周日一定还!","motions":["pushIn","dim","glowPulse"],"region":[0.52,0.12,0.40,0.76]},
-    {"id":"S06","a":11.40,"b":15.93,"caption":"私聊一催 全是：","motions":["draw","flow"],"region":[0.36,0.30,0.46,0.44]},
-    {"id":"S07","a":15.93,"b":18.23,"caption":"爱荷华做过一次入户实测：","motions":["slowPush","glowPulse"],"region":[0.10,0.20,0.80,0.60]},
-    {"id":"S08","a":18.23,"b":19.40,"caption":"让两批住户 都答应省电","motions":["draw","dim"],"region":[0.14,0.16,0.72,0.66]},
-    {"id":"S09","a":19.40,"b":20.50,"caption":"让两批住户 都答应省电","motions":["flow","draw"],"region":[0.14,0.16,0.72,0.66]},
-    {"id":"S10","a":20.50,"b":25.93,"caption":"匿名答应的 月底一查电表：","motions":["pushIn","colorShift","flow"],"region":[0.34,0.14,0.34,0.70]},
-    {"id":"S11","a":25.93,"b":27.77,"caption":"说好名字要登报的","motions":["glowPulse","flow"],"region":[0.28,0.18,0.44,0.64]},
-    {"id":"S12","a":27.77,"b":29.13,"caption":"真省下 近三成","motions":["pushIn","glowPulse","draw"],"region":[0.20,0.16,0.60,0.60]},
-    {"id":"S13","a":29.13,"b":35.03,"caption":"摊到众人面前","motions":["dim","flow","glowPulse"],"region":[0.36,0.06,0.28,0.84]},
-    {"id":"S14","a":35.03,"b":36.87,"caption":"换个做法 他刚答应周日还你","motions":["reveal","pushIn"],"region":[0.28,0.16,0.46,0.66]},
-    {"id":"S15","a":36.87,"b":37.53,"caption":"换个做法 他刚答应周日还你","motions":["flow"],"region":[0.30,0.10,0.44,0.76]},
-    {"id":"S16","a":37.53,"b":44.60,"caption":"对了 你刚说周日把相机还我","motions":["glowPulse","slowPush","flow"],"region":[0.16,0.20,0.68,0.60]},
-    {"id":"S17","a":44.60,"b":47.77,"caption":"把承诺晒到大伙眼前：","motions":["flow","glowPulse"],"region":[0.10,0.14,0.80,0.68]},
-    {"id":"S18","a":47.77,"b":49.13,"caption":"大伙全听见了","motions":["pushIn","draw","glowPulse"],"region":[0.18,0.14,0.64,0.66]},
-    {"id":"S19","a":49.13,"b":49.60,"caption":"私下承诺靠良心 最容易落空","motions":["dim","colorShift"],"region":[0.30,0.16,0.40,0.68]},
-    {"id":"S20","a":49.60,"b":51.17,"caption":"再拖就 有借无还","motions":["pushIn","draw","flow"],"region":[0.20,0.18,0.60,0.62]},
-    {"id":"S21","a":51.17,"b":53.20,"caption":"没翻脸没催","motions":["reveal","dim"],"region":[0.32,0.10,0.36,0.80]},
-    {"id":"S22","a":53.20,"b":54.37,"caption":"周日中午他自己送上门","motions":["pushIn","glowPulse"],"region":[0.30,0.12,0.42,0.76]},
-    {"id":"S23","a":54.37,"b":56.87,"caption":"私下承诺靠良心 最容易落空","motions":["flow","draw"],"region":[0.24,0.14,0.52,0.70]},
-    {"id":"S24","a":56.87,"b":58.67,"caption":"公开承诺靠面子","motions":["glowPulse","slowPush"],"region":[0.10,0.20,0.80,0.60]},
-    {"id":"S25","a":58.67,"b":60.50,"caption":"公开承诺靠面子 最难赖掉","motions":["frame","pushIn","glowPulse"],"region":[0.06,0.06,0.88,0.88]}
+    {
+      "id": "S01",
+      "a": 0.0,
+      "b": 2.3,
+      "caption": "答应了却一直拖？",
+      "motions": [
+        "pushIn",
+        "flow",
+        "glowPulse"
+      ],
+      "region": [
+        0.3,
+        0.18,
+        0.42,
+        0.62
+      ],
+      "objects": [
+        {
+          "id": "人物·沙发剪影",
+          "region": [
+            0.49,
+            0.22,
+            0.3,
+            0.72
+          ],
+          "kind": "sway",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "日历23",
+          "region": [
+            0.18,
+            0.21,
+            0.11,
+            0.22
+          ],
+          "kind": "flip",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "飘落纸片",
+          "region": [
+            0.22,
+            0.31,
+            0.24,
+            0.5
+          ],
+          "kind": "fall",
+          "amp": 0.018,
+          "period": 2.4,
+          "tiles": 3
+        },
+        {
+          "id": "相机",
+          "region": [
+            0.72,
+            0.45,
+            0.09,
+            0.22
+          ],
+          "kind": "bob",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "a": 2.3,
+      "b": 5.93,
+      "caption": "你将要使用：",
+      "motions": [
+        "reveal",
+        "draw",
+        "flow"
+      ],
+      "region": [
+        0.18,
+        0.22,
+        0.64,
+        0.5
+      ],
+      "objects": [
+        {
+          "id": "五张定律卡",
+          "region": [
+            0.2,
+            0.28,
+            0.6,
+            0.42
+          ],
+          "kind": "glow",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 5
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "a": 5.93,
+      "b": 6.83,
+      "caption": "你将要使用：",
+      "motions": [
+        "pushIn",
+        "glowPulse"
+      ],
+      "region": [
+        0.28,
+        0.18,
+        0.44,
+        0.64
+      ],
+      "objects": [
+        {
+          "id": "公开承诺金框",
+          "region": [
+            0.28,
+            0.18,
+            0.44,
+            0.64
+          ],
+          "kind": "drift",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "a": 6.83,
+      "b": 9.6,
+      "caption": "熟人借走你相机",
+      "motions": [
+        "reveal",
+        "flow"
+      ],
+      "region": [
+        0.32,
+        0.1,
+        0.4,
+        0.78
+      ],
+      "objects": [
+        {
+          "id": "熟人剪影",
+          "region": [
+            0.62,
+            0.15,
+            0.16,
+            0.75
+          ],
+          "kind": "sway",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "自行车",
+          "region": [
+            0.03,
+            0.55,
+            0.2,
+            0.35
+          ],
+          "kind": "bob",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "递出的相机",
+          "region": [
+            0.42,
+            0.4,
+            0.08,
+            0.12
+          ],
+          "kind": "bob",
+          "amp": 0.005,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "a": 9.6,
+      "b": 11.4,
+      "caption": "用完这周日一定还!",
+      "motions": [
+        "pushIn",
+        "dim",
+        "glowPulse"
+      ],
+      "region": [
+        0.52,
+        0.12,
+        0.4,
+        0.76
+      ],
+      "objects": [
+        {
+          "id": "门廊人",
+          "region": [
+            0.86,
+            0.12,
+            0.1,
+            0.78
+          ],
+          "kind": "sway",
+          "amp": 0.009,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "a": 11.4,
+      "b": 15.93,
+      "caption": "私聊一催 全是：",
+      "motions": [
+        "draw",
+        "flow"
+      ],
+      "region": [
+        0.36,
+        0.3,
+        0.46,
+        0.44
+      ],
+      "objects": [
+        {
+          "id": "窗前剪影",
+          "region": [
+            0.03,
+            0.24,
+            0.2,
+            0.66
+          ],
+          "kind": "sway",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "聊天气泡",
+          "region": [
+            0.58,
+            0.65,
+            0.14,
+            0.12
+          ],
+          "kind": "glow",
+          "amp": 0.007,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "a": 15.93,
+      "b": 18.23,
+      "caption": "爱荷华做过一次入户实测：",
+      "motions": [
+        "slowPush",
+        "glowPulse"
+      ],
+      "region": [
+        0.1,
+        0.2,
+        0.8,
+        0.6
+      ],
+      "objects": [
+        {
+          "id": "黄昏排屋",
+          "region": [
+            0.1,
+            0.34,
+            0.8,
+            0.5
+          ],
+          "kind": "drift",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "a": 18.23,
+      "b": 19.4,
+      "caption": "让两批住户 都答应省电",
+      "motions": [
+        "draw",
+        "dim"
+      ],
+      "region": [
+        0.14,
+        0.16,
+        0.72,
+        0.66
+      ],
+      "objects": [
+        {
+          "id": "依次亮起的窗",
+          "region": [
+            0.3,
+            0.2,
+            0.4,
+            0.6
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 4
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "a": 19.4,
+      "b": 20.5,
+      "caption": "让两批住户 都答应省电",
+      "motions": [
+        "flow",
+        "draw"
+      ],
+      "region": [
+        0.14,
+        0.16,
+        0.72,
+        0.66
+      ],
+      "objects": [
+        {
+          "id": "蓝光窗格",
+          "region": [
+            0.14,
+            0.1,
+            0.72,
+            0.7
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 6
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "a": 20.5,
+      "b": 25.93,
+      "caption": "匿名答应的 月底一查电表：",
+      "motions": [
+        "pushIn",
+        "colorShift",
+        "flow"
+      ],
+      "region": [
+        0.34,
+        0.14,
+        0.34,
+        0.7
+      ],
+      "objects": [
+        {
+          "id": "电表面板",
+          "region": [
+            0.32,
+            0.08,
+            0.36,
+            0.82
+          ],
+          "kind": "bob",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "kWh 表盘",
+          "region": [
+            0.4,
+            0.25,
+            0.2,
+            0.36
+          ],
+          "kind": "orbit",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "a": 25.93,
+      "b": 27.77,
+      "caption": "说好名字要登报的",
+      "motions": [
+        "glowPulse",
+        "flow"
+      ],
+      "region": [
+        0.28,
+        0.18,
+        0.44,
+        0.64
+      ],
+      "objects": [
+        {
+          "id": "登报便签",
+          "region": [
+            0.1,
+            0.3,
+            0.22,
+            0.4
+          ],
+          "kind": "fall",
+          "amp": 0.014,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "暖金电表",
+          "region": [
+            0.36,
+            0.45,
+            0.18,
+            0.32
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "a": 27.77,
+      "b": 29.13,
+      "caption": "真省下 近三成",
+      "motions": [
+        "pushIn",
+        "glowPulse",
+        "draw"
+      ],
+      "region": [
+        0.2,
+        0.16,
+        0.6,
+        0.6
+      ],
+      "objects": [
+        {
+          "id": "排屋",
+          "region": [
+            0.1,
+            0.3,
+            0.8,
+            0.58
+          ],
+          "kind": "drift",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "烟花",
+          "region": [
+            0.42,
+            0.3,
+            0.18,
+            0.3
+          ],
+          "kind": "glow",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "a": 29.13,
+      "b": 35.03,
+      "caption": "摊到众人面前",
+      "motions": [
+        "dim",
+        "flow",
+        "glowPulse"
+      ],
+      "region": [
+        0.36,
+        0.06,
+        0.28,
+        0.84
+      ],
+      "objects": [
+        {
+          "id": "人群剪影",
+          "region": [
+            0.05,
+            0.3,
+            0.9,
+            0.62
+          ],
+          "kind": "sway",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 5
+        },
+        {
+          "id": "中央光柱",
+          "region": [
+            0.43,
+            0.02,
+            0.14,
+            0.9
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "a": 35.03,
+      "b": 36.87,
+      "caption": "换个做法 他刚答应周日还你",
+      "motions": [
+        "reveal",
+        "pushIn"
+      ],
+      "region": [
+        0.28,
+        0.16,
+        0.46,
+        0.66
+      ],
+      "objects": [
+        {
+          "id": "日历10",
+          "region": [
+            0.76,
+            0.1,
+            0.2,
+            0.46
+          ],
+          "kind": "flip",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "桌面名单纸",
+          "region": [
+            0.66,
+            0.3,
+            0.24,
+            0.34
+          ],
+          "kind": "drift",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "a": 36.87,
+      "b": 37.53,
+      "caption": "换个做法 他刚答应周日还你",
+      "motions": [
+        "flow"
+      ],
+      "region": [
+        0.3,
+        0.1,
+        0.44,
+        0.76
+      ],
+      "objects": [
+        {
+          "id": "熟人剪影",
+          "region": [
+            0.62,
+            0.15,
+            0.16,
+            0.75
+          ],
+          "kind": "sway",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "递出的相机",
+          "region": [
+            0.42,
+            0.4,
+            0.08,
+            0.12
+          ],
+          "kind": "bob",
+          "amp": 0.005,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S16",
+      "a": 37.53,
+      "b": 44.6,
+      "caption": "对了 你刚说周日把相机还我",
+      "motions": [
+        "glowPulse",
+        "slowPush",
+        "flow"
+      ],
+      "region": [
+        0.16,
+        0.2,
+        0.68,
+        0.6
+      ],
+      "objects": [
+        {
+          "id": "举杯的人",
+          "region": [
+            0.58,
+            0.16,
+            0.16,
+            0.78
+          ],
+          "kind": "sway",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "桌上蜡烛",
+          "region": [
+            0.04,
+            0.72,
+            0.38,
+            0.2
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 4
+        },
+        {
+          "id": "发光杯",
+          "region": [
+            0.53,
+            0.36,
+            0.05,
+            0.14
+          ],
+          "kind": "bob",
+          "amp": 0.005,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S17",
+      "a": 44.6,
+      "b": 47.77,
+      "caption": "把承诺晒到大伙眼前：",
+      "motions": [
+        "flow",
+        "glowPulse"
+      ],
+      "region": [
+        0.1,
+        0.14,
+        0.8,
+        0.68
+      ],
+      "objects": [
+        {
+          "id": "露台人群",
+          "region": [
+            0.1,
+            0.4,
+            0.8,
+            0.5
+          ],
+          "kind": "sway",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 4
+        },
+        {
+          "id": "顶光柱",
+          "region": [
+            0.44,
+            0.06,
+            0.12,
+            0.88
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S18",
+      "a": 47.77,
+      "b": 49.13,
+      "caption": "大伙全听见了",
+      "motions": [
+        "pushIn",
+        "draw",
+        "glowPulse"
+      ],
+      "region": [
+        0.18,
+        0.14,
+        0.64,
+        0.66
+      ],
+      "objects": [
+        {
+          "id": "近景两人",
+          "region": [
+            0.2,
+            0.3,
+            0.3,
+            0.62
+          ],
+          "kind": "sway",
+          "amp": 0.009,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "桌上蜡烛",
+          "region": [
+            0.42,
+            0.6,
+            0.1,
+            0.2
+          ],
+          "kind": "glow",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S19",
+      "a": 49.13,
+      "b": 49.6,
+      "caption": "私下承诺靠良心 最容易落空",
+      "motions": [
+        "dim",
+        "colorShift"
+      ],
+      "region": [
+        0.3,
+        0.16,
+        0.4,
+        0.68
+      ],
+      "objects": [
+        {
+          "id": "门廊剪影",
+          "region": [
+            0.68,
+            0.2,
+            0.12,
+            0.72
+          ],
+          "kind": "sway",
+          "amp": 0.009,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "门",
+          "region": [
+            0.78,
+            0.16,
+            0.14,
+            0.76
+          ],
+          "kind": "reveal",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S20",
+      "a": 49.6,
+      "b": 51.17,
+      "caption": "再拖就 有借无还",
+      "motions": [
+        "pushIn",
+        "draw",
+        "flow"
+      ],
+      "region": [
+        0.2,
+        0.18,
+        0.6,
+        0.62
+      ],
+      "objects": [
+        {
+          "id": "散落纸片",
+          "region": [
+            0.18,
+            0.36,
+            0.64,
+            0.5
+          ],
+          "kind": "fall",
+          "amp": 0.016,
+          "period": 2.4,
+          "tiles": 4
+        },
+        {
+          "id": "星芒爆点",
+          "region": [
+            0.44,
+            0.6,
+            0.12,
+            0.2
+          ],
+          "kind": "glow",
+          "amp": 0.01,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S21",
+      "a": 51.17,
+      "b": 53.2,
+      "caption": "没翻脸没催",
+      "motions": [
+        "reveal",
+        "dim"
+      ],
+      "region": [
+        0.32,
+        0.1,
+        0.36,
+        0.8
+      ],
+      "objects": [
+        {
+          "id": "等待的人",
+          "region": [
+            0.06,
+            0.26,
+            0.14,
+            0.7
+          ],
+          "kind": "sway",
+          "amp": 0.009,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "门",
+          "region": [
+            0.36,
+            0.16,
+            0.16,
+            0.76
+          ],
+          "kind": "reveal",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S22",
+      "a": 53.2,
+      "b": 54.37,
+      "caption": "周日中午他自己送上门",
+      "motions": [
+        "pushIn",
+        "glowPulse"
+      ],
+      "region": [
+        0.3,
+        0.12,
+        0.42,
+        0.76
+      ],
+      "objects": [
+        {
+          "id": "递相机的人",
+          "region": [
+            0.2,
+            0.18,
+            0.14,
+            0.76
+          ],
+          "kind": "sway",
+          "amp": 0.009,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "相机",
+          "region": [
+            0.38,
+            0.44,
+            0.1,
+            0.14
+          ],
+          "kind": "bob",
+          "amp": 0.005,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "打开的门",
+          "region": [
+            0.46,
+            0.1,
+            0.18,
+            0.84
+          ],
+          "kind": "reveal",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S23",
+      "a": 54.37,
+      "b": 56.87,
+      "caption": "私下承诺靠良心 最容易落空",
+      "motions": [
+        "flow",
+        "draw"
+      ],
+      "region": [
+        0.24,
+        0.14,
+        0.52,
+        0.7
+      ],
+      "objects": [
+        {
+          "id": "旋转便签",
+          "region": [
+            0.42,
+            0.3,
+            0.16,
+            0.24
+          ],
+          "kind": "orbit",
+          "amp": 0.012,
+          "period": 2.4,
+          "tiles": 1
+        }
+      ]
+    },
+    {
+      "id": "S24",
+      "a": 56.87,
+      "b": 58.67,
+      "caption": "公开承诺靠面子",
+      "motions": [
+        "glowPulse",
+        "slowPush"
+      ],
+      "region": [
+        0.1,
+        0.2,
+        0.8,
+        0.6
+      ],
+      "objects": [
+        {
+          "id": "三脚架相机",
+          "region": [
+            0.16,
+            0.42,
+            0.15,
+            0.56
+          ],
+          "kind": "bob",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "群像剪影",
+          "region": [
+            0.48,
+            0.44,
+            0.36,
+            0.56
+          ],
+          "kind": "sway",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 4
+        }
+      ]
+    },
+    {
+      "id": "S25",
+      "a": 58.67,
+      "b": 60.5,
+      "caption": "公开承诺靠面子 最难赖掉",
+      "motions": [
+        "frame",
+        "pushIn",
+        "glowPulse"
+      ],
+      "region": [
+        0.06,
+        0.06,
+        0.88,
+        0.88
+      ],
+      "objects": [
+        {
+          "id": "三脚架相机",
+          "region": [
+            0.12,
+            0.44,
+            0.13,
+            0.52
+          ],
+          "kind": "bob",
+          "amp": 0.006,
+          "period": 2.4,
+          "tiles": 1
+        },
+        {
+          "id": "群像剪影",
+          "region": [
+            0.48,
+            0.46,
+            0.36,
+            0.54
+          ],
+          "kind": "sway",
+          "amp": 0.008,
+          "period": 2.4,
+          "tiles": 4
+        }
+      ]
+    }
   ],
   "compliance": [
     "不新增文字，避免与代表帧内嵌字幕重复",
     "装帧层与字幕层常驻不动，动效层不读字幕",
     "学术引用叠角（Pallak, Cook & Sullivan, 1980）随代表帧保留",
-    "原片与分镜拼版为外部参考，不入库；本实验只入库规格与脚本"
-  ]
+    "原片与分镜拼版为外部参考，不入库；本实验只入库规格与脚本",
+    "对象层只读代表帧像素，不新增文字、不改字幕与装帧层"
+  ],
+  "objectKinds": [
+    "sway",
+    "bob",
+    "drift",
+    "fall",
+    "flip",
+    "glow",
+    "orbit",
+    "reveal"
+  ],
+  "objectLayer": "对象实例层：从当前舞台位图按 region 抠出软边实例 → 原区模糊修补背景 → 逐实例独立位移/旋转/缩放/明灭 → 贴回。tiles 等分成 n 个 stagger 实例（Flash 元件/实例语义）。"
 }

@@ -177,9 +177,11 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 - `pipeline/make_dynamic_storyboard.py`：从总览图 5×5 网格裁出 25 张代表帧当舞台位图，输出 960×540 / 24fps / 60.50s / 1452 帧带音成片
 - 发布在[动态分镜复现页](https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/)，主编台顶栏有入口
 
-**实现 = 没有 Flash 的 Flash**：时间轴播放头 → 关键帧 `ease(u)` 插值出 scale/位移/alpha → 遮罩 hole 做区域压暗与句首 ≤6 帧揭示 → 星尘元件相位横移与明灭 → 光晕节拍呼吸 → 切点短转场 → 离线算完每帧再烘焙 H.264。装帧层（左上「人性定律◆第十一期」、右上「十月Archive」）与代表帧内嵌字幕常驻不动，动效层不读字幕、不新增文字。动效种类 `pushIn / slowPush / reveal / dim / draw / flow / glowPulse / colorShift / frame`，与 `engines/remotion/src/motion/` 的 `EmphasisStage` 六种 `MotionKind` 同构。
+**实现 = 没有 Flash 的 Flash**：时间轴播放头 → 关键帧 `ease(u)` 插值 → **对象实例层** → 遮罩 hole 做区域压暗与句首 ≤6 帧揭示 → 星尘元件相位横移与明灭 → 光晕节拍呼吸 → 切点短转场 → 离线算完每帧再烘焙 H.264。装帧层（左上「人性定律◆第十一期」、右上「十月Archive」）与代表帧内嵌字幕常驻不动，对象层只读像素、不新增文字。舞台动效 `pushIn / slowPush / reveal / dim / draw / flow / glowPulse / colorShift / frame` 与 `engines/remotion/src/motion/` 的 `EmphasisStage` 六种 `MotionKind` 同构。
+
+**人物与小物件是独立动的**，不是整帧推近：`shot_spec.json` 每镜带 `objects`（共 48 对象 / 81 实例），`render_objects()` 按 region 抠出软边实例 → `heal()` 局部模糊补背景消除残影 → 逐实例做 `sway / bob / drift / fall / flip / glow / orbit / reveal` → 贴回。沙发剪影微侧身、日历翻页、纸片下落旋转、kWh 表盘绕圈、窗格依次亮、串灯与蜡烛明灭、三脚架相机轻晃、门局部生长、群像分 stagger 摆动。两阶段「先全抠出再统一贴回」保证 region 重叠不互相抹掉，`tiles` 内侧不羽化避免拼接暗缝。
 
 **位图无图层的对策**取自 `projects/china-industry-map/kit/分镜动效系统-架构设计.md` Q1 裁决：矩形分区 + 遮罩 hole，不依赖分层图；局部裁剪层 ≤1.06 倍（Q3）。音轨为克制的程序化 120 BPM 节拍，只为让卡点可见，可替换。
 
-抽样 75 对镜内相邻帧，74 对存在像素变化（平均差 1.262），1 对接近静止（相位节点）。
+抽样 75 对镜内相邻帧，74 对存在像素变化（平均差 1.262），1 对接近静止（相位节点）；S10 电表区帧差为区外 3.2 倍、S16 人物区 4.5 倍，证明动的是局部实例而非整帧。
 
