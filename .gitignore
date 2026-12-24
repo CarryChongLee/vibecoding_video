@@ -87,3 +87,6 @@ projects/*/kit/*.bak.json
 **/out/_frames/
 **/out/_silent.mp4
 **/out/_beat.wav
+**/out/_frames_v3/
+**/out/_silent_v3.mp4
+**/out/_beat_v3.wav
