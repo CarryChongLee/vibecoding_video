@@ -51,8 +51,9 @@
 
 - `data/beatmap.json`：6 幕 × 64 拍卡点表，与音轨换幕点严格对齐
 - `data/facts.md`：Hsee 1998 评估性假说台账；不放样本量与均值，联合评价反转、2023 复现局限、「举例」标注全部进片
-- `kit/make_jiangwei.py`：逐帧绘制 + PCM 合成 + ffmpeg 混流，幂等可重建
-- 带音成片发布在[看板样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/jiangwei/)；MP4 按 `.gitignore` 不入库
+- `kit/make_jiangwei_v2.py`（**当前默认版**）：按参考片视觉重做——米白纸底 + 墨黑大字 + 金黄单一强调、一屏一个实验界面卡、扁平矢量具象物（大衣/围巾/手表/巧克力/礼盒/金币）、字重分层、出处集中片尾、元素级弹入不做整屏闪白
+- `kit/make_jiangwei.py`：v1 暗色对照版（深梅紫 + 抽象品类区间尺），音轨、卡点表、事实台账与 v2 完全相同
+- 两版带音成片都发布在[看板样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/jiangwei/)；MP4 按 `.gitignore` 不入库
 
 音轨是**程序化电子节拍，不是成品 BGM**：视觉已按 120 BPM 对齐，后续可直接替换成真人编曲音轨。
 
