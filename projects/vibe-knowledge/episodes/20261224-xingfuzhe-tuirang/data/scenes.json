@@ -1,0 +1,53 @@
+{
+  "schema": "vibe-knowledge.scene-card/1",
+  "id": "A6",
+  "name": "火柴人 · 手帧（画给你看：手 + 笔）",
+  "episodeId": "20261224-xingfuzhe-tuirang",
+  "scriptPath": "assets/script_20261224.md",
+  "sourcesPath": "data/sources_20261224.json",
+  "note": "用户口述『火柴人 Skill 的 A6 场景』，技能市场与公开 44 套风格库均无同名 A6 定义；本卡把该诉求落成项目自有场景卡，按『画给你看』手法实现。找到原始定义时只替换本文件。",
+  "visualAnchor": {
+    "canvas": "1080x1920 / 9:16 / 30fps",
+    "paper": "暖米白点阵纸，轻微纸张颗粒",
+    "stroke": "炭黑粗铅笔，圆头 + 单线四肢的简笔火柴人，铅笔排线",
+    "accent": "朱红、琥珀，仅用于少量强调",
+    "hand": "画面右下有一只手握铅笔正在画，笔尖跟着线条走",
+    "safe": "下方 1/4 完全留白给字幕；安全区 top160 bottom400 left60 right150",
+    "text": "图内不生成任何文字，字幕后期叠加；示意画面标『叙事示意，非统计口径』",
+    "consistency": "同一 seed、同一支铅笔、同一只手、同一点阵纸"
+  },
+  "generator": {
+    "engine": "image_generation/Text2Image",
+    "seed": 7,
+    "imageRatio": "9:16",
+    "sourceSize": "1152x2048",
+    "postProcess": "assets/frames_clean/：去右下角水印、统一 1080x1920"
+  },
+  "rhythm": {
+    "fps": 30,
+    "secondsPerFrame": 1.6,
+    "totalSeconds": 9.6,
+    "subtitleMaxChars": 16,
+    "camera": "每张帧极轻微推近（zoom 1.00→1.06），不裁剪主体",
+    "audio": "样片无配音与 BGM；配音需人工录制或 TTS 后再对齐"
+  },
+  "frames": [
+    {"id": "f01", "file": "assets/frames/f01_hook.png", "clean": "assets/frames_clean/f01_hook.png",
+     "subtitle": "被陌生人挑衅，要不要接招？", "cue": 1, "beat": "钩子", "shot": "两火柴人对峙，一方喷出乱线，手刚落笔", "sourceIds": ["S1", "S3"]},
+    {"id": "f02", "file": "assets/frames/f02_define.png", "clean": "assets/frames_clean/f02_define.png",
+     "subtitle": "不纠缠，主动避让", "cue": 3, "beat": "定义", "shot": "火柴人转身离开，身后乱线云散开，朱红弧线标出退路", "sourceIds": ["S1", "S4"]},
+    {"id": "f03", "file": "assets/frames/f03_asymmetry.png", "clean": "assets/frames_clean/f03_asymmetry.png",
+     "subtitle": "你有的越多，输不起的越多", "cue": 5, "beat": "机制", "shot": "天平左盘是火柴人与家、灯、小人等筹码，右盘空", "sourceIds": ["S2"]},
+    {"id": "f04", "file": "assets/frames/f04_entangle.png", "clean": "assets/frames_clean/f04_entangle.png",
+     "subtitle": "越较劲，乱线缠得越紧", "cue": 6, "beat": "机制", "shot": "火柴人扯乱线，线团反把他裹住", "sourceIds": ["S2", "S4"]},
+    {"id": "f05", "file": "assets/frames/f05_boundary.png", "clean": "assets/frames_clean/f05_boundary.png",
+     "subtitle": "退让不等于放弃追责", "cue": 8, "beat": "边界", "shot": "退到一侧，朱红虚线通向纸与笔，乱线被竖线隔开", "sourceIds": ["S3", "S1"]},
+    {"id": "f06", "file": "assets/frames/f06_question.png", "clean": "assets/frames_clean/f06_question.png",
+     "subtitle": "下一次，你会怎么选？", "cue": 9, "beat": "收尾", "shot": "小火柴人站在分岔线前，手悬笔未落，大片留白", "sourceIds": ["S2", "S3"]}
+  ],
+  "sample": {
+    "path": "out/sample_10s.mp4",
+    "type": "无声样片（帧 + 硬字幕 + 轻微推近）",
+    "purpose": "只验画面、字幕与节奏，不替代成片"
+  }
+}

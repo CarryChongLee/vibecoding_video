@@ -1,0 +1,10 @@
+{
+  "id": "vibe-knowledge",
+  "name": "Vibe Coding 知识大赏",
+  "series": "知识短片",
+  "theme": "paper",
+  "template": "explainer",
+  "engine": "remotion",
+  "episode_key": "date-slug",
+  "note": "一个知识点 → 一条有旁白、每句有出处的精品知识短片。画面用代码/手帧逐帧成片，风格锚点见 episodes/<期>/data/scenes.json 的 A6 场景卡。"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "web-coding-awards",
+  "name": "Web Coding 知识大赏",
+  "series": "Vibe 知识大赏",
+  "description": "知识短片系列：无旁白式画面演义 + 独立旁白，画面由代码/首帧逐帧成片",
+  "theme": "amber-noir",
+  "template": "a6-amber-noir",
+  "engine": "flow-veo31+puck",
+  "episode_key": "date-slug",
+  "styleRef": "A6 · Amber Noir / 暖金暗影风",
+  "styleSource": "doorlessai/stickman-video-director · skills/directing-stickman-videos/references/amber-noir.md (MIT)",
+  "aspect": "16:9",
+  "sampleRuntime": 30,
+  "clipLimit": 8,
+  "narration": "独立 Gemini Puck，中文",
+  "captions": "大写描边动态字幕 + 琥珀高亮激活词 + 左上角纯白常驻标题",
+  "created": "2026-12-24",
+  "constraintLayer": "CODEBUDDY.md"
+}

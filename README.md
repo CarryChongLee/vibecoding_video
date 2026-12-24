@@ -29,6 +29,9 @@
 | 中国产业电子地图册（一城一产） | `projects/china-industry-map/` | 按地区，如 `yichang` | `paper` / `map` |
 | 商业评论 | `projects/general-commentary/` | 按日期 + slug，如 `20261223-zhuimi-yuhao` | `paper` / `commentary` |
 | 梨子的技术笔记 | `projects/pear-ta-notes/` | 按日期 + slug | `terminal` / `ta` |
+| Vibe Coding 知识大赏 | `projects/vibe-knowledge/` | 按日期 + slug，如 `20261224-xingfuzhe-tuirang` | `paper` / `explainer` |
+
+**知识大赏项目**：一个知识点 → 一条有旁白、每句有出处的知识短片。第 01 期《幸福者退让原则》用 **A6 场景卡**（火柴人 · 手帧，画给你看：手 + 笔）：`data/scenes.json` 定义视觉锚点与 6 张手帧/字幕/节奏，`kit/prepare_frames.py` 去水印统一尺寸，`kit/make_sample.py` 合成 10 秒无声样片。样片与帧缩略图发布在[看板样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/)；MP4 按 `.gitignore` 不入库。
 
 ---
 
