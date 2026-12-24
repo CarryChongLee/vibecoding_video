@@ -37,7 +37,13 @@
 - **`web-coding-awards`（真 A6）**：`A6 · Amber Noir / 暖金暗影风`，风格契约来自 `doorlessai/stickman-video-director · references/amber-noir.md`（MIT）。16:9 / 30 秒 / 4 clip，逐镜首帧引导 + 独立中文旁白。第 01 期《让开半步》讲幸福者退让原则：`data/storyboard.json` 分镜表、`data/director_proposal.md` 导演提案与旁白逐字稿、`data/facts.md` 事实台账、`data/prompts/first_frame_and_motion.md` 可直接粘进生图/Flow 的逐镜提示词、`assets/first_frames/` 4 张去水印首帧、`kit/make_animatic.py` 合成 30 秒 animatic。发布在[A6 样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/a6/)。
 - **`vibe-knowledge`（自建场景卡）**：技能市场与公开 44 套风格库里都没有名为「火柴人 Skill」且编号为 A6 的既有定义，这一版把口述诉求落成自有 `id: A6` 场景卡，走「画给你看：手 + 笔」手法，9:16 竖版 6 张手帧 + 9.6 秒样片。`data/scenes.json` 定义视觉锚点与字幕/节奏，`kit/prepare_frames.py` 去水印统一 1080×1920，`kit/make_sample.py` 合成样片。发布在[手帧样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/)。
 
-**A6 节奏两版**：`kit/make_animatic.py` 默认出 30 秒原版（4 镜 7.2–8.0s、4 字幕），`--fast` 出 **12 秒快剪版**（4 镜 × 3s、8 个字幕卡点每 1.5s、推近 1.00→1.12、硬切闪白），样片页与看板默认播快剪版，保留原版作对照；两版首帧、旁白逐字内容与风格契约完全相同。
+**A6 三版样片，默认播动态版**：
+
+- `kit/make_animated.py` → **12 秒代码逐帧动画（当前默认）**：288 帧由代码按 `画面 = f(t)` 绘制，无随机、无时钟、无外部视频模型。角色简笔骨骼动画，4 段各有动作（迎面撞上 / 抬手收回 / 侧身让半步 / 推门暖光铺地），保留 8 字幕卡点、琥珀激活词、常驻标题与出处小字。这是「代码逐帧成片」的原生形态，人物真的在动。
+- `kit/make_animatic.py --fast` → 12 秒快剪 animatic（4 镜 × 3s、8 字幕卡点、推近 1.00→1.12、硬切闪白）
+- `kit/make_animatic.py` → 30 秒原版 animatic（4 镜 7.2–8.0s、4 字幕）
+
+后两版是「首帧图 + 相机推近」，人物不动，只作节奏与镜头顺序对照；三版旁白逐字内容与风格契约完全一致。
 
 两版样片都**无配音、无 BGM**：真视频需 Veo/Flow 逐镜生视频 + Puck 中文 TTS + SFX 混音，成片 MP4 按 `.gitignore` 不入库。`CODEBUDDY.md` 的项目表暂只登记前两个财经/产业项目，这 4 个新项目尚未进约束层表格，后续统一时补。
 

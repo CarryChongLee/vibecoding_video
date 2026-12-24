@@ -81,3 +81,6 @@ projects/*/kit/*.bak.json
 
 # ── 样片合成的中间分段（可由 make_sample.py 重建）──────────────
 **/out/_segments/
+
+# ── 代码逐帧动画的中间帧序列（可由 make_animated.py 重建）──────
+**/out/_anim_frames/
