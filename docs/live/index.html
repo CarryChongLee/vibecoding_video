@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>vibecoding_video · 实时看板</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#262b35;--fg:#d7dce5;--dim:#8b94a4;--add:#3fb950;--edit:#d29922;--del:#f85149;--acc:#58a6ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:13px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",monospace}
+header{display:flex;align-items:center;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+header h1{font-size:14px;margin:0;font-weight:600}.meta{color:var(--dim);font-size:12px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--add);box-shadow:0 0 8px var(--add)}
+main{display:flex;height:calc(100vh - 46px)}
+#left{width:360px;min-width:250px;border-right:1px solid var(--line);display:flex;flex-direction:column}
+#right{flex:1;display:flex;flex-direction:column;min-width:0}
+.bar{padding:8px 12px;border-bottom:1px solid var(--line);color:var(--dim);font-size:12px;display:flex;justify-content:space-between}
+#ev{height:36%;overflow:auto;padding:6px 10px;font-size:12px;border-bottom:1px solid var(--line)}
+#ev div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.add{color:var(--add)}.edit{color:var(--edit)}.del{color:var(--del)}.t{color:var(--dim)}
+input{width:calc(100% - 24px);margin:8px 12px;background:#0f131b;color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:5px 8px;font:inherit}
+#files{overflow:auto;flex:1;padding:0 8px 8px}
+.f{padding:2px 8px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;color:var(--dim)}
+.f:hover{background:#1d2230;color:#fff}.f.sel{background:#1f3a5f;color:#fff}.f.hot{color:var(--edit)}
+#vtabs{padding:8px 12px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+button{background:#222836;color:var(--fg);border:1px solid var(--line);border-radius:5px;padding:3px 10px;cursor:pointer;font:inherit}
+button:hover{border-color:var(--acc)}button.on{background:#1f3a5f;border-color:var(--acc)}
+#path{color:var(--acc);font-size:12px;word-break:break-all}
+#view{flex:1;overflow:auto;padding:14px 18px;white-space:pre-wrap;word-break:break-all;font-size:12.5px}
+#view .hint{color:var(--dim)}
+</style></head><body>
+<header><span class="dot" id="live"></span><h1>vibecoding_video · 实时看板</h1>
+<span class="meta" id="meta">连接中…</span><span class="meta" id="clock"></span></header>
+<main>
+<div id="left"><div class="bar"><span>实时变更流</span><span id="evn"></span></div><div id="ev"></div>
+<div class="bar"><span>文件树 · <span id="fc">0</span></span><span id="dirty"></span></div>
+<input id="q" placeholder="过滤路径，如 zhuimi / CODEBUDDY"><div id="files"></div></div>
+<div id="right"><div id="vtabs"><span id="path">未选择文件</span>
+<button id="bContent" class="on" onclick="setMode('content')">内容</button>
+<button id="bDiff" onclick="setMode('diff')">Diff</button></div>
+<div id="view"><span class="hint">左侧点文件查看内容。沙盒里一有改动，事件流和文件内容会自动刷新。</span></div></div>
+</main>
+<script>
+const $=i=>document.getElementById(i), esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+let S={files:[],events:[],content:{},diff:{},v:0}, sel=null, mode='content', seenEvent=0;
+const cacheBust=()=>'?t='+Date.now();
+async function getJSON(f){const r=await fetch(f+cacheBust());if(!r.ok)throw new Error(f+' '+r.status);return r.json()}
+async function full(){S=await getJSON('state.json');paint();}
+async function poll(){try{const p=await getJSON('ping.json');
+  if(p.v!==S.v){await full();}
+  $('live').style.background='var(--add)';$('meta').textContent=`HEAD ${S.head} · ${S.commits} commits · 同步于 ${p.ts} · v${p.v}`;
+}catch(e){$('live').style.background='var(--del)';$('meta').textContent='同步检查失败：'+e.message}}
+function paint(){
+  $('fc').textContent=S.files.length;$('evn').textContent=S.events.length+' 条';
+  $('dirty').innerHTML=S.changed?`<span style="color:var(--edit)">本次会话 ${S.changed} 处变更</span>`:'<span style="color:var(--dim)">暂无改动</span>';
+  const ev=$('ev');ev.innerHTML='';
+  for(const e of S.events.slice(0,300)){const d=document.createElement('div');
+    d.innerHTML=`<span class="t">${esc(e.t)}</span> <span class="${e.kind}">${e.kind==='add'?'+ 新增':e.kind==='edit'?'~ 修改':'- 删除'}</span> ${esc(e.path)}`;ev.appendChild(d)}
+  renderFiles($('q').value);if(sel)show();
+}
+function renderFiles(q){const box=$('files');box.innerHTML='';q=(q||'').toLowerCase();const hot=new Set(S.events.map(e=>e.path));
+  for(const p of S.files){if(q&&!p.toLowerCase().includes(q))continue;const d=document.createElement('div');
+    d.className='f'+(hot.has(p)?' hot':'')+(sel===p?' sel':'');d.textContent=p;d.title=p;
+    d.onclick=()=>{sel=p;$('path').textContent=p;renderFiles(q);show()};box.appendChild(d)}}
+function setMode(m){mode=m;$('bContent').classList.toggle('on',m==='content');$('bDiff').classList.toggle('on',m==='diff');show()}
+function show(){if(!sel)return;const v=$('view');
+  if(mode==='diff'){const d=S.diff[sel];v.innerHTML=d?esc(d).replace(/^(\+.*)$/gm,'<span style="color:var(--add)">$1</span>').replace(/^(-.*)$/gm,'<span style="color:var(--del)">$1</span>'):'<span class="hint">（与 HEAD 无差异，或该文件未纳入 diff 快照）</span>';return}
+  const c=S.content[sel];v.textContent=c!==undefined?c:'（该文件未内嵌进同步快照；需要时让我单独贴出）';}
+$('q').oninput=e=>renderFiles(e.target.value);
+setInterval(()=>{$('clock').textContent=new Date().toLocaleTimeString('zh-CN',{hour12:false})},1000);
+full();setInterval(poll,4000);
+</script></body></html>
