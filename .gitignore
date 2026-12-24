@@ -84,3 +84,6 @@ projects/*/kit/*.bak.json
 
 # ── 代码逐帧动画的中间帧序列（可由 make_animated.py 重建）──────
 **/out/_anim_frames/
+**/out/_frames/
+**/out/_silent.mp4
+**/out/_beat.wav

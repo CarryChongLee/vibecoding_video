@@ -45,6 +45,17 @@
 
 后两版是「首帧图 + 相机推近」，人物不动，只作节奏与镜头顺序对照；三版旁白逐字内容与风格契约完全一致。
 
+### 第 02 期《降维匹配》（`episodes/20261224-jiangwei-pipei/`）
+
+形态换成**无旁白、纯卡点**：32 秒 / 120 BPM / 64 拍，每 0.5 秒一个视觉事件，画面（`画面 = f(t)`）与音轨（numpy 合成 kick/hat/bass/换幕 impact）全部代码生成，无随机漂移、无外部视频或音乐模型、无人声。不演剧情，画概念本身——两条品类区间尺、价格光点、层级翻转、结论卡。
+
+- `data/beatmap.json`：6 幕 × 64 拍卡点表，与音轨换幕点严格对齐
+- `data/facts.md`：Hsee 1998 评估性假说台账；不放样本量与均值，联合评价反转、2023 复现局限、「举例」标注全部进片
+- `kit/make_jiangwei.py`：逐帧绘制 + PCM 合成 + ffmpeg 混流，幂等可重建
+- 带音成片发布在[看板样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/jiangwei/)；MP4 按 `.gitignore` 不入库
+
+音轨是**程序化电子节拍，不是成品 BGM**：视觉已按 120 BPM 对齐，后续可直接替换成真人编曲音轨。
+
 两版样片都**无配音、无 BGM**：真视频需 Veo/Flow 逐镜生视频 + Puck 中文 TTS + SFX 混音，成片 MP4 按 `.gitignore` 不入库。`CODEBUDDY.md` 的项目表暂只登记前两个财经/产业项目，这 4 个新项目尚未进约束层表格，后续统一时补。
 
 ---
