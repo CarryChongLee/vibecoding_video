@@ -1,0 +1,502 @@
+[
+  {
+    "index": 1,
+    "id": "s001",
+    "kind": "photoCard",
+    "fromFrame": 0,
+    "toFrame": 160,
+    "frame": 50,
+    "caption": "追觅俞浩停更一百三十九天",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\01_s001_photoCard_f50.png"
+  },
+  {
+    "index": 2,
+    "id": "s002",
+    "kind": "photoCard",
+    "fromFrame": 160,
+    "toFrame": 341,
+    "frame": 296,
+    "caption": "感谢的只有东哥和京东",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\02_s002_photoCard_f296.png"
+  },
+  {
+    "index": 3,
+    "id": "s003",
+    "kind": "photoCard",
+    "fromFrame": 341,
+    "toFrame": 553,
+    "frame": 514,
+    "caption": "帮它恢复经营连续性",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\03_s003_photoCard_f514.png"
+  },
+  {
+    "index": 4,
+    "id": "s004",
+    "kind": "photoCard",
+    "fromFrame": 553,
+    "toFrame": 750,
+    "frame": 673,
+    "caption": "和一家写着纾困的平台",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\04_s004_photoCard_f673.png"
+  },
+  {
+    "index": 5,
+    "id": "s005",
+    "kind": "nodeDiagram",
+    "fromFrame": 750,
+    "toFrame": 1033,
+    "frame": 916,
+    "caption": "俞浩报的家底是二零二五年营收超四百亿元",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\05_s005_nodeDiagram_f916.png"
+  },
+  {
+    "index": 6,
+    "id": "s006",
+    "kind": "timeline",
+    "fromFrame": 1033,
+    "toFrame": 1268,
+    "frame": 1092,
+    "caption": "他还当众许愿二零二六年营收做到千亿",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\06_s006_timeline_f1092.png"
+  },
+  {
+    "index": 7,
+    "id": "s007",
+    "kind": "photoCard",
+    "fromFrame": 1268,
+    "toFrame": 1410,
+    "frame": 1333,
+    "caption": "是那句人类历史上第一个百万亿美元的公司生态",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\07_s007_photoCard_f1333.png"
+  },
+  {
+    "index": 8,
+    "id": "s008",
+    "kind": "timeline",
+    "fromFrame": 1410,
+    "toFrame": 1591,
+    "frame": 1539,
+    "caption": "宣布规划发射两百万颗算力卫星",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\08_s008_timeline_f1539.png"
+  },
+  {
+    "index": 9,
+    "id": "s009",
+    "kind": "timeline",
+    "fromFrame": 1591,
+    "toFrame": 1753,
+    "frame": 1708,
+    "caption": "业务摊子铺到了两百多个业务单元",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\09_s009_timeline_f1708.png"
+  },
+  {
+    "index": 10,
+    "id": "s010",
+    "kind": "nodeDiagram",
+    "fromFrame": 1753,
+    "toFrame": 1927,
+    "frame": 1801,
+    "caption": "手机汽车芯片商业航天",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\10_s010_nodeDiagram_f1801.png"
+  },
+  {
+    "index": 11,
+    "id": "s011",
+    "kind": "timeline",
+    "fromFrame": 1927,
+    "toFrame": 2107,
+    "frame": 2055,
+    "caption": "俞浩的微博因违规被禁言",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\11_s011_timeline_f2055.png"
+  },
+  {
+    "index": 12,
+    "id": "s012",
+    "kind": "timeline",
+    "fromFrame": 2107,
+    "toFrame": 2317,
+    "frame": 2255,
+    "caption": "两百多个业务单元精简成四大板块",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\12_s012_timeline_f2255.png"
+  },
+  {
+    "index": 13,
+    "id": "s013",
+    "kind": "timeline",
+    "fromFrame": 2317,
+    "toFrame": 2545,
+    "frame": 2407,
+    "caption": "他在小红书发出全平台最后一条公开内容",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\13_s013_timeline_f2407.png"
+  },
+  {
+    "index": 14,
+    "id": "s014",
+    "kind": "timeline",
+    "fromFrame": 2545,
+    "toFrame": 2736,
+    "frame": 2655,
+    "caption": "官方微博发出关于公司战略聚焦及业务发展的说明",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\14_s014_timeline_f2655.png"
+  },
+  {
+    "index": 15,
+    "id": "s015",
+    "kind": "timeline",
+    "fromFrame": 2736,
+    "toFrame": 2888,
+    "frame": 2846,
+    "caption": "追觅回应不实",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\15_s015_timeline_f2846.png"
+  },
+  {
+    "index": 16,
+    "id": "s016",
+    "kind": "timeline",
+    "fromFrame": 2888,
+    "toFrame": 3022,
+    "frame": 2966,
+    "caption": "又确认退出明年的CES展会",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\16_s016_timeline_f2966.png"
+  },
+  {
+    "index": 17,
+    "id": "s017",
+    "kind": "photoCard",
+    "fromFrame": 3022,
+    "toFrame": 3178,
+    "frame": 3139,
+    "caption": "那条朋友圈致谢出现了",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\17_s017_photoCard_f3139.png"
+  },
+  {
+    "index": 18,
+    "id": "s018",
+    "kind": "photoCard",
+    "fromFrame": 3178,
+    "toFrame": 3373,
+    "frame": 3313,
+    "caption": "在紧跟着的四个字深刻反思",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\18_s018_photoCard_f3313.png"
+  },
+  {
+    "index": 19,
+    "id": "s019",
+    "kind": "photoCard",
+    "fromFrame": 3373,
+    "toFrame": 3594,
+    "frame": 3515,
+    "caption": "我对自己的经营决策和管理方式进行了深刻反思",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\19_s019_photoCard_f3515.png"
+  },
+  {
+    "index": 20,
+    "id": "s020",
+    "kind": "photoCard",
+    "fromFrame": 3594,
+    "toFrame": 3802,
+    "frame": 3736,
+    "caption": "的问题明确归到了经营决策和管理方式上",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\20_s020_photoCard_f3736.png"
+  },
+  {
+    "index": 21,
+    "id": "s021",
+    "kind": "photoCard",
+    "fromFrame": 3802,
+    "toFrame": 4057,
+    "frame": 3852,
+    "caption": "他给出的下一步是坚定聚焦主业",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\21_s021_photoCard_f3852.png"
+  },
+  {
+    "index": 22,
+    "id": "s022",
+    "kind": "photoCard",
+    "fromFrame": 4057,
+    "toFrame": 4288,
+    "frame": 4126,
+    "caption": "最后落点是那句当前最重要的事情是恢复生产",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\22_s022_photoCard_f4126.png"
+  },
+  {
+    "index": 23,
+    "id": "s023",
+    "kind": "photoCard",
+    "fromFrame": 4288,
+    "toFrame": 4531,
+    "frame": 4417,
+    "caption": "这些年追觅确有失误",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\23_s023_photoCard_f4417.png"
+  },
+  {
+    "index": 24,
+    "id": "s024",
+    "kind": "photoCard",
+    "fromFrame": 4531,
+    "toFrame": 4770,
+    "frame": 4693,
+    "caption": "它是为数不多跑通出海之路的中国品牌之一",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\24_s024_photoCard_f4693.png"
+  },
+  {
+    "index": 25,
+    "id": "s025",
+    "kind": "photoCard",
+    "fromFrame": 4770,
+    "toFrame": 5006,
+    "frame": 4886,
+    "caption": "追觅海外营收占比近八成",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\25_s025_photoCard_f4886.png"
+  },
+  {
+    "index": 26,
+    "id": "s026",
+    "kind": "photoCard",
+    "fromFrame": 5006,
+    "toFrame": 5213,
+    "frame": 5103,
+    "caption": "一手认它的产品和海外盘子",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\26_s026_photoCard_f5103.png"
+  },
+  {
+    "index": 27,
+    "id": "s027",
+    "kind": "photoCard",
+    "fromFrame": 5213,
+    "toFrame": 5516,
+    "frame": 5337,
+    "caption": "年初还在讲万亿和百万亿美元生态",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\27_s027_photoCard_f5337.png"
+  },
+  {
+    "index": 28,
+    "id": "s028",
+    "kind": "photoCard",
+    "fromFrame": 5516,
+    "toFrame": 5726,
+    "frame": 5681,
+    "caption": "有过但味道不太一样",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\28_s028_photoCard_f5681.png"
+  },
+  {
+    "index": 29,
+    "id": "s029",
+    "kind": "photoCard",
+    "fromFrame": 5726,
+    "toFrame": 5875,
+    "frame": 5816,
+    "caption": "京东拿出四十三点一亿元入股永辉超市",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\29_s029_photoCard_f5816.png"
+  },
+  {
+    "index": 30,
+    "id": "s030",
+    "kind": "photoCard",
+    "fromFrame": 5875,
+    "toFrame": 5998,
+    "frame": 5928,
+    "caption": "同一年阿里二百八十三亿元入股苏宁",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\30_s030_photoCard_f5928.png"
+  },
+  {
+    "index": 31,
+    "id": "s031",
+    "kind": "photoCard",
+    "fromFrame": 5998,
+    "toFrame": 6137,
+    "frame": 6057,
+    "caption": "这两笔更像战略联姻",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\31_s031_photoCard_f6057.png"
+  },
+  {
+    "index": 32,
+    "id": "s032",
+    "kind": "photoCard",
+    "fromFrame": 6137,
+    "toFrame": 6338,
+    "frame": 6252,
+    "caption": "京东和拼多多先后认购国美零售可转债合计三亿美元",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\32_s032_photoCard_f6252.png"
+  },
+  {
+    "index": 33,
+    "id": "s033",
+    "kind": "photoCard",
+    "fromFrame": 6338,
+    "toFrame": 6565,
+    "frame": 6437,
+    "caption": "到二零二二年国美陷入资金链危机时",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\33_s033_photoCard_f6437.png"
+  },
+  {
+    "index": 34,
+    "id": "s034",
+    "kind": "photoCard",
+    "fromFrame": 6565,
+    "toFrame": 6917,
+    "frame": 6807,
+    "caption": "通过联合基金以八十八亿元入股",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\34_s034_photoCard_f6807.png"
+  },
+  {
+    "index": 35,
+    "id": "s035",
+    "kind": "photoCard",
+    "fromFrame": 6917,
+    "toFrame": 7190,
+    "frame": 7062,
+    "caption": "更多是账期金融和资源上的扶持",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\35_s035_photoCard_f7062.png"
+  },
+  {
+    "index": 36,
+    "id": "s036",
+    "kind": "photoCard",
+    "fromFrame": 7190,
+    "toFrame": 7487,
+    "frame": 7376,
+    "caption": "标题还点明了员工供应商和地方国资",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\36_s036_photoCard_f7376.png"
+  },
+  {
+    "index": 37,
+    "id": "s037",
+    "kind": "photoCard",
+    "fromFrame": 7487,
+    "toFrame": 7658,
+    "frame": 7604,
+    "caption": "而是直接注资支持企业恢复经营",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\37_s037_photoCard_f7604.png"
+  },
+  {
+    "index": 38,
+    "id": "s038",
+    "kind": "photoCard",
+    "fromFrame": 7658,
+    "toFrame": 7787,
+    "frame": 7742,
+    "caption": "这到底是情义还是算账",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\38_s038_photoCard_f7742.png"
+  },
+  {
+    "index": 39,
+    "id": "s039",
+    "kind": "photoCard",
+    "fromFrame": 7787,
+    "toFrame": 8059,
+    "frame": 7914,
+    "caption": "京东今年十一月刚控股欧洲一家消费电子零售集团",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\39_s039_photoCard_f7914.png"
+  },
+  {
+    "index": 40,
+    "id": "s040",
+    "kind": "photoCard",
+    "fromFrame": 8059,
+    "toFrame": 8326,
+    "frame": 8258,
+    "caption": "会用海外仓跨境履约和供应链能力去帮",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\40_s040_photoCard_f8258.png"
+  },
+  {
+    "index": 41,
+    "id": "s041",
+    "kind": "photoCard",
+    "fromFrame": 8326,
+    "toFrame": 8489,
+    "frame": 8449,
+    "caption": "情分与利益并不矛盾",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\41_s041_photoCard_f8449.png"
+  },
+  {
+    "index": 42,
+    "id": "s042",
+    "kind": "photoCard",
+    "fromFrame": 8489,
+    "toFrame": 8790,
+    "frame": 8641,
+    "caption": "肯伸手说一句雪中送炭",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\42_s042_photoCard_f8641.png"
+  },
+  {
+    "index": 43,
+    "id": "s043",
+    "kind": "photoCard",
+    "fromFrame": 8790,
+    "toFrame": 9107,
+    "frame": 8835,
+    "caption": "声明里那句愿意以一捧微火",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\43_s043_photoCard_f8835.png"
+  },
+  {
+    "index": 44,
+    "id": "s044",
+    "kind": "photoCard",
+    "fromFrame": 9107,
+    "toFrame": 9217,
+    "frame": 9165,
+    "caption": "该给俞浩打个问号了",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\44_s044_photoCard_f9165.png"
+  },
+  {
+    "index": 45,
+    "id": "s045",
+    "kind": "photoCard",
+    "fromFrame": 9217,
+    "toFrame": 9511,
+    "frame": 9392,
+    "caption": "那今年铺出去的那些探索业务边界怎么收",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\45_s045_photoCard_f9392.png"
+  },
+  {
+    "index": 46,
+    "id": "s046",
+    "kind": "photoCard",
+    "fromFrame": 9511,
+    "toFrame": 9877,
+    "frame": 9747,
+    "caption": "员工供应商还有已经买了产品的用户",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\46_s046_photoCard_f9747.png"
+  },
+  {
+    "index": 47,
+    "id": "s047",
+    "kind": "photoCard",
+    "fromFrame": 9877,
+    "toFrame": 10108,
+    "frame": 10050,
+    "caption": "谁对扩张决策说不",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\47_s047_photoCard_f10050.png"
+  },
+  {
+    "index": 48,
+    "id": "s048",
+    "kind": "photoCard",
+    "fromFrame": 10108,
+    "toFrame": 10418,
+    "frame": 10266,
+    "caption": "因为注资的具体金额持股比例和治理安排",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\48_s048_photoCard_f10266.png"
+  },
+  {
+    "index": 49,
+    "id": "s049",
+    "kind": "photoCard",
+    "fromFrame": 10418,
+    "toFrame": 10580,
+    "frame": 10521,
+    "caption": "方向得自己定",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\49_s049_photoCard_f10521.png"
+  },
+  {
+    "index": 50,
+    "id": "s050",
+    "kind": "photoCard",
+    "fromFrame": 10580,
+    "toFrame": 10855,
+    "frame": 10626,
+    "caption": "下一条朋友圈写什么并不重要",
+    "file": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\storyboard_v5\\50_s050_photoCard_f10626.png"
+  }
+]

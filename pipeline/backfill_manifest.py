@@ -10,7 +10,7 @@
 历史项目当时没写进 meta.json，事后按规则推断等于编造。一律留 null，等人工标注。
 
 用法：
-  python pipeline/backfill_manifest.py --project episodes/20261209_breadth --snapshot data/douyin/snapshot_20261211.csv
+  python pipeline/backfill_manifest.py --project projects/daily-recap/episodes/20261209_breadth --snapshot data/douyin/snapshot_20261211.csv
   python pipeline/backfill_manifest.py --all --snapshot data/douyin/snapshot_20261211.csv --dry
 """
 import argparse

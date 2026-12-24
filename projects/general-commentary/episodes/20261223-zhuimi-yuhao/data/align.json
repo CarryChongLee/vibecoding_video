@@ -1,0 +1,1911 @@
+{
+  "schema": "koubo.align/1",
+  "status": "aligned",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "durationInFrames": 10855,
+  "srtDurationInFrames": 10860,
+  "srtDurationSec": 361.986,
+  "audioDurationSec": 361.831134,
+  "durationDiffSec": 0.154866,
+  "frameRule": "round(ms * fps / 1000)",
+  "sourceFiles": {
+    "srt": {
+      "path": "C:\\Users\\HUAWEI\\Downloads\\字幕.srt\\字幕.srt",
+      "sha256": "d8ed39e6c87e79f7d2c14e1ab0e945b7ab7040e10cec321f6c6dd2348ce8c16f"
+    },
+    "timeline": {
+      "path": "C:\\Users\\HUAWEI\\Downloads\\时间轴.json",
+      "sha256": "e92e0c2ac0ef0739b6f493a6ba22a781d4448ef37fe5e61900307593ad914b0e"
+    },
+    "wav": {
+      "path": "C:\\Users\\HUAWEI\\Downloads\\口播.wav",
+      "sha256": "01c5427942696d7f83715a0af66a13c310f10e5bdd5e733dfd5a97f87beff134"
+    }
+  },
+  "sentences": [
+    {
+      "index": 0,
+      "id": "s001",
+      "text": "追觅俞浩，停更 139 天，开口先谢东哥。",
+      "spokenText": "追觅俞浩停更一百三十九天开口先谢东哥",
+      "srtCueFrom": 1,
+      "srtCueTo": 2,
+      "startMs": 240,
+      "endMs": 4900,
+      "fromFrame": 7,
+      "toFrame": 147,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 1,
+      "id": "s002",
+      "text": "12 月 22 日晚上，他发了一条朋友圈，感谢的只有“东哥”和京东。",
+      "spokenText": "十二月二十二日晚上他发了一条朋友圈感谢的只有东哥和京东",
+      "srtCueFrom": 3,
+      "srtCueTo": 5,
+      "startMs": 5320,
+      "endMs": 10980,
+      "fromFrame": 160,
+      "toFrame": 329,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 2,
+      "id": "s003",
+      "text": "同一天下午，京东已经先出招：决定向追觅注资，帮它恢复经营连续性。",
+      "spokenText": "同一天下午京东已经先出招决定向追觅注资帮它恢复经营连续性",
+      "srtCueFrom": 6,
+      "srtCueTo": 9,
+      "startMs": 11360,
+      "endMs": 18100,
+      "fromFrame": 341,
+      "toFrame": 543,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 3,
+      "id": "s004",
+      "text": "一个在社交平台沉默了四个多月的人，和一家写着“纾困”的平台，撞在同一天。",
+      "spokenText": "一个在社交平台沉默了四个多月的人和一家写着纾困的平台撞在同一天",
+      "srtCueFrom": 10,
+      "srtCueTo": 12,
+      "startMs": 18440,
+      "endMs": 24860,
+      "fromFrame": 553,
+      "toFrame": 746,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 4,
+      "id": "s005",
+      "text": "把时间倒回今年 2 月 4 日。年会上，俞浩报的家底是：2025 年营收超 400 亿元，净利 30 亿元。",
+      "spokenText": "把时间倒回今年二月四日年会上俞浩报的家底是二零二五年营收超四百亿元净利三十亿元",
+      "srtCueFrom": 13,
+      "srtCueTo": 16,
+      "startMs": 25000,
+      "endMs": 34140,
+      "fromFrame": 750,
+      "toFrame": 1024,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 5,
+      "id": "s006",
+      "text": "他还当众许愿：2026 年营收做到千亿，2028 年冲破万亿。",
+      "spokenText": "他还当众许愿二零二六年营收做到千亿二零二八年冲破万亿",
+      "srtCueFrom": 17,
+      "srtCueTo": 18,
+      "startMs": 34440,
+      "endMs": 40500,
+      "fromFrame": 1033,
+      "toFrame": 1215,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 6,
+      "id": "s007",
+      "text": "更往前的一步，是那句“人类历史上第一个百万亿美元的公司生态”。",
+      "spokenText": "是那句人类历史上第一个百万亿美元的公司生态",
+      "srtCueFrom": 19,
+      "srtCueTo": 19,
+      "startMs": 42280,
+      "endMs": 46580,
+      "fromFrame": 1268,
+      "toFrame": 1397,
+      "matchRatio": 0.8718,
+      "textDiffNote": "配音较稿本少了开头「更往前的一步，」"
+    },
+    {
+      "index": 7,
+      "id": "s008",
+      "text": "3 月的展会上，追觅包下整馆，宣布规划发射200 万颗算力卫星。",
+      "spokenText": "三月的展会上追觅包下整馆宣布规划发射两百万颗算力卫星",
+      "srtCueFrom": 20,
+      "srtCueTo": 22,
+      "startMs": 47000,
+      "endMs": 52700,
+      "fromFrame": 1410,
+      "toFrame": 1581,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 8,
+      "id": "s009",
+      "text": "到 5 月，据《财经》报道，业务摊子铺到了200 多个业务单元。",
+      "spokenText": "到五月据财经杂志报道业务摊子铺到了两百多个业务单元",
+      "srtCueFrom": 23,
+      "srtCueTo": 24,
+      "startMs": 53040,
+      "endMs": 58260,
+      "fromFrame": 1591,
+      "toFrame": 1748,
+      "matchRatio": 0.9524,
+      "textDiffNote": "配音较稿本多了「杂志」（念作「据财经杂志报道」）"
+    },
+    {
+      "index": 9,
+      "id": "s010",
+      "text": "手机、汽车、芯片、商业航天，甚至奶茶店，都在这张名单上。",
+      "spokenText": "手机汽车芯片商业航天甚至奶茶店都在这张名单上",
+      "srtCueFrom": 25,
+      "srtCueTo": 26,
+      "startMs": 58440,
+      "endMs": 64140,
+      "fromFrame": 1753,
+      "toFrame": 1924,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 10,
+      "id": "s011",
+      "text": "转折点在年中。6 月 5 日，俞浩的微博因违规被禁言。",
+      "spokenText": "转折点在年中六月五日俞浩的微博因违规被禁言",
+      "srtCueFrom": 27,
+      "srtCueTo": 29,
+      "startMs": 64240,
+      "endMs": 69780,
+      "fromFrame": 1927,
+      "toFrame": 2093,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 11,
+      "id": "s012",
+      "text": "6 月 18 日，追觅宣布战略调整，200 多个业务单元精简成四大板块。",
+      "spokenText": "六月十八日追觅宣布战略调整两百多个业务单元精简成四大板块",
+      "srtCueFrom": 30,
+      "srtCueTo": 32,
+      "startMs": 70240,
+      "endMs": 76740,
+      "fromFrame": 2107,
+      "toFrame": 2302,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 12,
+      "id": "s013",
+      "text": "8 月 5 日，他在小红书发出全平台最后一条公开内容，此后个人账号沉默。",
+      "spokenText": "八月五日他在小红书发出全平台最后一条公开内容此后个人账号沉默",
+      "srtCueFrom": 33,
+      "srtCueTo": 35,
+      "startMs": 77240,
+      "endMs": 84380,
+      "fromFrame": 2317,
+      "toFrame": 2531,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 13,
+      "id": "s014",
+      "text": "8 月 25 日，官方微博发出《关于公司战略聚焦及业务发展的说明》。",
+      "spokenText": "八月二十五日官方微博发出关于公司战略聚焦及业务发展的说明",
+      "srtCueFrom": 36,
+      "srtCueTo": 37,
+      "startMs": 84840,
+      "endMs": 90740,
+      "fromFrame": 2545,
+      "toFrame": 2722,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 14,
+      "id": "s015",
+      "text": "12 月 1 日，针对“停摆”传闻，追觅回应：不实。",
+      "spokenText": "十二月一日针对停摆传闻追觅回应不实",
+      "srtCueFrom": 38,
+      "srtCueTo": 40,
+      "startMs": 91200,
+      "endMs": 95860,
+      "fromFrame": 2736,
+      "toFrame": 2876,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 15,
+      "id": "s016",
+      "text": "12 月 19 日，又确认退出明年的CES 展会。",
+      "spokenText": "十二月十九日又确认退出明年的CES展会",
+      "srtCueFrom": 41,
+      "srtCueTo": 42,
+      "startMs": 96280,
+      "endMs": 100300,
+      "fromFrame": 2888,
+      "toFrame": 3009,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 16,
+      "id": "s017",
+      "text": "三天之后，12 月 22 日，那条朋友圈致谢出现了。",
+      "spokenText": "三天之后十二月二十二日那条朋友圈致谢出现了",
+      "srtCueFrom": 43,
+      "srtCueTo": 45,
+      "startMs": 100720,
+      "endMs": 105900,
+      "fromFrame": 3022,
+      "toFrame": 3177,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 17,
+      "id": "s018",
+      "text": "这条朋友圈的爆点，不在“感谢”，在紧跟着的四个字：“深刻反思”。",
+      "spokenText": "这条朋友圈的爆点不在感谢在紧跟着的四个字深刻反思",
+      "srtCueFrom": 46,
+      "srtCueTo": 48,
+      "startMs": 105920,
+      "endMs": 112060,
+      "fromFrame": 3178,
+      "toFrame": 3362,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 18,
+      "id": "s019",
+      "text": "原话是：“过去一段时间，我对自己的经营决策和管理方式进行了深刻反思”。",
+      "spokenText": "原话是过去一段时间我对自己的经营决策和管理方式进行了深刻反思",
+      "srtCueFrom": 49,
+      "srtCueTo": 50,
+      "startMs": 112440,
+      "endMs": 119380,
+      "fromFrame": 3373,
+      "toFrame": 3581,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 19,
+      "id": "s020",
+      "text": "从这句话看，俞浩把追觅这一年的问题，明确归到了“经营决策和管理方式”上。",
+      "spokenText": "从这句话看俞浩把追觅这一年的问题明确归到了经营决策和管理方式上",
+      "srtCueFrom": 51,
+      "srtCueTo": 53,
+      "startMs": 119800,
+      "endMs": 126420,
+      "fromFrame": 3594,
+      "toFrame": 3793,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 20,
+      "id": "s021",
+      "text": "他给出的下一步是：坚定聚焦主业，完善公司治理，踏踏实实做好技术、产品和经营。",
+      "spokenText": "他给出的下一步是坚定聚焦主业完善公司治理踏踏实实做好技术产品和经营",
+      "srtCueFrom": 54,
+      "srtCueTo": 56,
+      "startMs": 126720,
+      "endMs": 134860,
+      "fromFrame": 3802,
+      "toFrame": 4046,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 21,
+      "id": "s022",
+      "text": "最后落点是那句：“当前最重要的事情是恢复生产、稳住团队、逐步解决历史问题”。",
+      "spokenText": "最后落点是那句当前最重要的事情是恢复生产稳住团队逐步解决历史问题",
+      "srtCueFrom": 57,
+      "srtCueTo": 59,
+      "startMs": 135240,
+      "endMs": 142780,
+      "fromFrame": 4057,
+      "toFrame": 4283,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 22,
+      "id": "s023",
+      "text": "京东的声明同样没给他留面子：“这些年追觅确有失误，也付出了沉重的代价”。",
+      "spokenText": "京东的声明同样没给他留面子这些年追觅确有失误也付出了沉重的代价",
+      "srtCueFrom": 60,
+      "srtCueTo": 62,
+      "startMs": 142920,
+      "endMs": 150380,
+      "fromFrame": 4288,
+      "toFrame": 4511,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 23,
+      "id": "s024",
+      "text": "可同一份声明，转头又补了一句：它是“为数不多跑通出海之路的中国品牌之一”。",
+      "spokenText": "可同一份声明转头又补了一句它是为数不多跑通出海之路的中国品牌之一",
+      "srtCueFrom": 63,
+      "srtCueTo": 64,
+      "startMs": 151040,
+      "endMs": 158420,
+      "fromFrame": 4531,
+      "toFrame": 4753,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 24,
+      "id": "s025",
+      "text": "声明还援引第三方数据说，追觅海外营收占比近八成，覆盖 120 多个国家。",
+      "spokenText": "声明还援引第三方数据说追觅海外营收占比近八成覆盖一百二十多个国家",
+      "srtCueFrom": 65,
+      "srtCueTo": 67,
+      "startMs": 159000,
+      "endMs": 166260,
+      "fromFrame": 4770,
+      "toFrame": 4988,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 25,
+      "id": "s026",
+      "text": "一手承认“确有失误”，一手认它的产品和海外盘子——这就是京东的态度。",
+      "spokenText": "一手承认确有失误一手认它的产品和海外盘子这就是京东的态度",
+      "srtCueFrom": 68,
+      "srtCueTo": 70,
+      "startMs": 166880,
+      "endMs": 173300,
+      "fromFrame": 5006,
+      "toFrame": 5199,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 26,
+      "id": "s027",
+      "text": "所以今年最狠的对照是：年初还在讲万亿和百万亿美元生态，年末讲的是聚焦主业、逐步解决历史问题。",
+      "spokenText": "所以今年最狠的对照是年初还在讲万亿和百万亿美元生态年末讲的是聚焦主业逐步解决历史问题",
+      "srtCueFrom": 71,
+      "srtCueTo": 74,
+      "startMs": 173760,
+      "endMs": 183820,
+      "fromFrame": 5213,
+      "toFrame": 5515,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 27,
+      "id": "s028",
+      "text": "电商平台伸手拉实体企业，以前有过吗？有过，但味道不太一样。",
+      "spokenText": "电商平台伸手拉实体企业以前有过吗有过但味道不太一样",
+      "srtCueFrom": 75,
+      "srtCueTo": 77,
+      "startMs": 183880,
+      "endMs": 190500,
+      "fromFrame": 5516,
+      "toFrame": 5715,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 28,
+      "id": "s029",
+      "text": "2015 年，京东拿出 43.1 亿元入股永辉超市。",
+      "spokenText": "二零一五年京东拿出四十三点一亿元入股永辉超市",
+      "srtCueFrom": 78,
+      "srtCueTo": 79,
+      "startMs": 190880,
+      "endMs": 195660,
+      "fromFrame": 5726,
+      "toFrame": 5870,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 29,
+      "id": "s030",
+      "text": "同一年，阿里 283 亿元入股苏宁。",
+      "spokenText": "同一年阿里二百八十三亿元入股苏宁",
+      "srtCueFrom": 80,
+      "srtCueTo": 80,
+      "startMs": 195840,
+      "endMs": 199380,
+      "fromFrame": 5875,
+      "toFrame": 5981,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 30,
+      "id": "s031",
+      "text": "在我看来，这两笔更像战略联姻，不像救火。",
+      "spokenText": "在我看来这两笔更像战略联姻不像救火",
+      "srtCueFrom": 81,
+      "srtCueTo": 83,
+      "startMs": 199920,
+      "endMs": 204100,
+      "fromFrame": 5998,
+      "toFrame": 6123,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 31,
+      "id": "s032",
+      "text": "2020 年，京东和拼多多先后认购国美零售可转债，合计 3 亿美元。",
+      "spokenText": "二零二零年京东和拼多多先后认购国美零售可转债合计三亿美元",
+      "srtCueFrom": 84,
+      "srtCueTo": 85,
+      "startMs": 204560,
+      "endMs": 210940,
+      "fromFrame": 6137,
+      "toFrame": 6328,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 32,
+      "id": "s033",
+      "text": "但据当时媒体记述，到 2022 年国美陷入资金链危机时，这两家平台没有再出手。",
+      "spokenText": "但据当时媒体记述到二零二二年国美陷入资金链危机时这两家平台没有再出手",
+      "srtCueFrom": 86,
+      "srtCueTo": 88,
+      "startMs": 211280,
+      "endMs": 218380,
+      "fromFrame": 6338,
+      "toFrame": 6551,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 33,
+      "id": "s034",
+      "text": "2021 年苏宁遇困，是阿里联合江苏国资以及海尔、美的、小米等，通过联合基金以 88 亿元入股，多方一起扛。",
+      "spokenText": "二零二一年苏宁遇困是阿里联合江苏国资以及海尔、美的、小米等通过联合基金以八十八亿元入股多方一起扛",
+      "srtCueFrom": 89,
+      "srtCueTo": 93,
+      "startMs": 218840,
+      "endMs": 230560,
+      "fromFrame": 6565,
+      "toFrame": 6917,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 34,
+      "id": "s035",
+      "text": "疫情那几年，平台对中小企业的帮扶，更多是账期、金融和资源上的扶持，不是直接注资单家企业。",
+      "spokenText": "疫情那几年平台对中小企业的帮扶更多是账期金融和资源上的扶持不是直接注资单家企业",
+      "srtCueFrom": 94,
+      "srtCueTo": 96,
+      "startMs": 230560,
+      "endMs": 239380,
+      "fromFrame": 6917,
+      "toFrame": 7181,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 35,
+      "id": "s036",
+      "text": "跟这些先例放在一起看，这次京东把“纾困”写进声明标题，还点名了员工、供应商和地方国资，确实少见。",
+      "spokenText": "跟这些先例放在一起看这次京东把纾困写进声明标题还点明了员工供应商和地方国资确实少见",
+      "srtCueFrom": 97,
+      "srtCueTo": 100,
+      "startMs": 239680,
+      "endMs": 249100,
+      "fromFrame": 7190,
+      "toFrame": 7473,
+      "matchRatio": 0.9744,
+      "textDiffNote": "稿本作「点名」，配音/SRT作「点明」"
+    },
+    {
+      "index": 36,
+      "id": "s037",
+      "text": "这次看起来也不是入股渠道，而是直接注资支持企业恢复经营。",
+      "spokenText": "这次看起来也不是入股渠道而是直接注资支持企业恢复经营",
+      "srtCueFrom": 101,
+      "srtCueTo": 102,
+      "startMs": 249560,
+      "endMs": 254980,
+      "fromFrame": 7487,
+      "toFrame": 7649,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 37,
+      "id": "s038",
+      "text": "难怪大家会猜：这到底是情义，还是算账？",
+      "spokenText": "难怪大家会猜这到底是情义还是算账",
+      "srtCueFrom": 103,
+      "srtCueTo": 104,
+      "startMs": 255280,
+      "endMs": 259260,
+      "fromFrame": 7658,
+      "toFrame": 7778,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 38,
+      "id": "s039",
+      "text": "一个值得注意的背景是：京东今年 11 月刚控股欧洲一家消费电子零售集团，旗下有一千多家门店。",
+      "spokenText": "一个值得注意的背景是京东今年十一月刚控股欧洲一家消费电子零售集团旗下有一千多家门店",
+      "srtCueFrom": 105,
+      "srtCueTo": 107,
+      "startMs": 259560,
+      "endMs": 268060,
+      "fromFrame": 7787,
+      "toFrame": 8042,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 39,
+      "id": "s040",
+      "text": "京东在声明里自己解释：这与其全球化布局高度契合，会用海外仓、跨境履约和供应链能力去帮。",
+      "spokenText": "京东在声明里自己解释这与其全球化布局高度契合会用海外仓跨境履约和供应链能力去帮",
+      "srtCueFrom": 108,
+      "srtCueTo": 110,
+      "startMs": 268640,
+      "endMs": 277140,
+      "fromFrame": 8059,
+      "toFrame": 8314,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 40,
+      "id": "s041",
+      "text": "《每日经济新闻》的评论也说得直接：“情分与利益并不矛盾”。",
+      "spokenText": "每日经济新闻的评论也说得直接情分与利益并不矛盾",
+      "srtCueFrom": 111,
+      "srtCueTo": 112,
+      "startMs": 277520,
+      "endMs": 282860,
+      "fromFrame": 8326,
+      "toFrame": 8486,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 41,
+      "id": "s042",
+      "text": "夸一句京东不过分。在“墙倒众人推”的时候肯伸手，说一句“雪中送炭往往需要更大的勇气”，这话立得住。",
+      "spokenText": "夸一句京东不过分在墙倒众人推的时候肯伸手说一句雪中送炭往往需要更大的勇气这话立得住",
+      "srtCueFrom": 113,
+      "srtCueTo": 117,
+      "startMs": 282960,
+      "endMs": 292540,
+      "fromFrame": 8489,
+      "toFrame": 8776,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 42,
+      "id": "s043",
+      "text": "声明里那句“愿意以一捧微火，尽力帮追觅走过这个冬天”，写得有温度，但字也用得很稳：是“尽力”。",
+      "spokenText": "声明里那句愿意以一捧微火尽力帮追觅走过这个冬天写得有温度但字也用得很稳是尽力",
+      "srtCueFrom": 118,
+      "srtCueTo": 122,
+      "startMs": 293000,
+      "endMs": 303020,
+      "fromFrame": 8790,
+      "toFrame": 9091,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 43,
+      "id": "s044",
+      "text": "夸完东哥，该给俞浩打个问号了。",
+      "spokenText": "夸完东哥该给俞浩打个问号了",
+      "srtCueFrom": 123,
+      "srtCueTo": 124,
+      "startMs": 303560,
+      "endMs": 306460,
+      "fromFrame": 9107,
+      "toFrame": 9194,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 44,
+      "id": "s045",
+      "text": "第一问：说的是“聚焦主业”，那今年铺出去的那些探索业务，边界怎么收、收多快？",
+      "spokenText": "第一问说的是聚焦主业那今年铺出去的那些探索业务边界怎么收收多快",
+      "srtCueFrom": 125,
+      "srtCueTo": 127,
+      "startMs": 307240,
+      "endMs": 316140,
+      "fromFrame": 9217,
+      "toFrame": 9484,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 45,
+      "id": "s046",
+      "text": "第二问：“历史问题”只说了“逐步解决”，没有给时间表——员工、供应商，还有已经买了产品的用户，分别要等多久？",
+      "spokenText": "第二问历史问题只说了逐步解决没有给时间表员工供应商还有已经买了产品的用户分别要等多久",
+      "srtCueFrom": 128,
+      "srtCueTo": 133,
+      "startMs": 317040,
+      "endMs": 328540,
+      "fromFrame": 9511,
+      "toFrame": 9856,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 46,
+      "id": "s047",
+      "text": "第三问：“完善公司治理”具体改什么？谁对扩张决策说“不”？",
+      "spokenText": "第三问完善公司治理具体改什么谁对扩张决策说不",
+      "srtCueFrom": 134,
+      "srtCueTo": 137,
+      "startMs": 329240,
+      "endMs": 336020,
+      "fromFrame": 9877,
+      "toFrame": 10081,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 47,
+      "id": "s048",
+      "text": "这三个问号现在都没有答案，因为注资的具体金额、持股比例和治理安排，双方都还没有披露。",
+      "spokenText": "这三个问号现在都没有答案因为注资的具体金额持股比例和治理安排双方都还没有披露",
+      "srtCueFrom": 138,
+      "srtCueTo": 140,
+      "startMs": 336920,
+      "endMs": 346420,
+      "fromFrame": 10108,
+      "toFrame": 10393,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 48,
+      "id": "s049",
+      "text": "钱可以从外部借来，方向得自己定。",
+      "spokenText": "钱可以从外部借来方向得自己定",
+      "srtCueFrom": 141,
+      "srtCueTo": 142,
+      "startMs": 347280,
+      "endMs": 351700,
+      "fromFrame": 10418,
+      "toFrame": 10551,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    },
+    {
+      "index": 49,
+      "id": "s050",
+      "text": "下一条朋友圈写什么并不重要，重要的是“恢复生产、稳住团队”的进度，能不能一条条对上。",
+      "spokenText": "下一条朋友圈写什么并不重要重要的是恢复生产稳住团队的进度能不能一条条对上",
+      "srtCueFrom": 143,
+      "srtCueTo": 146,
+      "startMs": 352680,
+      "endMs": 361986,
+      "fromFrame": 10580,
+      "toFrame": 10860,
+      "matchRatio": 1.0,
+      "textDiffNote": null
+    }
+  ],
+  "cues": [
+    {
+      "index": 1,
+      "text": "追觅俞浩停更一百三十九天",
+      "startMs": 240,
+      "endMs": 3100,
+      "fromFrame": 7,
+      "toFrame": 93
+    },
+    {
+      "index": 2,
+      "text": "开口先谢东哥",
+      "startMs": 3240,
+      "endMs": 4900,
+      "fromFrame": 97,
+      "toFrame": 147
+    },
+    {
+      "index": 3,
+      "text": "十二月二十二日晚上",
+      "startMs": 5320,
+      "endMs": 6980,
+      "fromFrame": 160,
+      "toFrame": 209
+    },
+    {
+      "index": 4,
+      "text": "他发了一条朋友圈",
+      "startMs": 7000,
+      "endMs": 8540,
+      "fromFrame": 210,
+      "toFrame": 256
+    },
+    {
+      "index": 5,
+      "text": "感谢的只有东哥和京东",
+      "startMs": 8720,
+      "endMs": 10980,
+      "fromFrame": 262,
+      "toFrame": 329
+    },
+    {
+      "index": 6,
+      "text": "同一天下午",
+      "startMs": 11360,
+      "endMs": 12580,
+      "fromFrame": 341,
+      "toFrame": 377
+    },
+    {
+      "index": 7,
+      "text": "京东已经先出招",
+      "startMs": 12600,
+      "endMs": 14180,
+      "fromFrame": 378,
+      "toFrame": 425
+    },
+    {
+      "index": 8,
+      "text": "决定向追觅注资",
+      "startMs": 14520,
+      "endMs": 16100,
+      "fromFrame": 436,
+      "toFrame": 483
+    },
+    {
+      "index": 9,
+      "text": "帮它恢复经营连续性",
+      "startMs": 16120,
+      "endMs": 18100,
+      "fromFrame": 484,
+      "toFrame": 543
+    },
+    {
+      "index": 10,
+      "text": "一个在社交平台沉默了四个多月的人",
+      "startMs": 18440,
+      "endMs": 21360,
+      "fromFrame": 553,
+      "toFrame": 641
+    },
+    {
+      "index": 11,
+      "text": "和一家写着纾困的平台",
+      "startMs": 21360,
+      "endMs": 23460,
+      "fromFrame": 641,
+      "toFrame": 704
+    },
+    {
+      "index": 12,
+      "text": "撞在同一天",
+      "startMs": 23560,
+      "endMs": 24860,
+      "fromFrame": 707,
+      "toFrame": 746
+    },
+    {
+      "index": 13,
+      "text": "把时间倒回今年",
+      "startMs": 25000,
+      "endMs": 26240,
+      "fromFrame": 750,
+      "toFrame": 787
+    },
+    {
+      "index": 14,
+      "text": "二月四日年会上",
+      "startMs": 26240,
+      "endMs": 28360,
+      "fromFrame": 787,
+      "toFrame": 851
+    },
+    {
+      "index": 15,
+      "text": "俞浩报的家底是二零二五年营收超四百亿元",
+      "startMs": 28360,
+      "endMs": 32700,
+      "fromFrame": 851,
+      "toFrame": 981
+    },
+    {
+      "index": 16,
+      "text": "净利三十亿元",
+      "startMs": 32760,
+      "endMs": 34140,
+      "fromFrame": 983,
+      "toFrame": 1024
+    },
+    {
+      "index": 17,
+      "text": "他还当众许愿二零二六年营收做到千亿",
+      "startMs": 34440,
+      "endMs": 38360,
+      "fromFrame": 1033,
+      "toFrame": 1151
+    },
+    {
+      "index": 18,
+      "text": "二零二八年冲破万亿",
+      "startMs": 38360,
+      "endMs": 40500,
+      "fromFrame": 1151,
+      "toFrame": 1215
+    },
+    {
+      "index": 19,
+      "text": "是那句人类历史上第一个百万亿美元的公司生态",
+      "startMs": 42280,
+      "endMs": 46580,
+      "fromFrame": 1268,
+      "toFrame": 1397
+    },
+    {
+      "index": 20,
+      "text": "三月的展会上",
+      "startMs": 47000,
+      "endMs": 48340,
+      "fromFrame": 1410,
+      "toFrame": 1450
+    },
+    {
+      "index": 21,
+      "text": "追觅包下整馆",
+      "startMs": 48360,
+      "endMs": 49780,
+      "fromFrame": 1451,
+      "toFrame": 1493
+    },
+    {
+      "index": 22,
+      "text": "宣布规划发射两百万颗算力卫星",
+      "startMs": 49880,
+      "endMs": 52700,
+      "fromFrame": 1496,
+      "toFrame": 1581
+    },
+    {
+      "index": 23,
+      "text": "到五月据财经杂志报道",
+      "startMs": 53040,
+      "endMs": 55500,
+      "fromFrame": 1591,
+      "toFrame": 1665
+    },
+    {
+      "index": 24,
+      "text": "业务摊子铺到了两百多个业务单元",
+      "startMs": 55600,
+      "endMs": 58260,
+      "fromFrame": 1668,
+      "toFrame": 1748
+    },
+    {
+      "index": 25,
+      "text": "手机汽车芯片商业航天",
+      "startMs": 58440,
+      "endMs": 61600,
+      "fromFrame": 1753,
+      "toFrame": 1848
+    },
+    {
+      "index": 26,
+      "text": "甚至奶茶店都在这张名单上",
+      "startMs": 61600,
+      "endMs": 64140,
+      "fromFrame": 1848,
+      "toFrame": 1924
+    },
+    {
+      "index": 27,
+      "text": "转折点在年中",
+      "startMs": 64240,
+      "endMs": 65780,
+      "fromFrame": 1927,
+      "toFrame": 1973
+    },
+    {
+      "index": 28,
+      "text": "六月五日",
+      "startMs": 66200,
+      "endMs": 67240,
+      "fromFrame": 1986,
+      "toFrame": 2017
+    },
+    {
+      "index": 29,
+      "text": "俞浩的微博因违规被禁言",
+      "startMs": 67240,
+      "endMs": 69780,
+      "fromFrame": 2017,
+      "toFrame": 2093
+    },
+    {
+      "index": 30,
+      "text": "六月十八日",
+      "startMs": 70240,
+      "endMs": 71420,
+      "fromFrame": 2107,
+      "toFrame": 2143
+    },
+    {
+      "index": 31,
+      "text": "追觅宣布战略调整",
+      "startMs": 71480,
+      "endMs": 73380,
+      "fromFrame": 2144,
+      "toFrame": 2201
+    },
+    {
+      "index": 32,
+      "text": "两百多个业务单元精简成四大板块",
+      "startMs": 73600,
+      "endMs": 76740,
+      "fromFrame": 2208,
+      "toFrame": 2302
+    },
+    {
+      "index": 33,
+      "text": "八月五日",
+      "startMs": 77240,
+      "endMs": 78340,
+      "fromFrame": 2317,
+      "toFrame": 2350
+    },
+    {
+      "index": 34,
+      "text": "他在小红书发出全平台最后一条公开内容",
+      "startMs": 78360,
+      "endMs": 82100,
+      "fromFrame": 2351,
+      "toFrame": 2463
+    },
+    {
+      "index": 35,
+      "text": "此后个人账号沉默",
+      "startMs": 82280,
+      "endMs": 84380,
+      "fromFrame": 2468,
+      "toFrame": 2531
+    },
+    {
+      "index": 36,
+      "text": "八月二十五日",
+      "startMs": 84840,
+      "endMs": 86180,
+      "fromFrame": 2545,
+      "toFrame": 2585
+    },
+    {
+      "index": 37,
+      "text": "官方微博发出关于公司战略聚焦及业务发展的说明",
+      "startMs": 86240,
+      "endMs": 90740,
+      "fromFrame": 2587,
+      "toFrame": 2722
+    },
+    {
+      "index": 38,
+      "text": "十二月一日",
+      "startMs": 91200,
+      "endMs": 92300,
+      "fromFrame": 2736,
+      "toFrame": 2769
+    },
+    {
+      "index": 39,
+      "text": "针对停摆传闻",
+      "startMs": 92360,
+      "endMs": 93880,
+      "fromFrame": 2771,
+      "toFrame": 2816
+    },
+    {
+      "index": 40,
+      "text": "追觅回应不实",
+      "startMs": 93880,
+      "endMs": 95860,
+      "fromFrame": 2816,
+      "toFrame": 2876
+    },
+    {
+      "index": 41,
+      "text": "十二月十九日",
+      "startMs": 96280,
+      "endMs": 97440,
+      "fromFrame": 2888,
+      "toFrame": 2923
+    },
+    {
+      "index": 42,
+      "text": "又确认退出明年的CES展会",
+      "startMs": 97440,
+      "endMs": 100300,
+      "fromFrame": 2923,
+      "toFrame": 3009
+    },
+    {
+      "index": 43,
+      "text": "三天之后",
+      "startMs": 100720,
+      "endMs": 101820,
+      "fromFrame": 3022,
+      "toFrame": 3055
+    },
+    {
+      "index": 44,
+      "text": "十二月二十二日",
+      "startMs": 101880,
+      "endMs": 103300,
+      "fromFrame": 3056,
+      "toFrame": 3099
+    },
+    {
+      "index": 45,
+      "text": "那条朋友圈致谢出现了",
+      "startMs": 103320,
+      "endMs": 105900,
+      "fromFrame": 3100,
+      "toFrame": 3177
+    },
+    {
+      "index": 46,
+      "text": "这条朋友圈的爆点",
+      "startMs": 105920,
+      "endMs": 107400,
+      "fromFrame": 3178,
+      "toFrame": 3222
+    },
+    {
+      "index": 47,
+      "text": "不在感谢",
+      "startMs": 107400,
+      "endMs": 108620,
+      "fromFrame": 3222,
+      "toFrame": 3259
+    },
+    {
+      "index": 48,
+      "text": "在紧跟着的四个字深刻反思",
+      "startMs": 108760,
+      "endMs": 112060,
+      "fromFrame": 3263,
+      "toFrame": 3362
+    },
+    {
+      "index": 49,
+      "text": "原话是过去一段时间",
+      "startMs": 112440,
+      "endMs": 114920,
+      "fromFrame": 3373,
+      "toFrame": 3448
+    },
+    {
+      "index": 50,
+      "text": "我对自己的经营决策和管理方式进行了深刻反思",
+      "startMs": 114920,
+      "endMs": 119380,
+      "fromFrame": 3448,
+      "toFrame": 3581
+    },
+    {
+      "index": 51,
+      "text": "从这句话看",
+      "startMs": 119800,
+      "endMs": 121020,
+      "fromFrame": 3594,
+      "toFrame": 3631
+    },
+    {
+      "index": 52,
+      "text": "俞浩把追觅这一年",
+      "startMs": 121200,
+      "endMs": 122640,
+      "fromFrame": 3636,
+      "toFrame": 3679
+    },
+    {
+      "index": 53,
+      "text": "的问题明确归到了经营决策和管理方式上",
+      "startMs": 122640,
+      "endMs": 126420,
+      "fromFrame": 3679,
+      "toFrame": 3793
+    },
+    {
+      "index": 54,
+      "text": "他给出的下一步是坚定聚焦主业",
+      "startMs": 126720,
+      "endMs": 130020,
+      "fromFrame": 3802,
+      "toFrame": 3901
+    },
+    {
+      "index": 55,
+      "text": "完善公司治理",
+      "startMs": 130040,
+      "endMs": 131500,
+      "fromFrame": 3901,
+      "toFrame": 3945
+    },
+    {
+      "index": 56,
+      "text": "踏踏实实做好技术产品和经营",
+      "startMs": 131560,
+      "endMs": 134860,
+      "fromFrame": 3947,
+      "toFrame": 4046
+    },
+    {
+      "index": 57,
+      "text": "最后落点是那句当前最重要的事情是恢复生产",
+      "startMs": 135240,
+      "endMs": 139800,
+      "fromFrame": 4057,
+      "toFrame": 4194
+    },
+    {
+      "index": 58,
+      "text": "稳住团队",
+      "startMs": 139800,
+      "endMs": 140900,
+      "fromFrame": 4194,
+      "toFrame": 4227
+    },
+    {
+      "index": 59,
+      "text": "逐步解决历史问题",
+      "startMs": 141000,
+      "endMs": 142780,
+      "fromFrame": 4230,
+      "toFrame": 4283
+    },
+    {
+      "index": 60,
+      "text": "京东的声明同样没给他留面子",
+      "startMs": 142920,
+      "endMs": 145660,
+      "fromFrame": 4288,
+      "toFrame": 4370
+    },
+    {
+      "index": 61,
+      "text": "这些年追觅确有失误",
+      "startMs": 146000,
+      "endMs": 148460,
+      "fromFrame": 4380,
+      "toFrame": 4454
+    },
+    {
+      "index": 62,
+      "text": "也付出了沉重的代价",
+      "startMs": 148480,
+      "endMs": 150380,
+      "fromFrame": 4454,
+      "toFrame": 4511
+    },
+    {
+      "index": 63,
+      "text": "可同一份声明转头又补了一句",
+      "startMs": 151040,
+      "endMs": 154140,
+      "fromFrame": 4531,
+      "toFrame": 4624
+    },
+    {
+      "index": 64,
+      "text": "它是为数不多跑通出海之路的中国品牌之一",
+      "startMs": 154440,
+      "endMs": 158420,
+      "fromFrame": 4633,
+      "toFrame": 4753
+    },
+    {
+      "index": 65,
+      "text": "声明还援引第三方数据说",
+      "startMs": 159000,
+      "endMs": 161420,
+      "fromFrame": 4770,
+      "toFrame": 4843
+    },
+    {
+      "index": 66,
+      "text": "追觅海外营收占比近八成",
+      "startMs": 161520,
+      "endMs": 164180,
+      "fromFrame": 4846,
+      "toFrame": 4925
+    },
+    {
+      "index": 67,
+      "text": "覆盖一百二十多个国家",
+      "startMs": 164280,
+      "endMs": 166260,
+      "fromFrame": 4928,
+      "toFrame": 4988
+    },
+    {
+      "index": 68,
+      "text": "一手承认确有失误",
+      "startMs": 166880,
+      "endMs": 168720,
+      "fromFrame": 5006,
+      "toFrame": 5062
+    },
+    {
+      "index": 69,
+      "text": "一手认它的产品和海外盘子",
+      "startMs": 168720,
+      "endMs": 171460,
+      "fromFrame": 5062,
+      "toFrame": 5144
+    },
+    {
+      "index": 70,
+      "text": "这就是京东的态度",
+      "startMs": 171600,
+      "endMs": 173300,
+      "fromFrame": 5148,
+      "toFrame": 5199
+    },
+    {
+      "index": 71,
+      "text": "所以今年最狠的对照是",
+      "startMs": 173760,
+      "endMs": 176020,
+      "fromFrame": 5213,
+      "toFrame": 5281
+    },
+    {
+      "index": 72,
+      "text": "年初还在讲万亿和百万亿美元生态",
+      "startMs": 176200,
+      "endMs": 179580,
+      "fromFrame": 5286,
+      "toFrame": 5387
+    },
+    {
+      "index": 73,
+      "text": "年末讲的是聚焦主业",
+      "startMs": 179720,
+      "endMs": 181880,
+      "fromFrame": 5392,
+      "toFrame": 5456
+    },
+    {
+      "index": 74,
+      "text": "逐步解决历史问题",
+      "startMs": 181880,
+      "endMs": 183820,
+      "fromFrame": 5456,
+      "toFrame": 5515
+    },
+    {
+      "index": 75,
+      "text": "电商平台伸手拉实体企业",
+      "startMs": 183880,
+      "endMs": 186500,
+      "fromFrame": 5516,
+      "toFrame": 5595
+    },
+    {
+      "index": 76,
+      "text": "以前有过吗",
+      "startMs": 186520,
+      "endMs": 187740,
+      "fromFrame": 5596,
+      "toFrame": 5632
+    },
+    {
+      "index": 77,
+      "text": "有过但味道不太一样",
+      "startMs": 188240,
+      "endMs": 190500,
+      "fromFrame": 5647,
+      "toFrame": 5715
+    },
+    {
+      "index": 78,
+      "text": "二零一五年",
+      "startMs": 190880,
+      "endMs": 192040,
+      "fromFrame": 5726,
+      "toFrame": 5761
+    },
+    {
+      "index": 79,
+      "text": "京东拿出四十三点一亿元入股永辉超市",
+      "startMs": 192040,
+      "endMs": 195660,
+      "fromFrame": 5761,
+      "toFrame": 5870
+    },
+    {
+      "index": 80,
+      "text": "同一年阿里二百八十三亿元入股苏宁",
+      "startMs": 195840,
+      "endMs": 199380,
+      "fromFrame": 5875,
+      "toFrame": 5981
+    },
+    {
+      "index": 81,
+      "text": "在我看来",
+      "startMs": 199920,
+      "endMs": 200840,
+      "fromFrame": 5998,
+      "toFrame": 6025
+    },
+    {
+      "index": 82,
+      "text": "这两笔更像战略联姻",
+      "startMs": 200840,
+      "endMs": 202960,
+      "fromFrame": 6025,
+      "toFrame": 6089
+    },
+    {
+      "index": 83,
+      "text": "不像救火",
+      "startMs": 202960,
+      "endMs": 204100,
+      "fromFrame": 6089,
+      "toFrame": 6123
+    },
+    {
+      "index": 84,
+      "text": "二零二零年",
+      "startMs": 204560,
+      "endMs": 205740,
+      "fromFrame": 6137,
+      "toFrame": 6172
+    },
+    {
+      "index": 85,
+      "text": "京东和拼多多先后认购国美零售可转债合计三亿美元",
+      "startMs": 205840,
+      "endMs": 210940,
+      "fromFrame": 6175,
+      "toFrame": 6328
+    },
+    {
+      "index": 86,
+      "text": "但据当时媒体记述",
+      "startMs": 211280,
+      "endMs": 212960,
+      "fromFrame": 6338,
+      "toFrame": 6389
+    },
+    {
+      "index": 87,
+      "text": "到二零二二年国美陷入资金链危机时",
+      "startMs": 212960,
+      "endMs": 216180,
+      "fromFrame": 6389,
+      "toFrame": 6485
+    },
+    {
+      "index": 88,
+      "text": "这两家平台没有再出手",
+      "startMs": 216200,
+      "endMs": 218380,
+      "fromFrame": 6486,
+      "toFrame": 6551
+    },
+    {
+      "index": 89,
+      "text": "二零二一年苏宁遇困",
+      "startMs": 218840,
+      "endMs": 220900,
+      "fromFrame": 6565,
+      "toFrame": 6627
+    },
+    {
+      "index": 90,
+      "text": "是阿里联合江苏国资",
+      "startMs": 221000,
+      "endMs": 222920,
+      "fromFrame": 6630,
+      "toFrame": 6688
+    },
+    {
+      "index": 91,
+      "text": "以及海尔、美的、小米等",
+      "startMs": 222920,
+      "endMs": 225480,
+      "fromFrame": 6688,
+      "toFrame": 6764
+    },
+    {
+      "index": 92,
+      "text": "通过联合基金以八十八亿元入股",
+      "startMs": 225480,
+      "endMs": 228300,
+      "fromFrame": 6764,
+      "toFrame": 6849
+    },
+    {
+      "index": 93,
+      "text": "多方一起扛",
+      "startMs": 228320,
+      "endMs": 230560,
+      "fromFrame": 6850,
+      "toFrame": 6917
+    },
+    {
+      "index": 94,
+      "text": "疫情那几年平台对中小企业的帮扶",
+      "startMs": 230560,
+      "endMs": 233580,
+      "fromFrame": 6917,
+      "toFrame": 7007
+    },
+    {
+      "index": 95,
+      "text": "更多是账期金融和资源上的扶持",
+      "startMs": 233600,
+      "endMs": 237180,
+      "fromFrame": 7008,
+      "toFrame": 7115
+    },
+    {
+      "index": 96,
+      "text": "不是直接注资单家企业",
+      "startMs": 237240,
+      "endMs": 239380,
+      "fromFrame": 7117,
+      "toFrame": 7181
+    },
+    {
+      "index": 97,
+      "text": "跟这些先例放在一起看",
+      "startMs": 239680,
+      "endMs": 241540,
+      "fromFrame": 7190,
+      "toFrame": 7246
+    },
+    {
+      "index": 98,
+      "text": "这次京东把纾困写进声明",
+      "startMs": 241680,
+      "endMs": 243840,
+      "fromFrame": 7250,
+      "toFrame": 7315
+    },
+    {
+      "index": 99,
+      "text": "标题还点明了员工供应商和地方国资",
+      "startMs": 243840,
+      "endMs": 247900,
+      "fromFrame": 7315,
+      "toFrame": 7437
+    },
+    {
+      "index": 100,
+      "text": "确实少见",
+      "startMs": 247960,
+      "endMs": 249100,
+      "fromFrame": 7439,
+      "toFrame": 7473
+    },
+    {
+      "index": 101,
+      "text": "这次看起来也不是入股渠道",
+      "startMs": 249560,
+      "endMs": 251940,
+      "fromFrame": 7487,
+      "toFrame": 7558
+    },
+    {
+      "index": 102,
+      "text": "而是直接注资支持企业恢复经营",
+      "startMs": 251960,
+      "endMs": 254980,
+      "fromFrame": 7559,
+      "toFrame": 7649
+    },
+    {
+      "index": 103,
+      "text": "难怪大家会猜",
+      "startMs": 255280,
+      "endMs": 256780,
+      "fromFrame": 7658,
+      "toFrame": 7703
+    },
+    {
+      "index": 104,
+      "text": "这到底是情义还是算账",
+      "startMs": 256880,
+      "endMs": 259260,
+      "fromFrame": 7706,
+      "toFrame": 7778
+    },
+    {
+      "index": 105,
+      "text": "一个值得注意的背景是",
+      "startMs": 259560,
+      "endMs": 261420,
+      "fromFrame": 7787,
+      "toFrame": 7843
+    },
+    {
+      "index": 106,
+      "text": "京东今年十一月刚控股欧洲一家消费电子零售集团",
+      "startMs": 261600,
+      "endMs": 265980,
+      "fromFrame": 7848,
+      "toFrame": 7979
+    },
+    {
+      "index": 107,
+      "text": "旗下有一千多家门店",
+      "startMs": 266160,
+      "endMs": 268060,
+      "fromFrame": 7985,
+      "toFrame": 8042
+    },
+    {
+      "index": 108,
+      "text": "京东在声明里自己解释",
+      "startMs": 268640,
+      "endMs": 270620,
+      "fromFrame": 8059,
+      "toFrame": 8119
+    },
+    {
+      "index": 109,
+      "text": "这与其全球化布局高度契合",
+      "startMs": 270760,
+      "endMs": 273380,
+      "fromFrame": 8123,
+      "toFrame": 8201
+    },
+    {
+      "index": 110,
+      "text": "会用海外仓跨境履约和供应链能力去帮",
+      "startMs": 273400,
+      "endMs": 277140,
+      "fromFrame": 8202,
+      "toFrame": 8314
+    },
+    {
+      "index": 111,
+      "text": "每日经济新闻的评论也说得直接",
+      "startMs": 277520,
+      "endMs": 280180,
+      "fromFrame": 8326,
+      "toFrame": 8405
+    },
+    {
+      "index": 112,
+      "text": "情分与利益并不矛盾",
+      "startMs": 280400,
+      "endMs": 282860,
+      "fromFrame": 8412,
+      "toFrame": 8486
+    },
+    {
+      "index": 113,
+      "text": "夸一句京东不过分",
+      "startMs": 282960,
+      "endMs": 284860,
+      "fromFrame": 8489,
+      "toFrame": 8546
+    },
+    {
+      "index": 114,
+      "text": "在墙倒众人推的时候",
+      "startMs": 285240,
+      "endMs": 286720,
+      "fromFrame": 8557,
+      "toFrame": 8602
+    },
+    {
+      "index": 115,
+      "text": "肯伸手说一句雪中送炭",
+      "startMs": 286720,
+      "endMs": 289320,
+      "fromFrame": 8602,
+      "toFrame": 8680
+    },
+    {
+      "index": 116,
+      "text": "往往需要更大的勇气",
+      "startMs": 289320,
+      "endMs": 291220,
+      "fromFrame": 8680,
+      "toFrame": 8737
+    },
+    {
+      "index": 117,
+      "text": "这话立得住",
+      "startMs": 291280,
+      "endMs": 292540,
+      "fromFrame": 8738,
+      "toFrame": 8776
+    },
+    {
+      "index": 118,
+      "text": "声明里那句愿意以一捧微火",
+      "startMs": 293000,
+      "endMs": 295960,
+      "fromFrame": 8790,
+      "toFrame": 8879
+    },
+    {
+      "index": 119,
+      "text": "尽力帮追觅走过这个冬天",
+      "startMs": 295960,
+      "endMs": 298260,
+      "fromFrame": 8879,
+      "toFrame": 8948
+    },
+    {
+      "index": 120,
+      "text": "写得有温度",
+      "startMs": 298360,
+      "endMs": 299540,
+      "fromFrame": 8951,
+      "toFrame": 8986
+    },
+    {
+      "index": 121,
+      "text": "但字也用得很稳",
+      "startMs": 299640,
+      "endMs": 301580,
+      "fromFrame": 8989,
+      "toFrame": 9047
+    },
+    {
+      "index": 122,
+      "text": "是尽力",
+      "startMs": 301920,
+      "endMs": 303020,
+      "fromFrame": 9058,
+      "toFrame": 9091
+    },
+    {
+      "index": 123,
+      "text": "夸完东哥",
+      "startMs": 303560,
+      "endMs": 304520,
+      "fromFrame": 9107,
+      "toFrame": 9136
+    },
+    {
+      "index": 124,
+      "text": "该给俞浩打个问号了",
+      "startMs": 304520,
+      "endMs": 306460,
+      "fromFrame": 9136,
+      "toFrame": 9194
+    },
+    {
+      "index": 125,
+      "text": "第一问说的是聚焦主业",
+      "startMs": 307240,
+      "endMs": 310620,
+      "fromFrame": 9217,
+      "toFrame": 9319
+    },
+    {
+      "index": 126,
+      "text": "那今年铺出去的那些探索业务边界怎么收",
+      "startMs": 310920,
+      "endMs": 315200,
+      "fromFrame": 9328,
+      "toFrame": 9456
+    },
+    {
+      "index": 127,
+      "text": "收多快",
+      "startMs": 315200,
+      "endMs": 316140,
+      "fromFrame": 9456,
+      "toFrame": 9484
+    },
+    {
+      "index": 128,
+      "text": "第二问",
+      "startMs": 317040,
+      "endMs": 317900,
+      "fromFrame": 9511,
+      "toFrame": 9537
+    },
+    {
+      "index": 129,
+      "text": "历史问题",
+      "startMs": 318480,
+      "endMs": 319440,
+      "fromFrame": 9554,
+      "toFrame": 9583
+    },
+    {
+      "index": 130,
+      "text": "只说了逐步解决",
+      "startMs": 319440,
+      "endMs": 321100,
+      "fromFrame": 9583,
+      "toFrame": 9633
+    },
+    {
+      "index": 131,
+      "text": "没有给时间表",
+      "startMs": 321120,
+      "endMs": 322580,
+      "fromFrame": 9634,
+      "toFrame": 9677
+    },
+    {
+      "index": 132,
+      "text": "员工供应商还有已经买了产品的用户",
+      "startMs": 322920,
+      "endMs": 326820,
+      "fromFrame": 9688,
+      "toFrame": 9805
+    },
+    {
+      "index": 133,
+      "text": "分别要等多久",
+      "startMs": 326920,
+      "endMs": 328540,
+      "fromFrame": 9808,
+      "toFrame": 9856
+    },
+    {
+      "index": 134,
+      "text": "第三问",
+      "startMs": 329240,
+      "endMs": 330220,
+      "fromFrame": 9877,
+      "toFrame": 9907
+    },
+    {
+      "index": 135,
+      "text": "完善公司治理",
+      "startMs": 330840,
+      "endMs": 332160,
+      "fromFrame": 9925,
+      "toFrame": 9965
+    },
+    {
+      "index": 136,
+      "text": "具体改什么",
+      "startMs": 332160,
+      "endMs": 333540,
+      "fromFrame": 9965,
+      "toFrame": 10006
+    },
+    {
+      "index": 137,
+      "text": "谁对扩张决策说不",
+      "startMs": 333920,
+      "endMs": 336020,
+      "fromFrame": 10018,
+      "toFrame": 10081
+    },
+    {
+      "index": 138,
+      "text": "这三个问号现在都没有答案",
+      "startMs": 336920,
+      "endMs": 339780,
+      "fromFrame": 10108,
+      "toFrame": 10193
+    },
+    {
+      "index": 139,
+      "text": "因为注资的具体金额持股比例和治理安排",
+      "startMs": 340080,
+      "endMs": 344340,
+      "fromFrame": 10202,
+      "toFrame": 10330
+    },
+    {
+      "index": 140,
+      "text": "双方都还没有披露",
+      "startMs": 344440,
+      "endMs": 346420,
+      "fromFrame": 10333,
+      "toFrame": 10393
+    },
+    {
+      "index": 141,
+      "text": "钱可以从外部借来",
+      "startMs": 347280,
+      "endMs": 349500,
+      "fromFrame": 10418,
+      "toFrame": 10485
+    },
+    {
+      "index": 142,
+      "text": "方向得自己定",
+      "startMs": 349680,
+      "endMs": 351700,
+      "fromFrame": 10490,
+      "toFrame": 10551
+    },
+    {
+      "index": 143,
+      "text": "下一条朋友圈写什么并不重要",
+      "startMs": 352680,
+      "endMs": 355740,
+      "fromFrame": 10580,
+      "toFrame": 10672
+    },
+    {
+      "index": 144,
+      "text": "重要的是恢复生产",
+      "startMs": 356080,
+      "endMs": 358340,
+      "fromFrame": 10682,
+      "toFrame": 10750
+    },
+    {
+      "index": 145,
+      "text": "稳住团队的进度",
+      "startMs": 358400,
+      "endMs": 360140,
+      "fromFrame": 10752,
+      "toFrame": 10804
+    },
+    {
+      "index": 146,
+      "text": "能不能一条条对上",
+      "startMs": 360280,
+      "endMs": 361986,
+      "fromFrame": 10808,
+      "toFrame": 10860
+    }
+  ],
+  "checks": {
+    "srtMatchesTimelineJson": true,
+    "cueCountSrt": 146,
+    "cueCountTimeline": 146,
+    "sentenceCountScript": 50,
+    "allCuesConsumed": true,
+    "zeroOverlap": true,
+    "audioSrtDiffSec": 0.154866213,
+    "audioSrtDiffUnder02": true,
+    "allLinesMatched": true,
+    "minMatchRatio": 0.8718
+  }
+}

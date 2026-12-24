@@ -1,0 +1,67 @@
+sequenceDiagram
+    autonumber
+    participant SCH as Windows任务计划 15:30
+    participant ORC as pipeline/run_episode.py
+    participant PULL as pipeline/pull_close.py
+    participant SENT as pipeline/pull_sentiment.py
+    participant LED as kit/ledger.py
+    participant BRF as kit/build_brief.py
+    participant GEN as kit/generate_script.py
+    participant HUM as 人（校验/导入/确认）
+    participant CAP as pipeline/capture_screenshots.py
+    participant ALN as pipeline/align_srt.py
+    participant PRP as pipeline/build_props.py
+    participant SYN as engines/remotion/scripts/sync_assets.py
+    participant REM as Remotion CLI (recap 模板)
+    participant PACK as kit/publish_pack.py
+    participant QC as pipeline/qc_episode.py
+
+    SCH->>ORC: 15:30 触发 --date auto --stage all
+    ORC->>ORC: 建期目录 episodes/<date>_recap/{data,assets,out}，写 state.json
+    ORC->>PULL: pull_close.py <date>
+    PULL->>PULL: 腾讯qt/akshare + 东财板块/资金流（含盘后口径标注）
+    PULL-->>ORC: data/close_<date>.json（逐项 source + as_of）
+    ORC->>SENT: pull_sentiment.py <date>
+    SENT->>SENT: 雪球 + 东财股吧 CDP 抓取 → 去广告公告重复 → 情绪打标
+    SENT-->>ORC: data/sentiment_<date>.json（top_quotes/emotion_tags/samples）
+    ORC->>LED: pending_receipts(date) + recent(date, N=7)
+    LED-->>ORC: 待回执承诺/钩子 + 近7期去重集
+    ORC->>BRF: build_brief.py <date>
+    BRF-->>ORC: data/brief_<date>.json
+
+    ORC->>GEN: generate_script.py <date>（读 close+brief+sentiment+ledger）
+    GEN->>GEN: 生成稿 + R1–R9 校验（含不点标的、气口、回执/钩子）
+    GEN-->>HUM: assets/script_<date>.md（status=draft，待校验）
+    HUM->>GEN: 人工改稿/确认 → --approve
+    GEN->>LED: commit(本期记录, 核销 receipt_of 旧承诺)
+    LED-->>GEN: ledger.json 原子更新（+ ledger.bak.json）
+    GEN-->>ORC: script_<date>.md（status=approved，唯一源头）
+
+    ORC->>CAP: capture_screenshots.py --out <期>/assets/screenshots
+    CAP-->>ORC: ≥3 张关键数据截图 + broll_<date>.json（句帧号绑定）
+    Note over ORC,HUM: 人工拿 approved 稿去豆包出 wav+srt，导入 <期>/assets/（不固化 TTS）
+    HUM->>ORC: assets/voice.wav + assets/voice.srt 就绪
+    ORC->>ALN: align_srt.py <期目录> --srt --wav
+    ALN->>ALN: 校验句数一致/零重叠/时长差<0.2s
+    alt 校验失败
+        ALN-->>ORC: status=placeholder，禁止写"已对齐"，报错退出
+        ORC-->>HUM: state.json + 明确报错，可 --retry
+    else 校验通过
+        ALN-->>ORC: data/align.json + subs.json + anchors.json（status=aligned）
+    end
+    ORC->>PRP: build_props.py <期目录>（切点取 align 句帧号）
+    PRP-->>ORC: props.json（alignStatus=aligned, sample 0-300）
+    ORC->>SYN: sync_assets.py <期目录> --clean
+    SYN-->>ORC: public/daily-recap/<期>/assets/
+
+    ORC->>REM: render Episode --frames=0-299 → out/sample_10s.mp4
+    REM-->>ORC: 10 秒样片（含字幕与装帧）
+    ORC-->>HUM: 请确认风格（P0-7 闸）
+    HUM->>ORC: out/sample_confirm.json {approved:true}
+    ORC->>REM: render Episode → out/video.mp4（1080×1920/30fps/H.264）
+    ORC->>REM: render RecapCover --scale=2 → out/cover.png（2160×3840）
+    ORC->>PACK: publish_pack.py（稿 + 令牌 → title/body/tag.txt）
+    PACK-->>ORC: 5 项交付物齐
+    ORC->>QC: qc_episode.py <期目录>（ffprobe + 抽帧拼版 + 合规自检）
+    QC-->>ORC: out/qc_report.md（含逐条硬约束结果）
+    ORC-->>HUM: state.json status=done + 5 项交付物路径

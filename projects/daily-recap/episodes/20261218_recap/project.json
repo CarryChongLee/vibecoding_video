@@ -1,0 +1,24 @@
+{
+  "slug": "recap_1218",
+  "lang": "zh",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "gap": 0.0,
+  "order": [
+    "hook",
+    "open",
+    "itch",
+    "result",
+    "twist",
+    "comments",
+    "weekend",
+    "numbers",
+    "cta"
+  ],
+  "theme": "素白",
+  "progress": true,
+  "provider": "external",
+  "voice": "user-recording",
+  "rate": ""
+}

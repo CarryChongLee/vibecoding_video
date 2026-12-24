@@ -1,11 +1,11 @@
-# 【build_video.py】把 SRT 字幕 + 音频 + B-roll 装配成 HyperFrames index.html（每期工程在 episodes/<期>/hf）。
+# 【build_video.py】把 SRT 字幕 + 音频 + B-roll 装配成 HyperFrames index.html（每期工程在 projects/daily-recap/episodes/<期>/hf）。
 """用法：
-  python pipeline/build_video.py --date 20261218 [--project episodes/20261218_recap/hf]
+  python pipeline/build_video.py --date 20261218 [--project projects/daily-recap/episodes/20261218_recap/hf]
   python pipeline/build_video.py --date 20261218 --force      # 绕过防旧稿/时长拦截（醒目警告）
 
 规则：字幕逐句跟 SRT 时间；B-roll 只在句1和句末；深色底/红涨绿跌/克制动画。
-- --date 必须显式传入，不默认取今天；--project 缺省 = episodes/<date>_recap/hf
-- 目标目录不存在则从 engines/template 初始化；目标位于 engines/ 之下则拒绝运行
+- --date 必须显式传入，不默认取今天；--project 缺省 = projects/daily-recap/episodes/<date>_recap/hf
+- 目标目录不存在则从 engines/hyperframes 初始化；目标位于 engines/ 之下则拒绝运行（旧线专用）
 - 缺 assets/subs.json、assets/voice.wav、assets/breadth_crop.png 时报错并指出缺哪个
 - 防旧稿：本期 hf/assets/subs.json、voice.wav 与上一期 recap 任一哈希相同即中止（--force 可绕）
 - 时长校验：voice.wav 时长 vs subs 最后一条结束时间，容差 --tol（默认 1 秒）
@@ -25,7 +25,7 @@ from config.brand import BRAND
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", required=True, help="YYYYMMDD（必须显式）")
-    ap.add_argument("--project", default=None, help="工程目录（默认 episodes/<date>_recap/hf）")
+    ap.add_argument("--project", default=None, help="工程目录（默认 projects/daily-recap/episodes/<date>_recap/hf）")
     ap.add_argument("--tol", type=float, default=1.0, help="wav 时长与 subs 末条的容差秒（默认 1.0）")
     ap.add_argument("--force", action="store_true", help="绕过防旧稿与时长拦截")
     args = ap.parse_args()

@@ -1,9 +1,13 @@
 # 频道 VI 设计规范 · 十套主题库（v2.2）
 
+> **★ 令牌唯一来源是 `shared/vi/themes.json`，本文件只是给人看的规范说明（规则、气质、来源）。**
+> 任何色值/字体/安全区以 `shared/vi/themes.json` 为准；改令牌只改 JSON 再跑 `python shared/vi/gen_tokens.py`。
+> Python 侧读 `pipeline/config/vi.py`，Remotion 侧读 `shared/vi/tokens.ts`，两侧都只读 JSON，不读本文件。
+
 > 来源：`短视频频道 VI 手册` 2026-12-18 更新版（4 套）+ `短视频频道 VI 手册 v2.html`（D–I 六套完整令牌，已逐项核对原文）。
 > **十套全部保留**：9 套 ready 可渲染；G 极光为 skeleton（原文缺次要色 + 双强调色未裁决），不可直接渲染。
 > 同一频道同时只生效一套；后期不同频道各选一套，不混用、不互相借色。
-> 令牌唯一来源：`pipeline/config/vi.py`（`THEMES` 十键，`VI_THEME` 切换）。
+> 令牌唯一来源：`shared/vi/themes.json`（`pipeline/config/vi.py` 只是 Python 侧读取器，`VI_THEME` 切换）。
 
 ## 1. 四套可渲染主题
 
@@ -95,4 +99,6 @@
 | `pipeline/config/vi.py` | 十主题令牌（9 ready + 1 skeleton）+ 安全区 + 通用节奏规则 |
 | `docs/vi/README.md` | 本文件（规范） |
 | `docs/vi/board.html` | 基础·琥珀黄 的可视化看板（8 组件 + 安全区 + 动效） |
-| `engines/template/assets/vi.css` | 默认主题的 `:root` 快照，供手写 HyperFrames 工程引用 |
+| `engines/hyperframes/assets/vi.css` | 默认主题的 `:root` 快照，供手写 HyperFrames 工程引用（旧线） |
+| `shared/vi/themes.json` | **令牌唯一来源**：10 套主题，Python/TS 都只读它 |
+| `shared/vi/tokens.ts` | Remotion 工程 import 的 TS 令牌（由 `gen_tokens.py` 生成） |

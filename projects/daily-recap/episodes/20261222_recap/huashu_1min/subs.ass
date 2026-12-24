@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,60,60,110,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.64,0:00:02.80,Default,,0,0,0,,我 chovy，今儿一下午都在开会，
+Dialogue: 0,0:00:03.04,0:00:04.30,Default,,0,0,0,,都没得时间盯盘。
+Dialogue: 0,0:00:04.84,0:00:06.41,Default,,0,0,0,,刷了下昨天那条视频，
+Dialogue: 0,0:00:06.54,0:00:08.39,Default,,0,0,0,,好多家人们跑底下笑话我。
+Dialogue: 0,0:00:08.95,0:00:11.33,Default,,0,0,0,,今儿冬至，先开开心心过节哈，
+Dialogue: 0,0:00:11.55,0:00:13.42,Default,,0,0,0,,大家今天吃的是饺子还是汤圆，
+Dialogue: 0,0:00:13.57,0:00:14.45,Default,,0,0,0,,评论区打出来。
+Dialogue: 0,0:00:15.11,0:00:16.53,Default,,0,0,0,,不过账还是得记一笔。
+Dialogue: 0,0:00:16.100,0:00:18.87,Default,,0,0,0,,昨天我说看两件事：
+Dialogue: 0,0:00:18.87,0:00:19.89,Default,,0,0,0,,十日线能不能站上，
+Dialogue: 0,0:00:20.07,0:00:21.30,Default,,0,0,0,,量能不能续上。
+Dialogue: 0,0:00:21.75,0:00:24.14,Default,,0,0,0,,今天答案来了——量续上了，
+Dialogue: 0,0:00:24.37,0:00:25.51,Default,,0,0,0,,方向是往下。
+Dialogue: 0,0:00:26.23,0:00:27.85,Default,,0,0,0,,上证收3603，
+Dialogue: 0,0:00:27.99,0:00:29.23,Default,,0,0,0,,跌0.58%；
+Dialogue: 0,0:00:29.50,0:00:31.07,Default,,0,0,0,,创业板跌3.4%，
+Dialogue: 0,0:00:31.25,0:00:33.38,Default,,0,0,0,,科创50跌3.73%。
+Dialogue: 0,0:00:33.74,0:00:35.49,Default,,0,0,0,,涨的只剩1048家，
+Dialogue: 0,0:00:35.62,0:00:37.08,Default,,0,0,0,,跌的4078家。
+Dialogue: 0,0:00:37.60,0:00:38.70,Default,,0,0,0,,昨天涨停那批，
+Dialogue: 0,0:00:38.81,0:00:40.54,Default,,0,0,0,,今天平均亏1.6个点，
+Dialogue: 0,0:00:40.81,0:00:42.17,Default,,0,0,0,,胜率42%。
+Dialogue: 0,0:00:43.26,0:00:44.31,Default,,0,0,0,,位置上也简单。
+Dialogue: 0,0:00:44.76,0:00:46.21,Default,,0,0,0,,五日线3617、
+Dialogue: 0,0:00:46.30,0:00:47.64,Default,,0,0,0,,十日线3626、
+Dialogue: 0,0:00:47.84,0:00:49.44,Default,,0,0,0,,二十日线3617，
+Dialogue: 0,0:00:49.65,0:00:50.36,Default,,0,0,0,,全丢了。
+Dialogue: 0,0:00:51.12,0:00:55.11,Default,,0,0,0,,昨天我还说那个坎摸到了没过去——今天不是没过去，
+Dialogue: 0,0:00:55.44,0:00:56.46,Default,,0,0,0,,是退回来了。
+Dialogue: 0,0:00:57.34,0:00:58.81,Default,,0,0,0,,成交1.43万亿，
+Dialogue: 0,0:00:59.06,0:01:00.99,Default,,0,0,0,,比昨天多。量来了，
+Dialogue: 0,0:01:01.13,0:01:02.27,Default,,0,0,0,,可价格没接住。

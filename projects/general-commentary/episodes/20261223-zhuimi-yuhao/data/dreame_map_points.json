@@ -1,0 +1,142 @@
+{
+  "schema": "koubo.map-points/1",
+  "claim": {
+    "text": "覆盖 120 多个国家",
+    "sourceId": "S3",
+    "note": "京东声明援引第三方数据"
+  },
+  "disclaimer": "公开资料点名的重点市场示意（非 120 国完整名单）",
+  "points": [
+    {
+      "iso3": "CHN",
+      "nameZh": "中国",
+      "name": "China",
+      "lon": 104.0,
+      "lat": 35.0,
+      "x": 788.9,
+      "y": 152.8,
+      "evidence": "官网 About 与华商网报道均点名中国，商城发展历程亦列中国为重点覆盖市场",
+      "sourceIdx": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "iso3": "USA",
+      "nameZh": "美国",
+      "name": "United States of America",
+      "lon": -98.0,
+      "lat": 39.0,
+      "x": 227.8,
+      "y": 141.7,
+      "evidence": "四份公开资料均点名美国，介绍页称在当地设海外分公司或办事处",
+      "sourceIdx": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "iso3": "DEU",
+      "nameZh": "德国",
+      "name": "Germany",
+      "lon": 10.4,
+      "lat": 51.2,
+      "x": 528.9,
+      "y": 107.8,
+      "evidence": "官网与报道点名德国，介绍页称设海外分公司或办事处",
+      "sourceIdx": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "iso3": "FRA",
+      "nameZh": "法国",
+      "name": "France",
+      "lon": 2.2,
+      "lat": 46.6,
+      "x": 506.1,
+      "y": 120.6,
+      "evidence": "官网 About 与华商网点名法国，商城发展历程称 2025 年将在法国开设销售和服务中心",
+      "sourceIdx": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "iso3": "KOR",
+      "nameZh": "韩国",
+      "name": "South Korea",
+      "lon": 127.8,
+      "lat": 36.5,
+      "x": 855.0,
+      "y": 148.6,
+      "evidence": "官网与报道点名韩国，介绍页称设海外分公司或办事处",
+      "sourceIdx": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "iso3": "JPN",
+      "nameZh": "日本",
+      "name": "Japan",
+      "lon": 138.3,
+      "lat": 36.2,
+      "x": 884.2,
+      "y": 149.4,
+      "evidence": "商城发展历程列日本为覆盖市场，介绍页称在当地设海外分公司或办事处",
+      "sourceIdx": [
+        1,
+        3
+      ]
+    },
+    {
+      "iso3": "ESP",
+      "nameZh": "西班牙",
+      "name": "Spain",
+      "lon": -3.7,
+      "lat": 40.4,
+      "x": 489.7,
+      "y": 137.8,
+      "evidence": "商城发展历程称 2025 年将在西班牙开设全新销售和服务中心",
+      "sourceIdx": [
+        1
+      ]
+    },
+    {
+      "iso3": "AUS",
+      "nameZh": "澳大利亚",
+      "name": "Australia",
+      "lon": 134.0,
+      "lat": -25.0,
+      "x": 872.2,
+      "y": 319.4,
+      "evidence": "商城发展历程称 2025 年将在澳大利亚开设全新销售和服务中心",
+      "sourceIdx": [
+        1
+      ]
+    },
+    {
+      "iso3": "IND",
+      "nameZh": "印度",
+      "name": "India",
+      "lon": 79.0,
+      "lat": 22.0,
+      "x": 719.4,
+      "y": 188.9,
+      "evidence": "商城发展历程称 2023 年进驻印度等新兴市场",
+      "sourceIdx": [
+        1
+      ]
+    }
+  ]
+}

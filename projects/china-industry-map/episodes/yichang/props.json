@@ -1,0 +1,3005 @@
+{
+  "template": "map",
+  "theme": "paper",
+  "brand": "一城一产",
+  "date": "yichang",
+  "audioSrc": "china-industry-map/yichang/assets/voice.wav",
+  "emphasisSrc": "china-industry-map/yichang/data/emphasis.json",
+  "captions": [
+    {
+      "text": "很多人以为",
+      "startMs": 0,
+      "endMs": 1567,
+      "fromFrame": 0,
+      "toFrame": 47
+    },
+    {
+      "text": "一座城市的厉害产业链",
+      "startMs": 1567,
+      "endMs": 3467,
+      "fromFrame": 47,
+      "toFrame": 104
+    },
+    {
+      "text": "全靠顶层规划",
+      "startMs": 3467,
+      "endMs": 5100,
+      "fromFrame": 104,
+      "toFrame": 154
+    },
+    {
+      "text": "靠疯狂招商引资砸出来",
+      "startMs": 5133,
+      "endMs": 7300,
+      "fromFrame": 154,
+      "toFrame": 224
+    },
+    {
+      "text": "但宜昌的故事",
+      "startMs": 7467,
+      "endMs": 8833,
+      "fromFrame": 224,
+      "toFrame": 265
+    },
+    {
+      "text": "会彻底刷新你的认知",
+      "startMs": 8833,
+      "endMs": 10833,
+      "fromFrame": 265,
+      "toFrame": 332
+    },
+    {
+      "text": "高端产业",
+      "startMs": 11067,
+      "endMs": 12233,
+      "fromFrame": 332,
+      "toFrame": 367
+    },
+    {
+      "text": "根本不是凭空长出来的",
+      "startMs": 12233,
+      "endMs": 14433,
+      "fromFrame": 367,
+      "toFrame": 438
+    },
+    {
+      "text": "欢迎来到一城一产",
+      "startMs": 14600,
+      "endMs": 16167,
+      "fromFrame": 438,
+      "toFrame": 487
+    },
+    {
+      "text": "今天我们拆解宜昌",
+      "startMs": 16233,
+      "endMs": 18267,
+      "fromFrame": 487,
+      "toFrame": 559
+    },
+    {
+      "text": "大家看到",
+      "startMs": 18633,
+      "endMs": 19233,
+      "fromFrame": 559,
+      "toFrame": 577
+    },
+    {
+      "text": "今天的宜昌",
+      "startMs": 19233,
+      "endMs": 20333,
+      "fromFrame": 577,
+      "toFrame": 613
+    },
+    {
+      "text": "手握全国顶尖的新能源电池产业链",
+      "startMs": 20433,
+      "endMs": 23333,
+      "fromFrame": 613,
+      "toFrame": 709
+    },
+    {
+      "text": "坐拥三峡的海量水电",
+      "startMs": 23633,
+      "endMs": 25700,
+      "fromFrame": 709,
+      "toFrame": 775
+    },
+    {
+      "text": "很多人觉得这是资源得天独厚",
+      "startMs": 25833,
+      "endMs": 28767,
+      "fromFrame": 775,
+      "toFrame": 863
+    },
+    {
+      "text": "顺势发展而已",
+      "startMs": 28767,
+      "endMs": 30100,
+      "fromFrame": 863,
+      "toFrame": 911
+    },
+    {
+      "text": "真相远没有这么简单",
+      "startMs": 30367,
+      "endMs": 32500,
+      "fromFrame": 911,
+      "toFrame": 989
+    },
+    {
+      "text": "它不是设计出来的完美蓝图",
+      "startMs": 32967,
+      "endMs": 35133,
+      "fromFrame": 989,
+      "toFrame": 1056
+    },
+    {
+      "text": "而是四层力量层层挤压叠加出来的结果",
+      "startMs": 35200,
+      "endMs": 39033,
+      "fromFrame": 1056,
+      "toFrame": 1180
+    },
+    {
+      "text": "国家战略打底现实难题倒逼生态红线硬约束",
+      "startMs": 39333,
+      "endMs": 43667,
+      "fromFrame": 1180,
+      "toFrame": 1310
+    },
+    {
+      "text": "再加上技术迭代",
+      "startMs": 43667,
+      "endMs": 45367,
+      "fromFrame": 1310,
+      "toFrame": 1366
+    },
+    {
+      "text": "贯穿整个故事",
+      "startMs": 45533,
+      "endMs": 46833,
+      "fromFrame": 1366,
+      "toFrame": 1405
+    },
+    {
+      "text": "有一个核心逻辑非常有意思当一座城市手里攥着用不完的电",
+      "startMs": 46833,
+      "endMs": 52700,
+      "fromFrame": 1405,
+      "toFrame": 1588
+    },
+    {
+      "text": "怎么不把电白白送走",
+      "startMs": 52933,
+      "endMs": 55033,
+      "fromFrame": 1588,
+      "toFrame": 1652
+    },
+    {
+      "text": "就地变成能赚钱能流通的高价值产品",
+      "startMs": 55067,
+      "endMs": 58733,
+      "fromFrame": 1652,
+      "toFrame": 1798
+    },
+    {
+      "text": "一九四九年的宜昌",
+      "startMs": 59933,
+      "endMs": 61433,
+      "fromFrame": 1798,
+      "toFrame": 1843
+    },
+    {
+      "text": "根本不是什么工业重镇",
+      "startMs": 61433,
+      "endMs": 63367,
+      "fromFrame": 1843,
+      "toFrame": 1910
+    },
+    {
+      "text": "它就只是长江边上一座商贸小城",
+      "startMs": 63667,
+      "endMs": 66767,
+      "fromFrame": 1910,
+      "toFrame": 2018
+    },
+    {
+      "text": "建成区仅仅两平方公里",
+      "startMs": 67267,
+      "endMs": 69467,
+      "fromFrame": 2018,
+      "toFrame": 2084
+    },
+    {
+      "text": "人口七万四千",
+      "startMs": 69467,
+      "endMs": 71167,
+      "fromFrame": 2084,
+      "toFrame": 2140
+    },
+    {
+      "text": "工业几乎一片空白",
+      "startMs": 71333,
+      "endMs": 73333,
+      "fromFrame": 2140,
+      "toFrame": 2213
+    },
+    {
+      "text": "手里握着水",
+      "startMs": 73767,
+      "endMs": 74867,
+      "fromFrame": 2213,
+      "toFrame": 2246
+    },
+    {
+      "text": "握着磷矿",
+      "startMs": 74867,
+      "endMs": 75933,
+      "fromFrame": 2246,
+      "toFrame": 2284
+    },
+    {
+      "text": "但是资源躺在山里江边",
+      "startMs": 76133,
+      "endMs": 78467,
+      "fromFrame": 2284,
+      "toFrame": 2356
+    },
+    {
+      "text": "变不成钱",
+      "startMs": 78533,
+      "endMs": 79700,
+      "fromFrame": 2356,
+      "toFrame": 2394
+    },
+    {
+      "text": "更变不成产业",
+      "startMs": 79800,
+      "endMs": 81300,
+      "fromFrame": 2394,
+      "toFrame": 2466
+    },
+    {
+      "text": "建国初期",
+      "startMs": 82200,
+      "endMs": 83233,
+      "fromFrame": 2466,
+      "toFrame": 2497
+    },
+    {
+      "text": "宜昌先补最基础的短板",
+      "startMs": 83233,
+      "endMs": 85433,
+      "fromFrame": 2497,
+      "toFrame": 2570
+    },
+    {
+      "text": "修第一条水泥路",
+      "startMs": 85667,
+      "endMs": 87167,
+      "fromFrame": 2570,
+      "toFrame": 2615
+    },
+    {
+      "text": "建第一座自来水厂",
+      "startMs": 87167,
+      "endMs": 88833,
+      "fromFrame": 2615,
+      "toFrame": 2678
+    },
+    {
+      "text": "一九五一年",
+      "startMs": 89267,
+      "endMs": 90267,
+      "fromFrame": 2678,
+      "toFrame": 2708
+    },
+    {
+      "text": "宜都红茶厂建成投产",
+      "startMs": 90267,
+      "endMs": 92267,
+      "fromFrame": 2708,
+      "toFrame": 2768
+    },
+    {
+      "text": "成为当地重要轻工企业",
+      "startMs": 92267,
+      "endMs": 94367,
+      "fromFrame": 2768,
+      "toFrame": 2846
+    },
+    {
+      "text": "到一九五四年",
+      "startMs": 94867,
+      "endMs": 96267,
+      "fromFrame": 2846,
+      "toFrame": 2888
+    },
+    {
+      "text": "西坝岛上化工厂造纸厂船厂磷肥厂陆续落地",
+      "startMs": 96267,
+      "endMs": 101267,
+      "fromFrame": 2888,
+      "toFrame": 3047
+    },
+    {
+      "text": "磷矿资源早早被人看见了",
+      "startMs": 101567,
+      "endMs": 104433,
+      "fromFrame": 3047,
+      "toFrame": 3168
+    },
+    {
+      "text": "真正改写宜昌命运的",
+      "startMs": 105600,
+      "endMs": 107667,
+      "fromFrame": 3168,
+      "toFrame": 3232
+    },
+    {
+      "text": "是六十年代中期的三线建设",
+      "startMs": 107733,
+      "endMs": 110333,
+      "fromFrame": 3232,
+      "toFrame": 3325
+    },
+    {
+      "text": "一大批国字号军工企业陆续内迁落地",
+      "startMs": 110833,
+      "endMs": 114700,
+      "fromFrame": 3325,
+      "toFrame": 3456
+    },
+    {
+      "text": "403厂",
+      "startMs": 115200,
+      "endMs": 116367,
+      "fromFrame": 3456,
+      "toFrame": 3494
+    },
+    {
+      "text": "由大连船厂骨干援建066基地",
+      "startMs": 116467,
+      "endMs": 120300,
+      "fromFrame": 3494,
+      "toFrame": 3618
+    },
+    {
+      "text": "两万多名建设者奔赴而来",
+      "startMs": 120600,
+      "endMs": 123300,
+      "fromFrame": 3618,
+      "toFrame": 3718
+    },
+    {
+      "text": "这套工业骨架一立住",
+      "startMs": 123933,
+      "endMs": 125867,
+      "fromFrame": 3718,
+      "toFrame": 3782
+    },
+    {
+      "text": "后面才有一切",
+      "startMs": 126067,
+      "endMs": 127967,
+      "fromFrame": 3782,
+      "toFrame": 3871
+    },
+    {
+      "text": "七十年代初",
+      "startMs": 129033,
+      "endMs": 130300,
+      "fromFrame": 3871,
+      "toFrame": 3911
+    },
+    {
+      "text": "八一钢厂宜棉厂树脂厂接连落地",
+      "startMs": 130367,
+      "endMs": 134467,
+      "fromFrame": 3911,
+      "toFrame": 4040
+    },
+    {
+      "text": "伍家岗集中了全市七成工业企业",
+      "startMs": 134667,
+      "endMs": 137867,
+      "fromFrame": 4040,
+      "toFrame": 4152
+    },
+    {
+      "text": "一九七一年",
+      "startMs": 138400,
+      "endMs": 139467,
+      "fromFrame": 4152,
+      "toFrame": 4184
+    },
+    {
+      "text": "枝城长江大桥通车",
+      "startMs": 139467,
+      "endMs": 141533,
+      "fromFrame": 4184,
+      "toFrame": 4250
+    },
+    {
+      "text": "宜昌终于接入全国铁路网",
+      "startMs": 141667,
+      "endMs": 144467,
+      "fromFrame": 4250,
+      "toFrame": 4357
+    },
+    {
+      "text": "当地档案馆有一句很中肯的结论三线内迁",
+      "startMs": 145233,
+      "endMs": 149900,
+      "fromFrame": 4357,
+      "toFrame": 4501
+    },
+    {
+      "text": "才是宜昌工业化真正的起点",
+      "startMs": 150033,
+      "endMs": 152933,
+      "fromFrame": 4501,
+      "toFrame": 4634
+    },
+    {
+      "text": "没有这一套骨架",
+      "startMs": 154467,
+      "endMs": 156067,
+      "fromFrame": 4634,
+      "toFrame": 4687
+    },
+    {
+      "text": "哪怕你手握再多水电再多磷矿",
+      "startMs": 156233,
+      "endMs": 159467,
+      "fromFrame": 4687,
+      "toFrame": 4794
+    },
+    {
+      "text": "也没有地方承接",
+      "startMs": 159800,
+      "endMs": 161633,
+      "fromFrame": 4794,
+      "toFrame": 4873
+    },
+    {
+      "text": "骨架搭完",
+      "startMs": 162433,
+      "endMs": 163500,
+      "fromFrame": 4873,
+      "toFrame": 4907
+    },
+    {
+      "text": "水电登场",
+      "startMs": 163567,
+      "endMs": 164767,
+      "fromFrame": 4907,
+      "toFrame": 4963
+    },
+    {
+      "text": "一九七零年",
+      "startMs": 165433,
+      "endMs": 166400,
+      "fromFrame": 4963,
+      "toFrame": 4992
+    },
+    {
+      "text": "葛洲坝开工",
+      "startMs": 166400,
+      "endMs": 167700,
+      "fromFrame": 4992,
+      "toFrame": 5036
+    },
+    {
+      "text": "它既要承担三线配套能源",
+      "startMs": 167867,
+      "endMs": 170333,
+      "fromFrame": 5036,
+      "toFrame": 5113
+    },
+    {
+      "text": "也要为未来的三峡工程做实战演练",
+      "startMs": 170433,
+      "endMs": 173700,
+      "fromFrame": 5113,
+      "toFrame": 5228
+    },
+    {
+      "text": "等到三峡建成",
+      "startMs": 174267,
+      "endMs": 175700,
+      "fromFrame": 5228,
+      "toFrame": 5274
+    },
+    {
+      "text": "宜昌水电之都的名号就此坐稳",
+      "startMs": 175800,
+      "endMs": 178933,
+      "fromFrame": 5274,
+      "toFrame": 5396
+    },
+    {
+      "text": "但绝大多数人不知道",
+      "startMs": 179867,
+      "endMs": 181567,
+      "fromFrame": 5396,
+      "toFrame": 5453
+    },
+    {
+      "text": "今天新能源产业最重要的伏笔",
+      "startMs": 181767,
+      "endMs": 184833,
+      "fromFrame": 5453,
+      "toFrame": 5545
+    },
+    {
+      "text": "来自兴山县一个非常窘迫的现实难题",
+      "startMs": 184833,
+      "endMs": 188733,
+      "fromFrame": 5545,
+      "toFrame": 5684
+    },
+    {
+      "text": "当年兴山修起一大批小水电",
+      "startMs": 189467,
+      "endMs": 192433,
+      "fromFrame": 5684,
+      "toFrame": 5780
+    },
+    {
+      "text": "本地电多到用不完",
+      "startMs": 192667,
+      "endMs": 194633,
+      "fromFrame": 5780,
+      "toFrame": 5851
+    },
+    {
+      "text": "可输电通道跟不上",
+      "startMs": 195033,
+      "endMs": 196867,
+      "fromFrame": 5851,
+      "toFrame": 5911
+    },
+    {
+      "text": "电送不出去",
+      "startMs": 197033,
+      "endMs": 198333,
+      "fromFrame": 5911,
+      "toFrame": 5953
+    },
+    {
+      "text": "窝在本地消耗不掉",
+      "startMs": 198433,
+      "endMs": 200333,
+      "fromFrame": 5953,
+      "toFrame": 6041
+    },
+    {
+      "text": "那时候根本没有什么宏大的磷化工顶层设计",
+      "startMs": 201367,
+      "endMs": 205567,
+      "fromFrame": 6041,
+      "toFrame": 6176
+    },
+    {
+      "text": "地方要解决的就一件事怎么消化掉富余的电",
+      "startMs": 205867,
+      "endMs": 210533,
+      "fromFrame": 6176,
+      "toFrame": 6334
+    },
+    {
+      "text": "于是他们盯上高耗能的黄磷产业",
+      "startMs": 211133,
+      "endMs": 214267,
+      "fromFrame": 6334,
+      "toFrame": 6451
+    },
+    {
+      "text": "一九八四年",
+      "startMs": 215033,
+      "endMs": 216233,
+      "fromFrame": 6451,
+      "toFrame": 6487
+    },
+    {
+      "text": "香溪河畔",
+      "startMs": 216233,
+      "endMs": 217367,
+      "fromFrame": 6487,
+      "toFrame": 6529
+    },
+    {
+      "text": "兴山县化工总厂成立",
+      "startMs": 217633,
+      "endMs": 219833,
+      "fromFrame": 6529,
+      "toFrame": 6600
+    },
+    {
+      "text": "这就是后来兴发集团的前身",
+      "startMs": 220000,
+      "endMs": 222733,
+      "fromFrame": 6600,
+      "toFrame": 6706
+    },
+    {
+      "text": "后来全国闻名的矿电化一体化模式",
+      "startMs": 223533,
+      "endMs": 226967,
+      "fromFrame": 6706,
+      "toFrame": 6812
+    },
+    {
+      "text": "源头就来自这个",
+      "startMs": 227067,
+      "endMs": 228467,
+      "fromFrame": 6812,
+      "toFrame": 6854
+    },
+    {
+      "text": "被逼出来的解题",
+      "startMs": 228467,
+      "endMs": 230133,
+      "fromFrame": 6854,
+      "toFrame": 6929
+    },
+    {
+      "text": "很多地方的王牌产业",
+      "startMs": 230967,
+      "endMs": 232933,
+      "fromFrame": 6929,
+      "toFrame": 6991
+    },
+    {
+      "text": "起点未必是精心谋划的宏图",
+      "startMs": 233033,
+      "endMs": 236033,
+      "fromFrame": 6991,
+      "toFrame": 7093
+    },
+    {
+      "text": "只是当地人就地解决眼前的麻烦",
+      "startMs": 236433,
+      "endMs": 239533,
+      "fromFrame": 7093,
+      "toFrame": 7208
+    },
+    {
+      "text": "靠着磷矿加上廉价电力",
+      "startMs": 240267,
+      "endMs": 242900,
+      "fromFrame": 7208,
+      "toFrame": 7291
+    },
+    {
+      "text": "宜昌化工一路做大",
+      "startMs": 243033,
+      "endMs": 245133,
+      "fromFrame": 7291,
+      "toFrame": 7366
+    },
+    {
+      "text": "巅峰时期",
+      "startMs": 245533,
+      "endMs": 246633,
+      "fromFrame": 7366,
+      "toFrame": 7400
+    },
+    {
+      "text": "化工贡献了全市三分之一的GDP",
+      "startMs": 246667,
+      "endMs": 249700,
+      "fromFrame": 7400,
+      "toFrame": 7510
+    },
+    {
+      "text": "可这种靠卖基础原料的模式",
+      "startMs": 250333,
+      "endMs": 252933,
+      "fromFrame": 7510,
+      "toFrame": 7588
+    },
+    {
+      "text": "很快撞上了硬杠杠",
+      "startMs": 252933,
+      "endMs": 254867,
+      "fromFrame": 7588,
+      "toFrame": 7652
+    },
+    {
+      "text": "长江大保护政策明确",
+      "startMs": 255067,
+      "endMs": 258267,
+      "fromFrame": 7652,
+      "toFrame": 7748
+    },
+    {
+      "text": "沿江一公里",
+      "startMs": 258267,
+      "endMs": 259567,
+      "fromFrame": 7748,
+      "toFrame": 7787
+    },
+    {
+      "text": "化工企业必须",
+      "startMs": 259567,
+      "endMs": 261133,
+      "fromFrame": 7787,
+      "toFrame": 7834
+    },
+    {
+      "text": "清零二零一七年",
+      "startMs": 261133,
+      "endMs": 263933,
+      "fromFrame": 7834,
+      "toFrame": 7918
+    },
+    {
+      "text": "宜昌GDP增速直接踩刹车",
+      "startMs": 263933,
+      "endMs": 267067,
+      "fromFrame": 7918,
+      "toFrame": 8027
+    },
+    {
+      "text": "阵痛来了",
+      "startMs": 267567,
+      "endMs": 268867,
+      "fromFrame": 8027,
+      "toFrame": 8104
+    },
+    {
+      "text": "兴发主动拆掉临江三十二套生产装置",
+      "startMs": 270133,
+      "endMs": 273533,
+      "fromFrame": 8104,
+      "toFrame": 8208
+    },
+    {
+      "text": "涉及十三点五八亿的资产向后退让",
+      "startMs": 273600,
+      "endMs": 277033,
+      "fromFrame": 8208,
+      "toFrame": 8311
+    },
+    {
+      "text": "九百米长江岸线做生态复绿",
+      "startMs": 277033,
+      "endMs": 280267,
+      "fromFrame": 8311,
+      "toFrame": 8441
+    },
+    {
+      "text": "整整八年时间",
+      "startMs": 281367,
+      "endMs": 282833,
+      "fromFrame": 8441,
+      "toFrame": 8489
+    },
+    {
+      "text": "到二零二五年六月",
+      "startMs": 282967,
+      "endMs": 284767,
+      "fromFrame": 8489,
+      "toFrame": 8550
+    },
+    {
+      "text": "全市一百三十四家沿江化工企业关改搬转全部完成收官",
+      "startMs": 285000,
+      "endMs": 290900,
+      "fromFrame": 8550,
+      "toFrame": 8746
+    },
+    {
+      "text": "一场刮骨疗伤",
+      "startMs": 291533,
+      "endMs": 293333,
+      "fromFrame": 8746,
+      "toFrame": 8803
+    },
+    {
+      "text": "换来了产业底层逻辑的彻底改写",
+      "startMs": 293433,
+      "endMs": 296767,
+      "fromFrame": 8803,
+      "toFrame": 8928
+    },
+    {
+      "text": "全市精细化工占比从百分之十八点六提升到百分之四十七点八",
+      "startMs": 297600,
+      "endMs": 303333,
+      "fromFrame": 8928,
+      "toFrame": 9126
+    },
+    {
+      "text": "同样一吨磷矿石",
+      "startMs": 304200,
+      "endMs": 305933,
+      "fromFrame": 9126,
+      "toFrame": 9181
+    },
+    {
+      "text": "如果你做成普通基础原料",
+      "startMs": 306033,
+      "endMs": 308533,
+      "fromFrame": 9181,
+      "toFrame": 9257
+    },
+    {
+      "text": "只能按吨卖",
+      "startMs": 308567,
+      "endMs": 309867,
+      "fromFrame": 9257,
+      "toFrame": 9307
+    },
+    {
+      "text": "可提纯到电子级磷酸黑磷材料",
+      "startMs": 310233,
+      "endMs": 313767,
+      "fromFrame": 9307,
+      "toFrame": 9419
+    },
+    {
+      "text": "价值直接跳到按克来算",
+      "startMs": 313967,
+      "endMs": 316833,
+      "fromFrame": 9419,
+      "toFrame": 9538
+    },
+    {
+      "text": "长江的生态约束",
+      "startMs": 317933,
+      "endMs": 319667,
+      "fromFrame": 9538,
+      "toFrame": 9590
+    },
+    {
+      "text": "逼着宜昌重新给手里的磷矿定价",
+      "startMs": 319667,
+      "endMs": 322933,
+      "fromFrame": 9590,
+      "toFrame": 9695
+    },
+    {
+      "text": "不再简单挖矿石卖原料",
+      "startMs": 323167,
+      "endMs": 325967,
+      "fromFrame": 9695,
+      "toFrame": 9786
+    },
+    {
+      "text": "而是往高附加值材料去冲",
+      "startMs": 326200,
+      "endMs": 328733,
+      "fromFrame": 9786,
+      "toFrame": 9886
+    },
+    {
+      "text": "外部的硬性约束",
+      "startMs": 329533,
+      "endMs": 331167,
+      "fromFrame": 9886,
+      "toFrame": 9938
+    },
+    {
+      "text": "硬生生完成了一次产业换轨",
+      "startMs": 331267,
+      "endMs": 334500,
+      "fromFrame": 9938,
+      "toFrame": 10094
+    },
+    {
+      "text": "磷的价值被重新定义之后",
+      "startMs": 336467,
+      "endMs": 339067,
+      "fromFrame": 10094,
+      "toFrame": 10176
+    },
+    {
+      "text": "承接新能源产业链的条件才算真正成熟",
+      "startMs": 339200,
+      "endMs": 343300,
+      "fromFrame": 10176,
+      "toFrame": 10316
+    },
+    {
+      "text": "邦普远景动力相继落地",
+      "startMs": 343867,
+      "endMs": 346667,
+      "fromFrame": 10316,
+      "toFrame": 10405
+    },
+    {
+      "text": "推进速度快得惊人",
+      "startMs": 346833,
+      "endMs": 349067,
+      "fromFrame": 10405,
+      "toFrame": 10494
+    },
+    {
+      "text": "现在宜昌电池产能突破300GWh",
+      "startMs": 349800,
+      "endMs": 353867,
+      "fromFrame": 10494,
+      "toFrame": 10632
+    },
+    {
+      "text": "全国每四块磷酸铁锂",
+      "startMs": 354400,
+      "endMs": 356967,
+      "fromFrame": 10632,
+      "toFrame": 10710
+    },
+    {
+      "text": "就有一块产自宜昌",
+      "startMs": 357000,
+      "endMs": 359100,
+      "fromFrame": 10710,
+      "toFrame": 10789
+    },
+    {
+      "text": "全国相当一部分退役动力电池",
+      "startMs": 359633,
+      "endMs": 362567,
+      "fromFrame": 10789,
+      "toFrame": 10877
+    },
+    {
+      "text": "在这里完成回收再生",
+      "startMs": 362567,
+      "endMs": 365433,
+      "fromFrame": 10877,
+      "toFrame": 10984
+    },
+    {
+      "text": "从磷矿正极材料再到电池回收",
+      "startMs": 366133,
+      "endMs": 369933,
+      "fromFrame": 10984,
+      "toFrame": 11104
+    },
+    {
+      "text": "完整闭环就此成型",
+      "startMs": 370133,
+      "endMs": 372767,
+      "fromFrame": 11104,
+      "toFrame": 11203
+    },
+    {
+      "text": "故事还没有结束",
+      "startMs": 373433,
+      "endMs": 375567,
+      "fromFrame": 11203,
+      "toFrame": 11287
+    },
+    {
+      "text": "今天宜昌清洁能源装机占比超过百分之九十四",
+      "startMs": 376233,
+      "endMs": 380867,
+      "fromFrame": 11287,
+      "toFrame": 11434
+    },
+    {
+      "text": "巨量的绿电握在手上",
+      "startMs": 381133,
+      "endMs": 383667,
+      "fromFrame": 11434,
+      "toFrame": 11536
+    },
+    {
+      "text": "历史仿佛又来到相似的路口",
+      "startMs": 384533,
+      "endMs": 387633,
+      "fromFrame": 11536,
+      "toFrame": 11650
+    },
+    {
+      "text": "当年兴山发愁电送不出去",
+      "startMs": 388333,
+      "endMs": 391433,
+      "fromFrame": 11650,
+      "toFrame": 11755
+    },
+    {
+      "text": "现在宜昌的思路一脉相承",
+      "startMs": 391833,
+      "endMs": 394433,
+      "fromFrame": 11755,
+      "toFrame": 11833
+    },
+    {
+      "text": "不要单纯向外输送电力",
+      "startMs": 394433,
+      "endMs": 396933,
+      "fromFrame": 11833,
+      "toFrame": 11912
+    },
+    {
+      "text": "而是把电力加工成另一种高附加值产品卖出去",
+      "startMs": 397067,
+      "endMs": 402233,
+      "fromFrame": 11912,
+      "toFrame": 12086
+    },
+    {
+      "text": "它输出的是算力",
+      "startMs": 402867,
+      "endMs": 406733,
+      "fromFrame": 12086,
+      "toFrame": 12215
+    },
+    {
+      "text": "二零二五年",
+      "startMs": 407167,
+      "endMs": 408467,
+      "fromFrame": 12215,
+      "toFrame": 12257
+    },
+    {
+      "text": "宜昌大数据与人工智能产业产值突破千亿",
+      "startMs": 408567,
+      "endMs": 413333,
+      "fromFrame": 12257,
+      "toFrame": 12428
+    },
+    {
+      "text": "所以回过头看完整脉络",
+      "startMs": 414267,
+      "endMs": 416367,
+      "fromFrame": 12428,
+      "toFrame": 12491
+    },
+    {
+      "text": "我们就能读懂这座城市崛起的真相",
+      "startMs": 416367,
+      "endMs": 419133,
+      "fromFrame": 12491,
+      "toFrame": 12589
+    },
+    {
+      "text": "资源禀赋仅仅只是原材料",
+      "startMs": 419633,
+      "endMs": 422167,
+      "fromFrame": 12589,
+      "toFrame": 12674
+    },
+    {
+      "text": "招商引资是地基足够扎实之后接住机遇的一环",
+      "startMs": 422467,
+      "endMs": 426767,
+      "fromFrame": 12674,
+      "toFrame": 12810
+    },
+    {
+      "text": "绝对不是起点",
+      "startMs": 427000,
+      "endMs": 428333,
+      "fromFrame": 12810,
+      "toFrame": 12871
+    },
+    {
+      "text": "国家战略搭起工业骨架",
+      "startMs": 429033,
+      "endMs": 431167,
+      "fromFrame": 12871,
+      "toFrame": 12940
+    },
+    {
+      "text": "现实困境催生特色产业",
+      "startMs": 431333,
+      "endMs": 433667,
+      "fromFrame": 12940,
+      "toFrame": 13019
+    },
+    {
+      "text": "生态红线倒逼价值重构",
+      "startMs": 433967,
+      "endMs": 436267,
+      "fromFrame": 13019,
+      "toFrame": 13094
+    },
+    {
+      "text": "技术进步打开全新赛道",
+      "startMs": 436467,
+      "endMs": 438833,
+      "fromFrame": 13094,
+      "toFrame": 13180
+    },
+    {
+      "text": "江水磷矿这些与生俱来的家底",
+      "startMs": 439333,
+      "endMs": 442267,
+      "fromFrame": 13180,
+      "toFrame": 13270
+    },
+    {
+      "text": "是靠着一轮又一轮现实挤压",
+      "startMs": 442333,
+      "endMs": 444667,
+      "fromFrame": 13270,
+      "toFrame": 13340
+    },
+    {
+      "text": "才一步步变成可以掌握定价权的硬核产业",
+      "startMs": 444667,
+      "endMs": 448300,
+      "fromFrame": 13340,
+      "toFrame": 13470
+    },
+    {
+      "text": "一城一产",
+      "startMs": 449000,
+      "endMs": 450067,
+      "fromFrame": 13470,
+      "toFrame": 13504
+    },
+    {
+      "text": "下一座城市",
+      "startMs": 450133,
+      "endMs": 451167,
+      "fromFrame": 13504,
+      "toFrame": 13535
+    },
+    {
+      "text": "我们继续拆解产业背后不为人知的底层逻辑",
+      "startMs": 451167,
+      "endMs": 455367,
+      "fromFrame": 13535,
+      "toFrame": 13662
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s001",
+      "type": "image",
+      "startMs": 0,
+      "endMs": 1567,
+      "headline": "很多人以为",
+      "visual": "china-industry-map/yichang/assets/sentences/s001.png",
+      "fromFrame": 0,
+      "toFrame": 47
+    },
+    {
+      "id": "s002",
+      "type": "image",
+      "startMs": 1567,
+      "endMs": 3467,
+      "headline": "一座城市的厉害产业链",
+      "visual": "china-industry-map/yichang/assets/sentences/s002.png",
+      "fromFrame": 47,
+      "toFrame": 104
+    },
+    {
+      "id": "s003",
+      "type": "image",
+      "startMs": 3467,
+      "endMs": 5100,
+      "headline": "全靠顶层规划",
+      "visual": "china-industry-map/yichang/assets/sentences/s003.png",
+      "fromFrame": 104,
+      "toFrame": 154
+    },
+    {
+      "id": "s004",
+      "type": "image",
+      "startMs": 5133,
+      "endMs": 7300,
+      "headline": "靠疯狂招商引资砸出来",
+      "visual": "china-industry-map/yichang/assets/sentences/s004.png",
+      "fromFrame": 154,
+      "toFrame": 224
+    },
+    {
+      "id": "s005",
+      "type": "image",
+      "startMs": 7467,
+      "endMs": 8833,
+      "headline": "但宜昌的故事",
+      "visual": "china-industry-map/yichang/assets/sentences/s005.png",
+      "fromFrame": 224,
+      "toFrame": 265
+    },
+    {
+      "id": "s006",
+      "type": "image",
+      "startMs": 8833,
+      "endMs": 10833,
+      "headline": "会彻底刷新你的认知",
+      "visual": "china-industry-map/yichang/assets/sentences/s006.png",
+      "fromFrame": 265,
+      "toFrame": 332
+    },
+    {
+      "id": "s007",
+      "type": "image",
+      "startMs": 11067,
+      "endMs": 12233,
+      "headline": "高端产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s007.png",
+      "fromFrame": 332,
+      "toFrame": 367
+    },
+    {
+      "id": "s008",
+      "type": "image",
+      "startMs": 12233,
+      "endMs": 14433,
+      "headline": "根本不是凭空长出来的",
+      "visual": "china-industry-map/yichang/assets/sentences/s008.png",
+      "fromFrame": 367,
+      "toFrame": 438
+    },
+    {
+      "id": "s009",
+      "type": "image",
+      "startMs": 14600,
+      "endMs": 16167,
+      "headline": "欢迎来到一城一产",
+      "visual": "china-industry-map/yichang/assets/sentences/s009.png",
+      "fromFrame": 438,
+      "toFrame": 487,
+      "lineworkSrc": "china-industry-map/yichang/assets/linework/sentences/s009.json",
+      "emphasisSrc": "china-industry-map/yichang/data/emphasis.json",
+      "motionTier": "heavy"
+    },
+    {
+      "id": "s010",
+      "type": "image",
+      "startMs": 16233,
+      "endMs": 18267,
+      "headline": "今天我们拆解宜昌",
+      "visual": "china-industry-map/yichang/assets/sentences/s010.png",
+      "fromFrame": 487,
+      "toFrame": 559
+    },
+    {
+      "id": "s011",
+      "type": "image",
+      "startMs": 18633,
+      "endMs": 19233,
+      "headline": "大家看到",
+      "visual": "china-industry-map/yichang/assets/sentences/s011.png",
+      "fromFrame": 559,
+      "toFrame": 577
+    },
+    {
+      "id": "s012",
+      "type": "image",
+      "startMs": 19233,
+      "endMs": 20333,
+      "headline": "今天的宜昌",
+      "visual": "china-industry-map/yichang/assets/sentences/s012.png",
+      "fromFrame": 577,
+      "toFrame": 613,
+      "lineworkSrc": "china-industry-map/yichang/assets/linework/sentences/s012.json",
+      "emphasisSrc": "china-industry-map/yichang/data/emphasis.json",
+      "motionTier": "heavy"
+    },
+    {
+      "id": "s013",
+      "type": "image",
+      "startMs": 20433,
+      "endMs": 23333,
+      "headline": "手握全国顶尖的新能源电池产业链",
+      "visual": "china-industry-map/yichang/assets/sentences/s013.png",
+      "fromFrame": 613,
+      "toFrame": 709
+    },
+    {
+      "id": "s014",
+      "type": "image",
+      "startMs": 23633,
+      "endMs": 25700,
+      "headline": "坐拥三峡的海量水电",
+      "visual": "china-industry-map/yichang/assets/sentences/s014.png",
+      "fromFrame": 709,
+      "toFrame": 775
+    },
+    {
+      "id": "s015",
+      "type": "image",
+      "startMs": 25833,
+      "endMs": 28767,
+      "headline": "很多人觉得这是资源得天独厚",
+      "visual": "china-industry-map/yichang/assets/sentences/s015.png",
+      "fromFrame": 775,
+      "toFrame": 863
+    },
+    {
+      "id": "s016",
+      "type": "image",
+      "startMs": 28767,
+      "endMs": 30100,
+      "headline": "顺势发展而已",
+      "visual": "china-industry-map/yichang/assets/sentences/s016.png",
+      "fromFrame": 863,
+      "toFrame": 911
+    },
+    {
+      "id": "s017",
+      "type": "image",
+      "startMs": 30367,
+      "endMs": 32500,
+      "headline": "真相远没有这么简单",
+      "visual": "china-industry-map/yichang/assets/sentences/s017.png",
+      "fromFrame": 911,
+      "toFrame": 989
+    },
+    {
+      "id": "s018",
+      "type": "image",
+      "startMs": 32967,
+      "endMs": 35133,
+      "headline": "它不是设计出来的完美蓝图",
+      "visual": "china-industry-map/yichang/assets/sentences/s018.png",
+      "fromFrame": 989,
+      "toFrame": 1056
+    },
+    {
+      "id": "s019",
+      "type": "image",
+      "startMs": 35200,
+      "endMs": 39033,
+      "headline": "而是四层力量层层挤压叠加出来的结果",
+      "visual": "china-industry-map/yichang/assets/sentences/s019.png",
+      "fromFrame": 1056,
+      "toFrame": 1180
+    },
+    {
+      "id": "s020",
+      "type": "image",
+      "startMs": 39333,
+      "endMs": 43667,
+      "headline": "国家战略打底现实难题倒逼生态红线硬约束",
+      "visual": "china-industry-map/yichang/assets/sentences/s020.png",
+      "fromFrame": 1180,
+      "toFrame": 1310
+    },
+    {
+      "id": "s021",
+      "type": "image",
+      "startMs": 43667,
+      "endMs": 45367,
+      "headline": "再加上技术迭代",
+      "visual": "china-industry-map/yichang/assets/sentences/s021.png",
+      "fromFrame": 1310,
+      "toFrame": 1366
+    },
+    {
+      "id": "s022",
+      "type": "image",
+      "startMs": 45533,
+      "endMs": 46833,
+      "headline": "贯穿整个故事",
+      "visual": "china-industry-map/yichang/assets/sentences/s022.png",
+      "fromFrame": 1366,
+      "toFrame": 1405
+    },
+    {
+      "id": "s023",
+      "type": "image",
+      "startMs": 46833,
+      "endMs": 52700,
+      "headline": "有一个核心逻辑非常有意思当一座城市手里攥着用不完的电",
+      "visual": "china-industry-map/yichang/assets/sentences/s023.png",
+      "fromFrame": 1405,
+      "toFrame": 1588
+    },
+    {
+      "id": "s024",
+      "type": "image",
+      "startMs": 52933,
+      "endMs": 55033,
+      "headline": "怎么不把电白白送走",
+      "visual": "china-industry-map/yichang/assets/sentences/s024.png",
+      "fromFrame": 1588,
+      "toFrame": 1652
+    },
+    {
+      "id": "s025",
+      "type": "image",
+      "startMs": 55067,
+      "endMs": 58733,
+      "headline": "就地变成能赚钱能流通的高价值产品",
+      "visual": "china-industry-map/yichang/assets/sentences/s025.png",
+      "fromFrame": 1652,
+      "toFrame": 1798
+    },
+    {
+      "id": "s026",
+      "type": "image",
+      "startMs": 59933,
+      "endMs": 61433,
+      "headline": "一九四九年的宜昌",
+      "visual": "china-industry-map/yichang/assets/sentences/s026.png",
+      "fromFrame": 1798,
+      "toFrame": 1843
+    },
+    {
+      "id": "s027",
+      "type": "image",
+      "startMs": 61433,
+      "endMs": 63367,
+      "headline": "根本不是什么工业重镇",
+      "visual": "china-industry-map/yichang/assets/sentences/s027.png",
+      "fromFrame": 1843,
+      "toFrame": 1910
+    },
+    {
+      "id": "s028",
+      "type": "image",
+      "startMs": 63667,
+      "endMs": 66767,
+      "headline": "它就只是长江边上一座商贸小城",
+      "visual": "china-industry-map/yichang/assets/sentences/s028.png",
+      "fromFrame": 1910,
+      "toFrame": 2018
+    },
+    {
+      "id": "s029",
+      "type": "image",
+      "startMs": 67267,
+      "endMs": 69467,
+      "headline": "建成区仅仅两平方公里",
+      "visual": "china-industry-map/yichang/assets/sentences/s029.png",
+      "fromFrame": 2018,
+      "toFrame": 2084
+    },
+    {
+      "id": "s030",
+      "type": "image",
+      "startMs": 69467,
+      "endMs": 71167,
+      "headline": "人口七万四千",
+      "visual": "china-industry-map/yichang/assets/sentences/s030.png",
+      "fromFrame": 2084,
+      "toFrame": 2140
+    },
+    {
+      "id": "s031",
+      "type": "image",
+      "startMs": 71333,
+      "endMs": 73333,
+      "headline": "工业几乎一片空白",
+      "visual": "china-industry-map/yichang/assets/sentences/s031.png",
+      "fromFrame": 2140,
+      "toFrame": 2213
+    },
+    {
+      "id": "s032",
+      "type": "image",
+      "startMs": 73767,
+      "endMs": 74867,
+      "headline": "手里握着水",
+      "visual": "china-industry-map/yichang/assets/sentences/s032.png",
+      "fromFrame": 2213,
+      "toFrame": 2246
+    },
+    {
+      "id": "s033",
+      "type": "image",
+      "startMs": 74867,
+      "endMs": 75933,
+      "headline": "握着磷矿",
+      "visual": "china-industry-map/yichang/assets/sentences/s033.png",
+      "fromFrame": 2246,
+      "toFrame": 2284
+    },
+    {
+      "id": "s034",
+      "type": "image",
+      "startMs": 76133,
+      "endMs": 78467,
+      "headline": "但是资源躺在山里江边",
+      "visual": "china-industry-map/yichang/assets/sentences/s034.png",
+      "fromFrame": 2284,
+      "toFrame": 2356
+    },
+    {
+      "id": "s035",
+      "type": "image",
+      "startMs": 78533,
+      "endMs": 79700,
+      "headline": "变不成钱",
+      "visual": "china-industry-map/yichang/assets/sentences/s035.png",
+      "fromFrame": 2356,
+      "toFrame": 2394
+    },
+    {
+      "id": "s036",
+      "type": "image",
+      "startMs": 79800,
+      "endMs": 81300,
+      "headline": "更变不成产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s036.png",
+      "fromFrame": 2394,
+      "toFrame": 2466
+    },
+    {
+      "id": "s037",
+      "type": "image",
+      "startMs": 82200,
+      "endMs": 83233,
+      "headline": "建国初期",
+      "visual": "china-industry-map/yichang/assets/sentences/s037.png",
+      "fromFrame": 2466,
+      "toFrame": 2497
+    },
+    {
+      "id": "s038",
+      "type": "image",
+      "startMs": 83233,
+      "endMs": 85433,
+      "headline": "宜昌先补最基础的短板",
+      "visual": "china-industry-map/yichang/assets/sentences/s038.png",
+      "fromFrame": 2497,
+      "toFrame": 2570
+    },
+    {
+      "id": "s039",
+      "type": "image",
+      "startMs": 85667,
+      "endMs": 87167,
+      "headline": "修第一条水泥路",
+      "visual": "china-industry-map/yichang/assets/sentences/s039.png",
+      "fromFrame": 2570,
+      "toFrame": 2615
+    },
+    {
+      "id": "s040",
+      "type": "image",
+      "startMs": 87167,
+      "endMs": 88833,
+      "headline": "建第一座自来水厂",
+      "visual": "china-industry-map/yichang/assets/sentences/s040.png",
+      "fromFrame": 2615,
+      "toFrame": 2678
+    },
+    {
+      "id": "s041",
+      "type": "image",
+      "startMs": 89267,
+      "endMs": 90267,
+      "headline": "一九五一年",
+      "visual": "china-industry-map/yichang/assets/sentences/s041.png",
+      "fromFrame": 2678,
+      "toFrame": 2708
+    },
+    {
+      "id": "s042",
+      "type": "image",
+      "startMs": 90267,
+      "endMs": 92267,
+      "headline": "宜都红茶厂建成投产",
+      "visual": "china-industry-map/yichang/assets/sentences/s042.png",
+      "fromFrame": 2708,
+      "toFrame": 2768
+    },
+    {
+      "id": "s043",
+      "type": "image",
+      "startMs": 92267,
+      "endMs": 94367,
+      "headline": "成为当地重要轻工企业",
+      "visual": "china-industry-map/yichang/assets/sentences/s043.png",
+      "fromFrame": 2768,
+      "toFrame": 2846
+    },
+    {
+      "id": "s044",
+      "type": "image",
+      "startMs": 94867,
+      "endMs": 96267,
+      "headline": "到一九五四年",
+      "visual": "china-industry-map/yichang/assets/sentences/s044.png",
+      "fromFrame": 2846,
+      "toFrame": 2888
+    },
+    {
+      "id": "s045",
+      "type": "image",
+      "startMs": 96267,
+      "endMs": 101267,
+      "headline": "西坝岛上化工厂造纸厂船厂磷肥厂陆续落地",
+      "visual": "china-industry-map/yichang/assets/sentences/s045.png",
+      "fromFrame": 2888,
+      "toFrame": 3047
+    },
+    {
+      "id": "s046",
+      "type": "image",
+      "startMs": 101567,
+      "endMs": 104433,
+      "headline": "磷矿资源早早被人看见了",
+      "visual": "china-industry-map/yichang/assets/sentences/s046.png",
+      "fromFrame": 3047,
+      "toFrame": 3168
+    },
+    {
+      "id": "s047",
+      "type": "image",
+      "startMs": 105600,
+      "endMs": 107667,
+      "headline": "真正改写宜昌命运的",
+      "visual": "china-industry-map/yichang/assets/sentences/s047.png",
+      "fromFrame": 3168,
+      "toFrame": 3232
+    },
+    {
+      "id": "s048",
+      "type": "image",
+      "startMs": 107733,
+      "endMs": 110333,
+      "headline": "是六十年代中期的三线建设",
+      "visual": "china-industry-map/yichang/assets/sentences/s048.png",
+      "fromFrame": 3232,
+      "toFrame": 3325,
+      "explainer": {
+        "kind": "timeline",
+        "title": "三线建设",
+        "steps": [
+          {
+            "year": "1949",
+            "label": "宜昌"
+          },
+          {
+            "year": "1951"
+          },
+          {
+            "year": "1954"
+          },
+          {
+            "year": "1960s",
+            "label": "三线建设",
+            "focus": true
+          }
+        ],
+        "note": "年份取自脚本 · 叙事示意"
+      }
+    },
+    {
+      "id": "s049",
+      "type": "image",
+      "startMs": 110833,
+      "endMs": 114700,
+      "headline": "一大批国字号军工企业陆续内迁落地",
+      "visual": "china-industry-map/yichang/assets/sentences/s049.png",
+      "fromFrame": 3325,
+      "toFrame": 3456
+    },
+    {
+      "id": "s050",
+      "type": "image",
+      "startMs": 115200,
+      "endMs": 116367,
+      "headline": "403厂",
+      "visual": "china-industry-map/yichang/assets/sentences/s050.png",
+      "fromFrame": 3456,
+      "toFrame": 3494
+    },
+    {
+      "id": "s051",
+      "type": "image",
+      "startMs": 116467,
+      "endMs": 120300,
+      "headline": "由大连船厂骨干援建066基地",
+      "visual": "china-industry-map/yichang/assets/sentences/s051.png",
+      "fromFrame": 3494,
+      "toFrame": 3618
+    },
+    {
+      "id": "s052",
+      "type": "image",
+      "startMs": 120600,
+      "endMs": 123300,
+      "headline": "两万多名建设者奔赴而来",
+      "visual": "china-industry-map/yichang/assets/sentences/s052.png",
+      "fromFrame": 3618,
+      "toFrame": 3718
+    },
+    {
+      "id": "s053",
+      "type": "image",
+      "startMs": 123933,
+      "endMs": 125867,
+      "headline": "这套工业骨架一立住",
+      "visual": "china-industry-map/yichang/assets/sentences/s053.png",
+      "fromFrame": 3718,
+      "toFrame": 3782
+    },
+    {
+      "id": "s054",
+      "type": "image",
+      "startMs": 126067,
+      "endMs": 127967,
+      "headline": "后面才有一切",
+      "visual": "china-industry-map/yichang/assets/sentences/s054.png",
+      "fromFrame": 3782,
+      "toFrame": 3871
+    },
+    {
+      "id": "s055",
+      "type": "image",
+      "startMs": 129033,
+      "endMs": 130300,
+      "headline": "七十年代初",
+      "visual": "china-industry-map/yichang/assets/sentences/s055.png",
+      "fromFrame": 3871,
+      "toFrame": 3911
+    },
+    {
+      "id": "s056",
+      "type": "image",
+      "startMs": 130367,
+      "endMs": 134467,
+      "headline": "八一钢厂宜棉厂树脂厂接连落地",
+      "visual": "china-industry-map/yichang/assets/sentences/s056.png",
+      "fromFrame": 3911,
+      "toFrame": 4040
+    },
+    {
+      "id": "s057",
+      "type": "image",
+      "startMs": 134667,
+      "endMs": 137867,
+      "headline": "伍家岗集中了全市七成工业企业",
+      "visual": "china-industry-map/yichang/assets/sentences/s057.png",
+      "fromFrame": 4040,
+      "toFrame": 4152,
+      "explainer": {
+        "kind": "mapHighlight",
+        "kicker": "宜昌 · 13 区县",
+        "title": "伍家岗 · 全市七成工业企业",
+        "viewBox": [
+          0,
+          0,
+          1000,
+          760
+        ],
+        "base": "outline",
+        "shapes": [
+          {
+            "id": "西陵区",
+            "d": "M 560.8 409.4 L 560.5 409.8 L 559 412.4 L 559 412.4 L 556.7 413.3 L 555.2 412.4 L 554.8 409.8 L 554.4 410.3 L 553.7 410.3 L 553.3 410.3 L 552.6 410.3 L 551.4 409.8 L 551.1 409.4 L 550.7 407.6 L 549.2 407.2 L 549.2 407.2 L 548.4 408.1 L 547.7 407.6 L 547.3 407.6 L 547.7 408.1 L 547.3 408.5 L 546.9 408.1 L 546.2 408.1 L 545.4 408.5 L 544.6 409.8 L 541.3 408.5 L 539.7 406.7 L 538.6 405.4 L 537.9 402.8 L 536.7 398 L 536.4 394.9 L 537.9 391.8 L 539.4 388.8 L 540.9 386.1 L 540.9 382.6 L 539.4 379.1 L 537.1 376.9 L 523.5 373.9 L 517.5 373 L 517.1 369.9 L 519 367.7 L 520.2 365.1 L 520.2 362 L 522 361.6 L 524.7 362.5 L 526.6 362.5 L 528.1 362.9 L 528.8 362.9 L 530 363.3 L 531.5 364.2 L 534.5 365.1 L 536.7 364.7 L 537.9 364.7 L 539.7 366.8 L 540.1 368.6 L 540.1 369.9 L 540.9 371.2 L 542 373 L 542.4 373.4 L 543.9 374.3 L 544.6 374.7 L 544.6 376.5 L 545.8 378.2 L 548 380 L 550.7 381.3 L 552.2 381.3 L 554.1 380.9 L 555.2 381.3 L 557.5 380 L 560.1 379.1 L 561.2 379.6 L 563.9 379.1 L 565.4 380.4 L 565.4 382.6 L 564.2 384.4 L 564.6 385.3 L 567.3 385.7 L 567.6 386.1 L 569.1 384.8 L 571.8 382.6 L 572.9 383.1 L 572.9 384.4 L 573.3 386.6 L 574.4 387.5 L 574.4 389.6 L 573.7 391 L 573.3 393.2 L 574.4 394.5 L 575.2 396.7 L 574.8 398 L 574 399.7 L 575.9 400.2 L 575.9 401.5 L 574 405.4 L 572.9 406.3 L 571.4 407.6 L 570.6 407.2 L 568.4 407.6 L 565.7 407.6 L 563.1 406.3 L 562 406.7 L 561.2 408.9 L 560.8 408.9 L 560.8 409.4 Z",
+            "name": "西陵区"
+          },
+          {
+            "id": "伍家岗区",
+            "d": "M 585.7 446.6 L 585 446.6 L 580.8 449.7 L 578.2 446.6 L 571 437.9 L 568.4 434.8 L 565.7 431.3 L 563.5 428.7 L 560.1 424.7 L 554.4 419 L 550.3 414.6 L 548.8 413.8 L 547.3 412.4 L 546.2 411.6 L 545.4 411.1 L 544.3 410.3 L 545.4 408.9 L 545.8 408.5 L 546.5 407.6 L 547.3 408.5 L 547.3 408.1 L 547.3 407.6 L 547.7 407.2 L 548.4 408.1 L 549.2 407.2 L 549.2 407.2 L 550.3 407.2 L 551.1 409.4 L 551.4 409.8 L 551.8 409.8 L 553.3 410.3 L 553.7 410.3 L 554.4 410.7 L 554.8 410.3 L 555.2 412 L 555.9 413.3 L 557.8 413.3 L 559 412.4 L 560.5 409.8 L 560.8 409.4 L 560.8 408.9 L 561.2 408.9 L 562 406.7 L 563.1 406.3 L 565.7 407.6 L 568.4 407.6 L 570.6 407.2 L 571.4 407.6 L 572.9 406.3 L 574 406.3 L 575.9 407.6 L 575.5 409.8 L 575.9 411.6 L 577 412 L 580.1 412 L 583.8 412 L 584.2 413.3 L 584.6 414.2 L 585.3 414.6 L 587.2 415.1 L 587.2 416.8 L 588.4 416.8 L 590.2 418.1 L 590.2 419.5 L 589.9 421.2 L 588.7 421.2 L 588.4 421.7 L 589.1 422.5 L 589.9 426.9 L 590.2 427.3 L 591 427.8 L 590.2 430 L 591.7 430.9 L 593.6 428.2 L 595.1 426.9 L 597.4 426.9 L 598.5 426 L 599.7 424.7 L 600.8 423.4 L 601.9 422.1 L 601.5 421.7 L 601.2 420.8 L 601.5 419 L 602.7 416.4 L 603.4 415.1 L 606.1 413.3 L 607.6 415.1 L 611.3 416.4 L 613.2 416.4 L 613.6 417.7 L 611.7 420.3 L 609.1 420.3 L 607.2 422.5 L 605.7 423.4 L 607.6 426.5 L 607.2 428.2 L 607.2 430.4 L 606.8 431.7 L 607.6 433.5 L 603.8 433 L 601.2 434.8 L 600.8 437.4 L 599.3 437.4 L 599.3 438.3 L 600.8 438.3 L 600.8 439.2 L 598.9 438.7 L 595.9 437.4 L 595.1 440.1 L 594.8 443.1 L 589.9 442.7 L 589.1 446.2 L 587.2 447.1 L 585.7 446.6 Z",
+            "name": "伍家岗区"
+          },
+          {
+            "id": "点军区",
+            "d": "M 583.5 453.7 L 582.7 456.7 L 582.3 457.2 L 578.6 455.8 L 577.8 457.2 L 575.9 459.4 L 571.8 457.6 L 570.6 460.2 L 568 461.1 L 570.6 465.1 L 569.1 466.8 L 562.7 465.1 L 559 462.9 L 552.6 456.3 L 549.9 452.3 L 545.8 449.7 L 544.3 450.6 L 540.5 451.9 L 538.6 454.5 L 531.1 456.3 L 528.1 462.4 L 524.7 463.3 L 522.8 464.2 L 517.9 464.6 L 515.6 462 L 516.8 457.2 L 513 453.7 L 514.5 451.5 L 513 449.7 L 512.2 448 L 509.6 449.7 L 509.6 452.3 L 508.5 451.5 L 507.7 449.3 L 507.7 446.6 L 506.6 445.8 L 500.6 442.7 L 497.6 444 L 497.2 442.7 L 495.3 443.6 L 493.8 446.6 L 490.4 446.2 L 485.5 441.8 L 481.4 441.8 L 476.8 438.3 L 474.6 437.4 L 471.9 437 L 468.5 437.4 L 461.4 437.4 L 458 437 L 454.2 437.9 L 450.8 440.9 L 448.6 439.6 L 445.9 437.4 L 443.3 433.5 L 439.9 430 L 438.8 429.5 L 437.3 428.7 L 438.4 428.2 L 439.2 426.9 L 437.3 427.8 L 436.1 425.6 L 434.3 421.2 L 430.5 416.8 L 425.6 413.3 L 422.6 412 L 419.2 407.6 L 421.4 405.4 L 423.3 403.2 L 426.3 402.4 L 427.1 400.6 L 428.2 399.3 L 429.7 399.3 L 431.2 398.4 L 432 396.2 L 433.1 395.3 L 435 396.2 L 436.9 396.2 L 438 394.9 L 441 395.3 L 442.2 394.5 L 443.7 394 L 448.2 391.4 L 453.5 390.5 L 460.6 384.4 L 462.9 383.9 L 463.3 382.2 L 465.9 381.8 L 468.2 380 L 472.7 382.2 L 472.3 387.5 L 474.9 385.7 L 479.1 380.9 L 491.5 373 L 497.2 373 L 500.2 370.8 L 508.1 373 L 516.8 373.4 L 535.2 376.1 L 539.4 379.1 L 540.9 383.5 L 540.1 387.9 L 537.9 391.8 L 536.4 396.7 L 537.5 400.6 L 538.6 405.4 L 540.5 407.6 L 544.3 410.3 L 545.8 411.1 L 546.9 412.4 L 548.8 413.8 L 551.8 415.5 L 556.3 420.8 L 563.5 428.7 L 566.5 432.2 L 570.3 437.4 L 578.2 446.6 L 582.3 451.9 L 583.5 453.7 Z",
+            "name": "点军区"
+          },
+          {
+            "id": "猇亭区",
+            "d": "M 613.2 495.3 L 613.6 498.8 L 612.8 500.6 L 612.5 501.9 L 611.3 503.6 L 609.8 506.3 L 609.4 508.9 L 608.7 509.8 L 606.1 509.8 L 605.3 509.3 L 603.8 502.8 L 603 501 L 601.9 498.4 L 601.2 497.5 L 598.1 493.1 L 594.8 488.7 L 592.9 484.8 L 592.5 483.9 L 592.1 483 L 591.7 482.6 L 589.9 478.2 L 588.7 475.6 L 587.6 469.9 L 585 459.4 L 585 457.2 L 584.6 455.4 L 582.3 451.9 L 583.5 447.5 L 585 446.6 L 585.3 446.6 L 587.2 447.1 L 588.7 446.6 L 588.7 443.6 L 589.9 442.7 L 591.7 442.7 L 595.5 442.7 L 595.1 440.1 L 595.1 437.9 L 597 437.4 L 598.9 438.7 L 600.4 439.2 L 600.8 438.7 L 600.8 438.3 L 600 438.3 L 599.3 438.3 L 599.3 437.4 L 600.8 437.4 L 601.2 436.1 L 601.2 434.8 L 602.7 433.5 L 604.9 433 L 607.6 433.5 L 608.3 435.2 L 607.9 436.6 L 608.7 437.4 L 609.1 438.3 L 609.1 440.5 L 609.4 442.3 L 611 443.1 L 612.1 444 L 612.1 445.8 L 613.6 449.7 L 615.1 452.3 L 616.6 459.4 L 617.4 460.7 L 618.9 462 L 618.9 463.3 L 617.7 465.1 L 617.7 467.2 L 619.6 467.7 L 624.5 472.1 L 624.5 474.3 L 624.1 476.9 L 624.1 478.6 L 625.3 483 L 627.5 483.5 L 629.4 484.8 L 630.5 485.7 L 632.1 485.7 L 632.1 486.5 L 631.7 487 L 629.4 489.2 L 628.7 490.5 L 625.6 494.4 L 624.9 494 L 624.9 492.7 L 624.9 490 L 624.5 489.6 L 623.4 487 L 622.6 486.1 L 621.9 486.5 L 621.5 487.4 L 622.3 489.6 L 621.9 492.7 L 621.5 493.1 L 621.5 493.6 L 622.3 494.9 L 621.5 494.9 L 619.6 494 L 618.9 494 L 618.5 494.4 L 618.9 495.3 L 620 496.2 L 619.6 496.6 L 616.6 493.1 L 613.6 491.4 L 612.8 492.2 L 613.2 494.9 L 613.2 495.3 Z",
+            "name": "猇亭区"
+          },
+          {
+            "id": "夷陵区",
+            "d": "M 666.3 452.3 L 654.7 454.5 L 643.4 456.3 L 636.2 465.5 L 632.1 472.5 L 617.4 465.5 L 613.6 449.7 L 609.1 437.4 L 607.2 430.4 L 607.6 422.1 L 611.7 416.4 L 602.7 416.4 L 601.9 422.5 L 596.3 426.9 L 591 427.8 L 588.4 421.2 L 589.5 417.3 L 584.6 414.2 L 576.3 412 L 574 405.4 L 575.2 397.1 L 574 390.1 L 572.9 383.1 L 565.7 384.8 L 563.9 379.1 L 555.2 381.3 L 546.9 379.1 L 543.5 373.9 L 540.1 368.6 L 533.7 365.1 L 526.9 362.5 L 520.2 365.1 L 513.8 373.4 L 493.4 371.7 L 472.7 387.9 L 465.9 381.8 L 459.5 384.4 L 442.5 394 L 437.3 396.2 L 432 396.2 L 427.9 399.7 L 423.3 399.3 L 416.5 398.9 L 412.4 394.5 L 423 391.8 L 433.5 383.9 L 435.4 371.2 L 438.4 364.2 L 432.4 356.8 L 434.3 352.4 L 437.6 350.6 L 430.9 337 L 413.5 328.7 L 395.4 320.4 L 393.6 313.8 L 387.5 302.8 L 388.7 292.8 L 384.1 276.5 L 382.3 266.9 L 389.4 262.1 L 392.8 254.6 L 404.1 245.8 L 396.6 245.8 L 400.3 238.8 L 403 234.4 L 407.5 232.3 L 410.9 220.4 L 419.2 223.9 L 429 229.2 L 436.5 233.1 L 439.5 223.5 L 443.7 216.5 L 459.5 207.3 L 466.3 201.1 L 471.9 189.3 L 473.1 171.3 L 468.2 159.5 L 472.7 144.6 L 478 132.3 L 474.6 116.1 L 467.4 106 L 464 93.7 L 470.8 89.8 L 479.1 84.9 L 488.1 81.9 L 497.2 76.6 L 504.3 78.4 L 513 79.2 L 524.7 70.5 L 537.9 88 L 539.7 104.2 L 554.1 106.9 L 555.9 114.3 L 562.4 122.6 L 554.4 124 L 537.5 134.9 L 536.4 149.4 L 554.8 158.2 L 536.4 169.6 L 529.6 186.2 L 546.2 197.6 L 558.6 199.8 L 572.9 205.1 L 572.5 208.6 L 571.4 213.8 L 580.8 216.9 L 595.9 224.8 L 601.9 229.6 L 607.6 239.7 L 617.7 240.1 L 623.4 242.3 L 619.6 252.9 L 626.4 257.7 L 637.3 261.6 L 633.9 272.1 L 634.7 281.4 L 633.9 284.9 L 634.7 293.2 L 632.1 302.8 L 639.2 309.9 L 641.1 319.5 L 646.7 322.6 L 650.1 330.5 L 654.7 340.1 L 656.9 345.4 L 653.5 360.3 L 650.5 365.5 L 648.3 374.7 L 652 386.1 L 654.3 403.2 L 658.4 416.8 L 662.9 411.6 L 665.6 410.7 L 671.2 409.4 L 674.3 415.1 L 671.6 418.1 L 670.1 424.3 L 673.9 430 L 674.3 435.2 L 679.9 431.7 L 683.3 438.7 L 683.3 442.7 L 681.4 444.4 L 679.5 444.9 L 678 445.3 L 675.8 446.2 L 672.4 448.4 L 670.5 450.6 L 666.7 452.3 L 666.3 452.3 Z",
+            "name": "夷陵区"
+          },
+          {
+            "id": "远安县",
+            "d": "M 687.1 305.5 L 684 306.8 L 682.9 309.9 L 683.3 312.5 L 679.5 310.7 L 677.6 309.9 L 670.5 309.9 L 663.7 312 L 663.3 316 L 664.5 317.7 L 661.1 319.1 L 656.9 323.4 L 652.8 319.9 L 645.2 313.8 L 639.6 310.3 L 636.2 307.2 L 632.1 302.8 L 633.6 297.6 L 633.6 289.2 L 633.2 287.1 L 634.3 284.4 L 636.6 281.8 L 635.4 279.2 L 634.3 273.5 L 632.8 269.5 L 638.5 263.4 L 634.3 258.6 L 627.2 257.7 L 622.3 258.6 L 619.6 252.9 L 623.4 247.6 L 622.6 242.8 L 619.6 241.9 L 615.9 238.8 L 609.1 239.7 L 606.4 238.4 L 603 230.9 L 600 228.3 L 597.4 225.7 L 591 222.2 L 583.1 217.8 L 571 214.7 L 571.4 213.8 L 571 212.1 L 572.9 208.1 L 575.2 206.8 L 571.8 205.1 L 562 202.9 L 555.2 199.8 L 549.2 198.9 L 540.1 192.8 L 530.3 188 L 531.1 180.1 L 536.4 172.2 L 545.8 161.7 L 554.8 158.2 L 543.5 154.7 L 535.2 147.6 L 541.3 138.4 L 537.5 133.6 L 548.4 123.5 L 560.1 130.1 L 565 126.2 L 560.8 119.6 L 568.4 120.5 L 577.8 115.6 L 585.7 113.9 L 590.6 110.8 L 595.1 112.1 L 598.9 115.6 L 600 125.7 L 606.4 137.1 L 624.9 139.7 L 635.1 138.4 L 648.3 131.9 L 661.1 123.5 L 671.2 109.5 L 672.7 109.5 L 685.2 117.4 L 700.6 114.8 L 717.6 111.2 L 717.6 118.7 L 715.7 127 L 721.3 131 L 716.4 136.2 L 717.6 144.1 L 723.2 149 L 729.3 154.2 L 734.9 155.1 L 736.8 159.5 L 745.5 163.4 L 753 170.9 L 757.5 172.6 L 758.6 169.6 L 760.2 172.6 L 764.3 175.3 L 763.5 179.2 L 768.4 180.1 L 766.9 186.2 L 768.1 189.3 L 769.2 195 L 766.9 197.6 L 762.8 201.1 L 758.6 208.1 L 754.9 210.3 L 749.6 214.3 L 751.5 218.2 L 747 222.2 L 742.4 234 L 735.3 239.3 L 729.3 238.4 L 724.4 248.9 L 726.6 256.4 L 725.5 264.3 L 721 268.2 L 722.1 266.4 L 718.7 264.3 L 712.7 260.7 L 712.3 266 L 706.3 263.8 L 702.5 269.5 L 699.9 273.9 L 701.4 277 L 698.7 277.8 L 698.7 280.9 L 700.6 286.2 L 697.6 289.7 L 692.3 291.4 L 687.4 289.7 L 685.2 287.5 L 682.9 288.4 L 680.7 287.9 L 679.5 291 L 682.9 293.6 L 685.2 293.6 L 689.7 296.3 L 689.3 302 L 687.8 304.2 L 687.1 305.5 Z",
+            "name": "远安县"
+          },
+          {
+            "id": "兴山县",
+            "d": "M 456.1 79.7 L 457.2 79.7 L 456.5 81 L 456.1 81 L 456.1 79.7 Z M 282.8 199.4 L 284.7 203.3 L 287.7 208.1 L 286.6 213.4 L 278.7 221.7 L 273.4 220.9 L 265.8 213.4 L 261.3 213.8 L 253 208.1 L 247.8 202.4 L 247.8 194.1 L 240.6 191 L 237.6 187.5 L 241.7 183.1 L 242.5 177.9 L 243.6 168.7 L 248.9 162.1 L 241.4 160.8 L 236.8 160.3 L 230.8 158.2 L 228.5 154.2 L 222.9 149 L 223.6 144.6 L 221.4 138 L 222.9 134.5 L 227.8 128.3 L 238.3 127 L 242.5 117.8 L 243.6 113 L 248.5 110.8 L 251.1 113.4 L 252.7 117.4 L 251.1 119.6 L 254.9 123.5 L 256.4 127 L 259.4 131.4 L 262.8 134 L 268.9 131.4 L 275.6 126.2 L 274.5 118.3 L 276 108.6 L 277.5 96.8 L 280.9 90.2 L 285.4 80.1 L 287.3 71.8 L 289.6 61.3 L 296 61.3 L 303.9 61.7 L 314.8 61.7 L 321.2 63 L 326.5 61.3 L 335.2 46.4 L 335.2 40.2 L 345.7 35 L 354.8 31 L 363 34.5 L 366.4 37.2 L 370.2 35 L 374 45.5 L 381.5 53.8 L 391.7 45.9 L 399.2 41.1 L 402.2 35.8 L 405.6 29.7 L 413.9 26.6 L 420.7 24.9 L 434.6 24 L 440.7 25.8 L 452.7 25.3 L 450.1 35.4 L 456.1 42 L 459.1 49.9 L 451.2 61.7 L 454.2 77.9 L 455 80.6 L 452 84.5 L 452 88 L 456.9 85.4 L 457.6 82.3 L 463.6 79.2 L 469.7 83.6 L 469.3 89.3 L 462.5 92.8 L 465.5 98.1 L 467.4 106 L 471.9 112.1 L 478.3 117.8 L 481 125.7 L 471.6 134.5 L 474.2 145.9 L 469.3 151.1 L 468.9 163 L 472.7 169.6 L 478.3 176.1 L 470.4 190.6 L 470.8 201.1 L 463.6 203.8 L 459.5 207.3 L 449.3 213.4 L 441.8 215.6 L 439.2 220.9 L 437.3 227.4 L 435.8 232.7 L 430.5 230.5 L 426 229.2 L 419.6 223.9 L 414.7 222.2 L 409.4 220.9 L 408.3 230.5 L 405.2 233.1 L 401.9 232.7 L 397.7 232.3 L 396.2 234.4 L 388.7 231.4 L 380.4 226.1 L 375.5 225.2 L 370.2 225.2 L 361.5 227.9 L 347.6 227.9 L 343.8 220.9 L 336.7 222.6 L 334.8 215.6 L 337.8 212.5 L 338.2 204.6 L 335.9 204.6 L 333.3 198.5 L 331.4 195.9 L 323.1 193.2 L 317.8 198.9 L 310.7 195.4 L 305.4 190.6 L 297.1 191.9 L 285.4 195 L 282.8 199.4 Z M 332.9 205.1 L 332.9 205.1 L 332.9 205.1 L 332.5 205.1 L 332.5 205.1 L 332.5 205.1 L 332.5 205.1 L 332.9 204.6 L 332.9 204.6 L 332.9 204.2 L 332.9 204.2 L 332.9 204.2 L 333.3 204.2 L 333.3 204.2 L 333.3 204.6 L 332.9 204.6 L 332.9 204.6 L 332.9 205.1 Z",
+            "name": "兴山县"
+          },
+          {
+            "id": "秭归县",
+            "d": "M 310.7 193.2 L 313.3 197.2 L 319 196.7 L 327.3 191.9 L 331.8 196.3 L 333.3 198.5 L 332.9 204.2 L 332.9 205.1 L 333.3 204.2 L 336.3 206.4 L 339.3 205.5 L 338.2 212.5 L 334.8 215.6 L 336.7 221.7 L 342.3 220 L 348.4 226.6 L 352.9 231.4 L 365.7 224.8 L 372.1 223.9 L 375.9 226.1 L 380.4 226.1 L 386.4 230.9 L 392.8 234.4 L 396.6 231.8 L 399.2 233.1 L 403 234 L 402.6 236.2 L 400.3 238.8 L 395.1 242.3 L 397 245.8 L 400.7 245.8 L 404.9 247.2 L 393.9 253.3 L 392.8 257.7 L 392.1 260.7 L 385.7 261.2 L 381.5 265.1 L 382.6 269.5 L 384.1 274.8 L 384.9 281.4 L 388.7 292.8 L 391.7 301.1 L 386.4 303.3 L 387.2 311.2 L 394.7 314.7 L 395.4 319.1 L 396.2 323 L 409 326.1 L 418.4 329.6 L 429.4 335.3 L 435.8 344.5 L 438 350.6 L 435 350.2 L 434.3 352.4 L 434.3 354.1 L 432.4 357.6 L 438.4 362.5 L 438.4 364.7 L 438.4 368.2 L 432 374.7 L 434.6 381.8 L 427.9 385.7 L 423.3 391.4 L 419.9 395.8 L 412.8 394.9 L 409 394 L 403.4 401.5 L 403.4 398 L 399.6 390.5 L 390.9 389.6 L 387.9 404.1 L 381.9 410.3 L 380.4 415.5 L 377.7 412.4 L 374 409.8 L 371 403.2 L 365.3 402.4 L 358.9 410.3 L 354.4 422.1 L 341.9 422.5 L 338.2 430.4 L 317.5 430 L 305.4 420.3 L 284.7 410.7 L 284.3 395.3 L 279.8 385.7 L 280.5 373 L 269.6 375.6 L 257.6 386.6 L 251.5 389.2 L 239.8 388.8 L 229.7 390.1 L 224 381.8 L 220.6 369.9 L 204.1 369 L 201 373.9 L 197.6 376.1 L 192.4 380.4 L 180.7 379.6 L 183 365.5 L 185.6 356.3 L 184.8 351.1 L 188.6 348 L 195.4 342.3 L 201 339.7 L 204.8 336.2 L 210.5 329.1 L 218.7 329.6 L 221.8 328.3 L 225.5 325.6 L 225.5 322.1 L 222.9 316.9 L 221.8 312 L 219.5 311.2 L 220.6 307.2 L 221.8 304.6 L 225.2 294.1 L 227 280.5 L 226.7 261.6 L 239.5 256.8 L 234.2 240.1 L 239.8 235.8 L 249.6 233.1 L 254.2 225.7 L 257.2 223.5 L 262.5 215.2 L 267 213.8 L 273.8 220.9 L 278.7 221.7 L 286.6 215.6 L 288.1 209 L 286.2 204.2 L 283.9 202 L 285.4 195 L 296 192.4 L 303.9 190.2 L 310.7 193.2 Z M 333.7 202.4 L 334.8 203.3 L 333.3 204.2 L 332.9 204.2 L 332.9 204.2 L 333.7 203.3 L 333.7 202.4 Z",
+            "name": "秭归县"
+          },
+          {
+            "id": "长阳土家族自治县",
+            "d": "M 414.3 593.1 L 401.9 602.7 L 385.3 600.5 L 374.4 593.1 L 357.4 597.9 L 348.7 599.2 L 335.9 591.3 L 316.7 581.2 L 303.1 569.8 L 283.2 558.4 L 273.8 553.6 L 270.4 539.1 L 259.4 535.6 L 250.8 533 L 244.4 531.3 L 233.4 537 L 223.6 556.2 L 217.2 560.2 L 202.2 572 L 193.1 565 L 192.8 550.5 L 199.2 540.9 L 198.8 534.3 L 198.4 526.9 L 200.3 517.2 L 198.4 504.1 L 210.8 501.9 L 210.1 497.5 L 215.4 498.8 L 221.8 497.5 L 224.8 494.4 L 226.7 487.4 L 230.4 482.6 L 238 472.5 L 239.1 468.1 L 241.4 463.7 L 235.3 462.4 L 236.8 457.6 L 234.9 450.6 L 225.5 445.8 L 222.9 439.2 L 228.2 431.3 L 233.8 426 L 233.8 419 L 230.8 412 L 233.1 402.4 L 234.9 390.1 L 249.6 388.3 L 258.7 385.3 L 274.1 373.4 L 281.3 381.8 L 284.3 395.3 L 295.2 415.1 L 306.9 427.3 L 336.3 431.7 L 343.1 422.1 L 357.4 419 L 364.6 402.8 L 371 403.2 L 375.5 409.8 L 378.5 414.6 L 381.9 411.1 L 389 403.2 L 394.7 387 L 401.9 396.7 L 403.4 401.5 L 410.9 393.2 L 414.3 398.9 L 419.6 399.7 L 423.7 399.3 L 426.7 401.9 L 422.6 404.1 L 422.6 412 L 431.2 417.3 L 436.5 427.8 L 439.2 427.8 L 438.8 429.5 L 443.7 434.4 L 449.7 440.5 L 456.9 437 L 468.5 437.4 L 475.3 437.4 L 482.9 441.8 L 493 446.6 L 497.2 442.7 L 501.3 443.6 L 507.7 447.5 L 509.6 452.3 L 512.2 448 L 513.4 451.9 L 516.8 458.9 L 522 464.2 L 528.1 462.9 L 531.8 466.8 L 534.5 473.8 L 535.2 478.6 L 540.5 487.4 L 548 489.6 L 546.9 494 L 547.3 499.7 L 540.1 501.4 L 548 501.4 L 559 494.9 L 565.7 504.5 L 559.7 515.9 L 556.7 521.2 L 556.7 529.5 L 550.7 529.5 L 547.7 533 L 551.1 537.8 L 552.6 541.8 L 553.7 547.9 L 548.8 551.4 L 540.9 556.2 L 536.4 558 L 532.6 558 L 527.7 562.8 L 525.4 565.9 L 522.8 563.3 L 519.8 563.3 L 521.7 568.1 L 523.2 575.1 L 519.4 573.8 L 504 569.4 L 498.7 580.4 L 495.7 586.9 L 499.1 591.3 L 495.7 598.3 L 499.1 601.8 L 493 607.1 L 488.1 608.4 L 486.6 613.2 L 485.1 621.1 L 481 624.2 L 478.7 623.8 L 477.6 620.7 L 472.7 617.2 L 465.5 615.4 L 461.8 610.6 L 461.8 605.3 L 460.6 601 L 456.1 595.3 L 445.6 585.6 L 431.2 585.2 L 422.2 589.6 L 414.3 593.1 Z",
+            "name": "长阳土家族自治县"
+          },
+          {
+            "id": "五峰土家族自治县",
+            "d": "M 255.3 686 L 249.3 688.2 L 247.4 689.1 L 247.8 697.9 L 242.9 703.6 L 238.7 706.6 L 231.9 711 L 221.8 726.8 L 216.5 730.3 L 195 729.9 L 186.7 736 L 173.2 727.7 L 176.9 719.3 L 175.8 707.1 L 179.9 693.5 L 180.3 686 L 188.6 672 L 183 662.8 L 189 652.7 L 175.8 646.6 L 169 634.7 L 163.4 627.7 L 170.1 624.6 L 171.3 618.1 L 166 614.6 L 160.4 614.1 L 155.8 609.3 L 161.1 604.9 L 176.6 602.7 L 191.2 604.5 L 193.9 591.3 L 199.5 576 L 211.6 564.6 L 218 559.8 L 223.6 556.2 L 231.6 540 L 239.8 532.6 L 245.5 529.9 L 251.1 533.9 L 259.1 534.8 L 264 537.8 L 273.4 545.3 L 271.5 556.2 L 283.2 558.4 L 300.5 567.2 L 314.1 572.9 L 322.4 587.4 L 338.9 590.9 L 348.4 598.8 L 354.4 598.8 L 365.3 597 L 376.6 592.6 L 385.3 600.5 L 398.5 601.8 L 407.9 597.5 L 419.2 590.4 L 425.6 590 L 436.1 583.4 L 447.4 586.5 L 455.7 593.1 L 460.3 600.5 L 459.9 602.3 L 460.3 607.1 L 461.8 610.6 L 464.8 615.4 L 469.7 615 L 474.9 618.9 L 477.6 620.7 L 478.3 623.3 L 478 625.5 L 478.3 629.9 L 479.5 633 L 481.4 634.3 L 483.6 635.6 L 480.2 640.9 L 476.1 650.1 L 488.1 650.9 L 501.3 644.4 L 517.1 646.6 L 536.7 647.4 L 545 652.7 L 558.6 648.8 L 565 656.6 L 569.9 664.1 L 563.5 673.3 L 556.7 685.1 L 549.2 690.8 L 534.5 691.7 L 529.6 692.2 L 523.2 693.9 L 514.9 693 L 507.7 692.6 L 503.6 693 L 498.3 692.2 L 492.7 692.2 L 484.7 691.3 L 477.6 690.8 L 472.3 690 L 465.5 689.5 L 460.6 690 L 454.2 690 L 447.1 689.5 L 438.8 687.3 L 433.1 685.6 L 425.2 685.1 L 416.5 684.7 L 409.8 683.8 L 407.9 680.3 L 407.1 675.5 L 407.5 665.9 L 405.2 661.9 L 396.2 663.2 L 387.2 661.5 L 381.5 657.5 L 375.9 657.5 L 367.9 655.8 L 363.4 659.7 L 360 660.6 L 350.2 658.8 L 341.6 661.5 L 341.9 668.9 L 344.2 675.5 L 344.2 686 L 338.6 693 L 332.2 693.5 L 325 696.1 L 319.3 691.3 L 318.2 689.5 L 316.7 688.2 L 316.3 687.3 L 317.8 685.1 L 311.8 682.5 L 305 677.3 L 298.2 681.2 L 292.2 684.3 L 284.3 687.3 L 277.9 685.6 L 274.1 685.6 L 270.7 686 L 265.8 686.5 L 258.7 684.3 L 255.3 686 Z",
+            "name": "五峰土家族自治县"
+          },
+          {
+            "id": "宜都市",
+            "d": "M 661.8 639.1 L 662.2 639.1 L 662.6 640.9 L 662.6 641.3 L 662.6 641.7 L 662.6 642.6 L 662.6 643.1 L 662.2 643.9 L 661.8 643.9 L 661.4 643.9 L 661.1 643.5 L 661.1 643.1 L 660.7 642.6 L 660.3 642.2 L 659.6 641.3 L 659.6 640.9 L 659.2 640.4 L 658.8 640.4 L 658.1 639.5 L 657.7 639.5 L 657.7 639.1 L 657.7 638.2 L 657.7 637.4 L 657.7 636.9 L 658.1 636.9 L 659.2 636.9 L 659.9 636.9 L 660.3 637.4 L 660.7 637.4 L 661.4 637.8 L 661.4 638.2 L 661.8 638.7 L 661.8 639.1 Z M 644.1 662.8 L 634.3 668.9 L 625.6 663.2 L 617 666.7 L 608.3 662.8 L 600.4 663.2 L 594 660.6 L 588 657.1 L 579.3 661 L 572.1 668 L 566.5 658.4 L 563.5 654 L 554.8 647.4 L 543.5 653.1 L 536.7 647.4 L 520.5 646.6 L 504 644.8 L 491.1 649.6 L 479.8 651.8 L 475.7 648.8 L 482.5 637.8 L 483.6 635.6 L 481.4 633.8 L 479.5 633.4 L 479.1 630.8 L 477.2 627.3 L 478.3 625.5 L 481.4 624.2 L 484.4 622 L 485.5 618.1 L 487.4 612.4 L 487.8 609.3 L 490 608.4 L 493.8 607.1 L 498.3 602.3 L 498.3 597.9 L 494.9 597.9 L 497.2 593.5 L 497.2 590 L 496 586.5 L 497.9 581.7 L 500.6 576 L 504.3 569.4 L 517.1 573.3 L 520.5 574.7 L 523.2 574.7 L 523.5 569.8 L 519.8 568.5 L 520.2 562.8 L 522 563.7 L 523.5 563.3 L 525.8 565.9 L 526.9 563.3 L 530.3 562.4 L 533.7 557.6 L 536 558 L 537.5 558.9 L 542.4 556.2 L 547.7 552.7 L 551.8 551 L 553.7 546.6 L 549.9 542.7 L 553.3 540.5 L 550.3 537.4 L 548 534.8 L 548.4 530.4 L 551.4 529.5 L 555.9 530.4 L 557.1 526 L 556.7 519.9 L 558.2 517.2 L 563.1 512 L 565.4 503.2 L 560.8 495.7 L 553.3 497.1 L 545.4 502.8 L 540.5 501.4 L 543.9 500.1 L 547.3 499.7 L 545.4 494.9 L 549.9 493.1 L 547.3 489.6 L 543.1 489.2 L 540.1 483 L 535.2 478.6 L 533.7 475.1 L 533 470.8 L 530.7 466.4 L 529.2 463.7 L 530.7 458 L 538.6 454.5 L 542.8 451.5 L 545.8 449.7 L 551.1 455.8 L 559 462.9 L 567.3 465.9 L 570.6 465.1 L 568.4 460.7 L 571.8 457.6 L 577.8 458.5 L 578.6 455.8 L 582.3 457.2 L 585 458.9 L 589.1 476 L 592.1 483 L 597 491.8 L 602.3 499.3 L 605.3 509.8 L 603.4 524.2 L 604.9 529.1 L 610.2 532.6 L 618.1 530.4 L 623.4 529.1 L 631.3 529.9 L 635.8 534.8 L 636.6 546.2 L 635.1 551 L 632.4 556.2 L 629.4 561.1 L 626.8 566.3 L 629 576.9 L 632.1 582.1 L 637 586.9 L 641.1 590.9 L 647.5 596.6 L 652.8 604.9 L 653.9 607.5 L 658.1 608 L 660.3 608.9 L 660.7 606.2 L 664.5 608.9 L 663.3 611 L 662.2 615.9 L 659.2 620.3 L 658.8 624.2 L 657.7 627.3 L 654.3 628.1 L 653.5 635.6 L 655.8 638.2 L 656.2 640.9 L 652.8 643.9 L 652 647.4 L 652 653.1 L 652 658 L 648.3 659.7 L 644.1 662.8 Z",
+            "name": "宜都市"
+          },
+          {
+            "id": "当阳市",
+            "d": "M 840.4 405.9 L 840.8 406.7 L 839.3 407.6 L 839.3 406.7 L 840.4 405.9 Z M 806.5 480 L 789.2 489.2 L 785.4 487 L 783.1 479.5 L 777.9 469.4 L 771.5 466.8 L 768.4 461.5 L 773.3 455 L 768.4 451.9 L 761.7 454.5 L 754.1 457.2 L 743.6 455.4 L 739.8 450.1 L 735.7 449.3 L 731.1 448.8 L 729.6 444.4 L 724.4 448 L 719.5 448.4 L 718 452.3 L 710.4 448.8 L 704.8 458 L 703.3 446.2 L 702.5 433.5 L 707.4 423.4 L 699.9 429.5 L 696.9 432.2 L 692.7 423.4 L 691.2 424.7 L 686.7 421.7 L 682.2 426.5 L 676.9 433.5 L 673.9 431.7 L 670.5 426.5 L 670.1 421.2 L 674.3 418.1 L 673.5 411.1 L 669 411.1 L 663.7 408.9 L 661.4 415.5 L 656.5 411.6 L 651.6 390.5 L 648.3 379.1 L 650.9 369.5 L 653.5 364.7 L 656.5 352.4 L 656.9 341.9 L 656.2 334.4 L 645.6 327.4 L 643.4 320.8 L 650.1 316 L 657.7 322.1 L 664.5 317.7 L 663.7 312.5 L 675.8 312.5 L 681 311.2 L 682.2 309.9 L 688.2 305 L 690.8 298.5 L 684 292.8 L 679.5 291 L 682.9 288.4 L 687.4 289.7 L 695 289.7 L 699.5 284.4 L 699.9 277.8 L 699.1 273 L 707 263.8 L 712.7 260.7 L 722.1 266.4 L 726.2 266.4 L 726.2 252 L 731.9 236.2 L 744 231.8 L 751.1 217.8 L 754.9 210.3 L 763.2 202 L 769.6 196.3 L 777.5 188.8 L 779.4 197.2 L 788.8 198.9 L 786.5 212.1 L 792.6 218.7 L 797.1 224.8 L 790.7 230.1 L 784.3 240.6 L 778.2 241 L 788.4 251.5 L 800.8 255 L 803.5 265.6 L 808.8 270.4 L 812.1 270.8 L 813.7 271.7 L 813.3 273.9 L 815.9 275.7 L 818.6 279.2 L 818.6 283.1 L 816.7 296.3 L 819.7 306.8 L 822.7 302 L 824.2 312.9 L 821.9 328.3 L 818.9 331.3 L 829.5 347.6 L 831 351.5 L 829.9 353.3 L 831 355.4 L 831 358.5 L 832.1 360.3 L 832.9 362 L 831 362 L 830.2 362.5 L 830.2 363.3 L 829.9 365.1 L 831 365.5 L 831.4 367.3 L 831 369.5 L 830.6 371.2 L 830.6 373 L 830.6 374.7 L 831.4 374.3 L 832.5 376.1 L 834.4 376.9 L 837 378.2 L 836.6 379.1 L 837.4 380.9 L 837.4 382.6 L 837.8 384.8 L 838.1 389.2 L 835.1 394 L 838.1 401.9 L 836.3 408.9 L 841.2 407.2 L 844.2 413.8 L 842.3 423 L 835.9 425.2 L 832.1 424.3 L 827.6 425.2 L 820.8 428.2 L 817.8 440.9 L 812.1 445.3 L 803.5 458.9 L 810.3 461.5 L 806.9 479.5 L 806.5 480 Z",
+            "name": "当阳市"
+          },
+          {
+            "id": "枝江市",
+            "d": "M 655.4 591.3 L 650.9 598.8 L 641.1 590.9 L 633.9 584.3 L 630.2 579.5 L 626.8 566.3 L 630.5 558.9 L 634.3 553.6 L 636.6 546.2 L 633.6 532.1 L 626.4 528.2 L 618.1 530.4 L 609.1 532.6 L 603.4 525.1 L 605.3 509.8 L 610.2 505 L 613.6 496.2 L 616.6 493.1 L 618.5 494.4 L 622.3 494.9 L 622.3 489.6 L 623.4 487 L 624.9 494 L 631.7 487 L 629.4 484.8 L 624.1 476.9 L 630.2 473.8 L 634.3 469.4 L 637 465.1 L 641.1 458 L 647.5 455 L 654.3 455 L 659.9 453.7 L 667.8 451.9 L 669.7 451 L 670.5 450.1 L 672.4 448.4 L 673.9 446.6 L 676.1 446.2 L 678 445.3 L 678.8 445.3 L 679.5 444.9 L 680.7 444 L 682.2 444.4 L 682.5 443.1 L 684 442.3 L 683.7 438.3 L 681.4 432.6 L 682.5 425.6 L 685.6 422.5 L 688.6 422.1 L 691.2 424.7 L 691.6 422.5 L 691.6 427.3 L 696.1 431.7 L 699.1 432.2 L 700.2 429.1 L 706.3 422.1 L 707 427.8 L 702.9 433 L 701.8 440.9 L 702.5 448.4 L 703.6 458 L 709.3 452.8 L 710.4 448.8 L 716.4 450.6 L 718.7 451.9 L 719.1 448 L 720.2 450.1 L 724.7 447.1 L 728.5 443.6 L 730 445.3 L 730.8 448.4 L 732.6 450.6 L 736 448.4 L 737.9 448 L 740.9 454.5 L 743.6 455.4 L 750.4 454.1 L 756.8 456.7 L 760.2 455 L 764.3 456.3 L 769.9 451.9 L 771.5 453.7 L 773.7 459.4 L 768.8 461.1 L 768.4 465.5 L 773 467.2 L 777.1 467.7 L 777.5 471.6 L 783.1 479.5 L 786.9 485.7 L 786.1 487.9 L 785 489.2 L 782.4 494.4 L 779.7 500.1 L 785.4 502.8 L 782.8 506.7 L 783.1 510.7 L 779.7 508.5 L 780.1 512.8 L 783.9 516.8 L 789.9 518.5 L 794.8 518.1 L 792.6 515.5 L 796.7 516.8 L 797.5 515 L 803.9 523.4 L 804.6 544.8 L 806.1 555.4 L 817.8 571.6 L 831 579.9 L 830.6 585.2 L 828.7 588.3 L 816.7 590.9 L 804.6 581.7 L 793.3 564.6 L 786.5 556.2 L 779.4 561.9 L 776.4 574.7 L 773.7 586.5 L 759.8 585.6 L 746.2 585.6 L 742.4 579.5 L 737.5 575.1 L 731.1 564.6 L 729.3 555.8 L 723.6 549.2 L 715.7 547.5 L 707 551 L 697.6 559.3 L 685.9 567.2 L 673.5 574.7 L 667.1 585.2 L 663.3 592.6 L 655.4 591.3 Z",
+            "name": "枝江市"
+          }
+        ],
+        "regions": [
+          {
+            "id": "伍家岗区",
+            "label": "伍家岗区",
+            "tone": "accent"
+          }
+        ],
+        "chips": [
+          "全市七成工业企业"
+        ],
+        "note": "示意地图 · 非标准底图，区县边界来自内部样片数据"
+      }
+    },
+    {
+      "id": "s058",
+      "type": "image",
+      "startMs": 138400,
+      "endMs": 139467,
+      "headline": "一九七一年",
+      "visual": "china-industry-map/yichang/assets/sentences/s058.png",
+      "fromFrame": 4152,
+      "toFrame": 4184
+    },
+    {
+      "id": "s059",
+      "type": "image",
+      "startMs": 139467,
+      "endMs": 141533,
+      "headline": "枝城长江大桥通车",
+      "visual": "china-industry-map/yichang/assets/sentences/s059.png",
+      "fromFrame": 4184,
+      "toFrame": 4250
+    },
+    {
+      "id": "s060",
+      "type": "image",
+      "startMs": 141667,
+      "endMs": 144467,
+      "headline": "宜昌终于接入全国铁路网",
+      "visual": "china-industry-map/yichang/assets/sentences/s060.png",
+      "fromFrame": 4250,
+      "toFrame": 4357
+    },
+    {
+      "id": "s061",
+      "type": "image",
+      "startMs": 145233,
+      "endMs": 149900,
+      "headline": "当地档案馆有一句很中肯的结论三线内迁",
+      "visual": "china-industry-map/yichang/assets/sentences/s061.png",
+      "fromFrame": 4357,
+      "toFrame": 4501
+    },
+    {
+      "id": "s062",
+      "type": "image",
+      "startMs": 150033,
+      "endMs": 152933,
+      "headline": "才是宜昌工业化真正的起点",
+      "visual": "china-industry-map/yichang/assets/sentences/s062.png",
+      "fromFrame": 4501,
+      "toFrame": 4634
+    },
+    {
+      "id": "s063",
+      "type": "image",
+      "startMs": 154467,
+      "endMs": 156067,
+      "headline": "没有这一套骨架",
+      "visual": "china-industry-map/yichang/assets/sentences/s063.png",
+      "fromFrame": 4634,
+      "toFrame": 4687
+    },
+    {
+      "id": "s064",
+      "type": "image",
+      "startMs": 156233,
+      "endMs": 159467,
+      "headline": "哪怕你手握再多水电再多磷矿",
+      "visual": "china-industry-map/yichang/assets/sentences/s064.png",
+      "fromFrame": 4687,
+      "toFrame": 4794
+    },
+    {
+      "id": "s065",
+      "type": "image",
+      "startMs": 159800,
+      "endMs": 161633,
+      "headline": "也没有地方承接",
+      "visual": "china-industry-map/yichang/assets/sentences/s065.png",
+      "fromFrame": 4794,
+      "toFrame": 4873
+    },
+    {
+      "id": "s066",
+      "type": "image",
+      "startMs": 162433,
+      "endMs": 163500,
+      "headline": "骨架搭完",
+      "visual": "china-industry-map/yichang/assets/sentences/s066.png",
+      "fromFrame": 4873,
+      "toFrame": 4907
+    },
+    {
+      "id": "s067",
+      "type": "image",
+      "startMs": 163567,
+      "endMs": 164767,
+      "headline": "水电登场",
+      "visual": "china-industry-map/yichang/assets/sentences/s067.png",
+      "fromFrame": 4907,
+      "toFrame": 4963
+    },
+    {
+      "id": "s068",
+      "type": "image",
+      "startMs": 165433,
+      "endMs": 166400,
+      "headline": "一九七零年",
+      "visual": "china-industry-map/yichang/assets/sentences/s068.png",
+      "fromFrame": 4963,
+      "toFrame": 4992
+    },
+    {
+      "id": "s069",
+      "type": "image",
+      "startMs": 166400,
+      "endMs": 167700,
+      "headline": "葛洲坝开工",
+      "visual": "china-industry-map/yichang/assets/sentences/s069.png",
+      "fromFrame": 4992,
+      "toFrame": 5036
+    },
+    {
+      "id": "s070",
+      "type": "image",
+      "startMs": 167867,
+      "endMs": 170333,
+      "headline": "它既要承担三线配套能源",
+      "visual": "china-industry-map/yichang/assets/sentences/s070.png",
+      "fromFrame": 5036,
+      "toFrame": 5113
+    },
+    {
+      "id": "s071",
+      "type": "image",
+      "startMs": 170433,
+      "endMs": 173700,
+      "headline": "也要为未来的三峡工程做实战演练",
+      "visual": "china-industry-map/yichang/assets/sentences/s071.png",
+      "fromFrame": 5113,
+      "toFrame": 5228
+    },
+    {
+      "id": "s072",
+      "type": "image",
+      "startMs": 174267,
+      "endMs": 175700,
+      "headline": "等到三峡建成",
+      "visual": "china-industry-map/yichang/assets/sentences/s072.png",
+      "fromFrame": 5228,
+      "toFrame": 5274
+    },
+    {
+      "id": "s073",
+      "type": "image",
+      "startMs": 175800,
+      "endMs": 178933,
+      "headline": "宜昌水电之都的名号就此坐稳",
+      "visual": "china-industry-map/yichang/assets/sentences/s073.png",
+      "fromFrame": 5274,
+      "toFrame": 5396
+    },
+    {
+      "id": "s074",
+      "type": "image",
+      "startMs": 179867,
+      "endMs": 181567,
+      "headline": "但绝大多数人不知道",
+      "visual": "china-industry-map/yichang/assets/sentences/s074.png",
+      "fromFrame": 5396,
+      "toFrame": 5453
+    },
+    {
+      "id": "s075",
+      "type": "image",
+      "startMs": 181767,
+      "endMs": 184833,
+      "headline": "今天新能源产业最重要的伏笔",
+      "visual": "china-industry-map/yichang/assets/sentences/s075.png",
+      "fromFrame": 5453,
+      "toFrame": 5545
+    },
+    {
+      "id": "s076",
+      "type": "image",
+      "startMs": 184833,
+      "endMs": 188733,
+      "headline": "来自兴山县一个非常窘迫的现实难题",
+      "visual": "china-industry-map/yichang/assets/sentences/s076.png",
+      "fromFrame": 5545,
+      "toFrame": 5684
+    },
+    {
+      "id": "s077",
+      "type": "image",
+      "startMs": 189467,
+      "endMs": 192433,
+      "headline": "当年兴山修起一大批小水电",
+      "visual": "china-industry-map/yichang/assets/sentences/s077.png",
+      "fromFrame": 5684,
+      "toFrame": 5780
+    },
+    {
+      "id": "s078",
+      "type": "image",
+      "startMs": 192667,
+      "endMs": 194633,
+      "headline": "本地电多到用不完",
+      "visual": "china-industry-map/yichang/assets/sentences/s078.png",
+      "fromFrame": 5780,
+      "toFrame": 5851
+    },
+    {
+      "id": "s079",
+      "type": "image",
+      "startMs": 195033,
+      "endMs": 196867,
+      "headline": "可输电通道跟不上",
+      "visual": "china-industry-map/yichang/assets/sentences/s079.png",
+      "fromFrame": 5851,
+      "toFrame": 5911
+    },
+    {
+      "id": "s080",
+      "type": "image",
+      "startMs": 197033,
+      "endMs": 198333,
+      "headline": "电送不出去",
+      "visual": "china-industry-map/yichang/assets/sentences/s080.png",
+      "fromFrame": 5911,
+      "toFrame": 5953
+    },
+    {
+      "id": "s081",
+      "type": "image",
+      "startMs": 198433,
+      "endMs": 200333,
+      "headline": "窝在本地消耗不掉",
+      "visual": "china-industry-map/yichang/assets/sentences/s081.png",
+      "fromFrame": 5953,
+      "toFrame": 6041
+    },
+    {
+      "id": "s082",
+      "type": "image",
+      "startMs": 201367,
+      "endMs": 205567,
+      "headline": "那时候根本没有什么宏大的磷化工顶层设计",
+      "visual": "china-industry-map/yichang/assets/sentences/s082.png",
+      "fromFrame": 6041,
+      "toFrame": 6176
+    },
+    {
+      "id": "s083",
+      "type": "image",
+      "startMs": 205867,
+      "endMs": 210533,
+      "headline": "地方要解决的就一件事怎么消化掉富余的电",
+      "visual": "china-industry-map/yichang/assets/sentences/s083.png",
+      "fromFrame": 6176,
+      "toFrame": 6334
+    },
+    {
+      "id": "s084",
+      "type": "image",
+      "startMs": 211133,
+      "endMs": 214267,
+      "headline": "于是他们盯上高耗能的黄磷产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s084.png",
+      "fromFrame": 6334,
+      "toFrame": 6451
+    },
+    {
+      "id": "s085",
+      "type": "image",
+      "startMs": 215033,
+      "endMs": 216233,
+      "headline": "一九八四年",
+      "visual": "china-industry-map/yichang/assets/sentences/s085.png",
+      "fromFrame": 6451,
+      "toFrame": 6487
+    },
+    {
+      "id": "s086",
+      "type": "image",
+      "startMs": 216233,
+      "endMs": 217367,
+      "headline": "香溪河畔",
+      "visual": "china-industry-map/yichang/assets/sentences/s086.png",
+      "fromFrame": 6487,
+      "toFrame": 6529
+    },
+    {
+      "id": "s087",
+      "type": "image",
+      "startMs": 217633,
+      "endMs": 219833,
+      "headline": "兴山县化工总厂成立",
+      "visual": "china-industry-map/yichang/assets/sentences/s087.png",
+      "fromFrame": 6529,
+      "toFrame": 6600
+    },
+    {
+      "id": "s088",
+      "type": "image",
+      "startMs": 220000,
+      "endMs": 222733,
+      "headline": "这就是后来兴发集团的前身",
+      "visual": "china-industry-map/yichang/assets/sentences/s088.png",
+      "fromFrame": 6600,
+      "toFrame": 6706
+    },
+    {
+      "id": "s089",
+      "type": "image",
+      "startMs": 223533,
+      "endMs": 226967,
+      "headline": "后来全国闻名的矿电化一体化模式",
+      "visual": "china-industry-map/yichang/assets/sentences/s089.png",
+      "fromFrame": 6706,
+      "toFrame": 6812
+    },
+    {
+      "id": "s090",
+      "type": "image",
+      "startMs": 227067,
+      "endMs": 228467,
+      "headline": "源头就来自这个",
+      "visual": "china-industry-map/yichang/assets/sentences/s090.png",
+      "fromFrame": 6812,
+      "toFrame": 6854
+    },
+    {
+      "id": "s091",
+      "type": "image",
+      "startMs": 228467,
+      "endMs": 230133,
+      "headline": "被逼出来的解题",
+      "visual": "china-industry-map/yichang/assets/sentences/s091.png",
+      "fromFrame": 6854,
+      "toFrame": 6929
+    },
+    {
+      "id": "s092",
+      "type": "image",
+      "startMs": 230967,
+      "endMs": 232933,
+      "headline": "很多地方的王牌产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s092.png",
+      "fromFrame": 6929,
+      "toFrame": 6991
+    },
+    {
+      "id": "s093",
+      "type": "image",
+      "startMs": 233033,
+      "endMs": 236033,
+      "headline": "起点未必是精心谋划的宏图",
+      "visual": "china-industry-map/yichang/assets/sentences/s093.png",
+      "fromFrame": 6991,
+      "toFrame": 7093
+    },
+    {
+      "id": "s094",
+      "type": "image",
+      "startMs": 236433,
+      "endMs": 239533,
+      "headline": "只是当地人就地解决眼前的麻烦",
+      "visual": "china-industry-map/yichang/assets/sentences/s094.png",
+      "fromFrame": 7093,
+      "toFrame": 7208
+    },
+    {
+      "id": "s095",
+      "type": "image",
+      "startMs": 240267,
+      "endMs": 242900,
+      "headline": "靠着磷矿加上廉价电力",
+      "visual": "china-industry-map/yichang/assets/sentences/s095.png",
+      "fromFrame": 7208,
+      "toFrame": 7291
+    },
+    {
+      "id": "s096",
+      "type": "image",
+      "startMs": 243033,
+      "endMs": 245133,
+      "headline": "宜昌化工一路做大",
+      "visual": "china-industry-map/yichang/assets/sentences/s096.png",
+      "fromFrame": 7291,
+      "toFrame": 7366
+    },
+    {
+      "id": "s097",
+      "type": "image",
+      "startMs": 245533,
+      "endMs": 246633,
+      "headline": "巅峰时期",
+      "visual": "china-industry-map/yichang/assets/sentences/s097.png",
+      "fromFrame": 7366,
+      "toFrame": 7400
+    },
+    {
+      "id": "s098",
+      "type": "image",
+      "startMs": 246667,
+      "endMs": 249700,
+      "headline": "化工贡献了全市三分之一的GDP",
+      "visual": "china-industry-map/yichang/assets/sentences/s098.png",
+      "fromFrame": 7400,
+      "toFrame": 7510
+    },
+    {
+      "id": "s099",
+      "type": "image",
+      "startMs": 250333,
+      "endMs": 252933,
+      "headline": "可这种靠卖基础原料的模式",
+      "visual": "china-industry-map/yichang/assets/sentences/s099.png",
+      "fromFrame": 7510,
+      "toFrame": 7588
+    },
+    {
+      "id": "s100",
+      "type": "image",
+      "startMs": 252933,
+      "endMs": 254867,
+      "headline": "很快撞上了硬杠杠",
+      "visual": "china-industry-map/yichang/assets/sentences/s100.png",
+      "fromFrame": 7588,
+      "toFrame": 7652
+    },
+    {
+      "id": "s101",
+      "type": "image",
+      "startMs": 255067,
+      "endMs": 258267,
+      "headline": "长江大保护政策明确",
+      "visual": "china-industry-map/yichang/assets/sentences/s101.png",
+      "fromFrame": 7652,
+      "toFrame": 7748,
+      "explainer": {
+        "kind": "docHighlight",
+        "kicker": "政策 · 示意文本",
+        "title": "长江大保护政策明确",
+        "quote": "共抓大保护，不搞大开发",
+        "highlights": [
+          "共抓大保护",
+          "不搞大开发"
+        ],
+        "chips": [
+          "长江大保护",
+          "政策明确"
+        ],
+        "note": "示意文本 · 非文件原文"
+      }
+    },
+    {
+      "id": "s102",
+      "type": "image",
+      "startMs": 258267,
+      "endMs": 259567,
+      "headline": "沿江一公里",
+      "visual": "china-industry-map/yichang/assets/sentences/s102.png",
+      "fromFrame": 7748,
+      "toFrame": 7787
+    },
+    {
+      "id": "s103",
+      "type": "image",
+      "startMs": 259567,
+      "endMs": 261133,
+      "headline": "化工企业必须",
+      "visual": "china-industry-map/yichang/assets/sentences/s103.png",
+      "fromFrame": 7787,
+      "toFrame": 7834
+    },
+    {
+      "id": "s104",
+      "type": "image",
+      "startMs": 261133,
+      "endMs": 263933,
+      "headline": "清零二零一七年",
+      "visual": "china-industry-map/yichang/assets/sentences/s104.png",
+      "fromFrame": 7834,
+      "toFrame": 7918
+    },
+    {
+      "id": "s105",
+      "type": "image",
+      "startMs": 263933,
+      "endMs": 267067,
+      "headline": "宜昌GDP增速直接踩刹车",
+      "visual": "china-industry-map/yichang/assets/sentences/s105.png",
+      "fromFrame": 7918,
+      "toFrame": 8027
+    },
+    {
+      "id": "s106",
+      "type": "image",
+      "startMs": 267567,
+      "endMs": 268867,
+      "headline": "阵痛来了",
+      "visual": "china-industry-map/yichang/assets/sentences/s106.png",
+      "fromFrame": 8027,
+      "toFrame": 8104
+    },
+    {
+      "id": "s107",
+      "type": "image",
+      "startMs": 270133,
+      "endMs": 273533,
+      "headline": "兴发主动拆掉临江三十二套生产装置",
+      "visual": "china-industry-map/yichang/assets/sentences/s107.png",
+      "fromFrame": 8104,
+      "toFrame": 8208
+    },
+    {
+      "id": "s108",
+      "type": "image",
+      "startMs": 273600,
+      "endMs": 277033,
+      "headline": "涉及十三点五八亿的资产向后退让",
+      "visual": "china-industry-map/yichang/assets/sentences/s108.png",
+      "fromFrame": 8208,
+      "toFrame": 8311
+    },
+    {
+      "id": "s109",
+      "type": "image",
+      "startMs": 277033,
+      "endMs": 280267,
+      "headline": "九百米长江岸线做生态复绿",
+      "visual": "china-industry-map/yichang/assets/sentences/s109.png",
+      "fromFrame": 8311,
+      "toFrame": 8441
+    },
+    {
+      "id": "s110",
+      "type": "image",
+      "startMs": 281367,
+      "endMs": 282833,
+      "headline": "整整八年时间",
+      "visual": "china-industry-map/yichang/assets/sentences/s110.png",
+      "fromFrame": 8441,
+      "toFrame": 8489
+    },
+    {
+      "id": "s111",
+      "type": "image",
+      "startMs": 282967,
+      "endMs": 284767,
+      "headline": "到二零二五年六月",
+      "visual": "china-industry-map/yichang/assets/sentences/s111.png",
+      "fromFrame": 8489,
+      "toFrame": 8550
+    },
+    {
+      "id": "s112",
+      "type": "image",
+      "startMs": 285000,
+      "endMs": 290900,
+      "headline": "全市一百三十四家沿江化工企业关改搬转全部完成收官",
+      "visual": "china-industry-map/yichang/assets/sentences/s112.png",
+      "fromFrame": 8550,
+      "toFrame": 8746
+    },
+    {
+      "id": "s113",
+      "type": "image",
+      "startMs": 291533,
+      "endMs": 293333,
+      "headline": "一场刮骨疗伤",
+      "visual": "china-industry-map/yichang/assets/sentences/s113.png",
+      "fromFrame": 8746,
+      "toFrame": 8803
+    },
+    {
+      "id": "s114",
+      "type": "image",
+      "startMs": 293433,
+      "endMs": 296767,
+      "headline": "换来了产业底层逻辑的彻底改写",
+      "visual": "china-industry-map/yichang/assets/sentences/s114.png",
+      "fromFrame": 8803,
+      "toFrame": 8928
+    },
+    {
+      "id": "s115",
+      "type": "image",
+      "startMs": 297600,
+      "endMs": 303333,
+      "headline": "全市精细化工占比从百分之十八点六提升到百分之四十七点八",
+      "visual": "china-industry-map/yichang/assets/sentences/s115.png",
+      "fromFrame": 8928,
+      "toFrame": 9126,
+      "explainer": {
+        "kind": "bigNumberCompare",
+        "title": "精细化工占比",
+        "left": {
+          "value": "18.6",
+          "unit": "%",
+          "label": "提升前"
+        },
+        "right": {
+          "value": "47.8",
+          "unit": "%",
+          "label": "提升后"
+        },
+        "chips": [
+          "从 18.6%",
+          "到 47.8%"
+        ],
+        "note": "脚本口径 · 18.6% → 47.8%（+29.2 个百分点）"
+      }
+    },
+    {
+      "id": "s116",
+      "type": "image",
+      "startMs": 304200,
+      "endMs": 305933,
+      "headline": "同样一吨磷矿石",
+      "visual": "china-industry-map/yichang/assets/sentences/s116.png",
+      "fromFrame": 9126,
+      "toFrame": 9181
+    },
+    {
+      "id": "s117",
+      "type": "image",
+      "startMs": 306033,
+      "endMs": 308533,
+      "headline": "如果你做成普通基础原料",
+      "visual": "china-industry-map/yichang/assets/sentences/s117.png",
+      "fromFrame": 9181,
+      "toFrame": 9257
+    },
+    {
+      "id": "s118",
+      "type": "image",
+      "startMs": 308567,
+      "endMs": 309867,
+      "headline": "只能按吨卖",
+      "visual": "china-industry-map/yichang/assets/sentences/s118.png",
+      "fromFrame": 9257,
+      "toFrame": 9307
+    },
+    {
+      "id": "s119",
+      "type": "image",
+      "startMs": 310233,
+      "endMs": 313767,
+      "headline": "可提纯到电子级磷酸黑磷材料",
+      "visual": "china-industry-map/yichang/assets/sentences/s119.png",
+      "fromFrame": 9307,
+      "toFrame": 9419
+    },
+    {
+      "id": "s120",
+      "type": "image",
+      "startMs": 313967,
+      "endMs": 316833,
+      "headline": "价值直接跳到按克来算",
+      "visual": "china-industry-map/yichang/assets/sentences/s120.png",
+      "fromFrame": 9419,
+      "toFrame": 9538
+    },
+    {
+      "id": "s121",
+      "type": "image",
+      "startMs": 317933,
+      "endMs": 319667,
+      "headline": "长江的生态约束",
+      "visual": "china-industry-map/yichang/assets/sentences/s121.png",
+      "fromFrame": 9538,
+      "toFrame": 9590
+    },
+    {
+      "id": "s122",
+      "type": "image",
+      "startMs": 319667,
+      "endMs": 322933,
+      "headline": "逼着宜昌重新给手里的磷矿定价",
+      "visual": "china-industry-map/yichang/assets/sentences/s122.png",
+      "fromFrame": 9590,
+      "toFrame": 9695
+    },
+    {
+      "id": "s123",
+      "type": "image",
+      "startMs": 323167,
+      "endMs": 325967,
+      "headline": "不再简单挖矿石卖原料",
+      "visual": "china-industry-map/yichang/assets/sentences/s123.png",
+      "fromFrame": 9695,
+      "toFrame": 9786
+    },
+    {
+      "id": "s124",
+      "type": "image",
+      "startMs": 326200,
+      "endMs": 328733,
+      "headline": "而是往高附加值材料去冲",
+      "visual": "china-industry-map/yichang/assets/sentences/s124.png",
+      "fromFrame": 9786,
+      "toFrame": 9886
+    },
+    {
+      "id": "s125",
+      "type": "image",
+      "startMs": 329533,
+      "endMs": 331167,
+      "headline": "外部的硬性约束",
+      "visual": "china-industry-map/yichang/assets/sentences/s125.png",
+      "fromFrame": 9886,
+      "toFrame": 9938
+    },
+    {
+      "id": "s126",
+      "type": "image",
+      "startMs": 331267,
+      "endMs": 334500,
+      "headline": "硬生生完成了一次产业换轨",
+      "visual": "china-industry-map/yichang/assets/sentences/s126.png",
+      "fromFrame": 9938,
+      "toFrame": 10094
+    },
+    {
+      "id": "s127",
+      "type": "image",
+      "startMs": 336467,
+      "endMs": 339067,
+      "headline": "磷的价值被重新定义之后",
+      "visual": "china-industry-map/yichang/assets/sentences/s127.png",
+      "fromFrame": 10094,
+      "toFrame": 10176
+    },
+    {
+      "id": "s128",
+      "type": "image",
+      "startMs": 339200,
+      "endMs": 343300,
+      "headline": "承接新能源产业链的条件才算真正成熟",
+      "visual": "china-industry-map/yichang/assets/sentences/s128.png",
+      "fromFrame": 10176,
+      "toFrame": 10316
+    },
+    {
+      "id": "s129",
+      "type": "image",
+      "startMs": 343867,
+      "endMs": 346667,
+      "headline": "邦普远景动力相继落地",
+      "visual": "china-industry-map/yichang/assets/sentences/s129.png",
+      "fromFrame": 10316,
+      "toFrame": 10405
+    },
+    {
+      "id": "s130",
+      "type": "image",
+      "startMs": 346833,
+      "endMs": 349067,
+      "headline": "推进速度快得惊人",
+      "visual": "china-industry-map/yichang/assets/sentences/s130.png",
+      "fromFrame": 10405,
+      "toFrame": 10494
+    },
+    {
+      "id": "s131",
+      "type": "image",
+      "startMs": 349800,
+      "endMs": 353867,
+      "headline": "现在宜昌电池产能突破300GWh",
+      "visual": "china-industry-map/yichang/assets/sentences/s131.png",
+      "fromFrame": 10494,
+      "toFrame": 10632,
+      "explainer": {
+        "kind": "bigNumber",
+        "kicker": "现在 · 宜昌",
+        "value": "300",
+        "unit": "GWh",
+        "label": "电池产能突破",
+        "chips": [
+          "突破 300GWh"
+        ]
+      }
+    },
+    {
+      "id": "s132",
+      "type": "image",
+      "startMs": 354400,
+      "endMs": 356967,
+      "headline": "全国每四块磷酸铁锂",
+      "visual": "china-industry-map/yichang/assets/sentences/s132.png",
+      "fromFrame": 10632,
+      "toFrame": 10710
+    },
+    {
+      "id": "s133",
+      "type": "image",
+      "startMs": 357000,
+      "endMs": 359100,
+      "headline": "就有一块产自宜昌",
+      "visual": "china-industry-map/yichang/assets/sentences/s133.png",
+      "fromFrame": 10710,
+      "toFrame": 10789
+    },
+    {
+      "id": "s134",
+      "type": "image",
+      "startMs": 359633,
+      "endMs": 362567,
+      "headline": "全国相当一部分退役动力电池",
+      "visual": "china-industry-map/yichang/assets/sentences/s134.png",
+      "fromFrame": 10789,
+      "toFrame": 10877
+    },
+    {
+      "id": "s135",
+      "type": "image",
+      "startMs": 362567,
+      "endMs": 365433,
+      "headline": "在这里完成回收再生",
+      "visual": "china-industry-map/yichang/assets/sentences/s135.png",
+      "fromFrame": 10877,
+      "toFrame": 10984
+    },
+    {
+      "id": "s136",
+      "type": "image",
+      "startMs": 366133,
+      "endMs": 369933,
+      "headline": "从磷矿正极材料再到电池回收",
+      "visual": "china-industry-map/yichang/assets/sentences/s136.png",
+      "fromFrame": 10984,
+      "toFrame": 11104,
+      "explainer": {
+        "kind": "nodeDiagram",
+        "kicker": "产业链 · 叙事示意",
+        "title": "从磷矿到电池回收",
+        "nodes": [
+          {
+            "id": "mine",
+            "label": "磷矿"
+          },
+          {
+            "id": "cathode",
+            "label": "正极材料"
+          },
+          {
+            "id": "battery",
+            "label": "电池"
+          },
+          {
+            "id": "recycle",
+            "label": "回收"
+          }
+        ],
+        "edges": [
+          {
+            "from": "mine",
+            "to": "cathode"
+          },
+          {
+            "from": "cathode",
+            "to": "battery"
+          },
+          {
+            "from": "battery",
+            "to": "recycle"
+          }
+        ],
+        "layout": "flow",
+        "direction": "column",
+        "note": "脚本链条 · 叙事示意"
+      }
+    },
+    {
+      "id": "s137",
+      "type": "image",
+      "startMs": 370133,
+      "endMs": 372767,
+      "headline": "完整闭环就此成型",
+      "visual": "china-industry-map/yichang/assets/sentences/s137.png",
+      "fromFrame": 11104,
+      "toFrame": 11203,
+      "lineworkSrc": "china-industry-map/yichang/assets/linework/sentences/s137.json",
+      "emphasisSrc": "china-industry-map/yichang/data/emphasis.json",
+      "motionTier": "heavy"
+    },
+    {
+      "id": "s138",
+      "type": "image",
+      "startMs": 373433,
+      "endMs": 375567,
+      "headline": "故事还没有结束",
+      "visual": "china-industry-map/yichang/assets/sentences/s138.png",
+      "fromFrame": 11203,
+      "toFrame": 11287
+    },
+    {
+      "id": "s139",
+      "type": "image",
+      "startMs": 376233,
+      "endMs": 380867,
+      "headline": "今天宜昌清洁能源装机占比超过百分之九十四",
+      "visual": "china-industry-map/yichang/assets/sentences/s139.png",
+      "fromFrame": 11287,
+      "toFrame": 11434,
+      "explainer": {
+        "kind": "bigNumber",
+        "kicker": "今天 · 宜昌",
+        "prefix": "超",
+        "value": "94",
+        "unit": "%",
+        "label": "清洁能源装机占比",
+        "ratio": 0.94,
+        "chips": [
+          "超过 94%",
+          "清洁能源"
+        ]
+      }
+    },
+    {
+      "id": "s140",
+      "type": "image",
+      "startMs": 381133,
+      "endMs": 383667,
+      "headline": "巨量的绿电握在手上",
+      "visual": "china-industry-map/yichang/assets/sentences/s140.png",
+      "fromFrame": 11434,
+      "toFrame": 11536
+    },
+    {
+      "id": "s141",
+      "type": "image",
+      "startMs": 384533,
+      "endMs": 387633,
+      "headline": "历史仿佛又来到相似的路口",
+      "visual": "china-industry-map/yichang/assets/sentences/s141.png",
+      "fromFrame": 11536,
+      "toFrame": 11650
+    },
+    {
+      "id": "s142",
+      "type": "image",
+      "startMs": 388333,
+      "endMs": 391433,
+      "headline": "当年兴山发愁电送不出去",
+      "visual": "china-industry-map/yichang/assets/sentences/s142.png",
+      "fromFrame": 11650,
+      "toFrame": 11755
+    },
+    {
+      "id": "s143",
+      "type": "image",
+      "startMs": 391833,
+      "endMs": 394433,
+      "headline": "现在宜昌的思路一脉相承",
+      "visual": "china-industry-map/yichang/assets/sentences/s143.png",
+      "fromFrame": 11755,
+      "toFrame": 11833
+    },
+    {
+      "id": "s144",
+      "type": "image",
+      "startMs": 394433,
+      "endMs": 396933,
+      "headline": "不要单纯向外输送电力",
+      "visual": "china-industry-map/yichang/assets/sentences/s144.png",
+      "fromFrame": 11833,
+      "toFrame": 11912
+    },
+    {
+      "id": "s145",
+      "type": "image",
+      "startMs": 397067,
+      "endMs": 402233,
+      "headline": "而是把电力加工成另一种高附加值产品卖出去",
+      "visual": "china-industry-map/yichang/assets/sentences/s145.png",
+      "fromFrame": 11912,
+      "toFrame": 12086
+    },
+    {
+      "id": "s146",
+      "type": "image",
+      "startMs": 402867,
+      "endMs": 406733,
+      "headline": "它输出的是算力",
+      "visual": "china-industry-map/yichang/assets/sentences/s146.png",
+      "fromFrame": 12086,
+      "toFrame": 12215
+    },
+    {
+      "id": "s147",
+      "type": "image",
+      "startMs": 407167,
+      "endMs": 408467,
+      "headline": "二零二五年",
+      "visual": "china-industry-map/yichang/assets/sentences/s147.png",
+      "fromFrame": 12215,
+      "toFrame": 12257
+    },
+    {
+      "id": "s148",
+      "type": "image",
+      "startMs": 408567,
+      "endMs": 413333,
+      "headline": "宜昌大数据与人工智能产业产值突破千亿",
+      "visual": "china-industry-map/yichang/assets/sentences/s148.png",
+      "fromFrame": 12257,
+      "toFrame": 12428
+    },
+    {
+      "id": "s149",
+      "type": "image",
+      "startMs": 414267,
+      "endMs": 416367,
+      "headline": "所以回过头看完整脉络",
+      "visual": "china-industry-map/yichang/assets/sentences/s149.png",
+      "fromFrame": 12428,
+      "toFrame": 12491
+    },
+    {
+      "id": "s150",
+      "type": "image",
+      "startMs": 416367,
+      "endMs": 419133,
+      "headline": "我们就能读懂这座城市崛起的真相",
+      "visual": "china-industry-map/yichang/assets/sentences/s150.png",
+      "fromFrame": 12491,
+      "toFrame": 12589
+    },
+    {
+      "id": "s151",
+      "type": "image",
+      "startMs": 419633,
+      "endMs": 422167,
+      "headline": "资源禀赋仅仅只是原材料",
+      "visual": "china-industry-map/yichang/assets/sentences/s151.png",
+      "fromFrame": 12589,
+      "toFrame": 12674
+    },
+    {
+      "id": "s152",
+      "type": "image",
+      "startMs": 422467,
+      "endMs": 426767,
+      "headline": "招商引资是地基足够扎实之后接住机遇的一环",
+      "visual": "china-industry-map/yichang/assets/sentences/s152.png",
+      "fromFrame": 12674,
+      "toFrame": 12810
+    },
+    {
+      "id": "s153",
+      "type": "image",
+      "startMs": 427000,
+      "endMs": 428333,
+      "headline": "绝对不是起点",
+      "visual": "china-industry-map/yichang/assets/sentences/s153.png",
+      "fromFrame": 12810,
+      "toFrame": 12871
+    },
+    {
+      "id": "s154",
+      "type": "image",
+      "startMs": 429033,
+      "endMs": 431167,
+      "headline": "国家战略搭起工业骨架",
+      "visual": "china-industry-map/yichang/assets/sentences/s154.png",
+      "fromFrame": 12871,
+      "toFrame": 12940
+    },
+    {
+      "id": "s155",
+      "type": "image",
+      "startMs": 431333,
+      "endMs": 433667,
+      "headline": "现实困境催生特色产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s155.png",
+      "fromFrame": 12940,
+      "toFrame": 13019
+    },
+    {
+      "id": "s156",
+      "type": "image",
+      "startMs": 433967,
+      "endMs": 436267,
+      "headline": "生态红线倒逼价值重构",
+      "visual": "china-industry-map/yichang/assets/sentences/s156.png",
+      "fromFrame": 13019,
+      "toFrame": 13094
+    },
+    {
+      "id": "s157",
+      "type": "image",
+      "startMs": 436467,
+      "endMs": 438833,
+      "headline": "技术进步打开全新赛道",
+      "visual": "china-industry-map/yichang/assets/sentences/s157.png",
+      "fromFrame": 13094,
+      "toFrame": 13180
+    },
+    {
+      "id": "s158",
+      "type": "image",
+      "startMs": 439333,
+      "endMs": 442267,
+      "headline": "江水磷矿这些与生俱来的家底",
+      "visual": "china-industry-map/yichang/assets/sentences/s158.png",
+      "fromFrame": 13180,
+      "toFrame": 13270
+    },
+    {
+      "id": "s159",
+      "type": "image",
+      "startMs": 442333,
+      "endMs": 444667,
+      "headline": "是靠着一轮又一轮现实挤压",
+      "visual": "china-industry-map/yichang/assets/sentences/s159.png",
+      "fromFrame": 13270,
+      "toFrame": 13340
+    },
+    {
+      "id": "s160",
+      "type": "image",
+      "startMs": 444667,
+      "endMs": 448300,
+      "headline": "才一步步变成可以掌握定价权的硬核产业",
+      "visual": "china-industry-map/yichang/assets/sentences/s160.png",
+      "fromFrame": 13340,
+      "toFrame": 13470
+    },
+    {
+      "id": "s161",
+      "type": "image",
+      "startMs": 449000,
+      "endMs": 450067,
+      "headline": "一城一产",
+      "visual": "china-industry-map/yichang/assets/sentences/s161.png",
+      "fromFrame": 13470,
+      "toFrame": 13504
+    },
+    {
+      "id": "s162",
+      "type": "image",
+      "startMs": 450133,
+      "endMs": 451167,
+      "headline": "下一座城市",
+      "visual": "china-industry-map/yichang/assets/sentences/s162.png",
+      "fromFrame": 13504,
+      "toFrame": 13535
+    },
+    {
+      "id": "s163",
+      "type": "image",
+      "startMs": 451167,
+      "endMs": 455367,
+      "headline": "我们继续拆解产业背后不为人知的底层逻辑",
+      "visual": "china-industry-map/yichang/assets/sentences/s163.png",
+      "fromFrame": 13535,
+      "toFrame": 13662
+    }
+  ],
+  "durationInFrames": 13662,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920
+}

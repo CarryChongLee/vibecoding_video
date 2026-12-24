@@ -1,0 +1,1 @@
+{"kind":"mapHighlight","kicker":"示意地图","title":"区域高亮","viewBox":[0,0,300,200],"shapes":[{"id":"a","d":"M 20 30 L 130 20 L 140 100 L 30 110 Z","name":"甲区"},{"id":"b","d":"M 150 24 L 280 30 L 270 110 L 150 100 Z","name":"乙区"},{"id":"c","d":"M 60 120 L 240 120 L 250 180 L 50 180 Z","name":"丙区"}],"regions":[{"id":"b","label":"乙区"}],"note":"形状由项目 kit 提供 · 示意"}

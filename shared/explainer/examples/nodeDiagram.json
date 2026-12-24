@@ -1,0 +1,1 @@
+{"kind":"nodeDiagram","kicker":"产业链 · 示意","title":"从磷矿到电池回收","nodes":[{"id":"mine","label":"磷矿"},{"id":"cathode","label":"正极材料"},{"id":"battery","label":"电池"},{"id":"recycle","label":"回收"}],"edges":[{"from":"mine","to":"cathode"},{"from":"cathode","to":"battery"},{"from":"battery","to":"recycle"}],"layout":"flow","direction":"column","note":"脚本链条 · 叙事示意"}

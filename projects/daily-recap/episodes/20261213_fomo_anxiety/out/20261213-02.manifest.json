@@ -1,0 +1,583 @@
+{
+  "video_id": "20261213-02",
+  "created_at": "2026-12-13T20:33:42+08:00",
+  "template_version": "tv-c14ef51f",
+  "analytics": true,
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": "adjacent"
+  },
+  "published_title": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+  "title": {
+    "text": "踏空不必焦虑，重要的是还在牌桌上 #股票 #个人炒股日记 #股民",
+    "chars": 29,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 3,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": null,
+    "parent_video_id": null
+  },
+  "duration_sec": 81.65,
+  "script": {
+    "full_text": "这周最难受的不是亏钱是看着别人赚钱指数一周没怎么动上证就涨了百分之零点三但你打开手机旅游酒店涨了百分之十六身边有人在晒收益你手里的科技还在跌这种感觉有个名字踏空焦虑它比亏钱更磨人亏钱是你自己的事踏空是别人天天提醒你的事你肯定会想追但先看钱去哪了电子板块主力资金10天流出291亿旅游酒店5天涨了百分之十六点五钱确实搬了家可你现在追进去是接第一棒还是最后一棒没人告诉你有人说那买红利躲一躲红利市盈率市净率都在近5年百分之九十七的位置避风港还在票价贵了市场就是这么设计的等你觉得安全的时候安全已经不便宜了下周看两个数15号社零预期从百分之零点四回到百分之一量能这周日均1.59万亿比上周少百分之十八所以今天周日别急着想周一这周真正赚到的不是选对板块的人是没被焦虑推着走的人搬家的钱是它的不是你的周末好好睡两觉记住一句话别人赚钱不是你亏钱这周你是动了还是没动评论区打个1或者2",
+    "total_chars": 385,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "这周最难受的",
+        "start_sec": 0.0,
+        "end_sec": 1.376,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "不是亏钱",
+        "start_sec": 1.376,
+        "end_sec": 2.337,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "是看着别人赚钱",
+        "start_sec": 2.337,
+        "end_sec": 3.641,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "指数一周没怎么动",
+        "start_sec": 4.11,
+        "end_sec": 5.806,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 4,
+        "text": "上证就涨了百分之零点三",
+        "start_sec": 5.806,
+        "end_sec": 7.878,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 5,
+        "text": "但你打开手机",
+        "start_sec": 7.878,
+        "end_sec": 9.163,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 6,
+        "text": "旅游酒店涨了百分之十六",
+        "start_sec": 9.163,
+        "end_sec": 11.142,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 7,
+        "text": "身边有人在晒收益",
+        "start_sec": 11.142,
+        "end_sec": 12.913,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 8,
+        "text": "你手里的科技还在跌",
+        "start_sec": 12.913,
+        "end_sec": 14.339,
+        "role": "body",
+        "scene_id": "gap"
+      },
+      {
+        "idx": 9,
+        "text": "这种感觉有个名字",
+        "start_sec": 14.81,
+        "end_sec": 16.258,
+        "role": "body",
+        "scene_id": "define"
+      },
+      {
+        "idx": 10,
+        "text": "踏空焦虑",
+        "start_sec": 16.258,
+        "end_sec": 17.393,
+        "role": "body",
+        "scene_id": "define"
+      },
+      {
+        "idx": 11,
+        "text": "它比亏钱更磨人",
+        "start_sec": 17.393,
+        "end_sec": 19.013,
+        "role": "body",
+        "scene_id": "define"
+      },
+      {
+        "idx": 12,
+        "text": "亏钱是你自己的事",
+        "start_sec": 19.013,
+        "end_sec": 20.564,
+        "role": "body",
+        "scene_id": "define"
+      },
+      {
+        "idx": 13,
+        "text": "踏空是别人天天提醒你的事",
+        "start_sec": 20.564,
+        "end_sec": 22.472,
+        "role": "body",
+        "scene_id": "define"
+      },
+      {
+        "idx": 14,
+        "text": "你肯定会想追",
+        "start_sec": 22.94,
+        "end_sec": 24.134,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 15,
+        "text": "但先看钱去哪了",
+        "start_sec": 24.134,
+        "end_sec": 25.5,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 16,
+        "text": "电子板块主力资金",
+        "start_sec": 25.5,
+        "end_sec": 27.131,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 17,
+        "text": "10天流出291亿",
+        "start_sec": 27.131,
+        "end_sec": 29.122,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 18,
+        "text": "旅游酒店",
+        "start_sec": 29.122,
+        "end_sec": 30.152,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 19,
+        "text": "5天涨了百分之十六点五",
+        "start_sec": 30.152,
+        "end_sec": 32.062,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 20,
+        "text": "钱确实搬了家",
+        "start_sec": 32.062,
+        "end_sec": 33.335,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 21,
+        "text": "可你现在追进去",
+        "start_sec": 33.335,
+        "end_sec": 34.84,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 22,
+        "text": "是接第一棒还是最后一棒",
+        "start_sec": 34.84,
+        "end_sec": 36.803,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 23,
+        "text": "没人告诉你",
+        "start_sec": 36.803,
+        "end_sec": 37.706,
+        "role": "body",
+        "scene_id": "chase"
+      },
+      {
+        "idx": 24,
+        "text": "有人说",
+        "start_sec": 38.18,
+        "end_sec": 38.916,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 25,
+        "text": "那买红利躲一躲",
+        "start_sec": 38.916,
+        "end_sec": 40.282,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 26,
+        "text": "红利市盈率",
+        "start_sec": 40.282,
+        "end_sec": 41.428,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 27,
+        "text": "市净率",
+        "start_sec": 41.428,
+        "end_sec": 42.273,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 28,
+        "text": "都在近5年百分之九十七的位置",
+        "start_sec": 42.273,
+        "end_sec": 44.981,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 29,
+        "text": "避风港还在",
+        "start_sec": 44.981,
+        "end_sec": 46.046,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 30,
+        "text": "票价贵了",
+        "start_sec": 46.046,
+        "end_sec": 46.871,
+        "role": "body",
+        "scene_id": "dividend"
+      },
+      {
+        "idx": 31,
+        "text": "市场就是这么设计的",
+        "start_sec": 47.34,
+        "end_sec": 49.155,
+        "role": "turn",
+        "scene_id": "design"
+      },
+      {
+        "idx": 32,
+        "text": "等你觉得安全的时候",
+        "start_sec": 49.155,
+        "end_sec": 50.718,
+        "role": "turn",
+        "scene_id": "design"
+      },
+      {
+        "idx": 33,
+        "text": "安全已经不便宜了",
+        "start_sec": 50.718,
+        "end_sec": 52.073,
+        "role": "turn",
+        "scene_id": "design"
+      },
+      {
+        "idx": 34,
+        "text": "下周看两个数",
+        "start_sec": 52.54,
+        "end_sec": 53.858,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 35,
+        "text": "15号社零",
+        "start_sec": 53.858,
+        "end_sec": 55.119,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 36,
+        "text": "预期从百分之零点四回到百分之一",
+        "start_sec": 55.119,
+        "end_sec": 57.955,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 37,
+        "text": "量能",
+        "start_sec": 57.955,
+        "end_sec": 58.649,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 38,
+        "text": "这周日均1.59万亿",
+        "start_sec": 58.649,
+        "end_sec": 60.848,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 39,
+        "text": "比上周少百分之十八",
+        "start_sec": 60.848,
+        "end_sec": 62.57,
+        "role": "body",
+        "scene_id": "next"
+      },
+      {
+        "idx": 40,
+        "text": "所以今天周日",
+        "start_sec": 63.04,
+        "end_sec": 64.132,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 41,
+        "text": "别急着想周一",
+        "start_sec": 64.132,
+        "end_sec": 65.544,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 42,
+        "text": "这周真正赚到的",
+        "start_sec": 65.544,
+        "end_sec": 67.071,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 43,
+        "text": "不是选对板块的人",
+        "start_sec": 67.071,
+        "end_sec": 68.645,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 44,
+        "text": "是没被焦虑推着走的人",
+        "start_sec": 68.645,
+        "end_sec": 70.555,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 45,
+        "text": "搬家的钱是它的",
+        "start_sec": 70.555,
+        "end_sec": 71.967,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 46,
+        "text": "不是你的",
+        "start_sec": 71.967,
+        "end_sec": 72.847,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 47,
+        "text": "周末好好睡两觉",
+        "start_sec": 72.847,
+        "end_sec": 74.386,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 48,
+        "text": "记住一句话",
+        "start_sec": 74.386,
+        "end_sec": 75.463,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 49,
+        "text": "别人赚钱",
+        "start_sec": 75.463,
+        "end_sec": 76.481,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 50,
+        "text": "不是你亏钱",
+        "start_sec": 76.481,
+        "end_sec": 77.453,
+        "role": "body",
+        "scene_id": "reframe"
+      },
+      {
+        "idx": 51,
+        "text": "这周你是动了",
+        "start_sec": 77.92,
+        "end_sec": 79.142,
+        "role": "cta",
+        "scene_id": "cta"
+      },
+      {
+        "idx": 52,
+        "text": "还是没动",
+        "start_sec": 79.142,
+        "end_sec": 80.08,
+        "role": "cta",
+        "scene_id": "cta"
+      },
+      {
+        "idx": 53,
+        "text": "评论区打个1或者2",
+        "start_sec": 80.08,
+        "end_sec": 81.533,
+        "role": "cta",
+        "scene_id": "cta"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "这周最难受的不是亏钱是看着别人赚钱",
+    "first3s_chars": 17,
+    "has_number": false,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.72
+  },
+  "visual": {
+    "style": "NYT 风数据图表帧 + 瑞士网格数据帧轮换",
+    "style_version": "sv-6ba3fbcf",
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 3.76,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "gap",
+        "start_sec": 4.11,
+        "end_sec": 14.46,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "define",
+        "start_sec": 14.81,
+        "end_sec": 22.59,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "chase",
+        "start_sec": 22.94,
+        "end_sec": 37.83,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "dividend",
+        "start_sec": 38.18,
+        "end_sec": 46.99,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "design",
+        "start_sec": 47.34,
+        "end_sec": 52.19,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "next",
+        "start_sec": 52.54,
+        "end_sec": 62.69,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "reframe",
+        "start_sec": 63.04,
+        "end_sec": 77.57,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "cta",
+        "start_sec": 77.92,
+        "end_sec": 81.65,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 6.61,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "fomo_anxiety_1213",
+  "_project_dir": "D:/今日头条/projects/daily-recap/episodes/20261213_fomo_anxiety",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-13 21:06:00",
+  "title_source": "douyin_actual",
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "douyin": {
+    "publish_time": "2026-12-13 21:06",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261216.csv"
+  }
+}

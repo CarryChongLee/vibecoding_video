@@ -1,0 +1,11 @@
+{
+  "name": "中国产业电子地图册",
+  "id": "china-industry-map",
+  "series": "一城一产",
+  "theme": "paper",
+  "template": "map",
+  "engine": "remotion",
+  "episode_key": "region",
+  "episode_format": "<地区拼音，如 yichang>",
+  "note": "项目按地区分期；kit/ 跨地区共用；当前启用 Remotion，目前只有宜昌"
+}

@@ -1,0 +1,45 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 8.28
+  },
+  "index": {
+    "start_sec": 8.28,
+    "duration_sec": 7.324
+  },
+  "volume": {
+    "start_sec": 15.604,
+    "duration_sec": 9.994
+  },
+  "breadth": {
+    "start_sec": 25.598,
+    "duration_sec": 5.762
+  },
+  "sentiment": {
+    "start_sec": 31.36,
+    "duration_sec": 17.227
+  },
+  "sectors": {
+    "start_sec": 48.587,
+    "duration_sec": 15.26
+  },
+  "checklist": {
+    "start_sec": 63.847,
+    "duration_sec": 13.459
+  },
+  "risk": {
+    "start_sec": 77.306,
+    "duration_sec": 11.683
+  },
+  "cta": {
+    "start_sec": 88.989,
+    "duration_sec": 4.251
+  },
+  "_total": {
+    "audio_duration_sec": 93.24,
+    "video_duration_sec": 93.24,
+    "gap_sec": 0.0,
+    "fps": 30,
+    "total_frames": 2797
+  }
+}

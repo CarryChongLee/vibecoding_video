@@ -183,7 +183,11 @@ def wait_text(expect, port, timeout=20):
 
 
 def shot_one(s, daydir, port):
-    out = {"id": s["id"], "label": s["label"], "url": s["url"], "expect": s["expect"]}
+    """截一张界面到 daydir/<id>/；daydir 由 main 决定（旧线 BROLL/<date> 或期私有 screenshots）。"""
+    out = {"id": s["id"], "label": s["label"], "url": s["url"],
+           "sourceUrl": s["url"],
+           "capturedAt": datetime.now().astimezone().isoformat(timespec="seconds"),
+           "expect": s["expect"]}
     try:
         cdp("goto", {"url": s["url"], "timeout": 20000}, port)
         text, ok = wait_text(s["expect"], port)
@@ -220,6 +224,7 @@ def shot_one(s, daydir, port):
         os.makedirs(d, exist_ok=True)
         wpath = os.path.join(d, "window.png")
         ppath = os.path.join(d, "page.png")
+        out["file"] = os.path.relpath(ppath, paths.ROOT).replace("\\", "/")
         _, bounds = cdp_window(port)
         w = find_edge_window(bounds)
         if not w:
@@ -242,16 +247,65 @@ def shot_one(s, daydir, port):
     return out
 
 
+BRULE = [
+    ("s02_baidu_breadth", ["涨跌", "上涨", "下跌", "家", "跌停", "涨停", "红", "绿", " breadth"]),
+    ("s03_baidu_flow", ["资金", "净流入", "净流出", "主力", "抱团"]),
+    ("s04_baidu_boards", ["行业", "板块", "消费", "科技", "分化", "旅游"]),
+    ("s05_baidu_rank", ["接力", "连板", "排名", "热搜", "高开"]),
+]
+
+
+def write_broll_manifest(date, daydir, results):
+    """期私有 broll_<date>.json：路径写相对期目录，切点先留空，由 build_props 从 align 句帧号回填。"""
+    ep = paths.episode_dir(date)
+    script = paths.episode_script(date)
+    body = ""
+    if script.exists():
+        body = re.sub(r"\[[^\]]*\]\s*\([^)]*\)\s*", "", script.read_text(encoding="utf-8"))
+    hits = {sid: sum(body.count(w) for w in words) for sid, words in BRULE}
+    shots = []
+    for r in results:
+        if r.get("status") != "ok":
+            continue
+        page = os.path.join(daydir, r["id"], "page.png")
+        if not os.path.exists(page):
+            continue
+        shots.append({
+            "id": r["id"],
+            "label": r["label"],
+            "file": os.path.relpath(page, ep).replace("\\", "/"),
+            "sourceUrl": r.get("sourceUrl", r.get("url", "")),
+            "capturedAt": r.get("capturedAt", datetime.now().astimezone().isoformat(timespec="seconds")),
+            "scriptSentenceIndex": None,
+            "fromFrame": None,
+            "toFrame": None,
+            "hits": hits.get(r["id"], 0),
+        })
+    shots.sort(key=lambda s: -s["hits"])
+    manifest = {"date": date, "scriptPath": os.path.relpath(script, ep).replace("\\", "/"),
+                "shots": shots, "count": len(shots),
+                "note": "fromFrame/toFrame 由 build_props.py 从 align.json 句帧号回填，禁止按秒硬分"}
+    p = paths.data_file(date, "broll")
+    p.parent.mkdir(parents=True, exist_ok=True)
+    json.dump(manifest, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    return p, manifest
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default=datetime.now().strftime("%Y%m%d"))
-    ap.add_argument("--out", default=ROOT)
+    ap.add_argument("--out", default=ROOT,
+                    help="落点根目录。旧线默认 BROLL；新线传 <期>/assets/screenshots")
     ap.add_argument("--port", type=int, default=9222)
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--flat", action="store_true",
+                    help="新线：截图直接落 --out/<id>/，不再套一层 <date>/")
+    ap.add_argument("--broll-date", default=None,
+                    help="新线：额外写该期 data/broll_<date>.json（需 --flat 且 --out 为期私有 screenshots）")
     a = ap.parse_args()
 
     ensure_edge(a.port)
-    daydir = os.path.join(a.out, a.date)
+    daydir = a.out if a.flat else os.path.join(a.out, a.date)
     os.makedirs(daydir, exist_ok=True)
     targets = [s for s in SHOTS if not a.only or s["id"] in a.only]
     results = [shot_one(s, daydir, a.port) for s in targets]
@@ -265,6 +319,12 @@ def main():
     mp = os.path.join(daydir, "manifest.json")
     with open(mp, "w", encoding="utf-8") as f:
         json.dump(manifest, f, ensure_ascii=False, indent=1)
+
+    broll = None
+    if a.broll_date:
+        broll, bm = write_broll_manifest(a.broll_date, daydir, results)
+        print("broll", broll, "shots", bm["count"])
+
     print(json.dumps({"manifest": mp, "counts": manifest["counts"],
                       "failed": [r["id"] + ":" + r.get("reason", "") for r in results if r["status"] == "fail"]},
                      ensure_ascii=False, indent=1))

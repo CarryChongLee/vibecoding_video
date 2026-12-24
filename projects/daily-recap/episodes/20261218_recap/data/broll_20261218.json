@@ -1,0 +1,26 @@
+{
+ "date": "20261218",
+ "稿命中": [
+  {
+   "id": "breadth",
+   "name": "涨跌家数与指数",
+   "hits": 7
+  },
+  {
+   "id": "flow_rank",
+   "name": "行业资金净流入榜",
+   "hits": 4
+  },
+  {
+   "id": "industry_rank",
+   "name": "行业板块涨幅榜",
+   "hits": 1
+  }
+ ],
+ "主用界面": [
+  "breadth",
+  "flow_rank"
+ ],
+ "截图": "assets/broll/mobile/20261218/",
+ "result": "{\n \"manifest\": \"D:\\\\今日头条\\\\assets\\\\broll\\\\mobile\\\\20261218\\\\manifest.json\",\n \"interfaces\": [\n  {\n   \"id\": \"breadth\",\n   \"name\": \"涨跌家数与指数\",\n   \"file\": \"D:\\\\今日头条\\\\assets\\\\broll\\\\mobile\\\\20261218\\\\breadth.png\",\n   \"bytes\": 319300,\n   \"text_len\": 2274\n  },\n  {\n   \"id\": \"industry_rank\",\n   \"name\": \"行业板块涨幅榜\",\n   \"file\": \"D:\\\\今日头条\\\\assets\\\\broll\\\\mobile\\\\20261218\\\\industry_rank.png\",\n   \"bytes\": 289583,\n   \"text_len\": 3193\n  },\n  {\n   \"id\": \"concept_rank\",\n   \"name\": \"概念板块涨幅榜\",\n   \"file\": \"D:\\\\今日头条\\\\assets\\\\broll\\\\mobile\\\\20261218\\\\concept_rank.png\",\n   \"bytes\": 294318,\n   \"text_len\": 2188\n  },\n  {\n   \"id\": \"flow_rank\",\n   \"name\": \"行业资金净流入榜\",\n   \"file\": \"D:\\\\今日头条\\\\assets\\\\broll\\\\mobile\\\\20261218\\\\flow_rank.png\",\n   \"bytes\": 287448,\n   \"text_len\": 3207\n  }\n ]\n}"
+}

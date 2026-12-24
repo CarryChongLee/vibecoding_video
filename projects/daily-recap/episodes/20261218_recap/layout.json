@@ -1,0 +1,45 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 2.576
+  },
+  "open": {
+    "start_sec": 2.576,
+    "duration_sec": 7.837
+  },
+  "itch": {
+    "start_sec": 10.413,
+    "duration_sec": 5.19
+  },
+  "result": {
+    "start_sec": 15.603,
+    "duration_sec": 5.303
+  },
+  "twist": {
+    "start_sec": 20.906,
+    "duration_sec": 10.399
+  },
+  "comments": {
+    "start_sec": 31.305,
+    "duration_sec": 15.01
+  },
+  "weekend": {
+    "start_sec": 46.315,
+    "duration_sec": 7.48
+  },
+  "numbers": {
+    "start_sec": 53.795,
+    "duration_sec": 9.595
+  },
+  "cta": {
+    "start_sec": 63.39,
+    "duration_sec": 3.96
+  },
+  "_total": {
+    "audio_duration_sec": 67.35,
+    "video_duration_sec": 67.35,
+    "gap_sec": 0.0,
+    "fps": 30,
+    "total_frames": 2020
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "money_shift_1212",
+  "lang": "zh",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "gap": 0.35,
+  "order": [
+    "hook",
+    "numbers",
+    "breadth",
+    "policy",
+    "fed",
+    "metaphor",
+    "calendar",
+    "question"
+  ],
+  "theme": "素白",
+  "progress": true,
+  "provider": "edge",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+8%"
+}

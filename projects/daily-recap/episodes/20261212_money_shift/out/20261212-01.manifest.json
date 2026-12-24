@@ -1,0 +1,553 @@
+{
+  "video_id": "20261212-01",
+  "created_at": "2026-12-12T16:45:00+08:00",
+  "template_version": "tv-c14ef51f",
+  "analytics": true,
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": "adjacent"
+  },
+  "published_title": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+  "title": {
+    "text": "关关难过关关过 今儿好像变天了，冷的不行哦#A股 #大A #个人炒股日记",
+    "chars": 33,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 3,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": null,
+    "parent_video_id": null
+  },
+  "duration_sec": 85.53,
+  "script": {
+    "full_text": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在过年一个在过关一句话钱没跑就是换了张桌子坐从科技那头搬到消费这头三个数上证一周涨百分之零点二九创业板跌百分之一点五八两市成交比上周少了一成二行业一头一尾差出将近12个点吃喝玩乐涨了十多个点芯片电子反而跌了涨停的票一周在53到113家之间周五还有六成多的票赚钱人气没散就是钱换地方待着了原因就一条线上面两个大会都把让大家多花钱摆在最前面元旦春节马上到出门旅游吃饭聚餐买年货都是看得见摸得着的生意另一头美国利息往上抬了25个基点科技股一软涨高的就有人落袋为安锅里就这么多水从这个碗倒进那个碗这叫存量腾挪下周就盯三件事15号社零市场估摸着从百分之零点四回到百分之一上下海外几家央行接连开会21号公布LPR对了美国11月物价数据这周已经出了下周不用再等最后抛个问题15号那个消费数据要是真兑现了消费这波是能接着往下走还是就热闹一天评论区说说你怎么看我一条条看",
+    "total_chars": 403,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "家人们",
+        "start_sec": 0.0,
+        "end_sec": 0.75,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "这周大盘看着跟没动一样",
+        "start_sec": 0.75,
+        "end_sec": 2.938,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "拿着消费股和科技股",
+        "start_sec": 2.938,
+        "end_sec": 4.859,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "却是一个在过年",
+        "start_sec": 4.859,
+        "end_sec": 6.375,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "一个在过关",
+        "start_sec": 6.375,
+        "end_sec": 7.556,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 5,
+        "text": "一句话",
+        "start_sec": 7.556,
+        "end_sec": 8.378,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 6,
+        "text": "钱没跑",
+        "start_sec": 8.378,
+        "end_sec": 9.304,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 7,
+        "text": "就是换了张桌子坐",
+        "start_sec": 9.304,
+        "end_sec": 10.866,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 8,
+        "text": "从科技那头",
+        "start_sec": 10.866,
+        "end_sec": 12.116,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 9,
+        "text": "搬到消费这头",
+        "start_sec": 12.116,
+        "end_sec": 13.277,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 10,
+        "text": "三个数",
+        "start_sec": 13.75,
+        "end_sec": 14.481,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 11,
+        "text": "上证一周涨百分之零点二九",
+        "start_sec": 14.481,
+        "end_sec": 16.796,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 12,
+        "text": "创业板跌百分之一点五八",
+        "start_sec": 16.796,
+        "end_sec": 18.902,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 13,
+        "text": "两市成交比上周少了一成二",
+        "start_sec": 18.902,
+        "end_sec": 21.078,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 14,
+        "text": "行业一头一尾差出将近12个点",
+        "start_sec": 21.078,
+        "end_sec": 23.625,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 15,
+        "text": "吃喝玩乐涨了十多个点",
+        "start_sec": 23.625,
+        "end_sec": 25.407,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 16,
+        "text": "芯片电子反而跌了",
+        "start_sec": 25.407,
+        "end_sec": 26.65,
+        "role": "body",
+        "scene_id": "numbers"
+      },
+      {
+        "idx": 17,
+        "text": "涨停的票一周在53到113家之间",
+        "start_sec": 27.12,
+        "end_sec": 30.421,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 18,
+        "text": "周五还有六成多的票赚钱",
+        "start_sec": 30.421,
+        "end_sec": 32.655,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 19,
+        "text": "人气没散",
+        "start_sec": 32.655,
+        "end_sec": 33.569,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 20,
+        "text": "就是钱换地方待着了",
+        "start_sec": 33.569,
+        "end_sec": 35.374,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 21,
+        "text": "原因就一条线",
+        "start_sec": 35.84,
+        "end_sec": 37.127,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 22,
+        "text": "上面两个大会都把让大家多花钱摆在",
+        "start_sec": 37.127,
+        "end_sec": 40.137,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 23,
+        "text": "最前面",
+        "start_sec": 40.137,
+        "end_sec": 40.982,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 24,
+        "text": "元旦春节马上到",
+        "start_sec": 40.982,
+        "end_sec": 42.463,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 25,
+        "text": "出门旅游",
+        "start_sec": 42.463,
+        "end_sec": 43.435,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 26,
+        "text": "吃饭聚餐",
+        "start_sec": 43.435,
+        "end_sec": 44.581,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 27,
+        "text": "买年货",
+        "start_sec": 44.581,
+        "end_sec": 45.368,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 28,
+        "text": "都是看得见摸得着的生意",
+        "start_sec": 45.368,
+        "end_sec": 47.083,
+        "role": "body",
+        "scene_id": "policy"
+      },
+      {
+        "idx": 29,
+        "text": "另一头",
+        "start_sec": 47.55,
+        "end_sec": 48.315,
+        "role": "body",
+        "scene_id": "fed"
+      },
+      {
+        "idx": 30,
+        "text": "美国利息往上抬了25个基点",
+        "start_sec": 48.315,
+        "end_sec": 50.919,
+        "role": "body",
+        "scene_id": "fed"
+      },
+      {
+        "idx": 31,
+        "text": "科技股一软",
+        "start_sec": 50.919,
+        "end_sec": 52.053,
+        "role": "body",
+        "scene_id": "fed"
+      },
+      {
+        "idx": 32,
+        "text": "涨高的就有人落袋为安",
+        "start_sec": 52.053,
+        "end_sec": 54.194,
+        "role": "body",
+        "scene_id": "fed"
+      },
+      {
+        "idx": 33,
+        "text": "锅里就这么多水",
+        "start_sec": 54.66,
+        "end_sec": 55.978,
+        "role": "turn",
+        "scene_id": "metaphor"
+      },
+      {
+        "idx": 34,
+        "text": "从这个碗倒进那个碗",
+        "start_sec": 55.978,
+        "end_sec": 57.807,
+        "role": "turn",
+        "scene_id": "metaphor"
+      },
+      {
+        "idx": 35,
+        "text": "这叫存量腾挪",
+        "start_sec": 57.807,
+        "end_sec": 59.036,
+        "role": "turn",
+        "scene_id": "metaphor"
+      },
+      {
+        "idx": 36,
+        "text": "下周就盯三件事",
+        "start_sec": 59.51,
+        "end_sec": 61.012,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 37,
+        "text": "15号社零",
+        "start_sec": 61.012,
+        "end_sec": 62.283,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 38,
+        "text": "市场估摸着从百分之零点四",
+        "start_sec": 62.283,
+        "end_sec": 64.733,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 39,
+        "text": "回到百分之一上下",
+        "start_sec": 64.733,
+        "end_sec": 66.271,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 40,
+        "text": "海外几家央行接连开会",
+        "start_sec": 66.271,
+        "end_sec": 68.281,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 41,
+        "text": "21号公布LPR",
+        "start_sec": 68.281,
+        "end_sec": 70.003,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 42,
+        "text": "对了",
+        "start_sec": 70.003,
+        "end_sec": 70.603,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 43,
+        "text": "美国11月物价数据这周已经出了",
+        "start_sec": 70.603,
+        "end_sec": 73.5,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 44,
+        "text": "下周不用再等",
+        "start_sec": 73.5,
+        "end_sec": 74.703,
+        "role": "body",
+        "scene_id": "calendar"
+      },
+      {
+        "idx": 45,
+        "text": "最后抛个问题",
+        "start_sec": 75.17,
+        "end_sec": 76.389,
+        "role": "cta",
+        "scene_id": "question"
+      },
+      {
+        "idx": 46,
+        "text": "15号那个消费数据要是真兑现了",
+        "start_sec": 76.389,
+        "end_sec": 79.375,
+        "role": "cta",
+        "scene_id": "question"
+      },
+      {
+        "idx": 47,
+        "text": "消费这波是能接着往下走",
+        "start_sec": 79.375,
+        "end_sec": 81.528,
+        "role": "cta",
+        "scene_id": "question"
+      },
+      {
+        "idx": 48,
+        "text": "还是就热闹一天",
+        "start_sec": 81.528,
+        "end_sec": 82.975,
+        "role": "cta",
+        "scene_id": "question"
+      },
+      {
+        "idx": 49,
+        "text": "评论区说说你怎么看",
+        "start_sec": 82.975,
+        "end_sec": 84.607,
+        "role": "cta",
+        "scene_id": "question"
+      },
+      {
+        "idx": 50,
+        "text": "我一条条看",
+        "start_sec": 84.607,
+        "end_sec": 85.404,
+        "role": "cta",
+        "scene_id": "question"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "家人们这周大盘看着跟没动一样拿着消费股和科技股却是一个在过年一个在过关一句话钱没跑就是换了张桌子坐从科技那头搬到消费这头",
+    "first3s_chars": 23,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.71
+  },
+  "visual": {
+    "style": "延续上期：NYT 风数据图表帧 + 瑞士网格数据帧轮换（frame-data-chart-nyt + frame-pentagram-stat）",
+    "style_version": "sv-6ba3fbcf",
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 13.4,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "numbers",
+        "start_sec": 13.75,
+        "end_sec": 26.77,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "breadth",
+        "start_sec": 27.12,
+        "end_sec": 35.49,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "policy",
+        "start_sec": 35.84,
+        "end_sec": 47.2,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "fed",
+        "start_sec": 47.55,
+        "end_sec": 54.31,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "metaphor",
+        "start_sec": 54.66,
+        "end_sec": 59.16,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "calendar",
+        "start_sec": 59.51,
+        "end_sec": 74.82,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "question",
+        "start_sec": 75.17,
+        "end_sec": 85.53,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 5.61,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "money_shift_1212",
+  "_project_dir": "D:/今日头条/projects/daily-recap/episodes/20261212_money_shift",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-12 17:57:00",
+  "title_source": "douyin_actual",
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "douyin": {
+    "publish_time": "2026-12-12 17:57",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261216.csv"
+  },
+  "_created_at_source": "发布日期口径：成片 mp4 mtime 为 2026-12-13 19:40（发布后重渲染），不采用；取首次出片 out/preview.render.json 时间"
+}

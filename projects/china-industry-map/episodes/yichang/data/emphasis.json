@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "episode": "yichang",
+  "coordSpace": "viewbox:0 0 1080 1920",
+  "defaults": {
+    "transitionFramesMax": 9,
+    "transitionFrames": 6,
+    "tierRatio": {"heavy": 0.15, "light": 0.65, "static": 0.20},
+    "heavyCap": 30,
+    "dimOpacity": 0.5,
+    "magnifyMax": 1.06,
+    "flowAmplitudePx": 12,
+    "flowPeriodFrames": 150
+  },
+  "entries": [
+    {
+      "sceneId": "s009",
+      "sentence": 9,
+      "fromFrame": 438,
+      "toFrame": 487,
+      "tier": "heavy",
+      "focus": {
+        "object": "长江与沿江城市同框关系",
+        "region": {"x": 100, "y": 880, "w": 880, "h": 520},
+        "shape": "rect",
+        "method": ["dimOthers", "brighten", "flow", "drawArrow", "seal"]
+      },
+      "motions": [
+        {"kind": "flow", "region": {"x": 80, "y": 920, "w": 920, "h": 480}, "axis": "x", "amplitudePx": 12, "periodFrames": 150, "startFrame": 2, "endFrame": 47},
+        {"kind": "draw", "region": {"x": 640, "y": 900, "w": 260, "h": 200}, "stroke": "accent", "startFrame": 6, "durationFrames": 24},
+        {"kind": "dim", "region": {"x": 100, "y": 880, "w": 880, "h": 520}, "opacity": 0.5, "invert": true, "startFrame": 8, "durationFrames": 14},
+        {"kind": "seal", "at": {"x": 850, "y": 1220}, "glyph": "江", "size": 64, "startFrame": 34, "durationFrames": 8}
+      ],
+      "keywords": [{"text": "长江", "at": {"x": 540, "y": 760}, "style": "brush", "startFrame": 28, "durationFrames": 12}],
+      "transition": {"in": {"kind": "reveal", "frames": 6}},
+      "note": "江水持续横流；朱砂箭头描出；城市作为背景被压暗退后。坐标为种子值，待 Studio 逐帧校准。"
+    },
+    {
+      "sceneId": "s012",
+      "sentence": 12,
+      "fromFrame": 577,
+      "toFrame": 613,
+      "tier": "heavy",
+      "focus": {
+        "object": "现代宜昌城市天际线",
+        "region": {"x": 330, "y": 470, "w": 440, "h": 1080},
+        "shape": "rect",
+        "method": ["grow", "draw", "brighten", "dimOthers"]
+      },
+      "motions": [
+        {"kind": "grow", "region": {"x": 340, "y": 470, "w": 420, "h": 1080}, "origin": "bottom", "stagger": 3, "durationFrames": 22, "startFrame": 2},
+        {"kind": "draw", "region": {"x": 330, "y": 470, "w": 440, "h": 1080}, "stroke": "ink", "startFrame": 4, "durationFrames": 18},
+        {"kind": "dim", "region": {"x": 330, "y": 470, "w": 440, "h": 1080}, "opacity": 0.5, "invert": true, "startFrame": 10, "durationFrames": 12}
+      ],
+      "keywords": [{"text": "宜昌", "at": {"x": 700, "y": 1000}, "style": "brush", "startFrame": 22, "durationFrames": 10}],
+      "transition": {"in": {"kind": "reveal", "frames": 5}},
+      "note": "句窗仅 36 帧，所有动效在 24 帧内收敛；中心主楼提亮聚焦。坐标为种子值，待 Studio 逐帧校准。"
+    },
+    {
+      "sceneId": "s137",
+      "sentence": 137,
+      "fromFrame": 11104,
+      "toFrame": 11203,
+      "tier": "heavy",
+      "focus": {
+        "object": "磷矿→正极→电池→回收 闭环成型",
+        "region": {"x": 400, "y": 240, "w": 320, "h": 1360},
+        "shape": "rect",
+        "method": ["seal", "draw"]
+      },
+      "motions": [
+        {"kind": "draw", "region": {"x": 400, "y": 240, "w": 320, "h": 1360}, "stroke": "accent", "startFrame": 8, "durationFrames": 68, "sequential": true},
+        {"kind": "seal", "at": {"x": 600, "y": 300}, "glyph": "矿", "startFrame": 24, "durationFrames": 7},
+        {"kind": "seal", "at": {"x": 600, "y": 600}, "glyph": "正", "startFrame": 38, "durationFrames": 7},
+        {"kind": "seal", "at": {"x": 600, "y": 900}, "glyph": "电", "startFrame": 50, "durationFrames": 7},
+        {"kind": "seal", "at": {"x": 600, "y": 1200}, "glyph": "收", "startFrame": 63, "durationFrames": 7}
+      ],
+      "keywords": [{"text": "闭环", "at": {"x": 540, "y": 1420}, "style": "seal", "startFrame": 72, "durationFrames": 14}],
+      "transition": {"in": {"kind": "displace", "frames": 6}},
+      "note": "去掉 dim 压暗与 circle/brighten 红框：整条竖栏保持纸底，不再有红描边矩形或外部压暗。draw 改为 sequential 顺序描线：31 条路径按质心 y 从上到下重排（贯穿性收束线=闭环主弧排最后），单条 12 帧描完、起笔间隔 1.87 帧，8→76 帧走完（矿轮廓→正极→电池→回收→闭环成环），印章随各自节点描到即落。坐标为种子值，待 Studio 逐帧校准。"
+    }
+  ]
+}

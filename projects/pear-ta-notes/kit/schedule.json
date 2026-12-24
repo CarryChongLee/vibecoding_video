@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "column": "pear-ta-notes",
+  "batch": 1,
+  "total": 20,
+  "source": "projects/pear-ta-notes/PRD.md §3.5（逐字）",
+  "note": "首批 20 期唯一顺序。order 与 items[].slug 顺序一致；只允许尾部追加（插队须重录并重渲染上一期）。teaser = 上一期片尾念出的『下期预告』原句（EP01 无上一期，取其开篇句；EP20 为收口句），nextEpisode.voiceHook 由它派生。",
+  "order": [
+    "long-upper-shadow",
+    "engulfing",
+    "doji",
+    "harami",
+    "gap",
+    "double-bottom",
+    "head-shoulders-top",
+    "head-shoulders-bottom",
+    "rounding-top-bottom",
+    "island-reversal",
+    "triple-top-bottom",
+    "triangle-consolidation",
+    "flag-and-wedge",
+    "rectangle-box",
+    "volume-breakout",
+    "price-volume-divergence",
+    "ma-crossover",
+    "macd-top-divergence",
+    "boll-bands",
+    "kdj-oscillation"
+  ],
+  "items": [
+    {
+      "no": 1,
+      "slug": "long-upper-shadow",
+      "title": "长上影线：冲高为什么没守住",
+      "core": "上影线长度 = 盘中冲高后被卖回的幅度；只有出现在阶段高位/压力位附近才值得看",
+      "teaser": "从今天起，每期讲清一个形态或指标，先看长上影线。",
+      "isFinale": false
+    },
+    {
+      "no": 2,
+      "slug": "engulfing",
+      "title": "吞没形态：阳包阴与阴包阳",
+      "core": "第二根实体完全包住第一根实体；位置决定它是转折信号还是趋势中的普通波动",
+      "teaser": "下期讲吞没形态，两根 K 线怎么把一天的涨跌吃回去",
+      "isFinale": false
+    },
+    {
+      "no": 3,
+      "slug": "doji",
+      "title": "十字星：多空打了个平手",
+      "core": "实体极短、上下都有影线，是\"犹豫\"而非\"方向\"；必须结合位置和前一根 K 线读",
+      "teaser": "下一期，十字星——开盘价和收盘价几乎一样，意味着什么",
+      "isFinale": false
+    },
+    {
+      "no": 4,
+      "slug": "harami",
+      "title": "孕线：母子线怎么看",
+      "core": "后一根实体完全落在前一根实体内部，是减速信号，不等于反转确认",
+      "teaser": "下期讲孕线，小实体被包在大实体里，为什么叫母子线",
+      "isFinale": false
+    },
+    {
+      "no": 5,
+      "slug": "gap",
+      "title": "跳空缺口：留下的洞要不要补",
+      "core": "缺口 = 当日最低高于前日最高（或反之）；普通/突破/衰竭靠位置和量区分",
+      "teaser": "下一期，跳空缺口——价格为什么会在图上留下一个洞",
+      "isFinale": false
+    },
+    {
+      "no": 6,
+      "slug": "double-bottom",
+      "title": "双底（W底）：颈线画在哪",
+      "core": "两个相近低点 + 中间反弹高点拉水平线即颈线；二次下探缩量是常见特征",
+      "teaser": "下期开始讲反转形态，第一个是 W 底，颈线到底画在哪",
+      "isFinale": false
+    },
+    {
+      "no": 7,
+      "slug": "head-shoulders-top",
+      "title": "头肩顶：三个高点，一条颈线",
+      "core": "左肩—头—右肩，头最高；两回调低点连线为颈线；右肩常伴随缩量",
+      "teaser": "下一期是头肩顶，三个高点，为什么中间那个最高",
+      "isFinale": false
+    },
+    {
+      "no": 8,
+      "slug": "head-shoulders-bottom",
+      "title": "头肩底：量能配合正相反",
+      "core": "头最低；右肩常缩量，向上越过颈线时量能放大是常见的配合信号",
+      "teaser": "下期把头转过来，讲头肩底，量能的位置正好相反",
+      "isFinale": false
+    },
+    {
+      "no": 9,
+      "slug": "rounding-top-bottom",
+      "title": "圆弧顶与圆弧底：慢形态",
+      "core": "高低点连成弧线、没有明确颈线；形态时间长，取弧两端高点/低点为确认位",
+      "teaser": "下一期讲圆弧顶和圆弧底，慢一点的形态长什么样",
+      "isFinale": false
+    },
+    {
+      "no": 10,
+      "slug": "island-reversal",
+      "title": "岛形反转：被两个缺口隔开的孤岛",
+      "core": "先跳空、横盘一段、再反向跳空，中间 K 线群被孤立；缺口常在同一价格带",
+      "teaser": "下期讲岛形反转，两个缺口把一段行情隔成一座孤岛",
+      "isFinale": false
+    },
+    {
+      "no": 11,
+      "slug": "triple-top-bottom",
+      "title": "三重顶与三重底：三个差不多的顶",
+      "core": "三次触及同一水平未过，颈线为两个回调低点连线；周期越长越值得重视",
+      "teaser": "下一期，三重顶和三重底——三个顶几乎一样高的那种",
+      "isFinale": false
+    },
+    {
+      "no": 12,
+      "slug": "triangle-consolidation",
+      "title": "三角形整理：对称、上升、下降",
+      "core": "高低点连线收敛；上升型上边平、下边抬，下降型相反，对称型待选择方向",
+      "teaser": "下期进入整理形态，先讲三角形：越走越窄，最后往哪边",
+      "isFinale": false
+    },
+    {
+      "no": 13,
+      "slug": "flag-and-wedge",
+      "title": "旗形与楔形：一根杆，一面旗",
+      "core": "急涨（跌）后窄幅反向整理，两条平行或收敛趋势线构成；整理不破旗杆起点",
+      "teaser": "下一期讲旗形和楔形，一根旗杆，一面旗",
+      "isFinale": false
+    },
+    {
+      "no": 14,
+      "slug": "rectangle-box",
+      "title": "矩形与箱体：上下两条水平线",
+      "core": "水平上下沿之间反复；越过上沿/下沿是方向选择，回到箱内即未成立",
+      "teaser": "下期讲矩形和箱体，上下两条水平线之间反复磨",
+      "isFinale": false
+    },
+    {
+      "no": 15,
+      "slug": "volume-breakout",
+      "title": "放量突破与缩量回调",
+      "core": "突破时量能显著高于近期均量；回调时缩量说明抛压轻",
+      "teaser": "下一期讲量价，先看放量突破和缩量回调",
+      "isFinale": false
+    },
+    {
+      "no": 16,
+      "slug": "price-volume-divergence",
+      "title": "量价背离：价格在走，量没跟上",
+      "core": "价升量降（顶部倾向）/ 价跌量升；只能说明分歧加大，不等于会反转",
+      "teaser": "下期讲量价背离——价格走得很远，量却没跟上",
+      "isFinale": false
+    },
+    {
+      "no": 17,
+      "slug": "ma-crossover",
+      "title": "均线：金叉死叉与多头排列",
+      "core": "短期均线上穿长期为金叉，顺序排列是趋势结构；均线天生滞后",
+      "teaser": "下一期开始讲指标，第一个是最常用的均线",
+      "isFinale": false
+    },
+    {
+      "no": 18,
+      "slug": "macd-top-divergence",
+      "title": "MACD 顶背离：股价新高，指标不新高",
+      "core": "后一个价格高点更高，而 DIF（或柱）高点更低；两点连线对比，DIF 在零轴上方更常见",
+      "teaser": "下期讲 MACD 顶背离：股价创新高，指标没创新高",
+      "isFinale": false
+    },
+    {
+      "no": 19,
+      "slug": "boll-bands",
+      "title": "布林带：张口与收口",
+      "core": "中轨是均线，上下轨是中轨 ±2 倍标准差；收口 = 波动收敛，张口 = 波动放大，本身不带方向",
+      "teaser": "下一期讲布林带：张口和收口，各自说明什么",
+      "isFinale": false
+    },
+    {
+      "no": 20,
+      "slug": "kdj-oscillation",
+      "title": "KDJ 钝化：超买之后为什么还在超买",
+      "core": "K/D 长时间停在 80 上方（或 20 下方）反复钝化，强趋势里是常态，不是反向信号",
+      "teaser": "下期是首批最后一期，讲 KDJ 钝化——超买之后为什么还在超买",
+      "isFinale": true
+    }
+  ]
+}

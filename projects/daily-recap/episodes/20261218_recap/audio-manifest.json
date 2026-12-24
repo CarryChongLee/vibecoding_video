@@ -1,0 +1,322 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.720s",
+  "items": [
+    {
+      "id": "hook",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/hook.mp3",
+      "bytes": 42256,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "今天这盘，|专治手痒。",
+      "original_text": "今天这盘，|专治手痒。",
+      "duration_sec": 2.576,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 2.58,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 2.447,
+      "tail_pad_sec": 0.133,
+      "boundaries": [
+        {
+          "text": "今天这盘，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.253
+        },
+        {
+          "text": "专治手痒。",
+          "offset_sec": 1.253,
+          "duration_sec": 1.194
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/open.mp3",
+      "bytes": 126684,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "下班路上我刷了一眼，|创业板高开1.3%，|手就痒了。|真的，手都放上去了。",
+      "original_text": "下班路上我刷了一眼，|创业板高开1.3%，|手就痒了。|真的，手都放上去了。",
+      "duration_sec": 7.837,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.84,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.107,
+      "tail_pad_sec": 0.733,
+      "boundaries": [
+        {
+          "text": "下班路上我刷了一眼，",
+          "offset_sec": -0.0,
+          "duration_sec": 1.428
+        },
+        {
+          "text": "创业板高开1.3%，",
+          "offset_sec": 1.665,
+          "duration_sec": 1.802
+        },
+        {
+          "text": "手就痒了。",
+          "offset_sec": 3.844,
+          "duration_sec": 0.876
+        },
+        {
+          "text": "真的，手都放上去了。",
+          "offset_sec": 5.216,
+          "duration_sec": 1.891
+        }
+      ]
+    },
+    {
+      "id": "itch",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/itch.mp3",
+      "bytes": 84052,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "你们有没有这种时候——明明说好不动，|一看高开就手贱？",
+      "original_text": "你们有没有这种时候——明明说好不动，|一看高开就手贱？",
+      "duration_sec": 5.19,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.19,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.07,
+      "tail_pad_sec": 0.12,
+      "boundaries": [
+        {
+          "text": "你们有没有这种时候——明明说好不动，",
+          "offset_sec": -0.0,
+          "duration_sec": 2.563
+        },
+        {
+          "text": "一看高开就手贱？",
+          "offset_sec": 2.723,
+          "duration_sec": 2.347
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/result.mp3",
+      "bytes": 86142,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "结果呢，收盘跌1.2%。|行，我认。",
+      "original_text": "结果呢，收盘跌1.2%。|行，我认。",
+      "duration_sec": 5.303,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.3,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 4.346,
+      "tail_pad_sec": 0.954,
+      "boundaries": [
+        {
+          "text": "结果呢，收盘跌1.2%。",
+          "offset_sec": 0.0,
+          "duration_sec": 2.36
+        },
+        {
+          "text": "行，我认。",
+          "offset_sec": 3.042,
+          "duration_sec": 1.304
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/twist.mp3",
+      "bytes": 167644,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "然后你猜今天涨得最好的是谁？|旅游。昨天跌4个点，|今天反包1.5%。|这事吧……挺讽刺的。",
+      "original_text": "然后你猜今天涨得最好的是谁？|旅游。昨天跌4个点，|今天反包1.5%。|这事吧……挺讽刺的。",
+      "duration_sec": 10.399,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 10.4,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 9.324,
+      "tail_pad_sec": 1.076,
+      "boundaries": [
+        {
+          "text": "然后你猜今天涨得最好的是谁？",
+          "offset_sec": 0.0,
+          "duration_sec": 1.772
+        },
+        {
+          "text": "旅游。昨天跌4个点，",
+          "offset_sec": 2.364,
+          "duration_sec": 2.302
+        },
+        {
+          "text": "今天反包1.5%。",
+          "offset_sec": 4.818,
+          "duration_sec": 1.502
+        },
+        {
+          "text": "这事吧……挺讽刺的。",
+          "offset_sec": 7.021,
+          "duration_sec": 2.303
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/comments.mp3",
+      "bytes": 241205,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "有人刷评论说，|3600守住了，|但多方的时间不多了。|还有人说，|银行股现在是哪个好出货先跌哪个，|主力太坏了。|你们说，是不是都觉得自己那套是对的？",
+      "original_text": "有人刷评论说，|3600守住了，|但多方的时间不多了。|还有人说，|银行股现在是哪个好出货先跌哪个，|主力太坏了。|你们说，是不是都觉得自己那套是对的？",
+      "duration_sec": 15.01,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 15.01,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 13.569,
+      "tail_pad_sec": 1.441,
+      "boundaries": [
+        {
+          "text": "有人刷评论说，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.134
+        },
+        {
+          "text": "3600守住了，",
+          "offset_sec": 1.324,
+          "duration_sec": 1.119
+        },
+        {
+          "text": "但多方的时间不多了。",
+          "offset_sec": 2.75,
+          "duration_sec": 1.877
+        },
+        {
+          "text": "还有人说，",
+          "offset_sec": 5.161,
+          "duration_sec": 0.801
+        },
+        {
+          "text": "银行股现在是哪个好出货先跌哪个，",
+          "offset_sec": 6.191,
+          "duration_sec": 2.729
+        },
+        {
+          "text": "主力太坏了。",
+          "offset_sec": 9.136,
+          "duration_sec": 1.01
+        },
+        {
+          "text": "你们说，是不是都觉得自己那套是对的？",
+          "offset_sec": 10.868,
+          "duration_sec": 2.701
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/weekend.mp3",
+      "bytes": 120833,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "周末了，估计你们也在翻账户，|算这周白干了多少。|我反正已经不想看了。",
+      "original_text": "周末了，估计你们也在翻账户，|算这周白干了多少。|我反正已经不想看了。",
+      "duration_sec": 7.48,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.48,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.621,
+      "tail_pad_sec": 0.859,
+      "boundaries": [
+        {
+          "text": "周末了，估计你们也在翻账户，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.94
+        },
+        {
+          "text": "算这周白干了多少。",
+          "offset_sec": 3.245,
+          "duration_sec": 1.451
+        },
+        {
+          "text": "我反正已经不想看了。",
+          "offset_sec": 5.364,
+          "duration_sec": 1.257
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/numbers.mp3",
+      "bytes": 154687,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天那三个数，|我就记着一个：|跌停从25到22，|少了。另外两个，|你们自己看吧。",
+      "original_text": "昨天那三个数，|我就记着一个：|跌停从25到22，|少了。另外两个，|你们自己看吧。",
+      "duration_sec": 9.595,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 9.6,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 8.256,
+      "tail_pad_sec": 1.344,
+      "boundaries": [
+        {
+          "text": "昨天那三个数，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.095
+        },
+        {
+          "text": "我就记着一个：",
+          "offset_sec": 1.33,
+          "duration_sec": 0.944
+        },
+        {
+          "text": "跌停从25到22，",
+          "offset_sec": 2.894,
+          "duration_sec": 2.006
+        },
+        {
+          "text": "少了。另外两个，",
+          "offset_sec": 5.169,
+          "duration_sec": 1.945
+        },
+        {
+          "text": "你们自己看吧。",
+          "offset_sec": 7.43,
+          "duration_sec": 0.826
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261218_recap/audio/cta.mp3",
+      "bytes": 64408,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我先把手机扔一边了。|量没回来，|下周一再说。",
+      "original_text": "我先把手机扔一边了。|量没回来，|下周一再说。",
+      "duration_sec": 3.96,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 3.96,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 3.857,
+      "tail_pad_sec": 0.103,
+      "boundaries": [
+        {
+          "text": "我先把手机扔一边了。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.335
+        },
+        {
+          "text": "量没回来，",
+          "offset_sec": 1.829,
+          "duration_sec": 0.803
+        },
+        {
+          "text": "下周一再说。",
+          "offset_sec": 3.071,
+          "duration_sec": 0.786
+        }
+      ]
+    }
+  ]
+}

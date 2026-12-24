@@ -1,0 +1,325 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;background:#0E1512}canvas{display:block}
+</style></head><body>
+<canvas id="c" width="2160" height="3840" style="width:2160px;height:3840px"></canvas>
+<script>
+const VI={
+  ground:'#0E1512', ink:'#E9E2D0', accent:'#C9A45C', gold:'#E2C17A',
+  muted:'#8FA095', surface:'#1E2A25', lightMuted:'#6B7A70',
+  up:'#E24B4A', down:'#3D9B7A',
+  serif:'"Source Han Serif SC","Noto Serif SC","SimSun",serif',
+  sans:'"Microsoft YaHei","Source Han Sans SC",sans-serif'
+};
+const W=1080,H=1920,S=2,C=document.getElementById('c').getContext('2d');
+C.scale(S,S);  // 2× 超采样：逻辑坐标 1080×1920，物理 2160×3840
+// 安全区：一加 Ace 3 Pro 1264×2780（19.8:9）全屏播放时 9:16 视频左右各裁 ~104px（可见 x 104..976），
+// 右侧平台图标从 ~860 开始占位 → 内容区 x 140..840（宽 700、中心 490、左 140、右 240）
+const X0=140, X1=840, CX=(X0+X1)/2, CW=X1-X0;
+const IMG={};
+function loadImg(src,key){return new Promise((r)=>{const i=new Image();i.onload=()=>{IMG[key]=i;r()};i.onerror=()=>r();i.src=src})}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=clamp(t,0,1);return 1-Math.pow(1-t,3)};
+const pop=t=>{t=clamp(t,0,1);return t<0.7?1.06*(t/0.7):1.06-0.06*((t-0.7)/0.3)};
+const overshoot=t=>{t=clamp(t,0,1);return t<0.6?1.15*(t/0.6):1.15-0.15*((t-0.6)/0.4)};
+function rr(x,y,w,h,r){r=Math.min(r,w/2,h/2);C.beginPath();C.moveTo(x+r,y);C.arcTo(x+w,y,x+w,y+h,r);C.arcTo(x+w,y+h,x,y+h,r);C.arcTo(x,y+h,x,y,r);C.arcTo(x,y,x+w,y,r);C.closePath()}
+function card(x,y,w,h,fill,stroke,lw=2,r=20){C.save();rr(x,y,w,h,r);C.fillStyle=fill;C.fill();if(stroke){C.strokeStyle=stroke;C.lineWidth=lw;C.stroke()}C.restore()}
+function txt(s,x,y,size,color,weight=700,font=VI.sans,align='left'){C.save();C.font=`${weight} ${size}px ${font}`;C.fillStyle=color;C.textAlign=align;C.textBaseline='top';C.fillText(s,x,y);C.restore()}
+function fit(s,size,maxw,weight=700,font=VI.sans){C.save();C.font=`${weight} ${size}px ${font}`;let w=C.measureText(s).width;C.restore();return w>maxw?size*maxw/w:size}
+function wrapText(s,maxw,size,weight,font){C.save();C.font=`${weight} ${size}px ${font}`;const lines=[];let cur='';for(const ch of Array.from(s)){if(C.measureText(cur+ch).width>maxw&&cur){lines.push(cur);cur=ch}else cur+=ch}if(cur)lines.push(cur);C.restore();return lines}
+
+// 综艺花字：多层描边 + 弹性入场 + 轻微 wiggle
+function huazi(s,x,y,size,lt,delay=0,fill=VI.gold,rot=-0.04){
+  const t=lt-delay; if(t<=0)return;
+  const sc=overshoot(t/0.28), wig=Math.sin(t*7)*0.02;
+  C.save();C.translate(x,y);C.rotate(rot+wig);C.scale(sc,sc);
+  C.font=`900 ${size}px ${VI.serif}`;C.textAlign='center';C.textBaseline='top';
+  C.lineJoin='round';C.miterLimit=2;
+  C.shadowColor='rgba(0,0,0,0.35)';C.shadowBlur=12;C.shadowOffsetX=5;C.shadowOffsetY=7;
+  C.strokeStyle=VI.ground;C.lineWidth=22;C.strokeText(s,0,0);
+  C.shadowColor='transparent';
+  C.strokeStyle=VI.ink;C.lineWidth=12;C.strokeText(s,0,0);
+  C.fillStyle=fill;C.fillText(s,0,0);
+  C.restore();
+}
+// 贴纸化真实截图：粗描边 + 阴影 + 轻微倾斜；crop=[x,y,w,h] 0..1 源图裁剪
+function sticker(img,x,y,w,h,rot=-0.02,lt=1,delay=0,crop=null){
+  const op=ease((lt-delay)/0.4); if(op<=0||!img)return;
+  C.save();C.globalAlpha=op;C.translate(x+w/2,y+h/2);C.rotate(rot);C.translate(-(x+w/2),-(y+h/2));
+  C.shadowColor='rgba(0,0,0,0.4)';C.shadowBlur=24;C.shadowOffsetX=8;C.shadowOffsetY=14;
+  card(x-12,y-12,w+24,h+24,VI.ink,VI.gold,3,14);
+  C.shadowColor='transparent';
+  C.save();rr(x,y,w,h,8);C.clip();
+  let sx=0,sy=0,sw=img.width,sh=img.height;
+  if(crop){sx=img.width*crop[0];sy=img.height*crop[1];sw=img.width*crop[2];sh=img.height*crop[3];}
+  const sc=Math.max(w/sw,h/sh);
+  C.drawImage(img,sx,sy,sw,sh,x-(sw*sc-w)/2,y-(sh*sc-h)/2,sw*sc,sh*sc);
+  C.restore();C.restore();
+}
+
+// 固定装帧：左右收在 140..840；顶部金框在顶、字幕条在底
+function chrome(dark,subtitle){
+  const accent=dark?VI.gold:'#B8862B';
+  // 左上圆环加一点 logo
+  C.save();C.strokeStyle=accent;C.lineWidth=5;C.beginPath();C.arc(X0+22,96,20,0,Math.PI*2);C.stroke();
+  C.fillStyle=accent;C.beginPath();C.arc(X0+22,96,7,0,Math.PI*2);C.fill();C.restore();
+  // 顶部金色细框标签
+  card(X0+56,66,CW-56,56,'rgba(201,164,92,0.10)',accent,2,6);
+  txt('个人炒股日记 · 收盘复盘',X0+78,80,28,accent,700,VI.sans);
+  txt((SB&&SB.date)||'12/23',X1-26,82,26,accent,700,VI.sans,'right');
+  // 底部字幕条放回底部：1690..1920（字幕由 ASS 烧在 1720..1770）
+  const barY=1690;
+  C.fillStyle=VI.ground;C.fillRect(0,barY,W,230);
+  C.fillStyle=VI.gold;C.fillRect(0,barY,W,4);
+  // 左下角声明
+  txt('个人意见，不构成投资建议',X0,1852,22,VI.muted,400,VI.sans);
+}
+
+// C：整屏清单卡片（深底或浅底）
+function sceneC(sh,lt){
+  const light=!!sh.light;
+  C.fillStyle=light?VI.ink:VI.ground;C.fillRect(0,0,W,H);
+  const fg=light?VI.ground:VI.ink, sub=light?VI.lightMuted:VI.gold;
+  const bg=light?'#E2DAC8':VI.surface, acc=light?'#B8862B':VI.gold;
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),fg,900,VI.serif);
+  txt(sh.sub,X0,285,fit(sh.sub,34,CW,700,VI.serif),sub,700,VI.serif);
+  const items=sh.items||[], compact=items.length>3;
+  items.forEach((it,i)=>{
+    const y=compact?410+i*250:430+i*330, h=compact?215:290;
+    const op=ease((lt-i*0.2)/0.45);
+    C.save();C.globalAlpha=op;
+    card(X0,y,CW,h,bg,acc,2,18);
+    card(X0+28,y+22,200,50,acc,acc,0,6);
+    txt(it[0],X0+128,y+32,26,light?VI.ink:VI.ground,900,VI.sans,'center');
+    const fs=fit(it[1],compact?70:84,CW-110,900,VI.serif);
+    txt(it[1],X0+28,y+(compact?80:112),fs,fg,900,VI.serif);
+    C.restore();
+  });
+  chrome(!light,sh.caption);
+}
+
+let SB=null;
+window.initFilm=async(sb)=>{
+  SB=sb;
+  const names=[...new Set(sb.shots.flatMap(s=>[s.img,s.left&&s.left.img,s.right&&s.right.img]).filter(Boolean))];
+  await Promise.all(names.map(n=>loadImg('assets/'+n,n)));
+};
+
+// K：评论区关键词气泡（真实词频）+ 真实股吧原话卡片
+const KEYWORDS=[["跌",43],["买",34],["涨",32],["卖",15],["亏",9],["割",8],["加仓",8],["割肉",7],["套",6],["怕",5],["满仓",5],["跑",4],["抄底",3],["回本",3],["减仓",2]];
+const KPOS=[[140,450],[395,450],[650,450],[140,580],[395,580],[650,580],[140,710],[395,710],[650,710],[140,840],[395,840],[650,840],[140,970],[395,970],[650,970]];
+function sceneK(sh,lt){
+  C.fillStyle=VI.ink;C.fillRect(0,0,W,H);
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),VI.ground,900,VI.serif);
+  txt(sh.sub,X0,285,fit(sh.sub,32,CW,400,VI.sans),VI.lightMuted,400,VI.sans);
+  const KWS=sh.keywords||KEYWORDS;
+  KWS.forEach((kw,i)=>{
+    const t=lt-0.15-i*0.16, s=pop(t/0.35);
+    if(s<=0)return;
+    const [word,freq]=kw,[x,y]=KPOS[i];
+    const fs=Math.round(28+Math.min(freq,51)*0.72);
+    C.save();C.font=`900 ${fs}px ${VI.serif}`;const w=Math.max(100,C.measureText(word).width+44);C.restore();
+    C.save();C.globalAlpha=clamp(t/0.2,0,1);
+    C.translate(x+w/2,y+fs/2);C.scale(s,s);C.translate(-(x+w/2),-(y+fs/2));
+    const main=freq>=13;
+    card(x,y,w,fs+30,main?VI.ground:'rgba(201,164,92,0.16)',main?VI.gold:'#B8862B',2,10);
+    txt(word,x+w/2,y+12,fs,main?VI.gold:VI.ground,900,VI.serif,'center');
+    C.restore();
+  });
+  const quotes=sh.quotes||[];
+  quotes.forEach((q,i)=>{
+    const t=lt-0.8-i*0.5,op=ease(t/0.35),dy=(1-op)*40;
+    if(op<=0)return;
+    const y=1120+i*118;
+    C.save();C.globalAlpha=op;C.translate(0,dy);
+    card(X0,y,CW,108,VI.ground,VI.gold,2,14);
+    txt('“'+q[0]+'”',X0+28,y+34,34,VI.ink,700,VI.serif);
+    C.restore();
+  });
+  const t=lt-1.8,op=ease(t/0.4);
+  if(op>0){
+    C.save();C.globalAlpha=op;
+    txt(sh.emotionText||'情绪分布（392 帖）：吐槽 83.2% · 贪婪 12.2% · 恐慌 4.3%',X0,1400,fit(sh.emotionText||'情绪分布（392 帖）：吐槽 83.2% · 贪婪 12.2% · 恐慌 4.3%',26,CW),VI.ground,700,VI.sans);
+    C.restore();
+  }
+  chrome(false,sh.caption);
+}
+
+// M：MG 情绪互动镜（真实截图贴纸 + 综艺花字 + 互动气泡 + 可选原话卡）
+function sceneM(sh,lt){
+  const light=!!sh.light;
+  C.fillStyle=light?VI.ink:VI.ground;C.fillRect(0,0,W,H);
+  const fg=light?VI.ground:VI.ink, bg=light?'#E2DAC8':VI.surface, acc=light?'#B8862B':VI.gold;
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),fg,900,VI.serif);
+  txt(sh.sub,X0,285,fit(sh.sub,32,CW,400,VI.sans),light?VI.lightMuted:VI.muted,400,VI.sans);
+  if(sh.landscape){
+    const img=IMG[sh.img];
+    let bh=520;
+    if(img){const c=sh.crop||[0,0,1,1];bh=Math.min(600, CW*(c[3]*img.height)/(c[2]*img.width));}
+    sticker(img,X0,390,CW,bh,-0.015,lt,0.05,sh.crop||null);
+    if(sh.huazi)huazi(sh.huazi,CX,390+bh+34,sh.huaziSize||56,lt,0.45,VI.gold,0.02);
+    if(sh.ask){
+      const op=ease((lt-1.0)/0.4);
+      if(op>0){C.save();C.globalAlpha=op;
+        card(X0,1510,CW,120,light?VI.ground:VI.surface,VI.gold,2,16);
+        const fs=fit(sh.ask,40,CW-60,900,VI.serif);
+        txt(sh.ask,CX,1544,fs,VI.gold,900,VI.serif,'center');C.restore();}
+    }
+    chrome(!light,sh.caption);return;
+  }
+  // 竖图：贴纸 460 宽居中于左栏，右栏 240 给花字/原话
+  let bx=X0,by=390,bw=460,bh=1100;
+  { const img=IMG[sh.img];
+    if(sh.crop&&img){const c=sh.crop;bh=Math.min(1100,bw*(c[3]*img.height)/(c[2]*img.width));by=390+(1100-bh)/2;} }
+  sticker(IMG[sh.img],bx,by,bw,bh,-0.02,lt,0.05,sh.crop||null);
+  if(sh.huazi)huazi(sh.huazi,720,420,sh.huaziSize||48,lt,0.35,VI.gold,0.05);
+  if(sh.quote){
+    const op=ease((lt-0.7)/0.4),dy=(1-op)*30;
+    if(op>0){C.save();C.globalAlpha=op;C.translate(0,dy);
+      card(600,620,240,470,bg,acc,2,16);
+      card(645,646,150,44,acc,acc,0,6);
+      txt('股民怎么说',720,655,24,light?VI.ink:VI.ground,900,VI.sans,'center');
+      const q='“'+sh.quote[0]+'”';
+      const lines=wrapText(q,196,28,700,VI.serif);
+      lines.forEach((ln,i)=>txt(ln,622,712+i*44,28,fg,700,VI.serif));
+      C.restore();}
+  }
+  if(sh.ask){
+    const op=ease((lt-1.0)/0.4);
+    if(op>0){C.save();C.globalAlpha=op;
+      card(X0,1510,CW,120,light?VI.ground:VI.surface,VI.gold,2,16);
+      const fs=fit(sh.ask,40,CW-60,900,VI.serif);
+      txt(sh.ask,CX,1544,fs,VI.gold,900,VI.serif,'center');C.restore();}
+  }
+  chrome(!light,sh.caption);
+}
+
+// P：双图对比（左 vs 右）；stack=true 时上下堆叠（用于裁数字区放大）
+function sceneP(sh,lt){
+  C.fillStyle=VI.ground;C.fillRect(0,0,W,H);
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),VI.ink,900,VI.serif);
+  txt(sh.sub,X0,285,32,VI.muted,400,VI.sans);
+  if(sh.stack){
+    let y=390;
+    [sh.left,sh.right].forEach((side,i)=>{
+      const img=IMG[side.img];const c=side.crop||[0,0,1,1];
+      const h=Math.min(420, CW*(c[3]*img.height)/(c[2]*img.width));
+      sticker(img,X0,y,CW,h,i?0.012:-0.012,lt,i?0.35:0.05,side.crop||null);
+      const op=ease((lt-(i?0.6:0.35))/0.3);
+      if(op>0){C.save();C.globalAlpha=op;
+        card(X0,y+h+10,300,50,VI.surface,VI.gold,2,10);
+        txt(side.label,X0+150,y+h+20,26,VI.gold,900,VI.serif,'center');C.restore();}
+      y+=h+68;
+    });
+    if(sh.huazi)huazi(sh.huazi,CX,y+6,sh.huaziSize||70,lt,0.9,VI.gold,-0.02);
+    if(sh.ask){
+      const op=ease((lt-1.3)/0.4);
+      if(op>0){C.save();C.globalAlpha=op;
+        card(X0,1510,CW,120,VI.surface,VI.gold,2,16);
+        const fs=fit(sh.ask,40,CW-60,900,VI.serif);
+        txt(sh.ask,CX,1544,fs,VI.gold,900,VI.serif,'center');C.restore();}
+    }
+    chrome(true,sh.caption);return;
+  }
+  sticker(IMG[sh.left.img],X0,390,300,500,-0.025,lt,0.05,sh.left.crop||null);
+  sticker(IMG[sh.right.img],X1-300,390,300,500,0.025,lt,0.35,sh.right.crop||null);
+  const lb=(t,x,lt0)=>{const op=ease((lt-lt0)/0.3);if(op<=0)return;C.save();C.globalAlpha=op;
+    card(x-140,905,280,56,VI.surface,VI.gold,2,10);txt(t,x,916,28,VI.gold,900,VI.serif,'center');C.restore();};
+  lb(sh.left.label,X0+150,0.35);lb(sh.right.label,X1-150,0.6);
+  const s=overshoot((lt-0.5)/0.25);
+  if(lt>0.5){C.save();C.translate(CX,640);C.scale(s,s);
+    C.beginPath();C.arc(0,0,46,0,Math.PI*2);C.fillStyle=VI.gold;C.fill();C.strokeStyle=VI.ground;C.lineWidth=6;C.stroke();
+    txt('VS',0,-21,35,VI.ground,900,VI.sans,'center');C.restore();}
+  if(sh.huazi)huazi(sh.huazi,CX,990,sh.huaziSize||70,lt,0.9,VI.gold,-0.02);
+  if(sh.ask){
+    const op=ease((lt-1.3)/0.4);
+    if(op>0){C.save();C.globalAlpha=op;
+      card(X0,1510,CW,120,VI.surface,VI.gold,2,16);
+      const fs=fit(sh.ask,40,CW-60,900,VI.serif);
+      txt(sh.ask,CX,1544,fs,VI.gold,900,VI.serif,'center');C.restore();}
+  }
+  chrome(true,sh.caption);
+}
+
+// N：大数字镜
+function sceneN(sh,lt){
+  C.fillStyle=VI.ground;C.fillRect(0,0,W,H);
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),VI.ink,900,VI.serif);
+  if(sh.sub)txt(sh.sub,X0,285,32,VI.muted,400,VI.sans);
+  const s=overshoot((lt-0.2)/0.3);
+  if(lt>0.2){C.save();C.translate(CX,480);C.scale(s,s);
+    const fs=fit(sh.num,190,CW-20,900,VI.serif);
+    C.font=`900 ${fs}px ${VI.serif}`;C.textAlign='center';C.textBaseline='top';
+    C.fillStyle=sh.numColor||VI.gold;C.fillText(sh.num,0,0);C.restore();}
+  if(sh.numLabel)txt(sh.numLabel,CX,800,40,VI.muted,400,VI.sans,'center');
+  if(sh.note){
+    const op=ease((lt-0.6)/0.4);
+    if(op>0){C.save();C.globalAlpha=op;
+      card(X0,900,CW,150,VI.surface,VI.gold,2,16);
+      const fs=fit(sh.note,44,CW-80,900,VI.serif);
+      txt(sh.note,CX,940,fs,VI.ink,900,VI.serif,'center');C.restore();}
+  }
+  if(sh.huazi)huazi(sh.huazi,CX,1120,sh.huaziSize||66,lt,0.8,VI.gold,0.03);
+  if(sh.ask){
+    const op=ease((lt-1.2)/0.4);
+    if(op>0){C.save();C.globalAlpha=op;
+      card(X0,1510,CW,120,VI.surface,VI.gold,2,16);
+      const fs=fit(sh.ask,40,CW-60,900,VI.serif);
+      txt(sh.ask,CX,1544,fs,VI.gold,900,VI.serif,'center');C.restore();}
+  }
+  chrome(true,sh.caption);
+}
+
+// A：整屏浅底柱状图（保留，本期未用）
+function sceneA(sh,lt){
+  C.fillStyle=VI.ink;C.fillRect(0,0,W,H);
+  const p=ease(lt/0.6);
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),VI.ground,900,VI.serif);
+  txt(sh.sub,X0,285,32,VI.lightMuted,400,VI.sans);
+  const bars=sh.bars||[1048,4078],labels=sh.labels||['上涨','下跌'],max=sh.max||Math.max(...bars)*1.05;
+  const bx=X0,by=430,bw=CW,bh=900,step=bw/bars.length;
+  C.strokeStyle=VI.ground;C.lineWidth=3;C.beginPath();C.moveTo(bx,by+bh);C.lineTo(bx+bw,by+bh);C.stroke();
+  bars.forEach((v,i)=>{
+    const h=(v/max)*bh*p,x=bx+i*step+14,w=step-28,main=i===bars.length-1;
+    C.fillStyle=main?'#B8862B':'#BDB5A6';C.fillRect(x,by+bh-h,w,h);
+    txt((sh.barSuffix?v+sh.barSuffix:String(v)),x+w/2,by+bh-h-40,26,main?VI.ground:VI.lightMuted,700,VI.sans,'center');
+    txt(labels[i],x+w/2,by+bh+16,22,VI.lightMuted,400,VI.sans,'center');
+  });
+  if(sh.tag){const s2=pop((lt-0.45)/0.4);const tagW=Math.max(340,Array.from(sh.tag).length*46+48);
+    C.save();C.translate(X0,1380);C.scale(s2,s2);
+    card(0,0,tagW,96,VI.ground,VI.gold,2,10);txt(sh.tag,tagW/2,26,44,VI.gold,900,VI.serif,'center');C.restore();}
+  chrome(false,sh.caption);
+}
+
+// B：整屏深底 · 真实截图 + 数字卡（保留，本期未用）
+function sceneB(sh,lt){
+  C.fillStyle=VI.ground;C.fillRect(0,0,W,H);
+  txt(sh.title,X0,180,fit(sh.title,80,CW,900,VI.serif),VI.ink,900,VI.serif);
+  txt(sh.sub,X0,285,32,VI.muted,400,VI.sans);
+  const img=IMG[sh.img];
+  if(img)sticker(img,X0,390,460,760,-0.02,lt,0.05,sh.crop||null);
+  const cards=sh.cards||[];
+  cards.forEach((cd,i)=>{
+    const y=390+i*290, op=ease((lt-0.15-i*0.12)/0.4);
+    C.save();C.globalAlpha=op;
+    card(610,y,230,260,VI.surface,VI.gold,2,16);
+    txt(cd[0],626,y+22,22,VI.muted,400,VI.sans);
+    const tone=cd[3]||'down',col=tone==='up'?VI.up:tone==='neutral'?VI.ink:VI.down;
+    const fs=fit(cd[1],46,196,900,VI.serif);
+    txt(cd[1],626,y+72,fs,col,900,VI.serif);
+    if(cd[2])txt(cd[2],626,y+160,26,col,700,VI.serif);
+    C.restore();
+  });
+  if(sh.banner){const op=ease((lt-0.4)/0.4);if(op>0){C.save();C.globalAlpha=op;
+    card(X0,1510,CW,70,VI.surface,VI.gold,2,12);
+    txt(sh.banner,CX,1526,36,VI.gold,900,VI.serif,'center');C.restore();}}
+  chrome(true,sh.caption);
+}
+
+window.renderFrame=(frame)=>{
+  const sh=SB.shots.find(s=>frame>=s.fromFrame&&frame<s.toFrame)||SB.shots[SB.shots.length-1];
+  const lt=(frame-sh.fromFrame)/SB.fps;
+  if(sh.scene==='A')sceneA(sh,lt);else if(sh.scene==='B')sceneB(sh,lt);else if(sh.scene==='K')sceneK(sh,lt);else if(sh.scene==='M')sceneM(sh,lt);else if(sh.scene==='P')sceneP(sh,lt);else if(sh.scene==='N')sceneN(sh,lt);else sceneC(sh,lt);
+  return sh.scene;
+};
+</script></body></html>

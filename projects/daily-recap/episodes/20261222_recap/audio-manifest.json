@@ -1,0 +1,406 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.640s",
+  "items": [
+    {
+      "id": "hook",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/hook.mp3",
+      "bytes": 134207,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我 chovy，今儿一下午都在开会，|都没得时间盯盘。|刷了下昨天那条视频，|好多家人们跑底下笑话我。",
+      "original_text": "我 chovy，今儿一下午都在开会，|都没得时间盯盘。|刷了下昨天那条视频，|好多家人们跑底下笑话我。",
+      "duration_sec": 8.313,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.31,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.75,
+      "tail_pad_sec": 0.56,
+      "boundaries": [
+        {
+          "text": "我 chovy，今儿一下午都在开会，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.16
+        },
+        {
+          "text": "都没得时间盯盘。",
+          "offset_sec": 2.405,
+          "duration_sec": 1.259
+        },
+        {
+          "text": "刷了下昨天那条视频，",
+          "offset_sec": 4.199,
+          "duration_sec": 1.569
+        },
+        {
+          "text": "好多家人们跑底下笑话我。",
+          "offset_sec": 5.903,
+          "duration_sec": 1.847
+        }
+      ]
+    },
+    {
+      "id": "solstice",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/solstice.mp3",
+      "bytes": 99517,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "今儿冬至，先开开心心过节哈，|大家今天吃的是饺子还是汤圆，|评论区打出来。",
+      "original_text": "今儿冬至，先开开心心过节哈，|大家今天吃的是饺子还是汤圆，|评论区打出来。",
+      "duration_sec": 6.16,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 6.16,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.494,
+      "tail_pad_sec": 0.666,
+      "boundaries": [
+        {
+          "text": "今儿冬至，先开开心心过节哈，",
+          "offset_sec": -0.0,
+          "duration_sec": 2.373
+        },
+        {
+          "text": "大家今天吃的是饺子还是汤圆，",
+          "offset_sec": 2.598,
+          "duration_sec": 1.872
+        },
+        {
+          "text": "评论区打出来。",
+          "offset_sec": 4.618,
+          "duration_sec": 0.876
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/answer.mp3",
+      "bytes": 178929,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "不过账还是得记一笔。|昨天我说看两件事：|十日线能不能站上，|量能不能续上。|今天答案来了——量续上了，|方向是往下。",
+      "original_text": "不过账还是得记一笔。|昨天我说看两件事：|十日线能不能站上，|量能不能续上。|今天答案来了——量续上了，|方向是往下。",
+      "duration_sec": 11.116,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 11.12,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 10.4,
+      "tail_pad_sec": 0.72,
+      "boundaries": [
+        {
+          "text": "不过账还是得记一笔。",
+          "offset_sec": -0.0,
+          "duration_sec": 1.421
+        },
+        {
+          "text": "昨天我说看两件事：",
+          "offset_sec": 1.883,
+          "duration_sec": 1.871
+        },
+        {
+          "text": "十日线能不能站上，",
+          "offset_sec": 3.754,
+          "duration_sec": 1.024
+        },
+        {
+          "text": "量能不能续上。",
+          "offset_sec": 4.961,
+          "duration_sec": 1.225
+        },
+        {
+          "text": "今天答案来了——量续上了，",
+          "offset_sec": 6.633,
+          "duration_sec": 2.394
+        },
+        {
+          "text": "方向是往下。",
+          "offset_sec": 9.255,
+          "duration_sec": 1.145
+        }
+      ]
+    },
+    {
+      "id": "indices",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/indices.mp3",
+      "bytes": 121251,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "上证收3603，|跌0.58%；|创业板跌3.4%，|科创50跌3.73%。",
+      "original_text": "上证收3603，|跌0.58%；|创业板跌3.4%，|科创50跌3.73%。",
+      "duration_sec": 7.508,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.51,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.147,
+      "tail_pad_sec": 0.363,
+      "boundaries": [
+        {
+          "text": "上证收3603，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.624
+        },
+        {
+          "text": "跌0.58%；",
+          "offset_sec": 1.76,
+          "duration_sec": 1.239
+        },
+        {
+          "text": "创业板跌3.4%，",
+          "offset_sec": 3.27,
+          "duration_sec": 1.574
+        },
+        {
+          "text": "科创50跌3.73%。",
+          "offset_sec": 5.016,
+          "duration_sec": 2.131
+        }
+      ]
+    },
+    {
+      "id": "breadth",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/breadth.mp3",
+      "bytes": 62736,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "涨的只剩1048家，|跌的4078家。",
+      "original_text": "涨的只剩1048家，|跌的4078家。",
+      "duration_sec": 3.861,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 3.86,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 3.343,
+      "tail_pad_sec": 0.517,
+      "boundaries": [
+        {
+          "text": "涨的只剩1048家，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.754
+        },
+        {
+          "text": "跌的4078家。",
+          "offset_sec": 1.88,
+          "duration_sec": 1.463
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/relay.mp3",
+      "bytes": 91576,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天涨停那批，|今天平均亏1.6个点，|胜率42%。",
+      "original_text": "昨天涨停那批，|今天平均亏1.6个点，|胜率42%。",
+      "duration_sec": 5.666,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.67,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 4.572,
+      "tail_pad_sec": 1.098,
+      "boundaries": [
+        {
+          "text": "昨天涨停那批，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.1
+        },
+        {
+          "text": "今天平均亏1.6个点，",
+          "offset_sec": 1.212,
+          "duration_sec": 1.733
+        },
+        {
+          "text": "胜率42%。",
+          "offset_sec": 3.212,
+          "duration_sec": 1.36
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/position.mp3",
+      "bytes": 126684,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "位置上也简单。|五日线3617、|十日线3626、|二十日线3617，|全丢了。",
+      "original_text": "位置上也简单。|五日线3617、|十日线3626、|二十日线3617，|全丢了。",
+      "duration_sec": 7.854,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.85,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.094,
+      "tail_pad_sec": 0.756,
+      "boundaries": [
+        {
+          "text": "位置上也简单。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.044
+        },
+        {
+          "text": "五日线3617、",
+          "offset_sec": 1.491,
+          "duration_sec": 1.458
+        },
+        {
+          "text": "十日线3626、",
+          "offset_sec": 3.04,
+          "duration_sec": 1.334
+        },
+        {
+          "text": "二十日线3617，",
+          "offset_sec": 4.578,
+          "duration_sec": 1.599
+        },
+        {
+          "text": "全丢了。",
+          "offset_sec": 6.384,
+          "duration_sec": 0.71
+        }
+      ]
+    },
+    {
+      "id": "retreat",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/retreat.mp3",
+      "bytes": 100771,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天我还说那个坎摸到了没过去——今天不是没过去，|是退回来了。",
+      "original_text": "昨天我还说那个坎摸到了没过去——今天不是没过去，|是退回来了。",
+      "duration_sec": 6.224,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 6.22,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.342,
+      "tail_pad_sec": 0.878,
+      "boundaries": [
+        {
+          "text": "昨天我还说那个坎摸到了没过去——今天不是没过去，",
+          "offset_sec": 0.0,
+          "duration_sec": 3.996
+        },
+        {
+          "text": "是退回来了。",
+          "offset_sec": 4.32,
+          "duration_sec": 1.022
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/volume.mp3",
+      "bytes": 121251,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "成交1.43万亿，|比昨天多。量来了，|可价格没接住。|这个我认。",
+      "original_text": "成交1.43万亿，|比昨天多。量来了，|可价格没接住。|这个我认。",
+      "duration_sec": 7.511,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.51,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.411,
+      "tail_pad_sec": 0.099,
+      "boundaries": [
+        {
+          "text": "成交1.43万亿，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.469
+        },
+        {
+          "text": "比昨天多。量来了，",
+          "offset_sec": 1.718,
+          "duration_sec": 1.933
+        },
+        {
+          "text": "可价格没接住。",
+          "offset_sec": 3.792,
+          "duration_sec": 1.139
+        },
+        {
+          "text": "这个我认。",
+          "offset_sec": 5.471,
+          "duration_sec": 1.94
+        }
+      ]
+    },
+    {
+      "id": "comfort",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/comfort.mp3",
+      "bytes": 165136,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我知道这两天有人不好受。|昨天刚回的一点，|今天又还回去。|这种来来回回，|最磨人。过节就先别较劲了。",
+      "original_text": "我知道这两天有人不好受。|昨天刚回的一点，|今天又还回去。|这种来来回回，|最磨人。过节就先别较劲了。",
+      "duration_sec": 10.25,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 10.25,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 9.938,
+      "tail_pad_sec": 0.312,
+      "boundaries": [
+        {
+          "text": "我知道这两天有人不好受。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.59
+        },
+        {
+          "text": "昨天刚回的一点，",
+          "offset_sec": 2.049,
+          "duration_sec": 1.234
+        },
+        {
+          "text": "今天又还回去。",
+          "offset_sec": 3.436,
+          "duration_sec": 1.131
+        },
+        {
+          "text": "这种来来回回，",
+          "offset_sec": 5.189,
+          "duration_sec": 2.118
+        },
+        {
+          "text": "最磨人。过节就先别较劲了。",
+          "offset_sec": 8.471,
+          "duration_sec": 1.467
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261222_recap/audio/cta.mp3",
+      "bytes": 121669,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我不下结论，|明天我就看一个数：|二十日线3617能不能收回来。|别的，咱慢慢看。",
+      "original_text": "我不下结论，|明天我就看一个数：|二十日线3617能不能收回来。|别的，咱慢慢看。",
+      "duration_sec": 7.527,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.53,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.525,
+      "tail_pad_sec": 0.005,
+      "boundaries": [
+        {
+          "text": "我不下结论，",
+          "offset_sec": 0.0,
+          "duration_sec": 0.884
+        },
+        {
+          "text": "明天我就看一个数：",
+          "offset_sec": 1.223,
+          "duration_sec": 1.246
+        },
+        {
+          "text": "二十日线3617能不能收回来。",
+          "offset_sec": 2.582,
+          "duration_sec": 2.747
+        },
+        {
+          "text": "别的，咱慢慢看。",
+          "offset_sec": 5.876,
+          "duration_sec": 1.649
+        }
+      ]
+    }
+  ]
+}

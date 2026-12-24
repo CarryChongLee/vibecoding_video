@@ -1,0 +1,169 @@
+{
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+5%",
+  "gapMs": 120,
+  "totalDurationSec": 57.36,
+  "rulesApplied": [
+    {
+      "from": "长上影线",
+      "to": "常上影线",
+      "count": 2
+    },
+    {
+      "from": "多长",
+      "to": "多常",
+      "count": 1
+    },
+    {
+      "from": "越长",
+      "to": "越常",
+      "count": 1
+    }
+  ],
+  "sentences": [
+    {
+      "index": 1,
+      "scriptText": "今天讲长上影线。",
+      "ttsText": "今天讲常上影线。",
+      "replaced": true,
+      "startMs": 0,
+      "endMs": 2448
+    },
+    {
+      "index": 2,
+      "scriptText": "六十秒说清怎么认。",
+      "ttsText": "六十秒说清怎么认。",
+      "replaced": false,
+      "startMs": 2448,
+      "endMs": 4944
+    },
+    {
+      "index": 3,
+      "scriptText": "长上影线，就是一根K线。",
+      "ttsText": "常上影线，就是一根K线。",
+      "replaced": true,
+      "startMs": 4944,
+      "endMs": 8112
+    },
+    {
+      "index": 4,
+      "scriptText": "冲高之后，收盘又落回来了。",
+      "ttsText": "冲高之后，收盘又落回来了。",
+      "replaced": false,
+      "startMs": 8112,
+      "endMs": 11592
+    },
+    {
+      "index": 5,
+      "scriptText": "上影线多长，一眼能量出来。",
+      "ttsText": "上影线多常，一眼能量出来。",
+      "replaced": true,
+      "startMs": 11592,
+      "endMs": 15024
+    },
+    {
+      "index": 6,
+      "scriptText": "从实体上沿量到最高价。",
+      "ttsText": "从实体上沿量到最高价。",
+      "replaced": false,
+      "startMs": 15024,
+      "endMs": 18240
+    },
+    {
+      "index": 7,
+      "scriptText": "关键看它长在什么位置。",
+      "ttsText": "关键看它长在什么位置。",
+      "replaced": false,
+      "startMs": 18240,
+      "endMs": 21288
+    },
+    {
+      "index": 8,
+      "scriptText": "高位出现，才算数。",
+      "ttsText": "高位出现，才算数。",
+      "replaced": false,
+      "startMs": 21288,
+      "endMs": 24048
+    },
+    {
+      "index": 9,
+      "scriptText": "看个历史案例。",
+      "ttsText": "看个历史案例。",
+      "replaced": false,
+      "startMs": 24048,
+      "endMs": 26208
+    },
+    {
+      "index": 10,
+      "scriptText": "五粮液，2026年8月到11月。",
+      "ttsText": "五粮液，2026年8月到11月。",
+      "replaced": false,
+      "startMs": 26208,
+      "endMs": 29880
+    },
+    {
+      "index": 11,
+      "scriptText": "这一段先从68元附近反弹上来。",
+      "ttsText": "这一段先从68元附近反弹上来。",
+      "replaced": false,
+      "startMs": 29880,
+      "endMs": 33816
+    },
+    {
+      "index": 12,
+      "scriptText": "11月2日冲到76.30元。",
+      "ttsText": "11月2日冲到76.30元。",
+      "replaced": false,
+      "startMs": 33816,
+      "endMs": 37584
+    },
+    {
+      "index": 13,
+      "scriptText": "收盘几乎落在当天最低。",
+      "ttsText": "收盘几乎落在当天最低。",
+      "replaced": false,
+      "startMs": 37584,
+      "endMs": 40680
+    },
+    {
+      "index": 14,
+      "scriptText": "后来两天，76块上方也没守住。",
+      "ttsText": "后来两天，76块上方也没守住。",
+      "replaced": false,
+      "startMs": 40680,
+      "endMs": 44448
+    },
+    {
+      "index": 15,
+      "scriptText": "记住一句：上影线越长，",
+      "ttsText": "记住一句：上影线越常，",
+      "replaced": true,
+      "startMs": 44448,
+      "endMs": 47664
+    },
+    {
+      "index": 16,
+      "scriptText": "说明冲高后卖回来的越多。",
+      "ttsText": "说明冲高后卖回来的越多。",
+      "replaced": false,
+      "startMs": 47664,
+      "endMs": 50832
+    },
+    {
+      "index": 17,
+      "scriptText": "下期讲吞没形态，",
+      "ttsText": "下期讲吞没形态，",
+      "replaced": false,
+      "startMs": 50832,
+      "endMs": 53688
+    },
+    {
+      "index": 18,
+      "scriptText": "两根K线怎么吃掉一整天的涨跌。",
+      "ttsText": "两根K线怎么吃掉一整天的涨跌。",
+      "replaced": false,
+      "startMs": 53688,
+      "endMs": 57360
+    }
+  ]
+}

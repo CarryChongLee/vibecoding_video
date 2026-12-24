@@ -1,0 +1,372 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.720s",
+  "items": [
+    {
+      "id": "hook",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/hook.mp3",
+      "bytes": 141313,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "家人们，今天涨了4389家，|涨停92家，|可成交额还是1.36万亿——跟周五一模一样。",
+      "original_text": "家人们，今天涨了4389家，|涨停92家，|可成交额还是1.36万亿——跟周五一模一样。",
+      "duration_sec": 8.763,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.76,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.98,
+      "tail_pad_sec": 0.78,
+      "boundaries": [
+        {
+          "text": "家人们，今天涨了4389家，",
+          "offset_sec": 0.0,
+          "duration_sec": 2.632
+        },
+        {
+          "text": "涨停92家，",
+          "offset_sec": 2.807,
+          "duration_sec": 1.149
+        },
+        {
+          "text": "可成交额还是1.36万亿——跟周五一模一样。",
+          "offset_sec": 4.183,
+          "duration_sec": 3.797
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/promise.mp3",
+      "bytes": 89068,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "上周五我说下周一再说。|今天到了。跌停从22掉到18，",
+      "original_text": "上周五我说下周一再说。|今天到了。跌停从22掉到18，",
+      "duration_sec": 5.5,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.5,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.265,
+      "tail_pad_sec": 0.235,
+      "boundaries": [
+        {
+          "text": "上周五我说下周一再说。",
+          "offset_sec": 0.0,
+          "duration_sec": 2.168
+        },
+        {
+          "text": "今天到了。跌停从22掉到18，",
+          "offset_sec": 2.528,
+          "duration_sec": 2.737
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/relay.mp3",
+      "bytes": 144238,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天涨停那批，|今天平均赚3个点，|十个人里七个是红的。|那天等的东西，|今天给了一部分。",
+      "original_text": "昨天涨停那批，|今天平均赚3个点，|十个人里七个是红的。|那天等的东西，|今天给了一部分。",
+      "duration_sec": 8.937,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.94,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 8.937,
+      "tail_pad_sec": 0.003,
+      "boundaries": [
+        {
+          "text": "昨天涨停那批，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.119
+        },
+        {
+          "text": "今天平均赚3个点，",
+          "offset_sec": 1.274,
+          "duration_sec": 1.393
+        },
+        {
+          "text": "十个人里七个是红的。",
+          "offset_sec": 2.909,
+          "duration_sec": 1.73
+        },
+        {
+          "text": "那天等的东西，",
+          "offset_sec": 5.186,
+          "duration_sec": 1.04
+        },
+        {
+          "text": "今天给了一部分。",
+          "offset_sec": 6.438,
+          "duration_sec": 2.499
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/verdict.mp3",
+      "bytes": 130028,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "所以今天这盘，|与其说是反攻，|不如说是修复。|修复是真的，|但钱还没多进来。",
+      "original_text": "所以今天这盘，|与其说是反攻，|不如说是修复。|修复是真的，|但钱还没多进来。",
+      "duration_sec": 8.052,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.05,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.981,
+      "tail_pad_sec": 1.069,
+      "boundaries": [
+        {
+          "text": "所以今天这盘，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.04
+        },
+        {
+          "text": "与其说是反攻，",
+          "offset_sec": 1.04,
+          "duration_sec": 1.019
+        },
+        {
+          "text": "不如说是修复。",
+          "offset_sec": 2.261,
+          "duration_sec": 1.001
+        },
+        {
+          "text": "修复是真的，",
+          "offset_sec": 3.862,
+          "duration_sec": 0.994
+        },
+        {
+          "text": "但钱还没多进来。",
+          "offset_sec": 5.267,
+          "duration_sec": 1.714
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/position.mp3",
+      "bytes": 248310,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "说说位置。上证收3624，|五日线3621、|二十日线3614，|都站上去了。就差十日线3629，|还差五六个点。|上周我说的那个坎，|今天摸到了，|还没过去。",
+      "original_text": "说说位置。上证收3624，|五日线3621、|二十日线3614，|都站上去了。就差十日线3629，|还差五六个点。|上周我说的那个坎，|今天摸到了，|还没过去。",
+      "duration_sec": 15.446,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 15.45,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 14.595,
+      "tail_pad_sec": 0.855,
+      "boundaries": [
+        {
+          "text": "说说位置。上证收3624，",
+          "offset_sec": 0.0,
+          "duration_sec": 3.005
+        },
+        {
+          "text": "五日线3621、",
+          "offset_sec": 3.176,
+          "duration_sec": 1.252
+        },
+        {
+          "text": "二十日线3614，",
+          "offset_sec": 4.56,
+          "duration_sec": 2.289
+        },
+        {
+          "text": "都站上去了。就差十日线3629，",
+          "offset_sec": 7.299,
+          "duration_sec": 1.863
+        },
+        {
+          "text": "还差五六个点。",
+          "offset_sec": 9.465,
+          "duration_sec": 0.964
+        },
+        {
+          "text": "上周我说的那个坎，",
+          "offset_sec": 11.046,
+          "duration_sec": 1.32
+        },
+        {
+          "text": "今天摸到了，",
+          "offset_sec": 12.656,
+          "duration_sec": 0.843
+        },
+        {
+          "text": "还没过去。",
+          "offset_sec": 13.87,
+          "duration_sec": 0.725
+        }
+      ]
+    },
+    {
+      "id": "confirm",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/confirm.mp3",
+      "bytes": 211112,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "创业板今天2365，|站回2350了。|三个确认里，|这条算兑现。|上证十日线没过，|量1.36万亿也没到1.45万亿——另外两条还等着。",
+      "original_text": "创业板今天2365，|站回2350了。|三个确认里，|这条算兑现。|上证十日线没过，|量1.36万亿也没到1.45万亿——另外两条还等着。",
+      "duration_sec": 13.123,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 13.12,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 12.248,
+      "tail_pad_sec": 0.872,
+      "boundaries": [
+        {
+          "text": "创业板今天2365，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.61
+        },
+        {
+          "text": "站回2350了。",
+          "offset_sec": 1.761,
+          "duration_sec": 1.298
+        },
+        {
+          "text": "三个确认里，",
+          "offset_sec": 3.563,
+          "duration_sec": 0.899
+        },
+        {
+          "text": "这条算兑现。",
+          "offset_sec": 4.604,
+          "duration_sec": 0.927
+        },
+        {
+          "text": "上证十日线没过，",
+          "offset_sec": 6.101,
+          "duration_sec": 1.33
+        },
+        {
+          "text": "量1.36万亿也没到1.45万亿——另外两条还等着。",
+          "offset_sec": 7.642,
+          "duration_sec": 4.606
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/style.mp3",
+      "bytes": 184363,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "不过你细看——中证1000涨2.1%，|中证500涨1.45%，|沪深300还是绿的。|小票先暖起来，|大票还在歇着。",
+      "original_text": "不过你细看——中证1000涨2.1%，|中证500涨1.45%，|沪深300还是绿的。|小票先暖起来，|大票还在歇着。",
+      "duration_sec": 11.461,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 11.46,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 11.148,
+      "tail_pad_sec": 0.312,
+      "boundaries": [
+        {
+          "text": "不过你细看——中证1000涨2.1%，",
+          "offset_sec": 0.0,
+          "duration_sec": 3.078
+        },
+        {
+          "text": "中证500涨1.45%，",
+          "offset_sec": 3.25,
+          "duration_sec": 1.921
+        },
+        {
+          "text": "沪深300还是绿的。",
+          "offset_sec": 5.589,
+          "duration_sec": 1.41
+        },
+        {
+          "text": "小票先暖起来，",
+          "offset_sec": 7.533,
+          "duration_sec": 1.29
+        },
+        {
+          "text": "大票还在歇着。",
+          "offset_sec": 9.065,
+          "duration_sec": 2.083
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/accept.mp3",
+      "bytes": 116653,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "绿了几天，|今天总算红回来。|这个我认。但能不能连着红，|咱慢慢看。",
+      "original_text": "绿了几天，|今天总算红回来。|这个我认。但能不能连着红，|咱慢慢看。",
+      "duration_sec": 7.212,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.21,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.527,
+      "tail_pad_sec": 0.683,
+      "boundaries": [
+        {
+          "text": "绿了几天，",
+          "offset_sec": 0.0,
+          "duration_sec": 0.879
+        },
+        {
+          "text": "今天总算红回来。",
+          "offset_sec": 1.052,
+          "duration_sec": 1.425
+        },
+        {
+          "text": "这个我认。但能不能连着红，",
+          "offset_sec": 2.945,
+          "duration_sec": 2.628
+        },
+        {
+          "text": "咱慢慢看。",
+          "offset_sec": 5.761,
+          "duration_sec": 0.766
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261221_recap/audio/cta.mp3",
+      "bytes": 106204,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "明天我就看两件事：|十日线能不能站上，|量能不能续上。|都到了再说别的。",
+      "original_text": "明天我就看两件事：|十日线能不能站上，|量能不能续上。|都到了再说别的。",
+      "duration_sec": 6.586,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 6.58,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.583,
+      "tail_pad_sec": 0.0,
+      "boundaries": [
+        {
+          "text": "明天我就看两件事：",
+          "offset_sec": 0.0,
+          "duration_sec": 1.368
+        },
+        {
+          "text": "十日线能不能站上，",
+          "offset_sec": 1.718,
+          "duration_sec": 1.392
+        },
+        {
+          "text": "量能不能续上。",
+          "offset_sec": 3.395,
+          "duration_sec": 1.236
+        },
+        {
+          "text": "都到了再说别的。",
+          "offset_sec": 5.134,
+          "duration_sec": 1.449
+        }
+      ]
+    }
+  ]
+}

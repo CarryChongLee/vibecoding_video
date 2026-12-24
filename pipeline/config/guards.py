@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """防旧稿 / 同源检查工具。
 
-约定：期目录名 episodes/<YYYYMMDD>_<slug>；上一期 = 日期早于本期、slug=="recap" 的最近一期。
+约定：期目录名 projects/daily-recap/episodes/<YYYYMMDD>_<slug>；上一期 = 日期早于本期、slug=="recap" 的最近一期。
 """
 import hashlib
 import re

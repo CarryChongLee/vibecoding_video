@@ -1,0 +1,11 @@
+{
+  "name": "梨子的技术笔记",
+  "id": "pear-ta-notes",
+  "series": "爱复盘的梨子",
+  "theme": "terminal",
+  "template": "ta",
+  "engine": "remotion",
+  "episode_key": "slug",
+  "episode_format": "<slug，如 macd-top-divergence>",
+  "note": "按 slug 分期；长尾搜索型；60s/期（1080x1920@30fps，1800 帧）；真实历史行情对照（前复权 qfq）。theme=terminal 为 PRD §3.6 推荐值，待用户确认：模板 token 无关，切换只需把本字段改为 ink_gold，零代码改动（等宽字体已做 fonts.label -> fonts.subtitle 回退）。"
+}

@@ -1,0 +1,76 @@
+{
+  "grammar": "t3_finance_chart",
+  "duration": 10.4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "name": "ink",
+    "bg": "#0E1512",
+    "surface": "#1E2A25",
+    "ink": "#E9E2D0",
+    "sub": "#8FA095",
+    "accent": "#C9A45C",
+    "accent2": "#8FA095"
+  },
+  "data": {
+    "title": "\u91cf\u7eed\u4e0a\u4e86\uff0c\u65b9\u5411\u5f80\u4e0b",
+    "unit": "\u4e0a\u8bc1\u6307\u6570\u5206\u65f6 \u00b7 12/22 \u6536 -0.58%",
+    "source": "\u6765\u6e90\uff1a\u4e1c\u65b9\u8d22\u5bcc\u884c\u60c5 15:00 \u00b7 \u7ea2\u6da8\u7eff\u8dcc",
+    "chart": "line",
+    "decimals": 2,
+    "series": [
+      {
+        "label": "09:30",
+        "value": 3620
+      },
+      {
+        "label": "10:00",
+        "value": 3627
+      },
+      {
+        "label": "10:30",
+        "value": 3618
+      },
+      {
+        "label": "11:00",
+        "value": 3612
+      },
+      {
+        "label": "11:30",
+        "value": 3615
+      },
+      {
+        "label": "13:00",
+        "value": 3610
+      },
+      {
+        "label": "13:30",
+        "value": 3605
+      },
+      {
+        "label": "14:00",
+        "value": 3600
+      },
+      {
+        "label": "14:30",
+        "value": 3606
+      },
+      {
+        "label": "15:00",
+        "value": 3603
+      }
+    ],
+    "highlight": {
+      "index": 9,
+      "text": "",
+      "sub": ""
+    }
+  },
+  "cues": [
+    {
+      "at": 0.5,
+      "kind": "line"
+    }
+  ]
+}

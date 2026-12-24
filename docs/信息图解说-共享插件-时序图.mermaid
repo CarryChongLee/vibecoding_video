@@ -1,0 +1,36 @@
+%% 信息图解说共享版式插件（explainer-cards）· 模板渲染一帧的时序
+%% 配套文档：docs/信息图解说-共享插件架构.md
+sequenceDiagram
+  autonumber
+  participant T as MapTemplate
+  participant S as ExplainerStage
+  participant V as validate.mjs
+  participant B as box.ts / palette.ts
+  participant R as registry.tsx
+  participant L as Layout (kind)
+
+  T->>T: 句帧匹配 → active / segLocalFrame / segHoldFrames
+  T->>V: isExplainerSpec(active.explainer)
+  alt spec 非法或缺失
+    V-->>T: false
+    T->>T: reportOnce(id, reason)
+    T->>T: 回退 scene.visual 原分支（emphasis / lineart / 整图）
+  else spec 合法
+    V-->>T: true
+    T->>S: ExplainerStage(spec, theme, localFrame, holdFrames, fps, stage)
+    S->>B: orientationOf / resolveSafe / deriveContentBox
+    B-->>S: contentBox（竖屏 60/260/870/1120，横屏 120/96/1680/844）
+    S->>B: refUnit(orientation, box) → u
+    S->>B: paletteOf(theme) → panelBg / softInk / hairline / shadow
+    S->>S: 渲染 Backdrop（ground + accent 柔光，非装帧）
+    S->>R: 按 spec.kind 分发
+    R-->>S: Layout 组件
+    S->>L: Layout(spec, ctx)
+    loop 每个元素（预卷 / ctx.at(i)）
+      L->>L: reveal(localFrame, start, dur) → opacity / translateY / clipPath
+      L->>L: progress(localFrame, s, e) → strokeDashoffset（pathLength=1 归一）
+    end
+    L-->>S: contentBox 内的主视觉 DOM
+    S-->>T: 渲染完成
+    T->>T: 顶层装帧：顶条 / 栏目标 / 记章 / 字幕轨 / 示意声明
+  end

@@ -1,0 +1,746 @@
+{
+  "video_id": "20261210-01",
+  "created_at": "2026-12-10T15:58:55+08:00",
+  "template_version": "tv-3a171792",
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": "adjacent"
+  },
+  "published_title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+  "title": {
+    "text": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+    "chars": 20,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 3,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": null,
+    "parent_video_id": null
+  },
+  "duration_sec": 110.73,
+  "script": {
+    "full_text": "今天不是反转，是宽而弱。宽度修了，价格没守住。欢喜的是早盘就在场内的人，愁的是把冲高当成突破的人。同一天，两拨人的感受完全相反。看冲高之后：上证从涨百分之一点零五收到百分之零点四九，创业板从百分之三点二八收到百分之一点五二，科创五十从百分之四点一五收到百分之零点四四。芯片ETF盘中零点九四七，收盘零点九一一。那个位置追进去，浮亏百分之三点八。半导体设备，从涨百分之七点八二收到百分之二点八一。盘中冲得多高，收盘就还回去多少。上涨家数，从四千七百六十缩到四千三百六十二；下跌的，从三百八十七增到七百四十七。所以别看涨跌家数热闹。今天真正该记住的，不是有多少人笑，是谁笑到了收盘。二十日均线宽度，严格值百分之六十点九零，单日上升二十一点五七个百分点。看着很猛。但缓冲上界只有百分之三十七点三九。严格值几乎被贴线股决定。一天完成的集体穿线，不是趋势级别的分布平移。再看六十日均线，只有百分之二十点五九，月变化还是负二点四三个百分点。短期热闹，中期没确认。创业板还在两千四百零三点八六下方；上证只是守住三千六百四十一点二七，那不是突破。买点区提示，不等于下单信号。三条件没凑齐之前，别把观察当成扣扳机。宽度是给提前蹲对的人修的，弱是留给午盘追高的人看的。等放量确认，再动手。",
+    "total_chars": 534,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "今天不是反转",
+        "start_sec": 0.0,
+        "end_sec": 1.397,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "是宽而弱",
+        "start_sec": 1.397,
+        "end_sec": 2.77,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "宽度修了",
+        "start_sec": 2.77,
+        "end_sec": 3.812,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "价格没守住",
+        "start_sec": 3.812,
+        "end_sec": 4.776,
+        "role": null,
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "欢喜的是早盘就在场内的人",
+        "start_sec": 5.25,
+        "end_sec": 7.773,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 5,
+        "text": "愁的是把冲高",
+        "start_sec": 7.773,
+        "end_sec": 9.116,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 6,
+        "text": "当成突破的人",
+        "start_sec": 9.116,
+        "end_sec": 10.825,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 7,
+        "text": "同一天",
+        "start_sec": 10.825,
+        "end_sec": 11.658,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 8,
+        "text": "两拨人的感受",
+        "start_sec": 11.658,
+        "end_sec": 12.908,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 9,
+        "text": "完全相反",
+        "start_sec": 12.908,
+        "end_sec": 13.873,
+        "role": null,
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 10,
+        "text": "看冲高之后",
+        "start_sec": 14.34,
+        "end_sec": 15.282,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 11,
+        "text": "上证从涨百分之一点零五",
+        "start_sec": 15.282,
+        "end_sec": 17.342,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 12,
+        "text": "收到百分之零点四九",
+        "start_sec": 17.342,
+        "end_sec": 19.113,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 13,
+        "text": "创业板从百分之三点二八",
+        "start_sec": 19.113,
+        "end_sec": 21.243,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 14,
+        "text": "收到百分之一点五二",
+        "start_sec": 21.243,
+        "end_sec": 22.852,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 15,
+        "text": "科创五十从百分之四点一五",
+        "start_sec": 22.852,
+        "end_sec": 25.317,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 16,
+        "text": "收到百分之零点四四",
+        "start_sec": 25.317,
+        "end_sec": 26.925,
+        "role": null,
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 17,
+        "text": "芯片ETF盘中",
+        "start_sec": 27.4,
+        "end_sec": 28.938,
+        "role": null,
+        "scene_id": "chip_etf"
+      },
+      {
+        "idx": 18,
+        "text": "零点九四七",
+        "start_sec": 28.938,
+        "end_sec": 30.038,
+        "role": null,
+        "scene_id": "chip_etf"
+      },
+      {
+        "idx": 19,
+        "text": "收盘零点九一一",
+        "start_sec": 30.038,
+        "end_sec": 32.002,
+        "role": null,
+        "scene_id": "chip_etf"
+      },
+      {
+        "idx": 20,
+        "text": "那个位置追进去",
+        "start_sec": 32.002,
+        "end_sec": 33.448,
+        "role": null,
+        "scene_id": "chip_etf"
+      },
+      {
+        "idx": 21,
+        "text": "浮亏百分之三点八",
+        "start_sec": 33.448,
+        "end_sec": 35.083,
+        "role": null,
+        "scene_id": "chip_etf"
+      },
+      {
+        "idx": 22,
+        "text": "半导体设备",
+        "start_sec": 35.55,
+        "end_sec": 36.575,
+        "role": null,
+        "scene_id": "semi"
+      },
+      {
+        "idx": 23,
+        "text": "从涨百分之七点八二",
+        "start_sec": 36.575,
+        "end_sec": 38.381,
+        "role": null,
+        "scene_id": "semi"
+      },
+      {
+        "idx": 24,
+        "text": "收到百分之二点八一",
+        "start_sec": 38.381,
+        "end_sec": 40.518,
+        "role": null,
+        "scene_id": "semi"
+      },
+      {
+        "idx": 25,
+        "text": "盘中冲得多高",
+        "start_sec": 40.518,
+        "end_sec": 41.826,
+        "role": null,
+        "scene_id": "semi"
+      },
+      {
+        "idx": 26,
+        "text": "收盘就还回去多少",
+        "start_sec": 41.826,
+        "end_sec": 43.252,
+        "role": null,
+        "scene_id": "semi"
+      },
+      {
+        "idx": 27,
+        "text": "上涨家数",
+        "start_sec": 43.73,
+        "end_sec": 44.667,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 28,
+        "text": "从四千七百六十",
+        "start_sec": 44.667,
+        "end_sec": 46.323,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 29,
+        "text": "缩到四千三百六十二",
+        "start_sec": 46.323,
+        "end_sec": 48.186,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 30,
+        "text": "下跌的",
+        "start_sec": 48.186,
+        "end_sec": 48.927,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 31,
+        "text": "从三百八十七",
+        "start_sec": 48.927,
+        "end_sec": 50.258,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 32,
+        "text": "增到七百四十七",
+        "start_sec": 50.258,
+        "end_sec": 51.602,
+        "role": null,
+        "scene_id": "breadth_flow"
+      },
+      {
+        "idx": 33,
+        "text": "所以别看涨跌家数热闹",
+        "start_sec": 52.07,
+        "end_sec": 54.527,
+        "role": null,
+        "scene_id": "who"
+      },
+      {
+        "idx": 34,
+        "text": "今天真正该记住的",
+        "start_sec": 54.527,
+        "end_sec": 56.194,
+        "role": null,
+        "scene_id": "who"
+      },
+      {
+        "idx": 35,
+        "text": "不是有多少人笑",
+        "start_sec": 56.194,
+        "end_sec": 57.559,
+        "role": null,
+        "scene_id": "who"
+      },
+      {
+        "idx": 36,
+        "text": "是谁笑到了收盘",
+        "start_sec": 57.559,
+        "end_sec": 58.906,
+        "role": null,
+        "scene_id": "who"
+      },
+      {
+        "idx": 37,
+        "text": "二十日均线宽度",
+        "start_sec": 59.38,
+        "end_sec": 60.858,
+        "role": null,
+        "scene_id": "ma20"
+      },
+      {
+        "idx": 38,
+        "text": "严格值百分之六十点九零",
+        "start_sec": 60.858,
+        "end_sec": 63.069,
+        "role": null,
+        "scene_id": "ma20"
+      },
+      {
+        "idx": 39,
+        "text": "单日上升",
+        "start_sec": 63.069,
+        "end_sec": 64.041,
+        "role": null,
+        "scene_id": "ma20"
+      },
+      {
+        "idx": 40,
+        "text": "二十一点五七个百分点",
+        "start_sec": 64.041,
+        "end_sec": 66.19,
+        "role": null,
+        "scene_id": "ma20"
+      },
+      {
+        "idx": 41,
+        "text": "看着很猛",
+        "start_sec": 66.19,
+        "end_sec": 66.971,
+        "role": null,
+        "scene_id": "ma20"
+      },
+      {
+        "idx": 42,
+        "text": "但缓冲上界",
+        "start_sec": 67.44,
+        "end_sec": 68.682,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 43,
+        "text": "只有百分之三十七点三九",
+        "start_sec": 68.682,
+        "end_sec": 71.167,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 44,
+        "text": "严格值几乎被",
+        "start_sec": 71.167,
+        "end_sec": 72.637,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 45,
+        "text": "贴线股决定",
+        "start_sec": 72.637,
+        "end_sec": 74.222,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 46,
+        "text": "一天完成的集体穿线",
+        "start_sec": 74.222,
+        "end_sec": 75.981,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 47,
+        "text": "不是趋势级别的",
+        "start_sec": 75.981,
+        "end_sec": 77.394,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 48,
+        "text": "分布平移",
+        "start_sec": 77.394,
+        "end_sec": 78.282,
+        "role": null,
+        "scene_id": "buffer"
+      },
+      {
+        "idx": 49,
+        "text": "再看六十日均线",
+        "start_sec": 78.75,
+        "end_sec": 80.131,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 50,
+        "text": "只有百分之二十点五九",
+        "start_sec": 80.131,
+        "end_sec": 82.122,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 51,
+        "text": "月变化还是",
+        "start_sec": 82.122,
+        "end_sec": 83.337,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 52,
+        "text": "负二点四三个百分点",
+        "start_sec": 83.337,
+        "end_sec": 85.301,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 53,
+        "text": "短期热闹",
+        "start_sec": 85.301,
+        "end_sec": 86.32,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 54,
+        "text": "中期没确认",
+        "start_sec": 86.32,
+        "end_sec": 87.346,
+        "role": null,
+        "scene_id": "ma60"
+      },
+      {
+        "idx": 55,
+        "text": "创业板还在",
+        "start_sec": 87.82,
+        "end_sec": 89.01,
+        "role": null,
+        "scene_id": "levels"
+      },
+      {
+        "idx": 56,
+        "text": "两千四百零三点八六下方",
+        "start_sec": 89.01,
+        "end_sec": 91.209,
+        "role": null,
+        "scene_id": "levels"
+      },
+      {
+        "idx": 57,
+        "text": "上证只是守住",
+        "start_sec": 91.209,
+        "end_sec": 92.737,
+        "role": null,
+        "scene_id": "levels"
+      },
+      {
+        "idx": 58,
+        "text": "三千六百四十一点二七",
+        "start_sec": 92.737,
+        "end_sec": 94.635,
+        "role": null,
+        "scene_id": "levels"
+      },
+      {
+        "idx": 59,
+        "text": "那不是突破",
+        "start_sec": 94.635,
+        "end_sec": 95.591,
+        "role": null,
+        "scene_id": "levels"
+      },
+      {
+        "idx": 60,
+        "text": "买点区提示",
+        "start_sec": 96.06,
+        "end_sec": 97.151,
+        "role": null,
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 61,
+        "text": "不等于下单信号",
+        "start_sec": 97.151,
+        "end_sec": 98.837,
+        "role": null,
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 62,
+        "text": "三条件没凑齐之前",
+        "start_sec": 98.837,
+        "end_sec": 100.538,
+        "role": null,
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 63,
+        "text": "别把观察",
+        "start_sec": 100.538,
+        "end_sec": 101.649,
+        "role": null,
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 64,
+        "text": "当成扣扳机",
+        "start_sec": 101.649,
+        "end_sec": 102.755,
+        "role": null,
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 65,
+        "text": "宽度是给",
+        "start_sec": 103.23,
+        "end_sec": 104.212,
+        "role": null,
+        "scene_id": "outro"
+      },
+      {
+        "idx": 66,
+        "text": "提前蹲对的人修的",
+        "start_sec": 104.212,
+        "end_sec": 105.879,
+        "role": null,
+        "scene_id": "outro"
+      },
+      {
+        "idx": 67,
+        "text": "弱是留给",
+        "start_sec": 105.879,
+        "end_sec": 106.851,
+        "role": null,
+        "scene_id": "outro"
+      },
+      {
+        "idx": 68,
+        "text": "午盘追高的人看的",
+        "start_sec": 106.851,
+        "end_sec": 108.804,
+        "role": null,
+        "scene_id": "outro"
+      },
+      {
+        "idx": 69,
+        "text": "等放量确认",
+        "start_sec": 108.804,
+        "end_sec": 110.007,
+        "role": null,
+        "scene_id": "outro"
+      },
+      {
+        "idx": 70,
+        "text": "再动手",
+        "start_sec": 110.007,
+        "end_sec": 110.61,
+        "role": null,
+        "scene_id": "outro"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "今天不是反转，是宽而弱。宽度修了，价格没守住。",
+    "first3s_chars": 14,
+    "has_number": false,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.82
+  },
+  "visual": {
+    "style": "NYT 风数据图表帧 + 瑞士网格数据帧（2 种风格轮换）",
+    "style_version": "sv-e0890dce",
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 4.9,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "thesis",
+        "start_sec": 5.25,
+        "end_sec": 13.99,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "intraday",
+        "start_sec": 14.34,
+        "end_sec": 27.05,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "chip_etf",
+        "start_sec": 27.4,
+        "end_sec": 35.2,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "semi",
+        "start_sec": 35.55,
+        "end_sec": 43.38,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "breadth_flow",
+        "start_sec": 43.73,
+        "end_sec": 51.72,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "who",
+        "start_sec": 52.07,
+        "end_sec": 59.03,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "ma20",
+        "start_sec": 59.38,
+        "end_sec": 67.09,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "buffer",
+        "start_sec": 67.44,
+        "end_sec": 78.4,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "ma60",
+        "start_sec": 78.75,
+        "end_sec": 87.47,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "levels",
+        "start_sec": 87.82,
+        "end_sec": 95.71,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "discipline",
+        "start_sec": 96.06,
+        "end_sec": 102.88,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "outro",
+        "start_sec": 103.23,
+        "end_sec": 110.73,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 7.04,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "breadth_1210",
+  "_project_dir": "D:/今日头条/projects/daily-recap/episodes/20261210_breadth",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-10 16:16:00",
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "douyin": {
+    "publish_time": "2026-12-10 16:16",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261211.csv"
+  },
+  "title_source": "douyin_actual"
+}

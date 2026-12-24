@@ -1,0 +1,31 @@
+sequenceDiagram
+    participant P as props.json / sync_assets(--data)
+    participant R as Root / MotionSample
+    participant M as MapTemplate
+    participant L as emphasisLoader
+    participant E as emphasis.json
+    participant S as EmphasisStage
+    participant F as Primitives(draw/flow/grow/seal/dim)
+    participant A as ArtText
+    participant C as CaptionTrack + 装帧
+
+    P->>R: 同步 emphasis.json + linework v2 到 public
+    R->>M: 按帧渲染逐句分镜（或打样拼接）
+    Note over M: findActiveScene(frame) 用 fromFrame/toFrame<br/>空隙帧归上一句，算 localFrame/holdFrames
+    M->>L: getEntry(emphasis, active.id)
+    L->>E: fetch(staticFile(src)) [cache + delayRender]
+    E-->>L: EmphasisFile
+    L-->>M: EmphasisEntry(该句)
+    alt entry.tier != static
+        M->>S: mount(emphasis, linework, visual, localFrame, holdFrames)
+        S->>S: resolveFocus() + resolveRegionPaths()
+        S->>F: 按 motions[] 顺序驱动原语(localFrame)
+        F-->>S: 描线/流动/生长/印章/压暗 图层
+        S->>A: 叠加 keywords[](避开 SAFE 带)
+        S-->>M: 强调层就绪（焦点唯一）
+    else static / 无条目
+        M->>M: 保持 LineArtShot / 整图 cover 兜底
+    end
+    M->>C: 独立叠加字幕(整句, SAFE.bottom) + 装帧
+    Note over C: 字幕不读 emphasis；装帧层最上
+    C-->>R: 合成帧输出

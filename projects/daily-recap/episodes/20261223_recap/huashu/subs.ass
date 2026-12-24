@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,44,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,50,50,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.24,0:00:01.48,Default,,0,0,0,,今天消息面真挺挤
+Dialogue: 0,0:00:01.64,0:00:03.23,Default,,0,0,0,,国外星舰一塔双捕
+Dialogue: 0,0:00:03.37,0:00:05.18,Default,,0,0,0,,助推器和飞船都收回来了
+Dialogue: 0,0:00:05.33,0:00:07.17,Default,,0,0,0,,马斯克说下回还要再飞
+Dialogue: 0,0:00:07.32,0:00:09.47,Default,,0,0,0,,国内京东出手给追觅注资
+Dialogue: 0,0:00:09.64,0:00:11.10,Default,,0,0,0,,帮它把经营先稳住
+Dialogue: 0,0:00:11.27,0:00:13.27,Default,,0,0,0,,一个往远处飞还能收回来
+Dialogue: 0,0:00:13.42,0:00:15.64,Default,,0,0,0,,一个摊子铺大了先往回收
+Dialogue: 0,0:00:15.80,0:00:17.65,Default,,0,0,0,,中间还夹着一排 AI 的事
+Dialogue: 0,0:00:17.81,0:00:19.37,Default,,0,0,0,,新模型一个接一个发
+Dialogue: 0,0:00:19.53,0:00:20.67,Default,,0,0,0,,价格没往上抬
+Dialogue: 0,0:00:20.82,0:00:22.16,Default,,0,0,0,,连额度怎么算
+Dialogue: 0,0:00:22.16,0:00:24.07,Default,,0,0,0,,要不要按量收费都上了热搜
+Dialogue: 0,0:00:24.22,0:00:25.73,Default,,0,0,0,,你看绕来绕去
+Dialogue: 0,0:00:25.88,0:00:27.33,Default,,0,0,0,,大家都在算同一笔账
+Dialogue: 0,0:00:27.48,0:00:28.86,Default,,0,0,0,,怎么把成本收回来
+Dialogue: 0,0:00:29.01,0:00:29.92,Default,,0,0,0,,再看咱们盘面
+Dialogue: 0,0:00:30.09,0:00:32.15,Default,,0,0,0,,昨天那句明天就看二十日线
+Dialogue: 0,0:00:32.30,0:00:33.19,Default,,0,0,0,,今天不用猜了
+Dialogue: 0,0:00:33.36,0:00:35.31,Default,,0,0,0,,那条线挪到3622
+Dialogue: 0,0:00:35.47,0:00:37.47,Default,,0,0,0,,上证收3578
+Dialogue: 0,0:00:37.63,0:00:38.67,Default,,0,0,0,,差了四十来个点
+Dialogue: 0,0:00:38.83,0:00:40.77,Default,,0,0,0,,没收回来还往后退了一截
+Dialogue: 0,0:00:40.92,0:00:41.54,Default,,0,0,0,,这个我认
+Dialogue: 0,0:00:41.71,0:00:43.47,Default,,0,0,0,,两市成交1.31万亿
+Dialogue: 0,0:00:43.62,0:00:45.19,Default,,0,0,0,,比昨天少了1200多亿
+Dialogue: 0,0:00:45.34,0:00:46.83,Default,,0,0,0,,涨的717家
+Dialogue: 0,0:00:46.96,0:00:48.57,Default,,0,0,0,,跌的4815家
+Dialogue: 0,0:00:48.72,0:00:50.22,Default,,0,0,0,,上涨占比12%
+Dialogue: 0,0:00:50.37,0:00:52.09,Default,,0,0,0,,创业板跌2.52%
+Dialogue: 0,0:00:52.27,0:00:54.43,Default,,0,0,0,,科创50跌2.67%
+Dialogue: 0,0:00:54.59,0:00:56.93,Default,,0,0,0,,五日线3608
+Dialogue: 0,0:00:57.09,0:01:00.65,Default,,0,0,0,,十日线3620
+Dialogue: 0,0:01:00.80,0:01:02.21,Default,,0,0,0,,二十日线3622
+Dialogue: 0,0:01:02.36,0:01:05.11,Default,,0,0,0,,六十日线3667
+Dialogue: 0,0:01:05.27,0:01:06.33,Default,,0,0,0,,一条都没站上
+Dialogue: 0,0:01:06.48,0:01:08.32,Default,,0,0,0,,更有意思的是钱往哪去
+Dialogue: 0,0:01:08.49,0:01:10.45,Default,,0,0,0,,涨幅排前头的是渔业
+Dialogue: 0,0:01:10.61,0:01:11.83,Default,,0,0,0,,银行保险
+Dialogue: 0,0:01:11.98,0:01:14.77,Default,,0,0,0,,几个主要指数的主力资金都是净流出
+Dialogue: 0,0:01:14.92,0:01:17.65,Default,,0,0,0,,你看外头在讲怎么把成本收回来
+Dialogue: 0,0:01:17.81,0:01:19.00,Default,,0,0,0,,盘面也在收
+Dialogue: 0,0:01:19.16,0:01:20.14,Default,,0,0,0,,收的是风险
+Dialogue: 0,0:01:20.29,0:01:22.24,Default,,0,0,0,,不过你再翻一下昨天涨停那批
+Dialogue: 0,0:01:22.40,0:01:23.42,Default,,0,0,0,,36只里
+Dialogue: 0,0:01:23.57,0:01:25.54,Default,,0,0,0,,今天还有将近六成是红的
+Dialogue: 0,0:01:25.69,0:01:26.81,Default,,0,0,0,,跌停35家
+Dialogue: 0,0:01:26.99,0:01:27.82,Default,,0,0,0,,盘面是窄
+Dialogue: 0,0:01:27.99,0:01:30.09,Default,,0,0,0,,倒也不是一锅端
+Dialogue: 0,0:01:30.18,0:01:31.66,Default,,0,0,0,,这两天账户往回缩
+Dialogue: 0,0:01:31.77,0:01:32.91,Default,,0,0,0,,谁心里都不好受
+Dialogue: 0,0:01:33.06,0:01:35.20,Default,,0,0,0,,最磨人的其实不是跌多少
+Dialogue: 0,0:01:35.36,0:01:36.30,Default,,0,0,0,,是没个准信
+Dialogue: 0,0:01:36.45,0:01:37.45,Default,,0,0,0,,明天我不多说
+Dialogue: 0,0:01:37.58,0:01:40.08,Default,,0,0,0,,就看两样二十日线3622能不能收上去
+Dialogue: 0,0:01:40.25,0:01:42.26,Default,,0,0,0,,涨停那批的成色还在不在
+Dialogue: 0,0:01:42.43,0:01:43.70,Default,,0,0,0,,别的咱慢慢看

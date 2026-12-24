@@ -1,0 +1,38 @@
+{
+  "framesDecoded": 925,
+  "minMeanLuma": 213.0,
+  "audioOffsetMsVsSourceWavAtStartFrame": 0.02,
+  "audioPeakNormCorr": 0.9928,
+  "expectedHardCutLocalFrames": [
+    243,
+    482,
+    718
+  ],
+  "top3ObservedHardCutLocalFrames": [
+    243,
+    482,
+    718
+  ],
+  "hardCutsExactMatch": true,
+  "cutContrast": [
+    {
+      "cutLocalFrame": 243,
+      "diffAtCut": 7.79,
+      "medianNearbyDiff": 0.001,
+      "ratio": 7640.6
+    },
+    {
+      "cutLocalFrame": 482,
+      "diffAtCut": 21.172,
+      "medianNearbyDiff": 0.077,
+      "ratio": 274.2
+    },
+    {
+      "cutLocalFrame": 718,
+      "diffAtCut": 6.847,
+      "medianNearbyDiff": 0.001,
+      "ratio": 10069.6
+    }
+  ],
+  "contactSheet": "D:\\今日头条\\projects\\general-commentary\\episodes\\20261223-zhuimi-yuhao\\out\\contact_sheet_30s.png"
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "scaleLadder",
+  "rungs": [
+    {"value": "400 亿", "weight": 0.04},
+    {"value": "千亿", "weight": 1.5}
+  ]
+}

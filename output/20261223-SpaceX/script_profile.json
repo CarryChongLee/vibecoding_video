@@ -1,0 +1,68 @@
+{
+  "schema": "koubo.profile/1",
+  "projectId": "general-commentary",
+  "budget": {
+    "targetChars": 1350,
+    "hardMin": 500,
+    "hardMax": 2000,
+    "charsPerSec": 3.6,
+    "estDurationSec": [130, 560],
+    "maxSubChars": 16,
+    "note": "主编规则：连贯性优先于视频时长。预算仅作防极端膨胀的宽护栏；语速 3.6 字/秒仅用于估算参考，不参与压稿。"
+  },
+  "opener": {
+    "mode": "wangzha",
+    "thesisAt": "none",
+    "note": "王炸起头：首句给事件/反差，禁铺垫"
+  },
+  "structure": {
+    "freedom": "long-narrative",
+    "allowedBeats": ["hook", "receipt", "context", "timeline", "peak", "precedent", "question", "cta"],
+    "requiredBeats": ["hook", "timeline", "peak", "precedent", "question"],
+    "note": "王炸 → 时间线 → 爆点（收入与开支结构）→ 对照（预期差）→ 打问号"
+  },
+  "naming": {
+    "stockName": "allowed",
+    "stockCode": "allowed",
+    "sectorName": "allowed",
+    "enterprise": "allowed",
+    "person": "allowed",
+    "namingBlacklist": [],
+    "note": "本稿为上市公司与科技企业事件解读，允许点名企业与股票事实；严禁任何买卖建议"
+  },
+  "forbidden": [
+    "建议买入", "建议卖出", "抄底", "满仓", "梭哈", "稳赚", "必赚",
+    "崩盘", "破产", "骗局", "血本无归"
+  ],
+  "forbiddenAssert": ["必涨", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了", "必然", "绝对"],
+  "forbiddenPaddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者", "家人们", "大家好啊"],
+  "requiredPhrases": {
+    "inScript": ["不是买卖建议"],
+    "inVideo": []
+  },
+  "claim": {
+    "requireNumericPatterns": ["\\d"]
+  },
+  "subtitle": {
+    "requireEndPunct": true
+  },
+  "visual": {
+    "coverage": "optional"
+  },
+  "continuity": {
+    "type": "none",
+    "source": "",
+    "readOnly": true
+  },
+  "dataSource": {
+    "type": "public-quote",
+    "name": "SpaceX官方页面、公司财报与公开报道",
+    "tools": [],
+    "note": "事实截至 2026-12-23；股价与市值以 12月22日收盘为基准；分析师目标价与预测均标注机构，非本稿建议"
+  },
+  "notes": [
+    "本 profile 仅供 SpaceX 事件解读选题使用",
+    "涉及投资题材：只做事实与观点归属梳理，不做买卖建议、不预测股价涨跌",
+    "利益关系披露待主编发布前确认（口播正文不含任何利益声明占位）"
+  ]
+}

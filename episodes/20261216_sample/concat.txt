@@ -1,7 +1,0 @@
-file 'D:/今日头条/sample_1216/01_hook.mp4'
-file 'D:/今日头条/sample_1216/02_feel.mp4'
-file 'D:/今日头条/sample_1216/03_volume.mp4'
-file 'D:/今日头条/sample_1216/04_board.mp4'
-file 'D:/今日头条/sample_1216/05_journal.mp4'
-file 'D:/今日头条/sample_1216/06_watch.mp4'
-file 'D:/今日头条/sample_1216/07_cta.mp4'

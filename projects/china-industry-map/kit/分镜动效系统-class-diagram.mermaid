@@ -1,0 +1,129 @@
+classDiagram
+    class EmphasisFile {
+      +number version
+      +string episode
+      +string coordSpace
+      +Defaults defaults
+      +EmphasisEntry[] entries
+    }
+    class Defaults {
+      +number transitionFramesMax
+      +number transitionFrames
+      +TierRatio tierRatio
+      +number heavyCap
+      +number dimOpacity
+      +number magnifyMax
+    }
+    class EmphasisEntry {
+      +string sceneId
+      +number sentence
+      +number fromFrame
+      +number toFrame
+      +Tier tier
+      +FocusSpec focus
+      +MotionSpec[] motions
+      +KeywordSpec[] keywords
+      +Transition transition
+    }
+    class FocusSpec {
+      +string object
+      +RegionRect region
+      +string shape
+      +string[] method
+    }
+    class MotionSpec {
+      +MotionKind kind
+      +RegionRect region
+      +Point at
+      +number startFrame
+      +number durationFrames
+    }
+    class KeywordSpec {
+      +string text
+      +Point at
+      +string style
+    }
+    class LineWorkV2 {
+      +string viewBox
+      +string[] main
+      +RegionPaths regions
+      +number mainCount
+    }
+    class RegionPaths {
+      +number[] rect
+      +string[] paths
+    }
+    class emphasisLoader {
+      +Map~string,Promise~ cache
+      +loadEmphasis(src) Promise~EmphasisFile~
+      +getEntry(file,sceneId) EmphasisEntry
+    }
+    class EmphasisStage {
+      +EmphasisStageProps props
+      +renderLayers() ReactNode
+      +resolveFocus() FocusSpec
+      +resolveRegionPaths() string[]
+    }
+    class DimFocusLayer {
+      +buildInvertMask() ReactNode
+      +opacityAt(frame) number
+    }
+    class RegionDraw {
+      +string[] paths
+      +drawProgress(frame) number
+    }
+    class FlowLines {
+      +phaseShift(frame,index) number
+    }
+    class GrowReveal {
+      +revealAt(frame,index) number
+    }
+    class SealStamp {
+      +settleAt(frame) number
+    }
+    class PaperReveal {
+      +maskWidth(frame) number
+    }
+    class ArtText {
+      +string text
+      +clampToSafeRegion() Point
+    }
+    class ShotTransition {
+      +string kind
+      +progress(frame) number
+    }
+    class MapTemplate {
+      +findActiveScene(frame) Scene
+      +render() ReactNode
+    }
+    class MotionSample {
+      +renderSamples() ReactNode
+    }
+    class FullFilm {
+      +render() ReactNode
+    }
+    class CaptionTrack {
+      +render() ReactNode
+    }
+
+    EmphasisFile "1" *-- "1" Defaults
+    EmphasisFile "1" *-- "0..*" EmphasisEntry
+    EmphasisEntry "1" *-- "1" FocusSpec
+    EmphasisEntry "1" *-- "0..*" MotionSpec
+    EmphasisEntry "1" *-- "0..*" KeywordSpec
+    LineWorkV2 "1" *-- "0..*" RegionPaths
+    emphasisLoader ..> EmphasisFile : fetches
+    EmphasisStage o-- EmphasisEntry : driven by
+    EmphasisStage o-- LineWorkV2 : reads regions
+    EmphasisStage *-- DimFocusLayer
+    EmphasisStage *-- RegionDraw
+    EmphasisStage *-- FlowLines
+    EmphasisStage *-- GrowReveal
+    EmphasisStage *-- SealStamp
+    EmphasisStage *-- ArtText
+    MapTemplate --> EmphasisStage : mounts when entry exists
+    MapTemplate --> CaptionTrack : independent layer
+    MapTemplate --> ShotTransition : at scene boundary
+    MotionSample --> MapTemplate : reuses per-scene rendering
+    FullFilm --> MapTemplate : storyboard section (map segments exclusive)
+    ShotTransition <|.. PaperReveal : uses

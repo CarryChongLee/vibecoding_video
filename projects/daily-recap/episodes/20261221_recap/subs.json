@@ -1,0 +1,590 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "家人们，今天涨了4389家，|涨停92家，|可成交额还是1.36万亿——跟周五一模一样。",
+      "chunks": [
+        "家人们，今天涨了4389家，",
+        "涨停92家，",
+        "可成交额还是1.36万亿——跟周五一模一样。"
+      ],
+      "tts_text": "家人们，今天涨了4389家，涨停92家，可成交额还是1.36万亿——跟周五一模一样。",
+      "start_sec": 0.0,
+      "duration_sec": 8.76,
+      "speech_end_sec": 7.98,
+      "tail_silence_sec": 0.78,
+      "blocks": [
+        {
+          "text": "家人们今天涨了4389家",
+          "spoken": "家人们，今天涨了4389家，",
+          "from": 1,
+          "to": 84,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 2.807,
+          "size": 52
+        },
+        {
+          "text": "涨停92家",
+          "spoken": "涨停92家，",
+          "from": 85,
+          "to": 125,
+          "local_start_sec": 2.807,
+          "global_start_sec": 2.807,
+          "global_end_sec": 4.183,
+          "size": 52
+        },
+        {
+          "text": "可成交额还是1.36万亿——跟周五一模一样",
+          "spoken": "可成交额还是1.36万亿——跟周五一模一样。",
+          "from": 126,
+          "to": 239,
+          "local_start_sec": 4.183,
+          "global_start_sec": 4.183,
+          "global_end_sec": 7.98,
+          "size": 42
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": "上周五我说下周一再说。|今天到了。跌停从22掉到18，",
+      "chunks": [
+        "上周五我说下周一再说。",
+        "今天到了。跌停从22掉到18，"
+      ],
+      "tts_text": "上周五我说下周一再说。今天到了。跌停从22掉到18，",
+      "start_sec": 8.763,
+      "duration_sec": 5.5,
+      "speech_end_sec": 5.265,
+      "tail_silence_sec": 0.235,
+      "blocks": [
+        {
+          "text": "上周五我说下周一再说",
+          "spoken": "上周五我说下周一再说。",
+          "from": 1,
+          "to": 76,
+          "local_start_sec": 0.0,
+          "global_start_sec": 8.763,
+          "global_end_sec": 11.291,
+          "size": 52
+        },
+        {
+          "text": "今天到了跌停从22掉到18",
+          "spoken": "今天到了。跌停从22掉到18，",
+          "from": 77,
+          "to": 158,
+          "local_start_sec": 2.528,
+          "global_start_sec": 11.291,
+          "global_end_sec": 14.028,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": "昨天涨停那批，|今天平均赚3个点，|十个人里七个是红的。|那天等的东西，|今天给了一部分。",
+      "chunks": [
+        "昨天涨停那批，",
+        "今天平均赚3个点，",
+        "十个人里七个是红的。",
+        "那天等的东西，",
+        "今天给了一部分。"
+      ],
+      "tts_text": "昨天涨停那批，今天平均赚3个点，十个人里七个是红的。那天等的东西，今天给了一部分。",
+      "start_sec": 14.263,
+      "duration_sec": 8.94,
+      "speech_end_sec": 8.937,
+      "tail_silence_sec": 0.003,
+      "blocks": [
+        {
+          "text": "昨天涨停那批",
+          "spoken": "昨天涨停那批，",
+          "from": 1,
+          "to": 38,
+          "local_start_sec": 0.0,
+          "global_start_sec": 14.263,
+          "global_end_sec": 15.537,
+          "size": 52
+        },
+        {
+          "text": "今天平均赚3个点",
+          "spoken": "今天平均赚3个点，",
+          "from": 39,
+          "to": 87,
+          "local_start_sec": 1.274,
+          "global_start_sec": 15.537,
+          "global_end_sec": 17.172,
+          "size": 52
+        },
+        {
+          "text": "十个人里七个是红的",
+          "spoken": "十个人里七个是红的。",
+          "from": 88,
+          "to": 156,
+          "local_start_sec": 2.909,
+          "global_start_sec": 17.172,
+          "global_end_sec": 19.449,
+          "size": 52
+        },
+        {
+          "text": "那天等的东西",
+          "spoken": "那天等的东西，",
+          "from": 157,
+          "to": 193,
+          "local_start_sec": 5.186,
+          "global_start_sec": 19.449,
+          "global_end_sec": 20.701,
+          "size": 52
+        },
+        {
+          "text": "今天给了一部分",
+          "spoken": "今天给了一部分。",
+          "from": 194,
+          "to": 268,
+          "local_start_sec": 6.438,
+          "global_start_sec": 20.701,
+          "global_end_sec": 23.2,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "verdict",
+      "text": "所以今天这盘，|与其说是反攻，|不如说是修复。|修复是真的，|但钱还没多进来。",
+      "chunks": [
+        "所以今天这盘，",
+        "与其说是反攻，",
+        "不如说是修复。",
+        "修复是真的，",
+        "但钱还没多进来。"
+      ],
+      "tts_text": "所以今天这盘，与其说是反攻，不如说是修复。修复是真的，但钱还没多进来。",
+      "start_sec": 23.2,
+      "duration_sec": 8.05,
+      "speech_end_sec": 6.981,
+      "tail_silence_sec": 1.069,
+      "blocks": [
+        {
+          "text": "所以今天这盘",
+          "spoken": "所以今天这盘，",
+          "from": 1,
+          "to": 31,
+          "local_start_sec": 0.0,
+          "global_start_sec": 23.2,
+          "global_end_sec": 24.24,
+          "size": 52
+        },
+        {
+          "text": "与其说是反攻",
+          "spoken": "与其说是反攻，",
+          "from": 32,
+          "to": 68,
+          "local_start_sec": 1.04,
+          "global_start_sec": 24.24,
+          "global_end_sec": 25.461,
+          "size": 52
+        },
+        {
+          "text": "不如说是修复",
+          "spoken": "不如说是修复。",
+          "from": 69,
+          "to": 116,
+          "local_start_sec": 2.261,
+          "global_start_sec": 25.461,
+          "global_end_sec": 27.062,
+          "size": 52
+        },
+        {
+          "text": "修复是真的",
+          "spoken": "修复是真的，",
+          "from": 117,
+          "to": 158,
+          "local_start_sec": 3.862,
+          "global_start_sec": 27.062,
+          "global_end_sec": 28.467,
+          "size": 52
+        },
+        {
+          "text": "但钱还没多进来",
+          "spoken": "但钱还没多进来。",
+          "from": 159,
+          "to": 209,
+          "local_start_sec": 5.267,
+          "global_start_sec": 28.467,
+          "global_end_sec": 30.181,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "text": "说说位置。上证收3624，|五日线3621、|二十日线3614，|都站上去了。就差十日线3629，|还差五六个点。|上周我说的那个坎，|今天摸到了，|还没过去。",
+      "chunks": [
+        "说说位置。上证收3624，",
+        "五日线3621、",
+        "二十日线3614，",
+        "都站上去了。就差十日线3629，",
+        "还差五六个点。",
+        "上周我说的那个坎，",
+        "今天摸到了，",
+        "还没过去。"
+      ],
+      "tts_text": "说说位置。上证收3624，五日线3621、二十日线3614，都站上去了。就差十日线3629，还差五六个点。上周我说的那个坎，今天摸到了，还没过去。",
+      "start_sec": 31.252,
+      "duration_sec": 15.45,
+      "speech_end_sec": 14.595,
+      "tail_silence_sec": 0.855,
+      "blocks": [
+        {
+          "text": "说说位置上证收3624",
+          "spoken": "说说位置。上证收3624，",
+          "from": 1,
+          "to": 95,
+          "local_start_sec": 0.0,
+          "global_start_sec": 31.252,
+          "global_end_sec": 34.428,
+          "size": 52
+        },
+        {
+          "text": "五日线3621、",
+          "spoken": "五日线3621、",
+          "from": 96,
+          "to": 137,
+          "local_start_sec": 3.176,
+          "global_start_sec": 34.428,
+          "global_end_sec": 35.812,
+          "size": 52
+        },
+        {
+          "text": "二十日线3614",
+          "spoken": "二十日线3614，",
+          "from": 138,
+          "to": 219,
+          "local_start_sec": 4.56,
+          "global_start_sec": 35.812,
+          "global_end_sec": 38.551,
+          "size": 52
+        },
+        {
+          "text": "都站上去了就差十日线3629",
+          "spoken": "都站上去了。就差十日线3629，",
+          "from": 220,
+          "to": 284,
+          "local_start_sec": 7.299,
+          "global_start_sec": 38.551,
+          "global_end_sec": 40.717,
+          "size": 52
+        },
+        {
+          "text": "还差五六个点",
+          "spoken": "还差五六个点。",
+          "from": 285,
+          "to": 331,
+          "local_start_sec": 9.465,
+          "global_start_sec": 40.717,
+          "global_end_sec": 42.298,
+          "size": 52
+        },
+        {
+          "text": "上周我说的那个坎",
+          "spoken": "上周我说的那个坎，",
+          "from": 332,
+          "to": 380,
+          "local_start_sec": 11.046,
+          "global_start_sec": 42.298,
+          "global_end_sec": 43.908,
+          "size": 52
+        },
+        {
+          "text": "今天摸到了",
+          "spoken": "今天摸到了，",
+          "from": 381,
+          "to": 416,
+          "local_start_sec": 12.656,
+          "global_start_sec": 43.908,
+          "global_end_sec": 45.122,
+          "size": 52
+        },
+        {
+          "text": "还没过去",
+          "spoken": "还没过去。",
+          "from": 417,
+          "to": 438,
+          "local_start_sec": 13.87,
+          "global_start_sec": 45.122,
+          "global_end_sec": 45.847,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "confirm",
+      "text": "创业板今天2365，|站回2350了。|三个确认里，|这条算兑现。|上证十日线没过，|量1.36万亿也没到1.45万亿——另外两条还等着。",
+      "chunks": [
+        "创业板今天2365，",
+        "站回2350了。",
+        "三个确认里，",
+        "这条算兑现。",
+        "上证十日线没过，",
+        "量1.36万亿也没到1.45万亿——另外两条还等着。"
+      ],
+      "tts_text": "创业板今天2365，站回2350了。三个确认里，这条算兑现。上证十日线没过，量1.36万亿也没到1.45万亿——另外两条还等着。",
+      "start_sec": 46.698,
+      "duration_sec": 13.12,
+      "speech_end_sec": 12.248,
+      "tail_silence_sec": 0.872,
+      "blocks": [
+        {
+          "text": "创业板今天2365",
+          "spoken": "创业板今天2365，",
+          "from": 1,
+          "to": 53,
+          "local_start_sec": 0.0,
+          "global_start_sec": 46.698,
+          "global_end_sec": 48.459,
+          "size": 52
+        },
+        {
+          "text": "站回2350了",
+          "spoken": "站回2350了。",
+          "from": 54,
+          "to": 107,
+          "local_start_sec": 1.761,
+          "global_start_sec": 48.459,
+          "global_end_sec": 50.261,
+          "size": 52
+        },
+        {
+          "text": "三个确认里",
+          "spoken": "三个确认里，",
+          "from": 108,
+          "to": 138,
+          "local_start_sec": 3.563,
+          "global_start_sec": 50.261,
+          "global_end_sec": 51.302,
+          "size": 52
+        },
+        {
+          "text": "这条算兑现",
+          "spoken": "这条算兑现。",
+          "from": 139,
+          "to": 183,
+          "local_start_sec": 4.604,
+          "global_start_sec": 51.302,
+          "global_end_sec": 52.799,
+          "size": 52
+        },
+        {
+          "text": "上证十日线没过",
+          "spoken": "上证十日线没过，",
+          "from": 184,
+          "to": 229,
+          "local_start_sec": 6.101,
+          "global_start_sec": 52.799,
+          "global_end_sec": 54.34,
+          "size": 52
+        },
+        {
+          "text": "量1.36万亿也没到1.45万亿——另外两条还等着",
+          "spoken": "量1.36万亿也没到1.45万亿——另外两条还等着。",
+          "from": 230,
+          "to": 367,
+          "local_start_sec": 7.642,
+          "global_start_sec": 54.34,
+          "global_end_sec": 58.946,
+          "size": 42
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "text": "不过你细看——中证1000涨2.1%，|中证500涨1.45%，|沪深300还是绿的。|小票先暖起来，|大票还在歇着。",
+      "chunks": [
+        "不过你细看——中证1000涨2.1%，",
+        "中证500涨1.45%，",
+        "沪深300还是绿的。",
+        "小票先暖起来，",
+        "大票还在歇着。"
+      ],
+      "tts_text": "不过你细看——中证1000涨2.1%，中证500涨1.45%，沪深300还是绿的。小票先暖起来，大票还在歇着。",
+      "start_sec": 59.821,
+      "duration_sec": 11.46,
+      "speech_end_sec": 11.148,
+      "tail_silence_sec": 0.312,
+      "blocks": [
+        {
+          "text": "不过你细看——中证1000涨2.1%",
+          "spoken": "不过你细看——中证1000涨2.1%，",
+          "from": 1,
+          "to": 98,
+          "local_start_sec": 0.0,
+          "global_start_sec": 59.821,
+          "global_end_sec": 63.071,
+          "size": 46
+        },
+        {
+          "text": "中证500涨1.45%",
+          "spoken": "中证500涨1.45%，",
+          "from": 99,
+          "to": 168,
+          "local_start_sec": 3.25,
+          "global_start_sec": 63.071,
+          "global_end_sec": 65.41,
+          "size": 52
+        },
+        {
+          "text": "沪深300还是绿的",
+          "spoken": "沪深300还是绿的。",
+          "from": 169,
+          "to": 226,
+          "local_start_sec": 5.589,
+          "global_start_sec": 65.41,
+          "global_end_sec": 67.354,
+          "size": 52
+        },
+        {
+          "text": "小票先暖起来",
+          "spoken": "小票先暖起来，",
+          "from": 227,
+          "to": 272,
+          "local_start_sec": 7.533,
+          "global_start_sec": 67.354,
+          "global_end_sec": 68.886,
+          "size": 52
+        },
+        {
+          "text": "大票还在歇着",
+          "spoken": "大票还在歇着。",
+          "from": 273,
+          "to": 334,
+          "local_start_sec": 9.065,
+          "global_start_sec": 68.886,
+          "global_end_sec": 70.969,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": "绿了几天，|今天总算红回来。|这个我认。但能不能连着红，|咱慢慢看。",
+      "chunks": [
+        "绿了几天，",
+        "今天总算红回来。",
+        "这个我认。但能不能连着红，",
+        "咱慢慢看。"
+      ],
+      "tts_text": "绿了几天，今天总算红回来。这个我认。但能不能连着红，咱慢慢看。",
+      "start_sec": 71.282,
+      "duration_sec": 7.21,
+      "speech_end_sec": 6.527,
+      "tail_silence_sec": 0.683,
+      "blocks": [
+        {
+          "text": "绿了几天",
+          "spoken": "绿了几天，",
+          "from": 1,
+          "to": 32,
+          "local_start_sec": 0.0,
+          "global_start_sec": 71.282,
+          "global_end_sec": 72.334,
+          "size": 52
+        },
+        {
+          "text": "今天总算红回来",
+          "spoken": "今天总算红回来。",
+          "from": 33,
+          "to": 88,
+          "local_start_sec": 1.052,
+          "global_start_sec": 72.334,
+          "global_end_sec": 74.227,
+          "size": 52
+        },
+        {
+          "text": "这个我认但能不能连着红",
+          "spoken": "这个我认。但能不能连着红，",
+          "from": 89,
+          "to": 173,
+          "local_start_sec": 2.945,
+          "global_start_sec": 74.227,
+          "global_end_sec": 77.043,
+          "size": 52
+        },
+        {
+          "text": "咱慢慢看",
+          "spoken": "咱慢慢看。",
+          "from": 174,
+          "to": 196,
+          "local_start_sec": 5.761,
+          "global_start_sec": 77.043,
+          "global_end_sec": 77.809,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "明天我就看两件事：|十日线能不能站上，|量能不能续上。|都到了再说别的。",
+      "chunks": [
+        "明天我就看两件事：",
+        "十日线能不能站上，",
+        "量能不能续上。",
+        "都到了再说别的。"
+      ],
+      "tts_text": "明天我就看两件事：十日线能不能站上，量能不能续上。都到了再说别的。",
+      "start_sec": 78.494,
+      "duration_sec": 6.58,
+      "speech_end_sec": 6.583,
+      "tail_silence_sec": 0.0,
+      "blocks": [
+        {
+          "text": "明天我就看两件事",
+          "spoken": "明天我就看两件事：",
+          "from": 1,
+          "to": 52,
+          "local_start_sec": 0.0,
+          "global_start_sec": 78.494,
+          "global_end_sec": 80.212,
+          "size": 52
+        },
+        {
+          "text": "十日线能不能站上",
+          "spoken": "十日线能不能站上，",
+          "from": 53,
+          "to": 102,
+          "local_start_sec": 1.718,
+          "global_start_sec": 80.212,
+          "global_end_sec": 81.889,
+          "size": 52
+        },
+        {
+          "text": "量能不能续上",
+          "spoken": "量能不能续上。",
+          "from": 103,
+          "to": 154,
+          "local_start_sec": 3.395,
+          "global_start_sec": 81.889,
+          "global_end_sec": 83.628,
+          "size": 52
+        },
+        {
+          "text": "都到了再说别的",
+          "spoken": "都到了再说别的。",
+          "from": 155,
+          "to": 197,
+          "local_start_sec": 5.134,
+          "global_start_sec": 83.628,
+          "global_end_sec": 85.074,
+          "size": 52
+        }
+      ]
+    }
+  ]
+}

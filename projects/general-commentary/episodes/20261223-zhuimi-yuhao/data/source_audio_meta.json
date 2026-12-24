@@ -1,0 +1,33 @@
+{
+  "sourceSrt": {
+    "path": "C:\\Users\\HUAWEI\\Downloads\\字幕.srt\\字幕.srt",
+    "sha256": "d8ed39e6c87e79f7d2c14e1ab0e945b7ab7040e10cec321f6c6dd2348ce8c16f"
+  },
+  "sourceTimeline": {
+    "path": "C:\\Users\\HUAWEI\\Downloads\\时间轴.json",
+    "sha256": "e92e0c2ac0ef0739b6f493a6ba22a781d4448ef37fe5e61900307593ad914b0e"
+  },
+  "sourceWav": {
+    "path": "C:\\Users\\HUAWEI\\Downloads\\口播.wav",
+    "sha256": "01c5427942696d7f83715a0af66a13c310f10e5bdd5e733dfd5a97f87beff134"
+  },
+  "copiedVoiceWav": {
+    "path": "assets/voice.wav",
+    "sha256": "01c5427942696d7f83715a0af66a13c310f10e5bdd5e733dfd5a97f87beff134"
+  },
+  "wave": {
+    "sampleRate": 44100,
+    "channels": 2,
+    "frames": 15956753,
+    "sampWidth": 2
+  },
+  "audioDurationSec": 361.831133787,
+  "srtDurationSec": 361.986,
+  "durationDiffSec": 0.154866213,
+  "ffprobe": {
+    "codec_name": "pcm_s16le",
+    "sample_rate": 44100,
+    "channels": 2,
+    "duration": "361.831134"
+  }
+}

@@ -1,0 +1,309 @@
+classDiagram
+    direction LR
+
+    class CloseSnapshot {
+        +str date
+        +str pull_time
+        +str price_scope
+        +dict sources
+        +list~IndexQuote~ index
+        +dict ma_sh
+        +list~ActivityItem~ activity
+        +dict zt_prev
+        +dict zt_today
+        +list~SectorRank~ sectors
+        +CapitalFlow capital_flow
+        +AfterHours close_1500
+        +AfterHours after_hours_pricing
+    }
+    class IndexQuote {
+        +str code
+        +str name
+        +float price
+        +float pct
+        +float amt
+        +float vr
+        +str as_of
+        +str source
+    }
+    class SectorRank {
+        +str name
+        +float pct
+        +str flow_net
+        +str as_of
+        +str source
+    }
+    class CapitalFlow {
+        +float main_net_inflow
+        +list~SectorRank~ top_inflow
+        +list~SectorRank~ top_outflow
+        +str as_of
+        +str source
+    }
+    class SentimentSnapshot {
+        +str date
+        +str pull_time
+        +list~str~ sources
+        +int n_posts
+        +dict kw_hits
+        +list~Quote~ top_quotes
+        +dict emotion_tags
+        +list~SamplePost~ samples
+        +dict cleaned
+    }
+    class Quote {
+        +str text
+        +str source
+        +int likes
+        +str url
+        +str emotion
+    }
+    class SamplePost {
+        +str text
+        +str source
+        +str url
+        +int likes
+    }
+
+    class Ledger {
+        +str schema
+        +str projectId
+        +LedgerConfig config
+        +list~EpisodeRecord~ episodes
+    }
+    class LedgerConfig {
+        +int dedupWindow
+        +str theme
+        +float dedupSimilarityLimit
+    }
+    class EpisodeRecord {
+        +str date
+        +str status
+        +str scriptPath
+        +str thesis
+        +list~Viewpoint~ viewpoints
+        +list~Promise~ promises
+        +list~Hook~ hooks
+        +list~str~ memes
+        +list~Quote~ quotes
+        +list~DataRef~ dataRefs
+    }
+    class Promise {
+        +str id
+        +str text
+        +str dueDate
+        +list~str~ target
+        +str status
+        +str fulfilledBy
+    }
+    class Hook {
+        +str id
+        +str text
+        +str dueDate
+        +str status
+        +str fulfilledBy
+    }
+    class Viewpoint {
+        +str id
+        +str text
+        +list~str~ keywords
+    }
+    class DataRef {
+        +str metric
+        +float value
+        +str source
+        +str asOf
+    }
+
+    class Brief {
+        +str date
+        +str price_scope
+        +dict market
+        +dict sentiment
+        +list~Promise~ 上期承诺回执候选
+        +dict 近N期去重
+        +list~str~ 写稿硬规则
+        +str 输出位置
+    }
+    class ScriptDoc {
+        +str date
+        +str status
+        +list~str~ receipt_of
+        +list~str~ new_hooks
+        +list~str~ broll_tags
+        +dict rule_check
+        +list~str~ sentences
+        +str voice_prompt_header
+        +list~str~ breath_tags
+    }
+    class AlignContract {
+        +str schema
+        +str date
+        +str status
+        +int fps
+        +AudioInfo audio
+        +SrtInfo srt
+        +AlignChecks checks
+        +list~SentenceFrame~ sentences
+        +list~SceneSpan~ scenes
+    }
+    class SentenceFrame {
+        +int index
+        +str id
+        +str text
+        +int startMs
+        +int endMs
+        +int fromFrame
+        +int toFrame
+        +int srtCueIndex
+        +str breath
+        +str role
+        +str sceneId
+    }
+    class SceneSpan {
+        +str id
+        +int fromFrame
+        +int toFrame
+        +list~int~ sentenceIndices
+        +str brollId
+    }
+    class AlignChecks {
+        +bool sentenceCountMatch
+        +bool zeroOverlap
+        +int durationDiffMs
+        +int durationDiffLimitMs
+        +bool passed
+    }
+    class EpisodeProps {
+        +str template
+        +str theme
+        +str brand
+        +str date
+        +str projectId
+        +str slug
+        +str audioSrc
+        +str alignStatus
+        +int durationInFrames
+        +int fps
+        +int width
+        +int height
+        +SampleGate sample
+        +CoverMeta cover
+        +FramingMeta framing
+        +list~Caption~ captions
+        +list~RecapScene~ scenes
+    }
+    class RecapScene {
+        +str id
+        +str type
+        +int fromFrame
+        +int toFrame
+        +str headline
+        +str visual
+        +Metric metric
+        +QuoteCard quote
+        +str sourceNote
+        +str brollId
+    }
+    class PublishPack {
+        +str cover
+        +str title
+        +str body
+        +str tags
+    }
+
+    class PullCloseService {
+        +fetch_index() list~IndexQuote~
+        +fetch_ma() dict
+        +fetch_activity() list~ActivityItem~
+        +fetch_sectors() list~SectorRank~
+        +fetch_capital_flow() CapitalFlow
+        +run(date) CloseSnapshot
+    }
+    class SentimentService {
+        +fetch_guba() list~SamplePost~
+        +fetch_xueqiu() list~SamplePost~
+        +dedup_and_filter() list~SamplePost~
+        +tag_emotion() dict
+        +run(date) SentimentSnapshot
+    }
+    class LedgerService {
+        +load() Ledger
+        +pending_receipts(date) list~Promise~
+        +recent(date, N) dict
+        +commit(record, fulfilledIds) Ledger
+    }
+    class BriefBuilder {
+        +build(date) Brief
+    }
+    class ScriptGenerator {
+        +generate(Brief, Ledger) ScriptDoc
+        +validate(ScriptDoc, ScriptRules) list~str~
+        +approve(date) ScriptDoc
+    }
+    class AlignBuilder {
+        +parse_srt(path) list~SentenceFrame~
+        +probe_wav(path) AudioInfo
+        +build(episodeDir, fps) AlignContract
+    }
+    class PropsBuilder {
+        +build(AlignContract, BrollManifest, ScriptDoc) EpisodeProps
+    }
+    class RenderService {
+        +render_sample(EpisodeProps) str
+        +render_full(EpisodeProps) str
+        +render_cover(EpisodeProps) str
+    }
+    class QcService {
+        +ffprobe(path) dict
+        +extract_frames(path) list~str~
+        +check_all(episodeDir) dict
+    }
+    class EpisodeOrchestrator {
+        +run(date, stage) dict
+        +gate_sample_confirm() bool
+        +write_state(dict) void
+    }
+
+    CloseSnapshot "1" *-- "1..*" IndexQuote
+    CloseSnapshot "1" *-- "0..*" SectorRank
+    CloseSnapshot "1" *-- "0..1" CapitalFlow
+    SentimentSnapshot "1" *-- "0..*" Quote
+    SentimentSnapshot "1" *-- "0..*" SamplePost
+    Ledger "1" *-- "0..*" EpisodeRecord
+    Ledger "1" *-- "1" LedgerConfig
+    EpisodeRecord "1" *-- "0..*" Promise
+    EpisodeRecord "1" *-- "0..*" Hook
+    EpisodeRecord "1" *-- "0..*" Viewpoint
+    EpisodeRecord "1" *-- "0..*" DataRef
+    AlignContract "1" *-- "1..*" SentenceFrame
+    AlignContract "1" *-- "0..*" SceneSpan
+    AlignContract "1" *-- "1" AlignChecks
+    EpisodeProps "1" *-- "0..*" RecapScene
+
+    PullCloseService ..> CloseSnapshot : produces
+    SentimentService ..> SentimentSnapshot : produces
+    LedgerService ..> Ledger : reads/writes
+    BriefBuilder ..> Brief : produces
+    BriefBuilder --> LedgerService : queries
+    BriefBuilder --> CloseSnapshot : reads
+    BriefBuilder --> SentimentSnapshot : reads
+    ScriptGenerator ..> ScriptDoc : produces
+    ScriptGenerator --> Brief : consumes
+    ScriptGenerator --> LedgerService : dedup & commit
+    AlignBuilder ..> AlignContract : produces
+    AlignBuilder --> ScriptDoc : sentence count check
+    PropsBuilder ..> EpisodeProps : produces
+    PropsBuilder --> AlignContract : frame cutpoints
+    PropsBuilder --> ScriptDoc : headlines & quotes
+    RenderService --> EpisodeProps : consumes
+    QcService --> EpisodeProps : validates
+    QcService ..> PublishPack : checks
+    EpisodeOrchestrator --> PullCloseService : stage 1
+    EpisodeOrchestrator --> SentimentService : stage 2
+    EpisodeOrchestrator --> BriefBuilder : stage 3
+    EpisodeOrchestrator --> ScriptGenerator : stage 4
+    EpisodeOrchestrator --> AlignBuilder : stage 6
+    EpisodeOrchestrator --> PropsBuilder : stage 7
+    EpisodeOrchestrator --> RenderService : stage 8-9
+    EpisodeOrchestrator --> QcService : stage 11

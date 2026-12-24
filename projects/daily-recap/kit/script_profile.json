@@ -1,0 +1,53 @@
+{
+  "schema": "koubo.profile/1",
+  "projectId": "daily-recap",
+  "budget": {
+    "targetChars": 300, "hardMin": 260, "hardMax": 360,
+    "charsPerSec": 3.6, "estDurationSec": [72, 92], "maxSubChars": 16
+  },
+  "opener": {
+    "mode": "life-anchored",
+    "thesisAt": "paragraph-2",
+    "note": "生活化起头 + 论点后置到第二段；起头每天换写法，不复用上一期人称与句式"
+  },
+  "structure": {
+    "freedom": "must-differ-from-last",
+    "minEditDistance": 2,
+    "compareTo": "projects/daily-recap/episodes/<上一交易日>_recap/data/script.json",
+    "note": "compareTo 仅作人读提示；check 必须显式传 --prev，缺省跳过并告警"
+  },
+  "naming": {
+    "stockName": "forbidden",
+    "stockCode": "forbidden",
+    "sectorName": "allowed",
+    "enterprise": "forbidden",
+    "person": "forbidden",
+    "namingBlacklist": ["平安银行", "贵州茅台", "宁德时代", "比亚迪", "中国平安", "招商银行", "五粮液", "科大讯飞", "中际旭创", "寒武纪", "隆基绿能", "隆基股份", "兴业银行", "工商银行", "建设银行", "农业银行", "中国银行", "美的集团", "格力电器", "三花智控", "拓普集团", "生益科技", "北方华创", "海光信息", "摩尔线程", "沐曦", "伊利股份", "巨轮智能", "浙大网新", "中恒电气", "兆威机电", "上海贝岭", "云南锗业", "东材科技", "吉华集团", "华正新材", "东山精密", "工业富联", "中国国航", "中国人寿", "长鑫科技", "中航光电"],
+    "namingPatterns": ["\\b\\d{6}\\b"],
+    "note": "namingBlacklist 抄自 kit/script_rules.json 的 stockNameBlacklist（值抄，不引用路径）；行业/板块名允许"
+  },
+  "forbidden": ["崩", "完了", "退潮", "割肉", "没救", "快跑", "不急", "骂街", "同一批人", "这钱哪来的", "账户绿", "必涨", "必跌", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了"],
+  "forbiddenAssert": ["必涨", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了", "必然", "绝对"],
+  "forbiddenPaddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者"],
+  "requiredPhrases": { "inScript": [], "inVideo": [] },
+  "claim": { "requireNumericPatterns": ["\\d"] },
+  "subtitle": { "requireEndPunct": false },
+  "visual": { "coverage": "optional" },
+  "continuity": {
+    "type": "receipt",
+    "source": "projects/daily-recap/kit/ledger.json",
+    "readOnly": true,
+    "note": "技能只读不写台账；回执是否兑现由人工判断，脚本不校验"
+  },
+  "dataSource": {
+    "type": "connector",
+    "name": "AlphaClue",
+    "tools": ["quote_and_kline", "technical_indicators", "market_breadth", "sector_rank", "capital_flow"],
+    "note": "15:00 快照；15:00 前不得用于正式稿；写稿前核对 brief 的 date 与 pull_time"
+  },
+  "notes": [
+    "涨红跌绿只用于涨跌数字与方向",
+    "上期说错要在本期开头明确更正，不悄悄改",
+    "未写进稿子的项记入稿头 notAdopted[]，写明剔除依据"
+  ]
+}

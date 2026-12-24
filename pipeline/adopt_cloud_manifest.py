@@ -24,8 +24,8 @@ from datetime import datetime
 
 import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "config"))
-from paths import ROOT, ARCHIVE
-DASH = os.path.join(ROOT, "douyin_dashboard")
+from paths import ROOT, ARCHIVE, APPS
+DASH = os.path.join(APPS, "douyin_dashboard")
 SNAPSHOT = os.path.join(DASH, "data", "douyin", "snapshot_20261211.csv")
 OUT_ROOT = str(ARCHIVE / "cloud_history")
 

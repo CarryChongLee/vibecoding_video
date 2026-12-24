@@ -1,0 +1,155 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "note": "30s样片；切点取SRT句帧号；三层：真实截图贴纸+情绪互动+MG动效",
+  "shots": [
+    {
+      "fromFrame": 0,
+      "toFrame": 145,
+      "sentences": [
+        1,
+        2
+      ],
+      "caption": "我 chovy，今儿一下午都在开会，都没得时间盯盘。",
+      "scene": "M",
+      "title": "一下午都在开会",
+      "sub": "个人炒股日记 · 12/22 收盘",
+      "img": "s02_sh_index_intraday.jpg",
+      "huazi": "没盯盘",
+      "huaziSize": 60,
+      "quote": [
+        "15日卖，今日接回，完美避开下跌",
+        "东方财富股吧"
+      ],
+      "ask": "家人们，今儿你们盯盘了没？"
+    },
+    {
+      "fromFrame": 145,
+      "toFrame": 269,
+      "sentences": [
+        3,
+        4
+      ],
+      "caption": "刷了下昨天那条视频，好多家人们跑底下笑话我。",
+      "scene": "K",
+      "title": "刷了下昨天那条视频",
+      "sub": "好多家人们跑底下笑话我",
+      "quotes": [
+        [
+          "丢人！上涨没有你，下跌挣前排！",
+          "东方财富股吧"
+        ],
+        [
+          "卖不卖卖不卖",
+          "东方财富股吧"
+        ]
+      ]
+    },
+    {
+      "fromFrame": 269,
+      "toFrame": 453,
+      "sentences": [
+        5,
+        7
+      ],
+      "caption": "今儿冬至，先开开心心过节哈，大家今天吃的是饺子还是汤圆，评论区打出来。",
+      "scene": "M",
+      "light": true,
+      "title": "今儿冬至",
+      "sub": "先开开心心过节哈",
+      "img": "s01_market_overview.jpg",
+      "huazi": "冬至快乐",
+      "huaziSize": 60,
+      "quote": [
+        "做个好人，买好股，睡好觉",
+        "东方财富股吧"
+      ],
+      "ask": "评论区打出来：吃饺子还是汤圆？"
+    },
+    {
+      "fromFrame": 453,
+      "toFrame": 566,
+      "sentences": [
+        8,
+        9
+      ],
+      "caption": "不过账还是得记一笔。昨天我说看两件事：",
+      "scene": "M",
+      "title": "账还是得记一笔",
+      "sub": "昨天我说看两件事",
+      "img": "s03_sh_index_daily.jpg",
+      "huazi": "记一笔",
+      "huaziSize": 60,
+      "quote": [
+        "好公司不怕跌，亏的钱早晚能赚回来",
+        "东方财富股吧"
+      ],
+      "ask": "昨天的两件事，还记得不？"
+    },
+    {
+      "fromFrame": 566,
+      "toFrame": 652,
+      "sentences": [
+        10,
+        11
+      ],
+      "caption": "十日线能不能站上，量能不能续上。",
+      "scene": "C",
+      "light": true,
+      "title": "昨天我说看两件事",
+      "sub": "先别急着下结论",
+      "items": [
+        [
+          "第一件",
+          "十日线站上"
+        ],
+        [
+          "第二件",
+          "量能不能续"
+        ]
+      ]
+    },
+    {
+      "fromFrame": 652,
+      "toFrame": 787,
+      "sentences": [
+        12,
+        13
+      ],
+      "caption": "今天答案来了——量续上了，方向是往下。",
+      "scene": "M",
+      "title": "今天答案来了",
+      "sub": "上证指数分时 · 12/22",
+      "img": "s02_sh_index_intraday.jpg",
+      "huazi": "方向往下",
+      "huaziSize": 60,
+      "quote": [
+        "丢人！上涨没有你，下跌挣前排！",
+        "东方财富股吧"
+      ],
+      "ask": "量续上了，可价格没接住……我认"
+    },
+    {
+      "fromFrame": 787,
+      "toFrame": 885,
+      "sentences": [
+        14,
+        15
+      ],
+      "caption": "上证收3603，跌0.58%；",
+      "scene": "B",
+      "title": "上证收 3603",
+      "sub": "上证指数 · 12/22 收盘",
+      "img": "s02_sh_index_intraday.jpg",
+      "cards": [
+        [
+          "上证",
+          "3603.06",
+          "▼0.58%",
+          "down"
+        ]
+      ]
+    }
+  ]
+}

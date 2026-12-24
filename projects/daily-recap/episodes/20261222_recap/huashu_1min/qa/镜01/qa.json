@@ -1,0 +1,35 @@
+{
+ "project": "D:\\今日头条\\.codebuddy\\skills\\huashu-art-motion\\scripts\\engine",
+ "spec": "D:\\今日头条\\projects\\daily-recap\\episodes\\20261222_recap\\huashu_1min\\镜01.json",
+ "segments": [
+  {
+   "id": "huashu_1min",
+   "window_lt": [
+    0.0,
+    2.98
+   ],
+   "frames": 89,
+   "ms_mean": 54.5,
+   "ms_max": 75.0,
+   "ms_cold": 39.7,
+   "deterministic": true,
+   "det_maxdiff": 0,
+   "motion_pct": 3.59,
+   "motion_max": 37.07,
+   "still_pairs_pct": 61.4,
+   "spike_ratio": 741.4,
+   "spikes_at_lt": [
+    0.102,
+    0.169,
+    0.271,
+    0.339,
+    0.44
+   ],
+   "camera_events_lt": [],
+   "framing": [],
+   "text_tracked": 0
+  }
+ ],
+ "transitions": [],
+ "page_errors": []
+}

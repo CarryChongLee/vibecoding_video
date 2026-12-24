@@ -1,0 +1,40 @@
+{
+  "grammar": "t3_finance_chart",
+  "duration": 4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "name": "ink",
+    "bg": "#0E1512",
+    "surface": "#1E2A25",
+    "ink": "#E9E2D0",
+    "sub": "#8FA095",
+    "accent": "#C9A45C",
+    "accent2": "#8FA095"
+  },
+  "data": {
+    "title": "全天 4404 家下跌",
+    "unit": "沪深京涨跌家数分布 · 12/22 收盘",
+    "source": "来源：东方财富行情 15:00 · 红涨绿跌",
+    "chart": "bar",
+    "decimals": 0,
+    "series": [
+      { "label": "涨停", "value": 36 },
+      { "label": "涨5%以上", "value": 68 },
+      { "label": "涨1-5%", "value": 441 },
+      { "label": "涨0-1%", "value": 536 },
+      { "label": "平盘", "value": 90 },
+      { "label": "跌0-1%", "value": 1010 },
+      { "label": "跌1-5%", "value": 2922 },
+      { "label": "跌5%以上", "value": 444 },
+      { "label": "跌停", "value": 28 }
+    ],
+    "highlight": { "index": 6, "text": "4404 家下跌", "sub": "跌多涨少" }
+  },
+  "cues": [
+    { "at": 0.3, "kind": "bar", "data": { "index": [0, 1, 2, 3, 4] } },
+    { "at": 1.5, "kind": "bar", "data": { "index": [5, 6, 7, 8] } },
+    { "at": 2.8, "kind": "highlight" }
+  ]
+}

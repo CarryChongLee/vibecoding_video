@@ -1,0 +1,1713 @@
+{
+ "work_id": "7717586194654107322",
+ "age_target": 7,
+ "age_actual": 11,
+ "captured_at": "2026-12-21 08:33:12",
+ "publish_time": "2026-12-10 16:16:01",
+ "title": "几家欢喜几家愁 #股票投资 #股票交易 #股票",
+ "duration_text": "01:51",
+ "publish_text": "2026年12月10日 16:16",
+ "source_url": "https://creator.douyin.com/creator-micro/work-management/work-detail/7717586194654107322",
+ "raw_urls": {
+  "search_keyword": "/janus/douyin/creator/data/item_analysis/search/keyword",
+  "chapter": "/janus/douyin/creator/data/item/chapter",
+  "play_source": "/janus/douyin/creator/data/item/play/source",
+  "bullet": "/janus/douyin/creator/bff/data/bullet/analysis/v2",
+  "retain": "/janus/douyin/creator/data/realtime/analysis/data_center",
+  "metrics_trend": "/janus/douyin/creator/data/item_analysis/metrics_trend",
+  "other": "/janus/douyin/creator/data/fans/item/others"
+ },
+ "raw": {
+  "search_keyword": {
+   "id": "7717586194654107322",
+   "inspire_search": [],
+   "show_from": [],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "chapter": {
+   "chapter_info": {
+    "ChapterDetails": [
+     {
+      "Desc": "行情概述",
+      "Detail": "",
+      "Timestamp": 0
+     },
+     {
+      "Desc": "指数表现",
+      "Detail": "上证、创业板、科创50指数均收跌，上涨家数减少，下跌家数增加。",
+      "Timestamp": 14500
+     },
+     {
+      "Desc": "宽度分析",
+      "Detail": "20日均线宽度上升，但缓冲上界较低，60日均线宽度变化不大，短期热闹，中期未确认。",
+      "Timestamp": 59500
+     },
+     {
+      "Desc": "投资建议",
+      "Detail": "不建议在三条件未凑齐前下单，宽度是给提前蹲对的人修的，弱留给午盘追高的人。",
+      "Timestamp": 88000
+     }
+    ]
+   },
+   "chapter_top_data": [
+    {
+     "chapter_detail": {
+      "Desc": "宽度分析",
+      "Detail": "20日均线宽度上升，但缓冲上界较低，60日均线宽度变化不大，短期热闹，中期未确认。",
+      "Timestamp": 59500
+     },
+     "click_rate": 0.364
+    },
+    {
+     "chapter_detail": {
+      "Desc": "指数表现",
+      "Detail": "上证、创业板、科创50指数均收跌，上涨家数减少，下跌家数增加。",
+      "Timestamp": 14500
+     },
+     "click_rate": 0.273
+    },
+    {
+     "chapter_detail": {
+      "Desc": "行情概述",
+      "Detail": "",
+      "Timestamp": 0
+     },
+     "click_rate": 0.182
+    },
+    {
+     "chapter_detail": {
+      "Desc": "投资建议",
+      "Detail": "不建议在三条件未凑齐前下单，宽度是给提前蹲对的人修的，弱留给午盘追高的人。",
+      "Timestamp": 88000
+     },
+     "click_rate": 0.181
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "play_source": {
+   "play_source": [
+    {
+     "app_id": 1128,
+     "history_difference": -0.0005303859754139124,
+     "key": "familiar",
+     "value": 0.0007270083605961468
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0005018088314136836,
+     "key": "other",
+     "value": 0.0007270083605961468
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0019615337098681097,
+     "key": "message",
+     "value": 0.0001817520901490367
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.0028210658489385976,
+     "key": "homepage_hot",
+     "value": 0.9912758996728462
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.00042869351769299693,
+     "key": "homepage",
+     "value": 0.0045438022537259174
+    },
+    {
+     "app_id": 1128,
+     "history_difference": -0.0004469450778559929,
+     "key": "search",
+     "value": 0.0001817520901490367
+    },
+    {
+     "app_id": 1128,
+     "history_difference": 0.00039095423592170253,
+     "key": "follow",
+     "value": 0.002362777171937477
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  },
+  "bullet": {
+   "current_item": [],
+   "similar_author": [],
+   "video_data": null
+  },
+  "retain": {
+   "analysis_trend": {
+    "current_item": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:01",
+      "value": 0.9046
+     },
+     {
+      "key": "00:02",
+      "value": 0.7561
+     },
+     {
+      "key": "00:03",
+      "value": 0.5917
+     },
+     {
+      "key": "00:04",
+      "value": 0.4677
+     },
+     {
+      "key": "00:05",
+      "value": 0.3839
+     },
+     {
+      "key": "00:06",
+      "value": 0.3232
+     },
+     {
+      "key": "00:07",
+      "value": 0.2798
+     },
+     {
+      "key": "00:08",
+      "value": 0.2446
+     },
+     {
+      "key": "00:09",
+      "value": 0.2283
+     },
+     {
+      "key": "00:10",
+      "value": 0.2108
+     },
+     {
+      "key": "00:11",
+      "value": 0.1928
+     },
+     {
+      "key": "00:12",
+      "value": 0.181
+     },
+     {
+      "key": "00:13",
+      "value": 0.1651
+     },
+     {
+      "key": "00:14",
+      "value": 0.1433
+     },
+     {
+      "key": "00:15",
+      "value": 0.131
+     },
+     {
+      "key": "00:16",
+      "value": 0.1263
+     },
+     {
+      "key": "00:17",
+      "value": 0.12
+     },
+     {
+      "key": "00:18",
+      "value": 0.1152
+     },
+     {
+      "key": "00:19",
+      "value": 0.1114
+     },
+     {
+      "key": "00:20",
+      "value": 0.1076
+     },
+     {
+      "key": "00:21",
+      "value": 0.1019
+     },
+     {
+      "key": "00:22",
+      "value": 0.0989
+     },
+     {
+      "key": "00:23",
+      "value": 0.0968
+     },
+     {
+      "key": "00:24",
+      "value": 0.0939
+     },
+     {
+      "key": "00:25",
+      "value": 0.0908
+     },
+     {
+      "key": "00:26",
+      "value": 0.0876
+     },
+     {
+      "key": "00:27",
+      "value": 0.0857
+     },
+     {
+      "key": "00:28",
+      "value": 0.0844
+     },
+     {
+      "key": "00:29",
+      "value": 0.0826
+     },
+     {
+      "key": "00:30",
+      "value": 0.0811
+     },
+     {
+      "key": "00:31",
+      "value": 0.0793
+     },
+     {
+      "key": "00:32",
+      "value": 0.0776
+     },
+     {
+      "key": "00:33",
+      "value": 0.0766
+     },
+     {
+      "key": "00:34",
+      "value": 0.0745
+     },
+     {
+      "key": "00:35",
+      "value": 0.0733
+     },
+     {
+      "key": "00:36",
+      "value": 0.0715
+     },
+     {
+      "key": "00:37",
+      "value": 0.0705
+     },
+     {
+      "key": "00:38",
+      "value": 0.0691
+     },
+     {
+      "key": "00:39",
+      "value": 0.0677
+     },
+     {
+      "key": "00:40",
+      "value": 0.0663
+     },
+     {
+      "key": "00:41",
+      "value": 0.065
+     },
+     {
+      "key": "00:42",
+      "value": 0.0644
+     },
+     {
+      "key": "00:43",
+      "value": 0.0632
+     },
+     {
+      "key": "00:44",
+      "value": 0.0627
+     },
+     {
+      "key": "00:45",
+      "value": 0.0617
+     },
+     {
+      "key": "00:46",
+      "value": 0.061
+     },
+     {
+      "key": "00:47",
+      "value": 0.0599
+     },
+     {
+      "key": "00:48",
+      "value": 0.0589
+     },
+     {
+      "key": "00:49",
+      "value": 0.058
+     },
+     {
+      "key": "00:50",
+      "value": 0.0568
+     },
+     {
+      "key": "00:51",
+      "value": 0.056
+     },
+     {
+      "key": "00:52",
+      "value": 0.0554
+     },
+     {
+      "key": "00:53",
+      "value": 0.0547
+     },
+     {
+      "key": "00:54",
+      "value": 0.054
+     },
+     {
+      "key": "00:55",
+      "value": 0.0534
+     },
+     {
+      "key": "00:56",
+      "value": 0.0532
+     },
+     {
+      "key": "00:57",
+      "value": 0.0528
+     },
+     {
+      "key": "00:58",
+      "value": 0.0513
+     },
+     {
+      "key": "00:59",
+      "value": 0.0506
+     },
+     {
+      "key": "01:00",
+      "value": 0.0497
+     },
+     {
+      "key": "01:01",
+      "value": 0.0485
+     },
+     {
+      "key": "01:02",
+      "value": 0.0476
+     },
+     {
+      "key": "01:03",
+      "value": 0.0459
+     },
+     {
+      "key": "01:04",
+      "value": 0.045
+     },
+     {
+      "key": "01:05",
+      "value": 0.043
+     },
+     {
+      "key": "01:06",
+      "value": 0.0412
+     },
+     {
+      "key": "01:07",
+      "value": 0.0409
+     },
+     {
+      "key": "01:08",
+      "value": 0.0404
+     },
+     {
+      "key": "01:09",
+      "value": 0.0397
+     },
+     {
+      "key": "01:10",
+      "value": 0.0385
+     },
+     {
+      "key": "01:11",
+      "value": 0.0376
+     },
+     {
+      "key": "01:12",
+      "value": 0.0371
+     },
+     {
+      "key": "01:13",
+      "value": 0.0367
+     },
+     {
+      "key": "01:14",
+      "value": 0.0362
+     },
+     {
+      "key": "01:15",
+      "value": 0.0357
+     },
+     {
+      "key": "01:16",
+      "value": 0.0355
+     },
+     {
+      "key": "01:17",
+      "value": 0.0352
+     },
+     {
+      "key": "01:18",
+      "value": 0.0343
+     },
+     {
+      "key": "01:19",
+      "value": 0.0336
+     },
+     {
+      "key": "01:20",
+      "value": 0.0329
+     },
+     {
+      "key": "01:21",
+      "value": 0.0319
+     },
+     {
+      "key": "01:22",
+      "value": 0.031
+     },
+     {
+      "key": "01:23",
+      "value": 0.0308
+     },
+     {
+      "key": "01:24",
+      "value": 0.0303
+     },
+     {
+      "key": "01:25",
+      "value": 0.0298
+     },
+     {
+      "key": "01:26",
+      "value": 0.0296
+     },
+     {
+      "key": "01:27",
+      "value": 0.0294
+     },
+     {
+      "key": "01:28",
+      "value": 0.0286
+     },
+     {
+      "key": "01:29",
+      "value": 0.0281
+     },
+     {
+      "key": "01:30",
+      "value": 0.0275
+     },
+     {
+      "key": "01:31",
+      "value": 0.027
+     },
+     {
+      "key": "01:32",
+      "value": 0.0267
+     },
+     {
+      "key": "01:33",
+      "value": 0.0267
+     },
+     {
+      "key": "01:34",
+      "value": 0.0267
+     },
+     {
+      "key": "01:35",
+      "value": 0.0265
+     },
+     {
+      "key": "01:36",
+      "value": 0.0265
+     },
+     {
+      "key": "01:37",
+      "value": 0.0263
+     },
+     {
+      "key": "01:38",
+      "value": 0.0262
+     },
+     {
+      "key": "01:39",
+      "value": 0.026
+     },
+     {
+      "key": "01:40",
+      "value": 0.0256
+     },
+     {
+      "key": "01:41",
+      "value": 0.0255
+     },
+     {
+      "key": "01:42",
+      "value": 0.0248
+     },
+     {
+      "key": "01:43",
+      "value": 0.0237
+     },
+     {
+      "key": "01:44",
+      "value": 0.0225
+     },
+     {
+      "key": "01:45",
+      "value": 0.0222
+     },
+     {
+      "key": "01:46",
+      "value": 0.022
+     },
+     {
+      "key": "01:47",
+      "value": 0.0217
+     },
+     {
+      "key": "01:48",
+      "value": 0.0215
+     },
+     {
+      "key": "01:49",
+      "value": 0.021
+     },
+     {
+      "key": "01:50",
+      "value": 0.0204
+     }
+    ],
+    "similar_author": [
+     {
+      "key": "00:00",
+      "value": 1
+     },
+     {
+      "key": "00:01",
+      "value": 0.8798
+     },
+     {
+      "key": "00:02",
+      "value": 0.7189
+     },
+     {
+      "key": "00:03",
+      "value": 0.6228
+     },
+     {
+      "key": "00:04",
+      "value": 0.5591
+     },
+     {
+      "key": "00:05",
+      "value": 0.5139
+     },
+     {
+      "key": "00:06",
+      "value": 0.4816
+     },
+     {
+      "key": "00:07",
+      "value": 0.4571
+     },
+     {
+      "key": "00:08",
+      "value": 0.4367
+     },
+     {
+      "key": "00:09",
+      "value": 0.4192
+     },
+     {
+      "key": "00:10",
+      "value": 0.4049
+     },
+     {
+      "key": "00:11",
+      "value": 0.3911
+     },
+     {
+      "key": "00:12",
+      "value": 0.3792
+     },
+     {
+      "key": "00:13",
+      "value": 0.3686
+     },
+     {
+      "key": "00:14",
+      "value": 0.3593
+     },
+     {
+      "key": "00:15",
+      "value": 0.35
+     },
+     {
+      "key": "00:16",
+      "value": 0.3408
+     },
+     {
+      "key": "00:17",
+      "value": 0.3326
+     },
+     {
+      "key": "00:18",
+      "value": 0.3247
+     },
+     {
+      "key": "00:19",
+      "value": 0.3173
+     },
+     {
+      "key": "00:20",
+      "value": 0.3104
+     },
+     {
+      "key": "00:21",
+      "value": 0.3046
+     },
+     {
+      "key": "00:22",
+      "value": 0.2994
+     },
+     {
+      "key": "00:23",
+      "value": 0.2944
+     },
+     {
+      "key": "00:24",
+      "value": 0.2896
+     },
+     {
+      "key": "00:25",
+      "value": 0.2847
+     },
+     {
+      "key": "00:26",
+      "value": 0.2804
+     },
+     {
+      "key": "00:27",
+      "value": 0.2759
+     },
+     {
+      "key": "00:28",
+      "value": 0.271
+     },
+     {
+      "key": "00:29",
+      "value": 0.2665
+     },
+     {
+      "key": "00:30",
+      "value": 0.2623
+     },
+     {
+      "key": "00:31",
+      "value": 0.2582
+     },
+     {
+      "key": "00:32",
+      "value": 0.2546
+     },
+     {
+      "key": "00:33",
+      "value": 0.2512
+     },
+     {
+      "key": "00:34",
+      "value": 0.2475
+     },
+     {
+      "key": "00:35",
+      "value": 0.2439
+     },
+     {
+      "key": "00:36",
+      "value": 0.2403
+     },
+     {
+      "key": "00:37",
+      "value": 0.2369
+     },
+     {
+      "key": "00:38",
+      "value": 0.2335
+     },
+     {
+      "key": "00:39",
+      "value": 0.2305
+     },
+     {
+      "key": "00:40",
+      "value": 0.2273
+     },
+     {
+      "key": "00:41",
+      "value": 0.2245
+     },
+     {
+      "key": "00:42",
+      "value": 0.2217
+     },
+     {
+      "key": "00:43",
+      "value": 0.2187
+     },
+     {
+      "key": "00:44",
+      "value": 0.2158
+     },
+     {
+      "key": "00:45",
+      "value": 0.2131
+     },
+     {
+      "key": "00:46",
+      "value": 0.2106
+     },
+     {
+      "key": "00:47",
+      "value": 0.208
+     },
+     {
+      "key": "00:48",
+      "value": 0.2054
+     },
+     {
+      "key": "00:49",
+      "value": 0.2027
+     },
+     {
+      "key": "00:50",
+      "value": 0.2002
+     },
+     {
+      "key": "00:51",
+      "value": 0.1977
+     },
+     {
+      "key": "00:52",
+      "value": 0.1953
+     },
+     {
+      "key": "00:53",
+      "value": 0.1931
+     },
+     {
+      "key": "00:54",
+      "value": 0.1908
+     },
+     {
+      "key": "00:55",
+      "value": 0.1886
+     },
+     {
+      "key": "00:56",
+      "value": 0.1862
+     },
+     {
+      "key": "00:57",
+      "value": 0.1837
+     },
+     {
+      "key": "00:58",
+      "value": 0.1814
+     },
+     {
+      "key": "00:59",
+      "value": 0.1792
+     },
+     {
+      "key": "01:00",
+      "value": 0.177
+     },
+     {
+      "key": "01:01",
+      "value": 0.1749
+     },
+     {
+      "key": "01:02",
+      "value": 0.1728
+     },
+     {
+      "key": "01:03",
+      "value": 0.1707
+     },
+     {
+      "key": "01:04",
+      "value": 0.1687
+     },
+     {
+      "key": "01:05",
+      "value": 0.1664
+     },
+     {
+      "key": "01:06",
+      "value": 0.1635
+     },
+     {
+      "key": "01:07",
+      "value": 0.1601
+     },
+     {
+      "key": "01:08",
+      "value": 0.1567
+     },
+     {
+      "key": "01:09",
+      "value": 0.1534
+     },
+     {
+      "key": "01:10",
+      "value": 0.1504
+     },
+     {
+      "key": "01:11",
+      "value": 0.1476
+     },
+     {
+      "key": "01:12",
+      "value": 0.1448
+     },
+     {
+      "key": "01:13",
+      "value": 0.1421
+     },
+     {
+      "key": "01:14",
+      "value": 0.1397
+     },
+     {
+      "key": "01:15",
+      "value": 0.1374
+     },
+     {
+      "key": "01:16",
+      "value": 0.1353
+     },
+     {
+      "key": "01:17",
+      "value": 0.1333
+     },
+     {
+      "key": "01:18",
+      "value": 0.1313
+     },
+     {
+      "key": "01:19",
+      "value": 0.1294
+     },
+     {
+      "key": "01:20",
+      "value": 0.1276
+     },
+     {
+      "key": "01:21",
+      "value": 0.1258
+     },
+     {
+      "key": "01:22",
+      "value": 0.1242
+     },
+     {
+      "key": "01:23",
+      "value": 0.1226
+     },
+     {
+      "key": "01:24",
+      "value": 0.121
+     },
+     {
+      "key": "01:25",
+      "value": 0.1194
+     },
+     {
+      "key": "01:26",
+      "value": 0.1179
+     },
+     {
+      "key": "01:27",
+      "value": 0.1163
+     },
+     {
+      "key": "01:28",
+      "value": 0.1148
+     },
+     {
+      "key": "01:29",
+      "value": 0.1134
+     },
+     {
+      "key": "01:30",
+      "value": 0.1119
+     },
+     {
+      "key": "01:31",
+      "value": 0.1104
+     },
+     {
+      "key": "01:32",
+      "value": 0.1088
+     },
+     {
+      "key": "01:33",
+      "value": 0.1072
+     },
+     {
+      "key": "01:34",
+      "value": 0.1056
+     },
+     {
+      "key": "01:35",
+      "value": 0.1035
+     },
+     {
+      "key": "01:36",
+      "value": 0.1019
+     },
+     {
+      "key": "01:37",
+      "value": 0.1005
+     },
+     {
+      "key": "01:38",
+      "value": 0.0991
+     },
+     {
+      "key": "01:39",
+      "value": 0.0977
+     },
+     {
+      "key": "01:40",
+      "value": 0.0962
+     },
+     {
+      "key": "01:41",
+      "value": 0.0946
+     },
+     {
+      "key": "01:42",
+      "value": 0.093
+     },
+     {
+      "key": "01:43",
+      "value": 0.0913
+     },
+     {
+      "key": "01:44",
+      "value": 0.0897
+     },
+     {
+      "key": "01:45",
+      "value": 0.0881
+     },
+     {
+      "key": "01:46",
+      "value": 0.0865
+     },
+     {
+      "key": "01:47",
+      "value": 0.0848
+     },
+     {
+      "key": "01:48",
+      "value": 0.0825
+     },
+     {
+      "key": "01:49",
+      "value": 0.0793
+     },
+     {
+      "key": "01:50",
+      "value": 0.0751
+     }
+    ]
+   },
+   "status_code": 0,
+   "status_msg": "",
+   "valley_list": {},
+   "valley_related_items": {}
+  },
+  "metrics_trend": {
+   "status_code": 0,
+   "status_msg": "",
+   "trend_map": {
+    "subscribe_count": {
+     "0": [
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "1.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-16 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-17 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-18 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-19 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-20 00:00:00",
+       "value": "2.000000"
+      }
+     ],
+     "1": [
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "1.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-16 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-17 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-18 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-19 00:00:00",
+       "value": "2.000000"
+      },
+      {
+       "date_time": "2026-12-20 00:00:00",
+       "value": "2.000000"
+      }
+     ],
+     "3": [
+      {
+       "date_time": "2026-12-10 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-11 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-12 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-13 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-14 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-15 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-16 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-17 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-18 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-19 00:00:00",
+       "value": "0.000000"
+      },
+      {
+       "date_time": "2026-12-20 00:00:00",
+       "value": "0.000000"
+      }
+     ]
+    }
+   }
+  },
+  "other": {
+   "audience_prefer_similar_authors": [
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o0j0RakIPGSYiAvi7AB4uxMSnApABCrWPDAnE",
+      "url_list": [
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o0j0RakIPGSYiAvi7AB4uxMSnApABCrWPDAnE.jpeg?from=2956013662",
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o0j0RakIPGSYiAvi7AB4uxMSnApABCrWPDAnE.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c000-ce_o0j0RakIPGSYiAvi7AB4uxMSnApABCrWPDAnE.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 543949,
+     "nickname": "久韭究财",
+     "sec_uid": "MS4wLjABAAAAfZSJLO6q-2SWxDS2tp2oor3lawUH4JB2TPKWOGoykXU",
+     "uid": "696427821935628"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-avt-0015_dc47cac72144d626f3760b87aeb27d12",
+      "url_list": [
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_dc47cac72144d626f3760b87aeb27d12.jpeg?from=2956013662",
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_dc47cac72144d626f3760b87aeb27d12.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-avt-0015_dc47cac72144d626f3760b87aeb27d12.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 3090827,
+     "nickname": "王小雨",
+     "sec_uid": "MS4wLjABAAAAnXWkUFUhRjw4gvZYRO7p-CN3tXtoegnAes_fInpek_s",
+     "uid": "59503036651"
+    },
+    {
+     "avatar_larger": {
+      "uri": "1080x1080/aweme-avatar/tos-cn-i-0813c001_o8AetLUnAR07kGEeQa1BZEAuFeIBaN7EAAEqIZ",
+      "url_list": [
+       "https://p11.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_o8AetLUnAR07kGEeQa1BZEAuFeIBaN7EAAEqIZ.jpeg?from=2956013662",
+       "https://p3.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_o8AetLUnAR07kGEeQa1BZEAuFeIBaN7EAAEqIZ.jpeg?from=2956013662",
+       "https://p26.douyinpic.com/aweme/1080x1080/aweme-avatar/tos-cn-i-0813c001_o8AetLUnAR07kGEeQa1BZEAuFeIBaN7EAAEqIZ.jpeg?from=2956013662"
+      ]
+     },
+     "follower_count": 1340318,
+     "nickname": "布鲁斯的金融宝藏",
+     "sec_uid": "MS4wLjABAAAAHwe0CgM38CCjWMNxHSvkydtX5zlrG38YoPTtrvkX7bRzlN2xJje0cqecaY-1jSay",
+     "uid": "1942167100601939"
+    }
+   ],
+   "audience_prefer_topic": [
+    {
+     "cha_id": "7626302402387249194",
+     "cha_name": "超能演剧场2026",
+     "cover_item": {
+      "uri": "douyin-admin-obj/f4c82ccef853d1cfac3cb5b2e3b00eb0",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/douyin-admin-obj/f4c82ccef853d1cfac3cb5b2e3b00eb0~noop.jpeg?x-expires=1797832800&x-signature=OG0GahPTGJV5%2BT8KL%2F%2Bs9F7NoYw%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/douyin-admin-obj/f4c82ccef853d1cfac3cb5b2e3b00eb0~noop.jpeg?x-expires=1797832800&x-signature=YTQy7HZv8ZokGubiDw8VbN%2BnHXI%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/douyin-admin-obj/f4c82ccef853d1cfac3cb5b2e3b00eb0~noop.jpeg?x-expires=1797832800&x-signature=7UtFTa5Ac3kSpU6rZyaGsBv%2F%2F%2B0%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "27633409",
+     "score_7d_list": [
+      {
+       "key": "20261213",
+       "value": 4849503
+      },
+      {
+       "key": "20261214",
+       "value": 3785534
+      },
+      {
+       "key": "20261215",
+       "value": 3541458
+      },
+      {
+       "key": "20261216",
+       "value": 3961718
+      },
+      {
+       "key": "20261217",
+       "value": 3150454
+      },
+      {
+       "key": "20261218",
+       "value": 3685059
+      },
+      {
+       "key": "20261219",
+       "value": 4659683
+      }
+     ],
+     "type": 2,
+     "vv_7d": "1372937362"
+    },
+    {
+     "cha_id": "1697656469637128",
+     "cha_name": "池野林club",
+     "cover_item": {
+      "uri": "image-cut-tos/a9b6479d503b559174655b24ef359cd5.jpg",
+      "url_list": [
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/a9b6479d503b559174655b24ef359cd5.jpg?x-expires=1797832800&x-signature=tLFqOjJ06vK6UcDIyJ7J8sf26e0%3D&from=2622231899",
+       "https://p9-sign.douyinpic.com/obj/image-cut-tos/a9b6479d503b559174655b24ef359cd5.jpg?x-expires=1797832800&x-signature=twg1ilUg4HicFtPcGah4Klml8do%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/obj/image-cut-tos/a9b6479d503b559174655b24ef359cd5.jpg?x-expires=1797832800&x-signature=8zkUYJF1Wi3OMpO7KsDvdXCGtI8%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "4086038",
+     "score_7d_list": [
+      {
+       "key": "20261218",
+       "value": 288324
+      },
+      {
+       "key": "20261219",
+       "value": 418764
+      },
+      {
+       "key": "20261213",
+       "value": 271071
+      },
+      {
+       "key": "20261214",
+       "value": 159237
+      },
+      {
+       "key": "20261215",
+       "value": 1387776
+      },
+      {
+       "key": "20261216",
+       "value": 810734
+      },
+      {
+       "key": "20261217",
+       "value": 750132
+      }
+     ],
+     "type": 1,
+     "vv_7d": "57591998"
+    },
+    {
+     "cha_id": "7707144074198321152",
+     "cha_name": "奇迹有了形状",
+     "cover_item": {
+      "uri": "web.business.image/e93c3bd886d81e60fa62cfc098ff8a8c",
+      "url_list": [
+       "https://p9-sign.douyinpic.com/web.business.image/e93c3bd886d81e60fa62cfc098ff8a8c~noop.jpeg?x-expires=1797832800&x-signature=KtxueSZkYoMFi32QRdOX4V1K%2Bzc%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/web.business.image/e93c3bd886d81e60fa62cfc098ff8a8c~noop.jpeg?x-expires=1797832800&x-signature=HH5wWdUPkxMmcfEYxQv78Q6PAxw%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/web.business.image/e93c3bd886d81e60fa62cfc098ff8a8c~noop.jpeg?x-expires=1797832800&x-signature=QgHKCHHp8fgj%2BSotPodKpKzNdkw%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "2490467",
+     "score_7d_list": [
+      {
+       "key": "20261219",
+       "value": 267512
+      },
+      {
+       "key": "20261213",
+       "value": 567045
+      },
+      {
+       "key": "20261214",
+       "value": 384854
+      },
+      {
+       "key": "20261215",
+       "value": 367989
+      },
+      {
+       "key": "20261216",
+       "value": 298234
+      },
+      {
+       "key": "20261217",
+       "value": 287645
+      },
+      {
+       "key": "20261218",
+       "value": 317188
+      }
+     ],
+     "type": 0,
+     "vv_7d": "209595514"
+    },
+    {
+     "cha_id": "1604354272035848",
+     "cha_name": "金角银角",
+     "cover_item": {
+      "uri": "image-cut-tos/2a47fc336d3630ad2e6ac3adc04d93dd.jpg",
+      "url_list": [
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/2a47fc336d3630ad2e6ac3adc04d93dd.jpg?x-expires=1797832800&x-signature=khHcm02o%2BIdx9d%2FxIHWLtfL1k%2FQ%3D&from=2622231899",
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/2a47fc336d3630ad2e6ac3adc04d93dd.jpg?x-expires=1797832800&x-signature=s95MXAWjgwNp2EDazWhkXGi6oqI%3D&from=2622231899",
+       "https://p9-sign.douyinpic.com/obj/image-cut-tos/2a47fc336d3630ad2e6ac3adc04d93dd.jpg?x-expires=1797832800&x-signature=XueSK%2Ft%2FqbEs%2BQYRyrxYebOW66k%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "4070098",
+     "score_7d_list": [
+      {
+       "key": "20261218",
+       "value": 288069
+      },
+      {
+       "key": "20261219",
+       "value": 418873
+      },
+      {
+       "key": "20261213",
+       "value": 278870
+      },
+      {
+       "key": "20261214",
+       "value": 174423
+      },
+      {
+       "key": "20261215",
+       "value": 1649641
+      },
+      {
+       "key": "20261216",
+       "value": 696550
+      },
+      {
+       "key": "20261217",
+       "value": 563672
+      }
+     ],
+     "type": 0,
+     "vv_7d": "58673240"
+    },
+    {
+     "cha_id": "1614583694094344",
+     "cha_name": "刑事侦缉档案4",
+     "cover_item": {
+      "uri": "image-cut-tos/10fa3907f17490268a02eaabdb9f6fcf.jpg",
+      "url_list": [
+       "https://p5-ex-gddgtc-sign.douyinpic.com/obj/image-cut-tos/10fa3907f17490268a02eaabdb9f6fcf.jpg?x-expires=1797832800&x-signature=HF665GFc94hwuJWtTa%2BVs1ck0jU%3D&from=2622231899",
+       "https://p26-sign.douyinpic.com/obj/image-cut-tos/10fa3907f17490268a02eaabdb9f6fcf.jpg?x-expires=1797832800&x-signature=2vcQGt3dqBHGgMPacUO6i93qHIM%3D&from=2622231899",
+       "https://p11-sign.douyinpic.com/obj/image-cut-tos/10fa3907f17490268a02eaabdb9f6fcf.jpg?x-expires=1797832800&x-signature=aEGfqiwguzC6rzldNtpVQQ2Vhqs%3D&from=2622231899"
+      ]
+     },
+     "score_7d": "23712",
+     "score_7d_list": [
+      {
+       "key": "20261217",
+       "value": 4284
+      },
+      {
+       "key": "20261218",
+       "value": 12023
+      },
+      {
+       "key": "20261219",
+       "value": 3168
+      },
+      {
+       "key": "20261213",
+       "value": 137
+      },
+      {
+       "key": "20261214",
+       "value": 303
+      },
+      {
+       "key": "20261215",
+       "value": 816
+      },
+      {
+       "key": "20261216",
+       "value": 2981
+      }
+     ],
+     "type": 1,
+     "vv_7d": "1015036"
+    },
+    {
+     "cha_id": "1584958986534925",
+     "cha_name": "宜昌",
+     "cover_item": {
+      "uri": "",
+      "url_list": []
+     },
+     "score_7d": "2261616",
+     "score_7d_list": [
+      {
+       "key": "20261217",
+       "value": 299486
+      },
+      {
+       "key": "20261218",
+       "value": 309937
+      },
+      {
+       "key": "20261219",
+       "value": 287133
+      },
+      {
+       "key": "20261213",
+       "value": 212118
+      },
+      {
+       "key": "20261214",
+       "value": 266924
+      },
+      {
+       "key": "20261215",
+       "value": 427705
+      },
+      {
+       "key": "20261216",
+       "value": 458313
+      }
+     ],
+     "type": 0,
+     "vv_7d": "65949196"
+    }
+   ],
+   "audience_preference": {
+    "die_hard_fans_data": {
+     "ratio_data": [],
+     "tgi_data": []
+    },
+    "fans_data": {
+     "ratio_data": [],
+     "tgi_data": []
+    },
+    "total_data": {
+     "ratio_data": [
+      {
+       "key": "科技",
+       "second_tag_data": [
+        {
+         "key": "数码产品",
+         "value": 1
+        }
+       ],
+       "value": 0.3333333333333333
+      },
+      {
+       "key": "剧情",
+       "second_tag_data": [
+        {
+         "key": "短剧",
+         "value": 1
+        }
+       ],
+       "value": 0.3333333333333333
+      },
+      {
+       "key": "财经",
+       "second_tag_data": [
+        {
+         "key": "金融",
+         "value": 1
+        }
+       ],
+       "value": 0.3333333333333333
+      }
+     ],
+     "tgi_data": [
+      {
+       "key": "科技",
+       "value": 1162.0016237223817
+      },
+      {
+       "key": "剧情",
+       "value": 905.1973960967632
+      },
+      {
+       "key": "财经",
+       "value": 1906.1520324745934
+      }
+     ]
+    }
+   },
+   "audience_search_most_keywords": [
+    {
+     "keywords": "巴黎圣日耳曼洲际杯夺得冠军",
+     "query_7d_list": [
+      {
+       "key": "20261219",
+       "value": 14
+      },
+      {
+       "key": "20261217",
+       "value": 2105
+      },
+      {
+       "key": "20261218",
+       "value": 684
+      }
+     ],
+     "query_cnt_7d": "2803"
+    },
+    {
+     "keywords": "神君杜姆",
+     "query_7d_list": [
+      {
+       "key": "20261214",
+       "value": 4372
+      },
+      {
+       "key": "20261215",
+       "value": 6892
+      },
+      {
+       "key": "20261216",
+       "value": 328770
+      },
+      {
+       "key": "20261217",
+       "value": 297491
+      },
+      {
+       "key": "20261218",
+       "value": 140313
+      },
+      {
+       "key": "20261219",
+       "value": 154025
+      },
+      {
+       "key": "20261213",
+       "value": 2737
+      }
+     ],
+     "query_cnt_7d": "934600"
+    },
+    {
+     "keywords": "驾驶证审验测试有几次机会",
+     "query_7d_list": [
+      {
+       "key": "20261214",
+       "value": 2
+      }
+     ],
+     "query_cnt_7d": "2"
+    },
+    {
+     "keywords": "从夯到拉锐评复联5全角色",
+     "query_7d_list": [
+      {
+       "key": "20261217",
+       "value": 29043
+      },
+      {
+       "key": "20261218",
+       "value": 79966
+      },
+      {
+       "key": "20261219",
+       "value": 15688
+      }
+     ],
+     "query_cnt_7d": "124697"
+    },
+    {
+     "keywords": "士兵男孩",
+     "query_7d_list": [
+      {
+       "key": "20261217",
+       "value": 9754
+      },
+      {
+       "key": "20261218",
+       "value": 21696
+      },
+      {
+       "key": "20261219",
+       "value": 18253
+      },
+      {
+       "key": "20261213",
+       "value": 4840
+      },
+      {
+       "key": "20261214",
+       "value": 3817
+      },
+      {
+       "key": "20261215",
+       "value": 5248
+      },
+      {
+       "key": "20261216",
+       "value": 9017
+      }
+     ],
+     "query_cnt_7d": "72625"
+    },
+    {
+     "keywords": "打回原形歌曲",
+     "query_7d_list": [
+      {
+       "key": "20261217",
+       "value": 2
+      },
+      {
+       "key": "20261218",
+       "value": 1
+      },
+      {
+       "key": "20261219",
+       "value": 4
+      },
+      {
+       "key": "20261213",
+       "value": 6
+      },
+      {
+       "key": "20261214",
+       "value": 3
+      },
+      {
+       "key": "20261215",
+       "value": 4
+      }
+     ],
+     "query_cnt_7d": "20"
+    }
+   ],
+   "status_code": 0,
+   "status_msg": ""
+  }
+ },
+ "page_text": {
+  "audience": "作品发布 首页 内容管理 数据中心 收入变现 创作服务 首页 AI分身 随变 世界书 造世界 AI工坊 1124 数据指标说明 内容管理 01:51 几家欢喜几家愁 #股票投资 #股票交易 #股票 拍同款｜超清质感 2026年12月10日 16:16 作品状态正常 总览 流量分析 观众分析 评论热词 评论管理 观众数据 导出 涨粉量 2 涨粉率 0.04 % 脱粉量 0 脱粉率 0.00 % 不感兴趣量 0 不感兴趣率 0.00 % 涨粉量趋势 累计 新增 每天 每小时 2026-12-15 00:00 涨粉量 2 抖音 2 抖音精选 0 性别分布 年龄分布 地域分布 地区 占比 广东 14.63% 浙江 11.28% 江苏 10.49% 湖北 6.67% 四川 6.06% 上海 4.82% 山东 4.55% 河南 4.49% 福建 4.06% 安徽 3.72% 陕西 3.43% 湖南 3.41% 江西 3.23% 河北 3.17% 重庆 2.68% 山西 1.87% 辽宁 1.63% 云南 1.61% 广西 1.20% 内蒙古 0.96% 贵州 0.91% 天津 0.85% 黑龙江 0.75% 新疆 0.75% 甘肃 0.69% 吉林 0.67% 海南 0.39% 北京 0.33% 西藏 0.24% 宁夏 0.24% 青海 0.14% 台湾 0.08% 受众兴趣分布 兴趣 占比 科技 33.33% 剧情 33.33% 财经 33.33% 受众关注热词 兴趣 热度 巴黎圣日耳曼洲际杯夺得冠军 2803 神君杜姆 93.5万 驾驶证审验测试有几次机会 2 从夯到拉锐评复联5全角色 12.5万 士兵男孩 7.3万 打回原形歌曲 20 活跃分布"
+ }
+}

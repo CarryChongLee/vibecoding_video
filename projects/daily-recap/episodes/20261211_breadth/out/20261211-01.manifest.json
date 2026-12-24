@@ -1,0 +1,764 @@
+{
+  "video_id": "20261211-01",
+  "created_at": "2026-12-11T16:55:55+08:00",
+  "template_version": "tv-4845e3ab",
+  "topic": {
+    "label": "A股宽度 · 收盘复盘",
+    "source": "series",
+    "core_fit": "core"
+  },
+  "published_title": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日记 #股市日常分享 #股市 #个人炒股日记",
+  "title": {
+    "text": "指数在跌，人气还没散 退潮不是崩盘，祝大家周末愉快。  #股票投资 #个人投资日记 #股市日常分享 #股市 #个人炒股日记",
+    "chars": 54,
+    "has_number": false,
+    "has_question": false,
+    "has_hashtag_count": 5,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": "breadth_daily",
+    "parent_video_id": null
+  },
+  "duration_sec": 108.81,
+  "script": {
+    "full_text": "今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。先给结论：不是崩盘，是退潮。钱在跑，人气没跑。创业板盘中最低跌百分之三点三，收盘只跌百分之零点九六，从低点拉回两点四个点。上证最低三千六百零四，收在三千六百二十九。恐慌盘有没有？有。但低点被接住了。这是退潮，不是踩踏。昨天涨停的五十三只，今天平均还涨百分之二点八二，胜率百分之六十二。前天胜率还有百分之四十四，中位收益负百分之零点五六。两天翻转。按上一个交易日的数据，赚钱效应的两个拐点——涨停溢价连续三天为正，R20 收益回升——第一次同时成立。跌的是指数，活的是人气。但百分之六十八点七的宽度，别当成普涨。它只说明昨天站上线的，今天这点跌幅还没打回线下。票还在线上，钱已经不在场内。宽度测的是价格站在哪儿，不是钱流到哪儿。技术上，上证、创业板、科创五十，昨日关键位今天全部失守。芯片 ETF 跌破十日线，从周四高点下来近七个点。逻辑没错，但逻辑对，不等于现在买对。所以今天不动。人气在、资金退、形态破——三层没对齐，空仓也是一种操作。今天是周五，市场关门两天，你的账户不会跑。周末最好的操作，不是复盘到深夜，是把账户关了，睡两个好觉。人气在慢慢回来，不差这两天。周一它还在，你也还在——这就够了。",
+    "total_chars": 532,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "今天最反直觉",
+        "start_sec": 0.0,
+        "end_sec": 1.372,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 1,
+        "text": "指数全线跌",
+        "start_sec": 1.372,
+        "end_sec": 2.564,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 2,
+        "text": "站上二十日线的",
+        "start_sec": 2.564,
+        "end_sec": 4.104,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 3,
+        "text": "股票占比",
+        "start_sec": 4.104,
+        "end_sec": 5.111,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 4,
+        "text": "却创了这轮反弹新高",
+        "start_sec": 5.111,
+        "end_sec": 6.842,
+        "role": "hook",
+        "scene_id": "hook"
+      },
+      {
+        "idx": 5,
+        "text": "先给结论",
+        "start_sec": 7.31,
+        "end_sec": 8.26,
+        "role": "body",
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 6,
+        "text": "不是崩盘",
+        "start_sec": 8.26,
+        "end_sec": 9.244,
+        "role": "body",
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 7,
+        "text": "是退潮",
+        "start_sec": 9.244,
+        "end_sec": 10.421,
+        "role": "body",
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 8,
+        "text": "钱在跑",
+        "start_sec": 10.421,
+        "end_sec": 11.439,
+        "role": "body",
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 9,
+        "text": "人气没跑",
+        "start_sec": 11.439,
+        "end_sec": 12.275,
+        "role": "body",
+        "scene_id": "thesis"
+      },
+      {
+        "idx": 10,
+        "text": "创业板盘中",
+        "start_sec": 12.75,
+        "end_sec": 13.904,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 11,
+        "text": "最低跌百分之三点三",
+        "start_sec": 13.904,
+        "end_sec": 15.571,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 12,
+        "text": "收盘只跌",
+        "start_sec": 15.571,
+        "end_sec": 16.682,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 13,
+        "text": "百分之零点九六",
+        "start_sec": 16.682,
+        "end_sec": 18.082,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 14,
+        "text": "从低点拉回",
+        "start_sec": 18.082,
+        "end_sec": 19.39,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 15,
+        "text": "两点四个点",
+        "start_sec": 19.39,
+        "end_sec": 20.775,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 16,
+        "text": "上证最低三千六百零四",
+        "start_sec": 20.775,
+        "end_sec": 22.916,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 17,
+        "text": "收在三千六百二十九",
+        "start_sec": 22.916,
+        "end_sec": 24.504,
+        "role": "body",
+        "scene_id": "intraday"
+      },
+      {
+        "idx": 18,
+        "text": "恐慌盘有没有",
+        "start_sec": 24.97,
+        "end_sec": 26.778,
+        "role": "body",
+        "scene_id": "limitup"
+      },
+      {
+        "idx": 19,
+        "text": "有",
+        "start_sec": 26.778,
+        "end_sec": 27.577,
+        "role": "body",
+        "scene_id": "limitup"
+      },
+      {
+        "idx": 20,
+        "text": "但低点被接住了",
+        "start_sec": 27.577,
+        "end_sec": 29.405,
+        "role": "body",
+        "scene_id": "limitup"
+      },
+      {
+        "idx": 21,
+        "text": "这是退潮",
+        "start_sec": 29.405,
+        "end_sec": 30.412,
+        "role": "body",
+        "scene_id": "limitup"
+      },
+      {
+        "idx": 22,
+        "text": "不是踩踏",
+        "start_sec": 30.412,
+        "end_sec": 31.271,
+        "role": "body",
+        "scene_id": "limitup"
+      },
+      {
+        "idx": 23,
+        "text": "昨天涨停的五十三只",
+        "start_sec": 31.74,
+        "end_sec": 33.554,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 24,
+        "text": "今天平均还涨",
+        "start_sec": 33.554,
+        "end_sec": 34.978,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 25,
+        "text": "百分之二点八二",
+        "start_sec": 34.978,
+        "end_sec": 36.251,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 26,
+        "text": "胜率百分之六十二",
+        "start_sec": 36.251,
+        "end_sec": 38.053,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 27,
+        "text": "前天胜率还有",
+        "start_sec": 38.053,
+        "end_sec": 39.314,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 28,
+        "text": "百分之四十四",
+        "start_sec": 39.314,
+        "end_sec": 40.553,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 29,
+        "text": "中位收益",
+        "start_sec": 40.553,
+        "end_sec": 41.536,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 30,
+        "text": "负百分之零点五六",
+        "start_sec": 41.536,
+        "end_sec": 43.562,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 31,
+        "text": "两天翻转",
+        "start_sec": 43.562,
+        "end_sec": 44.409,
+        "role": "turn",
+        "scene_id": "turn"
+      },
+      {
+        "idx": 32,
+        "text": "按上一个交易日的数据",
+        "start_sec": 44.88,
+        "end_sec": 46.683,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 33,
+        "text": "赚钱效应的两个拐点——",
+        "start_sec": 46.683,
+        "end_sec": 48.511,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 34,
+        "text": "涨停溢价连续三天为正",
+        "start_sec": 48.511,
+        "end_sec": 50.468,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 35,
+        "text": "R20收益回升——",
+        "start_sec": 50.468,
+        "end_sec": 51.845,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 36,
+        "text": "第一次同时成立",
+        "start_sec": 51.845,
+        "end_sec": 53.543,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 37,
+        "text": "跌的是指数",
+        "start_sec": 53.543,
+        "end_sec": 54.7,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 38,
+        "text": "活的是人气",
+        "start_sec": 54.7,
+        "end_sec": 55.584,
+        "role": "body",
+        "scene_id": "breadth"
+      },
+      {
+        "idx": 39,
+        "text": "但百分之六十八点七的宽度",
+        "start_sec": 56.06,
+        "end_sec": 58.259,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 40,
+        "text": "别当成普涨",
+        "start_sec": 58.259,
+        "end_sec": 59.748,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 41,
+        "text": "它只说明昨天站上线的",
+        "start_sec": 59.748,
+        "end_sec": 61.924,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 42,
+        "text": "今天这点跌幅",
+        "start_sec": 61.924,
+        "end_sec": 63.22,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 43,
+        "text": "还没打回线下",
+        "start_sec": 63.22,
+        "end_sec": 64.806,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 44,
+        "text": "票还在线上",
+        "start_sec": 64.806,
+        "end_sec": 65.963,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 45,
+        "text": "钱已经不在场内",
+        "start_sec": 65.963,
+        "end_sec": 67.216,
+        "role": "body",
+        "scene_id": "trap"
+      },
+      {
+        "idx": 46,
+        "text": "宽度测的是",
+        "start_sec": 67.69,
+        "end_sec": 68.9,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 47,
+        "text": "价格站在哪儿",
+        "start_sec": 68.9,
+        "end_sec": 70.173,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 48,
+        "text": "不是钱流到哪儿",
+        "start_sec": 70.173,
+        "end_sec": 71.871,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 49,
+        "text": "技术上",
+        "start_sec": 71.871,
+        "end_sec": 72.6,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 50,
+        "text": "上证、创业板、科创五十",
+        "start_sec": 72.6,
+        "end_sec": 75.065,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 51,
+        "text": "昨日关键位",
+        "start_sec": 75.065,
+        "end_sec": 76.234,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 52,
+        "text": "今天全部失守",
+        "start_sec": 76.234,
+        "end_sec": 77.554,
+        "role": "body",
+        "scene_id": "tech"
+      },
+      {
+        "idx": 53,
+        "text": "芯片ETF跌破十日线",
+        "start_sec": 78.02,
+        "end_sec": 79.994,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 54,
+        "text": "从周四高点下来",
+        "start_sec": 79.994,
+        "end_sec": 81.325,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 55,
+        "text": "近七个点",
+        "start_sec": 81.325,
+        "end_sec": 82.595,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 56,
+        "text": "逻辑没错",
+        "start_sec": 82.595,
+        "end_sec": 83.486,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 57,
+        "text": "但逻辑对",
+        "start_sec": 83.486,
+        "end_sec": 84.342,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 58,
+        "text": "不等于现在买对",
+        "start_sec": 84.342,
+        "end_sec": 85.512,
+        "role": "body",
+        "scene_id": "discipline"
+      },
+      {
+        "idx": 59,
+        "text": "所以今天不动",
+        "start_sec": 85.98,
+        "end_sec": 87.53,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 60,
+        "text": "人气在、资金退、形态破——",
+        "start_sec": 87.53,
+        "end_sec": 90.007,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 61,
+        "text": "三层没对齐",
+        "start_sec": 90.007,
+        "end_sec": 91.176,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 62,
+        "text": "空仓也是一种操作",
+        "start_sec": 91.176,
+        "end_sec": 93.121,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 63,
+        "text": "今天是周五",
+        "start_sec": 93.121,
+        "end_sec": 94.324,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 64,
+        "text": "市场关门两天",
+        "start_sec": 94.324,
+        "end_sec": 95.817,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 65,
+        "text": "你的账户不会跑",
+        "start_sec": 95.817,
+        "end_sec": 97.062,
+        "role": "turn",
+        "scene_id": "weekend"
+      },
+      {
+        "idx": 66,
+        "text": "周末最好的操作",
+        "start_sec": 97.53,
+        "end_sec": 98.881,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 67,
+        "text": "不是复盘到深夜",
+        "start_sec": 98.881,
+        "end_sec": 100.27,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 68,
+        "text": "是把账户关了",
+        "start_sec": 100.27,
+        "end_sec": 101.578,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 69,
+        "text": "睡两个好觉",
+        "start_sec": 101.578,
+        "end_sec": 102.974,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 70,
+        "text": "人气在慢慢回来",
+        "start_sec": 102.974,
+        "end_sec": 104.456,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 71,
+        "text": "不差这两天",
+        "start_sec": 104.456,
+        "end_sec": 105.984,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 72,
+        "text": "周一它还在",
+        "start_sec": 105.984,
+        "end_sec": 107.072,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 73,
+        "text": "你也还在——",
+        "start_sec": 107.072,
+        "end_sec": 107.939,
+        "role": "cta",
+        "scene_id": "outro"
+      },
+      {
+        "idx": 74,
+        "text": "这就够了",
+        "start_sec": 107.939,
+        "end_sec": 108.691,
+        "role": "cta",
+        "scene_id": "outro"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": "反常识",
+    "hook_text": "今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。",
+    "first3s_chars": 18,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": "其他"
+  },
+  "voice": {
+    "engine": "edge-tts 7.3.1",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "+8%",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.89
+  },
+  "visual": {
+    "style": "NYT 风数据图表帧 + 瑞士网格数据帧（2 种风格轮换）",
+    "style_version": "sv-90c9040d",
+    "scenes": [
+      {
+        "scene_id": "hook",
+        "start_sec": 0.0,
+        "end_sec": 6.96,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "thesis",
+        "start_sec": 7.31,
+        "end_sec": 12.4,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "intraday",
+        "start_sec": 12.75,
+        "end_sec": 24.62,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "limitup",
+        "start_sec": 24.97,
+        "end_sec": 31.39,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "turn",
+        "start_sec": 31.74,
+        "end_sec": 44.53,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "breadth",
+        "start_sec": 44.88,
+        "end_sec": 55.71,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "trap",
+        "start_sec": 56.06,
+        "end_sec": 67.34,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "tech",
+        "start_sec": 67.69,
+        "end_sec": 77.67,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "discipline",
+        "start_sec": 78.02,
+        "end_sec": 85.63,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "weekend",
+        "start_sec": 85.98,
+        "end_sec": 97.18,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "outro",
+        "start_sec": 97.53,
+        "end_sec": 108.81,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 6.07,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "breadth_1211",
+  "_project_dir": "D:/今日头条/projects/daily-recap/episodes/20261211_breadth",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-11 16:06:00",
+  "title_source": "douyin_actual",
+  "backfilled": false,
+  "labels_source": {
+    "hook_type": "original",
+    "cta_type": "original",
+    "topic": "original",
+    "title_style": "none",
+    "note": "标题已按抖音实际值重算，title.style 需人工重标"
+  },
+  "douyin": {
+    "publish_time": "2026-12-11 16:06",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261211.csv"
+  }
+}

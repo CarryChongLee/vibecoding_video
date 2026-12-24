@@ -1,0 +1,616 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "我 chovy，今儿一下午都在开会，|都没得时间盯盘。|刷了下昨天那条视频，|好多家人们跑底下笑话我。",
+      "chunks": [
+        "我 chovy，今儿一下午都在开会，",
+        "都没得时间盯盘。",
+        "刷了下昨天那条视频，",
+        "好多家人们跑底下笑话我。"
+      ],
+      "tts_text": "我 chovy，今儿一下午都在开会，都没得时间盯盘。刷了下昨天那条视频，好多家人们跑底下笑话我。",
+      "start_sec": 0.0,
+      "duration_sec": 8.31,
+      "speech_end_sec": 7.75,
+      "tail_silence_sec": 0.56,
+      "blocks": [
+        {
+          "text": "我chovy今儿一下午都在开会",
+          "spoken": "我 chovy，今儿一下午都在开会，",
+          "from": 1,
+          "to": 72,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 2.405,
+          "size": 52
+        },
+        {
+          "text": "都没得时间盯盘",
+          "spoken": "都没得时间盯盘。",
+          "from": 73,
+          "to": 126,
+          "local_start_sec": 2.405,
+          "global_start_sec": 2.405,
+          "global_end_sec": 4.199,
+          "size": 52
+        },
+        {
+          "text": "刷了下昨天那条视频",
+          "spoken": "刷了下昨天那条视频，",
+          "from": 127,
+          "to": 177,
+          "local_start_sec": 4.199,
+          "global_start_sec": 4.199,
+          "global_end_sec": 5.903,
+          "size": 52
+        },
+        {
+          "text": "好多家人们跑底下笑话我",
+          "spoken": "好多家人们跑底下笑话我。",
+          "from": 178,
+          "to": 232,
+          "local_start_sec": 5.903,
+          "global_start_sec": 5.903,
+          "global_end_sec": 7.75,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "solstice",
+      "text": "今儿冬至，先开开心心过节哈，|大家今天吃的是饺子还是汤圆，|评论区打出来。",
+      "chunks": [
+        "今儿冬至，先开开心心过节哈，",
+        "大家今天吃的是饺子还是汤圆，",
+        "评论区打出来。"
+      ],
+      "tts_text": "今儿冬至，先开开心心过节哈，大家今天吃的是饺子还是汤圆，评论区打出来。",
+      "start_sec": 8.313,
+      "duration_sec": 6.16,
+      "speech_end_sec": 5.494,
+      "tail_silence_sec": 0.666,
+      "blocks": [
+        {
+          "text": "今儿冬至先开开心心过节哈",
+          "spoken": "今儿冬至，先开开心心过节哈，",
+          "from": 1,
+          "to": 78,
+          "local_start_sec": 0.0,
+          "global_start_sec": 8.313,
+          "global_end_sec": 10.911,
+          "size": 52
+        },
+        {
+          "text": "大家今天吃的是饺子还是汤圆",
+          "spoken": "大家今天吃的是饺子还是汤圆，",
+          "from": 79,
+          "to": 139,
+          "local_start_sec": 2.598,
+          "global_start_sec": 10.911,
+          "global_end_sec": 12.931,
+          "size": 52
+        },
+        {
+          "text": "评论区打出来",
+          "spoken": "评论区打出来。",
+          "from": 140,
+          "to": 165,
+          "local_start_sec": 4.618,
+          "global_start_sec": 12.931,
+          "global_end_sec": 13.807,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": "不过账还是得记一笔。|昨天我说看两件事：|十日线能不能站上，|量能不能续上。|今天答案来了——量续上了，|方向是往下。",
+      "chunks": [
+        "不过账还是得记一笔。",
+        "昨天我说看两件事：",
+        "十日线能不能站上，",
+        "量能不能续上。",
+        "今天答案来了——量续上了，",
+        "方向是往下。"
+      ],
+      "tts_text": "不过账还是得记一笔。昨天我说看两件事：十日线能不能站上，量能不能续上。今天答案来了——量续上了，方向是往下。",
+      "start_sec": 14.473,
+      "duration_sec": 11.12,
+      "speech_end_sec": 10.4,
+      "tail_silence_sec": 0.72,
+      "blocks": [
+        {
+          "text": "不过账还是得记一笔",
+          "spoken": "不过账还是得记一笔。",
+          "from": 1,
+          "to": 56,
+          "local_start_sec": 0.0,
+          "global_start_sec": 14.473,
+          "global_end_sec": 16.356,
+          "size": 52
+        },
+        {
+          "text": "昨天我说看两件事",
+          "spoken": "昨天我说看两件事：",
+          "from": 57,
+          "to": 113,
+          "local_start_sec": 1.883,
+          "global_start_sec": 16.356,
+          "global_end_sec": 18.227,
+          "size": 52
+        },
+        {
+          "text": "十日线能不能站上",
+          "spoken": "十日线能不能站上，",
+          "from": 114,
+          "to": 149,
+          "local_start_sec": 3.754,
+          "global_start_sec": 18.227,
+          "global_end_sec": 19.434,
+          "size": 52
+        },
+        {
+          "text": "量能不能续上",
+          "spoken": "量能不能续上。",
+          "from": 150,
+          "to": 199,
+          "local_start_sec": 4.961,
+          "global_start_sec": 19.434,
+          "global_end_sec": 21.106,
+          "size": 52
+        },
+        {
+          "text": "今天答案来了——量续上了",
+          "spoken": "今天答案来了——量续上了，",
+          "from": 200,
+          "to": 278,
+          "local_start_sec": 6.633,
+          "global_start_sec": 21.106,
+          "global_end_sec": 23.728,
+          "size": 52
+        },
+        {
+          "text": "方向是往下",
+          "spoken": "方向是往下。",
+          "from": 279,
+          "to": 312,
+          "local_start_sec": 9.255,
+          "global_start_sec": 23.728,
+          "global_end_sec": 24.873,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "indices",
+      "text": "上证收3603，|跌0.58%；|创业板跌3.4%，|科创50跌3.73%。",
+      "chunks": [
+        "上证收3603，",
+        "跌0.58%；",
+        "创业板跌3.4%，",
+        "科创50跌3.73%。"
+      ],
+      "tts_text": "上证收3603，跌0.58%；创业板跌3.4%，科创50跌3.73%。",
+      "start_sec": 25.589,
+      "duration_sec": 7.51,
+      "speech_end_sec": 7.147,
+      "tail_silence_sec": 0.363,
+      "blocks": [
+        {
+          "text": "上证收3603",
+          "spoken": "上证收3603，",
+          "from": 1,
+          "to": 53,
+          "local_start_sec": 0.0,
+          "global_start_sec": 25.589,
+          "global_end_sec": 27.349,
+          "size": 52
+        },
+        {
+          "text": "跌0.58%",
+          "spoken": "跌0.58%；",
+          "from": 54,
+          "to": 98,
+          "local_start_sec": 1.76,
+          "global_start_sec": 27.349,
+          "global_end_sec": 28.859,
+          "size": 52
+        },
+        {
+          "text": "创业板跌3.4%",
+          "spoken": "创业板跌3.4%，",
+          "from": 99,
+          "to": 150,
+          "local_start_sec": 3.27,
+          "global_start_sec": 28.859,
+          "global_end_sec": 30.605,
+          "size": 52
+        },
+        {
+          "text": "科创50跌3.73%",
+          "spoken": "科创50跌3.73%。",
+          "from": 151,
+          "to": 214,
+          "local_start_sec": 5.016,
+          "global_start_sec": 30.605,
+          "global_end_sec": 32.736,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "breadth",
+      "text": "涨的只剩1048家，|跌的4078家。",
+      "chunks": [
+        "涨的只剩1048家，",
+        "跌的4078家。"
+      ],
+      "tts_text": "涨的只剩1048家，跌的4078家。",
+      "start_sec": 33.097,
+      "duration_sec": 3.86,
+      "speech_end_sec": 3.343,
+      "tail_silence_sec": 0.517,
+      "blocks": [
+        {
+          "text": "涨的只剩1048家",
+          "spoken": "涨的只剩1048家，",
+          "from": 1,
+          "to": 56,
+          "local_start_sec": 0.0,
+          "global_start_sec": 33.097,
+          "global_end_sec": 34.977,
+          "size": 52
+        },
+        {
+          "text": "跌的4078家",
+          "spoken": "跌的4078家。",
+          "from": 57,
+          "to": 100,
+          "local_start_sec": 1.88,
+          "global_start_sec": 34.977,
+          "global_end_sec": 36.44,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": "昨天涨停那批，|今天平均亏1.6个点，|胜率42%。",
+      "chunks": [
+        "昨天涨停那批，",
+        "今天平均亏1.6个点，",
+        "胜率42%。"
+      ],
+      "tts_text": "昨天涨停那批，今天平均亏1.6个点，胜率42%。",
+      "start_sec": 36.958,
+      "duration_sec": 5.67,
+      "speech_end_sec": 4.572,
+      "tail_silence_sec": 1.098,
+      "blocks": [
+        {
+          "text": "昨天涨停那批",
+          "spoken": "昨天涨停那批，",
+          "from": 1,
+          "to": 36,
+          "local_start_sec": 0.0,
+          "global_start_sec": 36.958,
+          "global_end_sec": 38.17,
+          "size": 52
+        },
+        {
+          "text": "今天平均亏1.6个点",
+          "spoken": "今天平均亏1.6个点，",
+          "from": 37,
+          "to": 96,
+          "local_start_sec": 1.212,
+          "global_start_sec": 38.17,
+          "global_end_sec": 40.17,
+          "size": 52
+        },
+        {
+          "text": "胜率42%",
+          "spoken": "胜率42%。",
+          "from": 97,
+          "to": 137,
+          "local_start_sec": 3.212,
+          "global_start_sec": 40.17,
+          "global_end_sec": 41.53,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "text": "位置上也简单。|五日线3617、|十日线3626、|二十日线3617，|全丢了。",
+      "chunks": [
+        "位置上也简单。",
+        "五日线3617、",
+        "十日线3626、",
+        "二十日线3617，",
+        "全丢了。"
+      ],
+      "tts_text": "位置上也简单。五日线3617、十日线3626、二十日线3617，全丢了。",
+      "start_sec": 42.624,
+      "duration_sec": 7.85,
+      "speech_end_sec": 7.094,
+      "tail_silence_sec": 0.756,
+      "blocks": [
+        {
+          "text": "位置上也简单",
+          "spoken": "位置上也简单。",
+          "from": 1,
+          "to": 45,
+          "local_start_sec": 0.0,
+          "global_start_sec": 42.624,
+          "global_end_sec": 44.115,
+          "size": 52
+        },
+        {
+          "text": "五日线3617、",
+          "spoken": "五日线3617、",
+          "from": 46,
+          "to": 91,
+          "local_start_sec": 1.491,
+          "global_start_sec": 44.115,
+          "global_end_sec": 45.664,
+          "size": 52
+        },
+        {
+          "text": "十日线3626、",
+          "spoken": "十日线3626、",
+          "from": 92,
+          "to": 137,
+          "local_start_sec": 3.04,
+          "global_start_sec": 45.664,
+          "global_end_sec": 47.202,
+          "size": 52
+        },
+        {
+          "text": "二十日线3617",
+          "spoken": "二十日线3617，",
+          "from": 138,
+          "to": 192,
+          "local_start_sec": 4.578,
+          "global_start_sec": 47.202,
+          "global_end_sec": 49.008,
+          "size": 52
+        },
+        {
+          "text": "全丢了",
+          "spoken": "全丢了。",
+          "from": 193,
+          "to": 213,
+          "local_start_sec": 6.384,
+          "global_start_sec": 49.008,
+          "global_end_sec": 49.718,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "retreat",
+      "text": "昨天我还说那个坎摸到了没过去——今天不是没过去，|是退回来了。",
+      "chunks": [
+        "昨天我还说那个坎摸到了没过去——今天不是没过去，",
+        "是退回来了。"
+      ],
+      "tts_text": "昨天我还说那个坎摸到了没过去——今天不是没过去，是退回来了。",
+      "start_sec": 50.478,
+      "duration_sec": 6.22,
+      "speech_end_sec": 5.342,
+      "tail_silence_sec": 0.878,
+      "blocks": [
+        {
+          "text": "昨天我还说那个坎摸到了没过去——今天不是没过去",
+          "spoken": "昨天我还说那个坎摸到了没过去——今天不是没过去，",
+          "from": 1,
+          "to": 130,
+          "local_start_sec": 0.0,
+          "global_start_sec": 50.478,
+          "global_end_sec": 54.798,
+          "size": 42
+        },
+        {
+          "text": "是退回来了",
+          "spoken": "是退回来了。",
+          "from": 131,
+          "to": 160,
+          "local_start_sec": 4.32,
+          "global_start_sec": 54.798,
+          "global_end_sec": 55.82,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "text": "成交1.43万亿，|比昨天多。量来了，|可价格没接住。|这个我认。",
+      "chunks": [
+        "成交1.43万亿，",
+        "比昨天多。量来了，",
+        "可价格没接住。",
+        "这个我认。"
+      ],
+      "tts_text": "成交1.43万亿，比昨天多。量来了，可价格没接住。这个我认。",
+      "start_sec": 56.702,
+      "duration_sec": 7.51,
+      "speech_end_sec": 7.411,
+      "tail_silence_sec": 0.099,
+      "blocks": [
+        {
+          "text": "成交1.43万亿",
+          "spoken": "成交1.43万亿，",
+          "from": 1,
+          "to": 52,
+          "local_start_sec": 0.0,
+          "global_start_sec": 56.702,
+          "global_end_sec": 58.42,
+          "size": 52
+        },
+        {
+          "text": "比昨天多量来了",
+          "spoken": "比昨天多。量来了，",
+          "from": 53,
+          "to": 114,
+          "local_start_sec": 1.718,
+          "global_start_sec": 58.42,
+          "global_end_sec": 60.494,
+          "size": 52
+        },
+        {
+          "text": "可价格没接住",
+          "spoken": "可价格没接住。",
+          "from": 115,
+          "to": 164,
+          "local_start_sec": 3.792,
+          "global_start_sec": 60.494,
+          "global_end_sec": 62.173,
+          "size": 52
+        },
+        {
+          "text": "这个我认",
+          "spoken": "这个我认。",
+          "from": 165,
+          "to": 222,
+          "local_start_sec": 5.471,
+          "global_start_sec": 62.173,
+          "global_end_sec": 64.113,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "comfort",
+      "text": "我知道这两天有人不好受。|昨天刚回的一点，|今天又还回去。|这种来来回回，|最磨人。过节就先别较劲了。",
+      "chunks": [
+        "我知道这两天有人不好受。",
+        "昨天刚回的一点，",
+        "今天又还回去。",
+        "这种来来回回，",
+        "最磨人。过节就先别较劲了。"
+      ],
+      "tts_text": "我知道这两天有人不好受。昨天刚回的一点，今天又还回去。这种来来回回，最磨人。过节就先别较劲了。",
+      "start_sec": 64.213,
+      "duration_sec": 10.25,
+      "speech_end_sec": 9.938,
+      "tail_silence_sec": 0.312,
+      "blocks": [
+        {
+          "text": "我知道这两天有人不好受",
+          "spoken": "我知道这两天有人不好受。",
+          "from": 1,
+          "to": 61,
+          "local_start_sec": 0.0,
+          "global_start_sec": 64.213,
+          "global_end_sec": 66.262,
+          "size": 52
+        },
+        {
+          "text": "昨天刚回的一点",
+          "spoken": "昨天刚回的一点，",
+          "from": 62,
+          "to": 103,
+          "local_start_sec": 2.049,
+          "global_start_sec": 66.262,
+          "global_end_sec": 67.649,
+          "size": 52
+        },
+        {
+          "text": "今天又还回去",
+          "spoken": "今天又还回去。",
+          "from": 104,
+          "to": 156,
+          "local_start_sec": 3.436,
+          "global_start_sec": 67.649,
+          "global_end_sec": 69.402,
+          "size": 52
+        },
+        {
+          "text": "这种来来回回",
+          "spoken": "这种来来回回，",
+          "from": 157,
+          "to": 254,
+          "local_start_sec": 5.189,
+          "global_start_sec": 69.402,
+          "global_end_sec": 72.684,
+          "size": 52
+        },
+        {
+          "text": "最磨人过节就先别较劲了",
+          "spoken": "最磨人。过节就先别较劲了。",
+          "from": 255,
+          "to": 298,
+          "local_start_sec": 8.471,
+          "global_start_sec": 72.684,
+          "global_end_sec": 74.151,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "我不下结论，|明天我就看一个数：|二十日线3617能不能收回来。|别的，咱慢慢看。",
+      "chunks": [
+        "我不下结论，",
+        "明天我就看一个数：",
+        "二十日线3617能不能收回来。",
+        "别的，咱慢慢看。"
+      ],
+      "tts_text": "我不下结论，明天我就看一个数：二十日线3617能不能收回来。别的，咱慢慢看。",
+      "start_sec": 74.463,
+      "duration_sec": 7.53,
+      "speech_end_sec": 7.525,
+      "tail_silence_sec": 0.005,
+      "blocks": [
+        {
+          "text": "我不下结论",
+          "spoken": "我不下结论，",
+          "from": 1,
+          "to": 37,
+          "local_start_sec": 0.0,
+          "global_start_sec": 74.463,
+          "global_end_sec": 75.686,
+          "size": 52
+        },
+        {
+          "text": "明天我就看一个数",
+          "spoken": "明天我就看一个数：",
+          "from": 38,
+          "to": 77,
+          "local_start_sec": 1.223,
+          "global_start_sec": 75.686,
+          "global_end_sec": 77.045,
+          "size": 52
+        },
+        {
+          "text": "二十日线3617能不能收回来",
+          "spoken": "二十日线3617能不能收回来。",
+          "from": 78,
+          "to": 176,
+          "local_start_sec": 2.582,
+          "global_start_sec": 77.045,
+          "global_end_sec": 80.339,
+          "size": 52
+        },
+        {
+          "text": "别的咱慢慢看",
+          "spoken": "别的，咱慢慢看。",
+          "from": 177,
+          "to": 226,
+          "local_start_sec": 5.876,
+          "global_start_sec": 80.339,
+          "global_end_sec": 81.988,
+          "size": 52
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 8.763
+  },
+  "promise": {
+    "start_sec": 8.763,
+    "duration_sec": 5.5
+  },
+  "relay": {
+    "start_sec": 14.263,
+    "duration_sec": 8.937
+  },
+  "verdict": {
+    "start_sec": 23.2,
+    "duration_sec": 8.052
+  },
+  "position": {
+    "start_sec": 31.252,
+    "duration_sec": 15.446
+  },
+  "confirm": {
+    "start_sec": 46.698,
+    "duration_sec": 13.123
+  },
+  "style": {
+    "start_sec": 59.821,
+    "duration_sec": 11.461
+  },
+  "accept": {
+    "start_sec": 71.282,
+    "duration_sec": 7.212
+  },
+  "cta": {
+    "start_sec": 78.494,
+    "duration_sec": 6.586
+  },
+  "_total": {
+    "audio_duration_sec": 85.08,
+    "video_duration_sec": 85.08,
+    "gap_sec": 0.0,
+    "fps": 30,
+    "total_frames": 2552
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "grammar": "t3_finance_chart",
+  "duration": 13.8,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "name": "ink",
+    "bg": "#0E1512",
+    "surface": "#1E2A25",
+    "ink": "#E9E2D0",
+    "sub": "#8FA095",
+    "accent": "#C9A45C",
+    "accent2": "#8FA095"
+  },
+  "data": {
+    "title": "\u51ac\u81f3\uff0c\u5148\u8fc7\u8282",
+    "unit": "\u6caa\u6df1\u4eac\u6da8\u8dcc\u5bb6\u6570\u5206\u5e03 \u00b7 12/22 \u6536\u76d8",
+    "source": "\u6765\u6e90\uff1a\u4e1c\u65b9\u8d22\u5bcc\u884c\u60c5 15:00 \u00b7 \u7ea2\u6da8\u7eff\u8dcc",
+    "chart": "bar",
+    "decimals": 0,
+    "series": [
+      {
+        "label": "\u6da8\u505c",
+        "value": 36
+      },
+      {
+        "label": "\u6da85%+",
+        "value": 68
+      },
+      {
+        "label": "\u6da81-5%",
+        "value": 441
+      },
+      {
+        "label": "\u6da80-1%",
+        "value": 536
+      },
+      {
+        "label": "\u5e73\u76d8",
+        "value": 90
+      },
+      {
+        "label": "\u8dcc0-1%",
+        "value": 1010
+      },
+      {
+        "label": "\u8dcc1-5%",
+        "value": 2922
+      },
+      {
+        "label": "\u8dcc5%+",
+        "value": 444
+      },
+      {
+        "label": "\u8dcc\u505c",
+        "value": 28
+      }
+    ],
+    "highlight": {
+      "index": 6,
+      "text": "4404 \u5bb6\u4e0b\u8dcc",
+      "sub": "\u8dcc\u591a\u6da8\u5c11"
+    }
+  },
+  "cues": [
+    {
+      "at": 0.5,
+      "kind": "bar",
+      "data": {
+        "index": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "at": 2.0,
+      "kind": "bar",
+      "data": {
+        "index": [
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    {
+      "at": 4.0,
+      "kind": "highlight"
+    }
+  ]
+}

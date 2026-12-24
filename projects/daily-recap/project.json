@@ -1,0 +1,11 @@
+{
+  "name": "每日复盘",
+  "id": "daily-recap",
+  "series": "个人炒股日记",
+  "theme": "amber",
+  "template": "recap",
+  "engine": "remotion",
+  "episode_key": "date",
+  "episode_format": "YYYYMMDD_recap",
+  "note": "项目按日期分期；历史期已迁入本项目 episodes/，只读；新期一律走 Remotion recap 模板"
+}

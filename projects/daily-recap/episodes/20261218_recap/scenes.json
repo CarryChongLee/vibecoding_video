@@ -1,0 +1,69 @@
+{
+ "date_label": "1218",
+ "scenes": [
+  {
+   "sid": "hook",
+   "kicker": "1218 周末闲谈",
+   "chap": "01 / 一句话",
+   "body": "<div class=\"big r1\">今天这盘</div>\n<div class=\"hero r2 em\">专治手痒</div>\n<div class=\"hr r3\"></div>",
+   "anim": "tl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('今天这盘'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('专治手痒'));\ntl.fromTo('.hr',{scaleX:0},{scaleX:1,duration:.5,ease:'power2.out'},B('专治手痒')+0.45);"
+  },
+  {
+   "sid": "open",
+   "kicker": "下班路上",
+   "chap": "02 / 刷了一眼",
+   "body": "<div class=\"big r0\">下班路上，我刷了一眼</div>\n<div class=\"row xl r1\"><b class=\"up\" data-k=\"open\">+1.3%</b><span>创业板 · 高开</span></div>\n<div class=\"big em r2\">手就痒了</div>\n<div class=\"big r3\">真的，手都放上去了</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('下班路上我刷了一眼'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('创业板高开1.3%'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('手就痒了'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('真的手都放上去了'));"
+  },
+  {
+   "sid": "itch",
+   "kicker": "有没有这种时候",
+   "chap": "03 / 说好不动",
+   "body": "<div class=\"big r0\">你们有没有这种时候</div>\n<div class=\"big r1\">明明说好不动</div>\n<div class=\"hero sm em r2\">一看高开就手贱</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('你们有没有这种时候'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('你们有没有这种时候')+1.35);\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('一看高开就手贱'));"
+  },
+  {
+   "sid": "result",
+   "kicker": "收盘",
+   "chap": "04 / 我认",
+   "body": "<div class=\"big r0\">结果呢</div>\n<div class=\"row xl r1\"><b class=\"down\" data-k=\"close\">−1.2%</b><span>创业板 · 收盘</span></div>\n<div class=\"big em r2\">行，我认</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('结果呢'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('结果呢')+1.05);\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('行我认'));"
+  },
+  {
+   "sid": "twist",
+   "kicker": "今天涨得最好的是谁",
+   "chap": "05 / 旅游",
+   "body": "<div class=\"big r0\">今天涨得最好的是谁？</div>\n<div class=\"hero sm em r1\">旅游</div>\n<div class=\"chips r2\">\n  <div class=\"chip\"><b class=\"down\" data-k=\"tour_y\">−4个点</b><span>昨天</span></div>\n  <div class=\"chip\"><b class=\"up\" data-k=\"tour_t\">+1.5%</b><span>今天反包</span></div>\n</div>\n<div class=\"big r3\">这事吧……挺讽刺的</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('然后你猜今天涨得最好的是谁'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('旅游昨天跌4个点'));\ntl.fromTo('.chips',{opacity:0,y:26},{opacity:1,y:0,duration:.55,ease:'power3.out'},B('今天反包1.5%'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('这事吧'));"
+  },
+  {
+   "sid": "comments",
+   "kicker": "评论区",
+   "chap": "06 / 都觉得自己对",
+   "body": "<div class=\"big r0\">有人刷评论说</div>\n<div class=\"q down r1\"><b><span data-k=\"idx\" style=\"color:inherit;font-size:inherit\">3600</span>守住了</b><span class=\"s1\">但，多方的时间不多了</span></div>\n<div class=\"q down r2\"><b>哪个好出货先跌哪个</b><span>银行股 · 主力太坏了</span></div>\n<div class=\"big em r3\">都觉得自己那套是对的？</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('有人刷评论说'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('3600守住了'));\ntl.fromTo('.s1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('但多方的时间不多了'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('银行股现在是哪个好出货先跌哪个'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('你们说'));"
+  },
+  {
+   "sid": "weekend",
+   "kicker": "周末",
+   "chap": "07 / 翻账户",
+   "body": "<div class=\"big r0\">周末了，你们也在翻账户</div>\n<div class=\"big r1\">算这周白干了多少</div>\n<div class=\"big em r2\">我反正已经不想看了</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('周末了估计你们也在翻账户'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('算这周白干了多少'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('我反正已经不想看了'));"
+  },
+  {
+   "sid": "numbers",
+   "kicker": "昨天那三个数",
+   "chap": "08 / 只记着一个",
+   "body": "<div class=\"big r0\">昨天那三个数</div>\n<div class=\"big r1\">我就记着一个</div>\n<div class=\"row xl r2\"><b class=\"up\" data-k=\"ld\">25 → 22</b><span>跌停家数 · 少了</span></div>\n<div class=\"big r3\">另外两个，你们自己看吧</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天那三个数'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('我就记着一个'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('跌停从25到22'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('少了另外两个'));"
+  },
+  {
+   "sid": "cta",
+   "kicker": "下周一再说",
+   "chap": "09 / 先扔手机",
+   "body": "<div class=\"big r0\">我先把手机扔一边了</div>\n<div class=\"big r1\">量没回来</div>\n<div class=\"hero sm em r2\">下周一再说</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('我先把手机扔一边了'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('量没回来'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('下周一再说'));"
+  }
+ ],
+ "cover": "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>cover_916 · 1218周末闲谈</title>\n<link rel=\"stylesheet\" href=\"../theme.css\"><style>\n*{margin:0;padding:0;box-sizing:border-box}\nhtml,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);\n font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}\n.bg{position:absolute;inset:0;background:var(--bg-radial)}\n.grid{position:absolute;inset:0;opacity:.3;background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:90px 90px}\n.glow{position:absolute;left:50%;top:420px;width:900px;height:900px;transform:translateX(-50%);background:radial-gradient(circle,var(--accent-glow) 0%,transparent 62%);opacity:.15}\n.kicker{position:absolute;left:90px;top:210px;font-size:28px;font-weight:800;letter-spacing:.22em;color:var(--signal)}\n.tag{position:absolute;right:90px;top:214px;font-size:23px;letter-spacing:.16em;color:var(--text-faint)}\n.paradox{position:absolute;left:90px;right:90px;top:420px;display:flex;flex-direction:column;gap:24px}\n.prow{background:var(--card-bg);border:1px solid var(--line);border-left:6px solid var(--down);border-radius:14px;padding:24px 30px;display:flex;align-items:baseline;justify-content:space-between}\n.prow.up{border-left-color:var(--up)}\n.prow b{font-size:88px;font-weight:900;line-height:1.05;color:var(--down)}\n.prow.up b{color:var(--up)}\n.prow span{font-size:28px;color:var(--text-dim);text-align:right}\n.split{position:absolute;left:90px;right:90px;top:800px;height:3px;background:linear-gradient(90deg,transparent,var(--down),var(--up),transparent);opacity:.6}\n.hook{position:absolute;left:90px;right:90px;top:940px}\n.hook .l1{display:block;font-size:146px;font-weight:900;line-height:1.14;letter-spacing:-.03em;color:var(--text)}\n.hook .l2{display:block;font-size:146px;font-weight:900;line-height:1.14;letter-spacing:-.03em;color:var(--signal)}\n.info{position:absolute;left:90px;right:90px;top:1660px;font-size:29px;color:var(--text-dim);letter-spacing:.06em;line-height:1.6}\n</style></head><body>\n<div class=\"bg\"></div><div class=\"grid\"></div><div class=\"glow\"></div>\n<div class=\"kicker\">1218 周末闲谈</div><div class=\"tag\">专治手痒</div>\n<div class=\"paradox\">\n <div class=\"prow\"><b>−1.2%</b><span>创业板 · 高开1.3%没守住</span></div>\n <div class=\"prow up\"><b>+1.5%</b><span>旅游 · 昨天还跌4个点</span></div>\n</div>\n<div class=\"split\"></div>\n<div class=\"hook\"><span class=\"l1\">专治手痒</span><span class=\"l2\">周一再说</span></div>\n<div class=\"info\">跌停 25→22，昨天三个数只记着这一个<br>量没回来，我先把手机扔一边了</div>\n</body></html>\n"
+}

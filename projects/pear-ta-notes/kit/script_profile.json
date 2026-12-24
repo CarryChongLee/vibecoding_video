@@ -1,0 +1,68 @@
+{
+  "schema": "koubo.profile/1",
+  "projectId": "pear-ta-notes",
+  "budget": {
+    "targetChars": 175, "hardMin": 160, "hardMax": 220,
+    "charsPerSec": 3.0, "estDurationSec": [55, 62], "maxSubChars": 16
+  },
+  "opener": {
+    "mode": "wangzha",
+    "thesisAt": "none",
+    "note": "S0 固定『今天讲【主题词】。60 秒说清怎么认。』——这是本项目唯一允许的固定起头形态",
+    "abstractWords": ["发展", "情况", "方面", "问题", "整体", "趋势", "市场", "行情", "近期"]
+  },
+  "structure": {
+    "freedom": "fixed-segments",
+    "allowedBeats": ["open", "schematic", "replay", "keypoints", "teaser"],
+    "segments": ["open", "schematic", "replay", "keypoints", "teaser"],
+    "note": "beat 序列必须与 segments 逐字相等（顺序与次数）；S5 片尾静帧无口播，不进 beat"
+  },
+  "naming": {
+    "stockName": "allowed",
+    "stockCode": "forbidden",
+    "sectorName": "allowed",
+    "enterprise": "allowed",
+    "person": "forbidden",
+    "namingBlacklist": [],
+    "namingPatterns": [],
+    "note": "允许真实个股名，但须已走完历史 + 前复权 + 画面标注区间；不写 6 位代码（代码在 props.replay.symbol 里）"
+  },
+  "forbidden": [
+    "买点", "卖点", "买入", "卖出", "建仓", "加仓", "减仓", "满仓", "清仓", "抄底", "逃顶", "杀入", "上车", "下车", "介入", "进场",
+    "必涨", "必跌", "稳赚", "翻倍", "暴涨", "一定涨", "肯定涨", "百分百", "稳了", "无风险",
+    "建议买", "建议关注", "推荐", "值得买", "目标价", "可以买", "值得拥有", "首选",
+    "现在正是", "当下就是", "此时买", "目前走势如何", "最近该怎么办", "今天大盘",
+    "主力要拉升", "庄家在吸筹", "机构在出货", "肯定要拉",
+    "见底了", "到顶了", "反转了", "这里就是底", "这里就是顶",
+    "现在", "当下", "目前"
+  ],
+  "forbiddenAssert": ["必涨", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了", "必然", "绝对"],
+  "forbiddenPaddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者"],
+  "requiredPhrases": {
+    "inScript": ["历史案例"],
+    "inVideo": ["仅作技术分析教学", "不构成投资建议", "历史不代表未来"],
+    "note": "口播不念免责（PRD Q3）；3 条免责由 disclaimer.persistent / finaleCard 承担，check 只查 inScript。词表逐字取自 kit/compliance_words.json"
+  },
+  "claim": { "requireNumericPatterns": ["\\d"] },
+  "subtitle": { "requireEndPunct": true },
+  "visual": {
+    "coverage": "none",
+    "note": "画面由 ta 模板自动生成（schematic + replay），写稿阶段不给 visual"
+  },
+  "continuity": {
+    "type": "schedule",
+    "source": "projects/pear-ta-notes/kit/schedule.json",
+    "readOnly": true,
+    "note": "20 期唯一顺序；isFinale=true 时不出现『下期讲』。技能只读不写排期表"
+  },
+  "dataSource": {
+    "type": "public-quote",
+    "name": "公开行情数据（前复权）",
+    "note": "endDate ≤ 拉取日 − 30 个交易日；不得混用当日行情/涨跌家数"
+  },
+  "notes": [
+    "每句 ≤16 字（同屏字幕上限），一句只讲一件事",
+    "一个画面只放 ≤2 个关键词",
+    "S3 只讲判定，不讲该怎么做"
+  ]
+}

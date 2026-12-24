@@ -1,0 +1,105 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;background:#0E1512}
+canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// 墨金 VI + 标杆版式：信息卡片 + 真实截图 + 示意图 + 图表混排
+// 帧号驱动、确定性（无 Math.random / Date.now / setTimeout）
+const VI = {
+  ground:'#0E1512', ink:'#E9E2D0', accent:'#C9A45C', muted:'#8FA095',
+  surface:'#1E2A25', up:'#E24B4A', down:'#3D9B7A',
+  serif:'"Source Han Serif SC","Noto Serif SC","SimSun",serif',
+  sans:'"Microsoft YaHei","Source Han Sans SC",sans-serif'
+};
+const W=1080,H=1920;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=clamp(t,0,1);return 1-Math.pow(1-t,3)};
+const pop=t=>{t=clamp(t,0,1);return t<0.7?1.06*(t/0.7):1.06-0.06*((t-0.7)/0.3)};
+
+const C=document.getElementById('c').getContext('2d');
+const IMG={};
+function loadImg(src,key){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>{IMG[key]=i;res()};i.onerror=rej;i.src=src})}
+
+function rr(ctx,x,y,w,h,r){r=Math.min(r,w/2,h/2);ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath()}
+function card(ctx,x,y,w,h,fill,stroke,lw=2,r=22){ctx.save();rr(ctx,x,y,w,h,r);ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke()}ctx.restore()}
+function txt(ctx,s,x,y,size,color,weight=700,font=VI.sans,align='left'){ctx.save();ctx.font=`${weight} ${size}px ${font}`;ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline='top';ctx.fillText(s,x,y);ctx.restore()}
+
+// 固定装帧：左上圆环加一点 logo + 顶部金色细框方标签 + 底部墨绿底条+金色下划线字幕
+function chrome(ctx,dark,title,subtitle,frame){
+  const ink=dark?VI.ink:VI.ground, ground=dark?VI.ground:VI.ink;
+  // 左上 logo：圆环加一点（ink_gold 规范，留白≥环半径）
+  ctx.save();ctx.strokeStyle=VI.accent;ctx.lineWidth=5;ctx.beginPath();ctx.arc(96,96,26,0,Math.PI*2);ctx.stroke();
+  ctx.fillStyle=VI.accent;ctx.beginPath();ctx.arc(96,96,9,0,Math.PI*2);ctx.fill();ctx.restore();
+  // 顶部金色细框方标签（corner_tag）
+  card(ctx,150,66,760,60,'rgba(201,164,92,0.10)',VI.accent,2,6);
+  txt(ctx,'个人炒股日记 · 收盘复盘',174,80,30,VI.accent,700,VI.sans);
+  txt(ctx,'12/22',860,80,28,VI.accent,700,VI.sans,'right');
+  // 底部字幕条：墨绿底条 + 金色下划线
+  const barY=1700;
+  ctx.fillStyle=VI.ground;ctx.fillRect(0,barY,W,220);
+  ctx.fillStyle=VI.accent;ctx.fillRect(0,barY,W,4);
+  txt(ctx,subtitle,W/2,barY+62,52,VI.ink,700,VI.serif,'center');
+  // 来源小字
+  txt(ctx,'来源：东方财富行情 15:00 · 不构成投资建议',60,1858,24,VI.muted,400,VI.sans);
+}
+
+// 场景：浅底信息卡片区 + 真实截图 + 深底结论卡（一帧内混排，标杆式密度）
+function draw(frame){
+  C.fillStyle=VI.ground;C.fillRect(0,0,W,H);
+  const p=ease(frame/18);
+  // 上半：浅暖纸白底数据区（标杆浅底段）
+  C.fillStyle=VI.ink;C.fillRect(0,0,W,1060);
+  // 标题（思源宋体 Black）
+  txt(C,'4404 家下跌',60,160,76,VI.ground,900,VI.serif);
+  txt(C,'沪深京涨跌家数分布 · 12/22 收盘',60,258,30,VI.muted,400,VI.sans);
+  // 涨跌分布柱（标杆式：灰柱背景 + 古金高亮主柱）
+  const bars=[36,68,441,536,90,1010,2922,444,28];
+  const labels=['涨停','涨5%+','涨1-5%','涨0-1%','平盘','跌0-1%','跌1-5%','跌5%+','跌停'];
+  const bx=70,by=340,bw=960,bh=520,max=3000,step=bw/bars.length;
+  // 零基线
+  C.strokeStyle=VI.ground;C.lineWidth=3;C.beginPath();C.moveTo(bx,by+bh);C.lineTo(bx+bw,by+bh);C.stroke();
+  bars.forEach((v,i)=>{
+    const h=(v/max)*bh*p, x=bx+i*step+14, w=step-28;
+    const isMain=i===6;
+    C.fillStyle=isMain?VI.accent:'#B9B2A3';
+    C.fillRect(x,by+bh-h,w,h);
+    txt(C,String(v),x+w/2,by+bh-h-34,24,isMain?VI.ground:VI.muted,700,VI.sans,'center');
+    txt(C,labels[i],x+w/2,by+bh+14,20,VI.muted,400,VI.sans,'center');
+  });
+  // 高亮结论标签
+  const s=pop((frame-14)/12);
+  C.save();C.translate(720,400);C.scale(s,s);
+  card(C,0,0,280,86,VI.ground,VI.accent,2,10);
+  txt(C,'跌多涨少',140,24,40,VI.accent,900,VI.serif,'center');
+  C.restore();
+
+  // 下半：深底信息卡片 + 真实截图（标杆式图文混排）
+  // 左：真实行情截图缩略（冲印卡）
+  const img=IMG.shot;
+  if(img){
+    const ix=60,iy=1100,iw=340,ih=520;
+    card(C,ix-10,iy-10,iw+20,ih+20,VI.surface,VI.accent,2,14);
+    C.save();rr(C,ix,iy,iw,ih,8);C.clip();
+    const sc=Math.max(iw/img.width,ih/img.height);
+    C.drawImage(img,ix-(img.width*sc-iw)/2,iy-(img.height*sc-ih)/2,img.width*sc,img.height*sc);
+    C.restore();
+  }
+  // 右：信息卡片组（标杆式圆角卡+短标签）
+  const cx=440,cw=580;
+  card(C,cx,1100,cw,150,VI.surface,VI.accent,2,16);
+  txt(C,'上证指数',cx+24,1120,26,VI.muted,400,VI.sans);
+  txt(C,'3603.06  ▼0.58%',cx+24,1160,52,VI.down,900,VI.serif);
+  card(C,cx,1270,cw,150,VI.surface,VI.accent,2,16);
+  txt(C,'主力净流入',cx+24,1290,26,VI.muted,400,VI.sans);
+  txt(C,'-622.88 亿',cx+24,1330,52,VI.down,900,VI.serif);
+  card(C,cx,1440,cw,150,VI.surface,VI.accent,2,16);
+  txt(C,'三市成交额',cx+24,1460,26,VI.muted,400,VI.sans);
+  txt(C,'1.44 万亿',cx+24,1500,52,VI.ink,900,VI.serif);
+
+  chrome(C,true,'','冬至，先过节，账还得记一笔',frame);
+}
+window.renderFrame=draw;
+window.ready=(async()=>{await loadImg('../assets/s01_market_overview.jpg','shot');draw(30)})();
+</script></body></html>

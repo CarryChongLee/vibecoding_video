@@ -1,0 +1,45 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 3.76
+  },
+  "gap": {
+    "start_sec": 4.11,
+    "duration_sec": 10.35
+  },
+  "define": {
+    "start_sec": 14.81,
+    "duration_sec": 7.78
+  },
+  "chase": {
+    "start_sec": 22.94,
+    "duration_sec": 14.89
+  },
+  "dividend": {
+    "start_sec": 38.18,
+    "duration_sec": 8.81
+  },
+  "design": {
+    "start_sec": 47.34,
+    "duration_sec": 4.85
+  },
+  "next": {
+    "start_sec": 52.54,
+    "duration_sec": 10.15
+  },
+  "reframe": {
+    "start_sec": 63.04,
+    "duration_sec": 14.53
+  },
+  "cta": {
+    "start_sec": 77.92,
+    "duration_sec": 3.73
+  },
+  "_total": {
+    "audio_duration_sec": 81.66,
+    "video_duration_sec": 81.65,
+    "gap_sec": 0.35,
+    "fps": 30,
+    "total_frames": 2450
+  }
+}

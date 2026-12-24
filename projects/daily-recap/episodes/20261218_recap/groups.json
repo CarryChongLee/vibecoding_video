@@ -1,0 +1,56 @@
+[
+ {
+  "sid": "hook",
+  "start": 1,
+  "end": 2,
+  "role": "hook"
+ },
+ {
+  "sid": "open",
+  "start": 3,
+  "end": 6,
+  "role": "body"
+ },
+ {
+  "sid": "itch",
+  "start": 7,
+  "end": 8,
+  "role": "body"
+ },
+ {
+  "sid": "result",
+  "start": 9,
+  "end": 10,
+  "role": "body"
+ },
+ {
+  "sid": "twist",
+  "start": 11,
+  "end": 14,
+  "role": "body"
+ },
+ {
+  "sid": "comments",
+  "start": 15,
+  "end": 21,
+  "role": "body"
+ },
+ {
+  "sid": "weekend",
+  "start": 22,
+  "end": 24,
+  "role": "body"
+ },
+ {
+  "sid": "numbers",
+  "start": 25,
+  "end": 29,
+  "role": "body"
+ },
+ {
+  "sid": "cta",
+  "start": 30,
+  "end": 32,
+  "role": "cta"
+ }
+]

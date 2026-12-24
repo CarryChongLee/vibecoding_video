@@ -1,0 +1,309 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+html,body{margin:0;padding:0;overflow:hidden;background:#0E1512}canvas{display:block}
+</style></head><body>
+<canvas id="c" width="2160" height="3840" style="width:2160px;height:3840px"></canvas>
+<script>
+const VI={
+  ground:'#0E1512', ink:'#E9E2D0', accent:'#C9A45C', gold:'#E2C17A',
+  muted:'#8FA095', surface:'#1E2A25', lightMuted:'#6B7A70',
+  up:'#E24B4A', down:'#3D9B7A',
+  serif:'"Source Han Serif SC","Noto Serif SC","SimSun",serif',
+  sans:'"Microsoft YaHei","Source Han Sans SC",sans-serif'
+};
+const W=1080,H=1920,S=2,C=document.getElementById('c').getContext('2d');
+C.scale(S,S);  // 2× 超采样：逻辑坐标仍是 1080×1920，物理像素 2160×3840
+const IMG={};
+function loadImg(src,key){return new Promise((r,j)=>{const i=new Image();i.onload=()=>{IMG[key]=i;r()};i.onerror=()=>r();i.src=src})}
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=t=>{t=clamp(t,0,1);return 1-Math.pow(1-t,3)};
+const pop=t=>{t=clamp(t,0,1);return t<0.7?1.06*(t/0.7):1.06-0.06*((t-0.7)/0.3)};
+const overshoot=t=>{t=clamp(t,0,1);return t<0.6?1.15*(t/0.6):1.15-0.15*((t-0.6)/0.4)};  // 综艺花字 0→1.15→1.0
+
+// 综艺花字：多层描边（白描边+古金外描边+投影）+ 弹性入场 + 轻微 wiggle
+function huazi(s,x,y,size,lt,delay=0,fill=VI.gold,rot=-0.04){
+  const t=lt-delay; if(t<=0)return;
+  const sc=overshoot(t/0.28), wig=Math.sin(t*7)*0.02;
+  C.save();C.translate(x,y);C.rotate(rot+wig);C.scale(sc,sc);
+  C.font=`900 ${size}px ${VI.serif}`;C.textAlign='center';C.textBaseline='top';
+  C.lineJoin='round';C.miterLimit=2;
+  C.shadowColor='rgba(0,0,0,0.35)';C.shadowBlur=12;C.shadowOffsetX=5;C.shadowOffsetY=7;
+  C.strokeStyle=VI.ground;C.lineWidth=22;C.strokeText(s,0,0);
+  C.shadowColor='transparent';
+  C.strokeStyle=VI.ink;C.lineWidth=12;C.strokeText(s,0,0);
+  C.fillStyle=fill;C.fillText(s,0,0);
+  C.restore();
+}
+// 贴纸化真实截图：粗白/暖纸描边 + 阴影 + 轻微倾斜
+function sticker(img,x,y,w,h,rot=-0.02,lt=1,delay=0){
+  const op=ease((lt-delay)/0.4); if(op<=0||!img)return;
+  C.save();C.globalAlpha=op;C.translate(x+w/2,y+h/2);C.rotate(rot);C.translate(-(x+w/2),-(y+h/2));
+  C.shadowColor='rgba(0,0,0,0.4)';C.shadowBlur=24;C.shadowOffsetX=8;C.shadowOffsetY=14;
+  card(x-12,y-12,w+24,h+24,VI.ink,VI.gold,3,14);
+  C.shadowColor='transparent';
+  C.save();rr(x,y,w,h,8);C.clip();
+  const sc=Math.max(w/img.width,h/img.height);
+  C.drawImage(img,x-(img.width*sc-w)/2,y-(img.height*sc-h)/2,img.width*sc,img.height*sc);
+  C.restore();C.restore();
+}
+// 装饰：爆炸框、汗滴、闪光、问号
+function burst(x,y,r,lt,delay=0){
+  const t=lt-delay;if(t<=0)return;const sc=overshoot(t/0.25);
+  C.save();C.translate(x,y);C.scale(sc,sc);
+  C.beginPath();const n=16;
+  for(let i=0;i<n*2;i++){const a=i*Math.PI/n,rr=i%2?r:r*0.72;const px=Math.cos(a)*rr,py=Math.sin(a)*rr;i?C.lineTo(px,py):C.moveTo(px,py)}
+  C.closePath();C.fillStyle=VI.gold;C.fill();C.strokeStyle=VI.ground;C.lineWidth=5;C.stroke();C.restore();
+}
+function sweat(x,y,lt,delay=0){
+  const t=lt-delay;if(t<=0)return;const op=ease(t/0.3),dy=Math.sin(t*5)*6;
+  C.save();C.globalAlpha=op;C.translate(x,y+dy);
+  C.beginPath();C.moveTo(0,-26);C.bezierCurveTo(18,0,18,22,0,26);C.bezierCurveTo(-18,22,-18,0,0,-26);
+  C.fillStyle='#8FA095';C.fill();C.strokeStyle=VI.ink;C.lineWidth=4;C.stroke();C.restore();
+}
+function sparkle(x,y,r,lt,delay=0){
+  const t=lt-delay;if(t<=0)return;const sc=overshoot(t/0.25);
+  C.save();C.translate(x,y);C.scale(sc,sc);
+  C.beginPath();C.moveTo(0,-r);C.quadraticCurveTo(r*0.15,-r*0.15,r,0);C.quadraticCurveTo(r*0.15,r*0.15,0,r);C.quadraticCurveTo(-r*0.15,r*0.15,-r,0);C.quadraticCurveTo(-r*0.15,-r*0.15,0,-r);
+  C.fillStyle=VI.gold;C.fill();C.restore();
+}
+// 表情包（代码画的情绪脸，非Q版小人）：捂脸/笑哭/裂开
+function emoji(kind,x,y,s,lt,delay=0){
+  const t=lt-delay;if(t<=0)return;const sc=overshoot(t/0.25),wig=Math.sin(t*8)*0.04;
+  C.save();C.translate(x,y);C.rotate(wig);C.scale(s*sc,s*sc);
+  C.beginPath();C.arc(0,0,56,0,Math.PI*2);C.fillStyle=VI.gold;C.fill();C.strokeStyle=VI.ground;C.lineWidth=6;C.stroke();
+  C.strokeStyle=VI.ground;C.lineWidth=6;C.lineCap='round';
+  if(kind==='facepalm'){
+    C.beginPath();C.moveTo(-26,-8);C.lineTo(-10,-8);C.moveTo(10,-8);C.lineTo(26,-8);C.stroke();
+    C.beginPath();C.arc(0,22,18,Math.PI,0);C.stroke();
+    C.beginPath();C.moveTo(10,-40);C.lineTo(34,-10);C.lineTo(22,30);C.stroke();  // 捂脸的手
+  }else if(kind==='laugh'){
+    C.beginPath();C.moveTo(-28,-10);C.quadraticCurveTo(-18,-22,-8,-10);C.moveTo(8,-10);C.quadraticCurveTo(18,-22,28,-10);C.stroke();
+    C.beginPath();C.arc(0,12,24,0,Math.PI);C.fillStyle=VI.ground;C.fill();
+    C.beginPath();C.moveTo(-30,-4);C.lineTo(-38,-14);C.moveTo(30,-4);C.lineTo(38,-14);C.stroke();
+  }else{
+    C.beginPath();C.moveTo(-26,-12);C.lineTo(-10,-12);C.moveTo(10,-12);C.lineTo(26,-12);C.stroke();
+    C.beginPath();C.moveTo(-20,24);C.lineTo(0,14);C.lineTo(20,24);C.stroke();
+    C.beginPath();C.moveTo(-6,-34);C.lineTo(-14,-20);C.lineTo(-2,-20);C.lineTo(-10,-6);C.stroke();  // 裂痕
+  }
+  C.restore();
+}
+function rr(x,y,w,h,r){r=Math.min(r,w/2,h/2);C.beginPath();C.moveTo(x+r,y);C.arcTo(x+w,y,x+w,y+h,r);C.arcTo(x+w,y+h,x,y+h,r);C.arcTo(x,y+h,x,y,r);C.arcTo(x,y,x+w,y,r);C.closePath()}
+function card(x,y,w,h,fill,stroke,lw=2,r=20){C.save();rr(x,y,w,h,r);C.fillStyle=fill;C.fill();if(stroke){C.strokeStyle=stroke;C.lineWidth=lw;C.stroke()}C.restore()}
+function txt(s,x,y,size,color,weight=700,font=VI.sans,align='left'){C.save();C.font=`${weight} ${size}px ${font}`;C.fillStyle=color;C.textAlign=align;C.textBaseline='top';C.fillText(s,x,y);C.restore()}
+function fit(s,size,maxw,weight=700,font=VI.sans){C.save();C.font=`${weight} ${size}px ${font}`;let w=C.measureText(s).width;C.restore();return w>maxw?size*maxw/w:size}
+
+// 固定装帧
+function chrome(dark,subtitle){
+  const accent=dark?VI.gold:'#B8862B';
+  C.save();C.strokeStyle=accent;C.lineWidth=5;C.beginPath();C.arc(96,96,26,0,Math.PI*2);C.stroke();
+  C.fillStyle=accent;C.beginPath();C.arc(96,96,9,0,Math.PI*2);C.fill();C.restore();
+  card(150,66,760,60,'rgba(201,164,92,0.10)',accent,2,6);
+  txt('个人炒股日记 · 收盘复盘',174,80,30,accent,700,VI.sans);
+  txt('12/22',860,80,28,accent,700,VI.sans,'right');
+  // 底部墨绿底条 + 金色下划线：字幕由外部 ASS 逐句烧录，此处只画底条与来源行，避免双字幕
+  const barY=1690;
+  C.fillStyle=VI.ground;C.fillRect(0,barY,W,230);
+  C.fillStyle=VI.gold;C.fillRect(0,barY,W,4);
+  txt('来源：东方财富行情 15:00 · 不构成投资建议',W/2,1852,24,VI.muted,400,VI.sans,'center');
+}
+
+const DIST=[36,68,441,536,90,1010,2922,444,28];
+const DLBL=['涨停','涨5%+','涨1-5%','涨0-1%','平盘','跌0-1%','跌1-5%','跌5%+','跌停'];
+
+// A：整屏浅底 · 柱状图
+function sceneA(sh,lt){
+  C.fillStyle=VI.ink;C.fillRect(0,0,W,H);
+  const p=ease(lt/0.6);
+  txt(sh.title,60,180,92,VI.ground,900,VI.serif);
+  txt(sh.sub,60,300,32,VI.lightMuted,400,VI.sans);
+  let bars=sh.bars||DIST,labels=sh.labels||DLBL,max=sh.max||Math.max(...bars)*1.05;
+  const bx=60,by=460,bw=960,bh=920,step=bw/bars.length;
+  C.strokeStyle=VI.ground;C.lineWidth=3;C.beginPath();C.moveTo(bx,by+bh);C.lineTo(bx+bw,by+bh);C.stroke();
+  bars.forEach((v,i)=>{
+    const h=(v/max)*bh*p,x=bx+i*step+14,w=step-28,main=i===bars.length-1;
+    C.fillStyle=main?'#B8862B':'#BDB5A6';C.fillRect(x,by+bh-h,w,h);
+    const lv=sh.barSuffix?v+sh.barSuffix:String(v);
+    txt(lv,x+w/2,by+bh-h-40,26,main?VI.ground:VI.lightMuted,700,VI.sans,'center');
+    txt(labels[i],x+w/2,by+bh+16,22,VI.lightMuted,400,VI.sans,'center');
+  });
+  if(sh.tag){
+    const s=pop((lt-0.45)/0.4);
+    // 柱顶高（maBars/customBars）时标签放图表下方，避免压住柱顶数字
+    const tagY=(sh.bars&&sh.bars.length<=4)?1460:520;
+    const tagW=Math.max(340,Array.from(sh.tag).length*46+48);
+    C.save();C.translate(80,tagY);C.scale(s,s);
+    card(0,0,tagW,96,VI.ground,VI.gold,2,10);
+    txt(sh.tag,tagW/2,26,44,VI.gold,900,VI.serif,'center');
+    C.restore();
+  }
+  chrome(false,sh.caption);
+}
+
+// B：整屏深底 · 真实截图放大 + 数字卡
+function sceneB(sh,lt){
+  C.fillStyle=VI.ground;C.fillRect(0,0,W,H);
+  const p=ease(lt/0.5);
+  txt(sh.title,60,180,80,VI.ink,900,VI.serif);
+  txt(sh.sub,60,285,32,VI.muted,400,VI.sans);
+  const img=IMG[sh.img];
+  if(img){
+    const ix=60,iy=390,iw=660,ih=1180;
+    C.save();C.globalAlpha=p;
+    card(ix-10,iy-10,iw+20,ih+20,VI.surface,VI.gold,2,16);
+    C.save();rr(ix,iy,iw,ih,10);C.clip();
+    const sc=Math.max(iw/img.width,ih/img.height);
+    C.drawImage(img,ix-(img.width*sc-iw)/2,iy-(img.height*sc-ih)/2,img.width*sc,img.height*sc);
+    C.restore();C.restore();
+  }
+  const cards=sh.cards||[];
+  cards.forEach((cd,i)=>{
+    const y=390+i*300, op=ease((lt-0.15-i*0.12)/0.4);
+    C.save();C.globalAlpha=op;
+    card(760,y,260,270,VI.surface,VI.gold,2,16);
+    txt(cd[0],780,y+24,24,VI.muted,400,VI.sans);
+    const tone=cd[3]||'down',col=tone==='up'?VI.up:tone==='neutral'?VI.ink:VI.down;
+    const fs=fit(cd[1],54,220,900,VI.serif);
+    txt(cd[1],780,y+76,fs,col,900,VI.serif);
+    if(cd[2])txt(cd[2],780,y+170,30,col,700,VI.serif);
+    C.restore();
+  });
+  if(sh.banner){
+    const op=ease((lt-0.4)/0.4);
+    C.save();C.globalAlpha=op;
+    card(60,1600,960,72,VI.surface,VI.gold,2,12);
+    txt(sh.banner,W/2,1620,38,VI.gold,900,VI.serif,'center');
+    C.restore();
+  }
+  chrome(true,sh.caption);
+}
+
+// C：整屏清单卡片（深底或浅底）
+function sceneC(sh,lt){
+  const light=!!sh.light;
+  C.fillStyle=light?VI.ink:VI.ground;C.fillRect(0,0,W,H);
+  const fg=light?VI.ground:VI.ink, sub=light?VI.lightMuted:VI.gold;
+  const bg=light?'#E2DAC8':VI.surface, acc=light?'#B8862B':VI.gold;
+  txt(sh.title,60,180,88,fg,900,VI.serif);
+  txt(sh.sub,60,295,36,sub,700,VI.serif);
+  const items=sh.items||[];
+  items.forEach((it,i)=>{
+    const y=430+i*330,op=ease((lt-i*0.2)/0.45);
+    C.save();C.globalAlpha=op;
+    card(60,y,960,290,bg,acc,2,18);
+    card(88,y+28,220,54,acc,acc,0,6);
+    txt(it[0],198,y+40,28,light?VI.ink:VI.ground,900,VI.sans,'center');
+    const fs=fit(it[1],92,600,900,VI.serif);
+    txt(it[1],88,y+120,fs,fg,900,VI.serif);
+    C.restore();
+  });
+  chrome(!light,sh.caption);
+}
+
+let SB=null;
+window.initFilm=async(sb)=>{
+  SB=sb;
+  const names=[...new Set(sb.shots.map(s=>s.img).filter(Boolean))];
+  await Promise.all(names.map(n=>loadImg('../assets/'+n,n)));
+};
+// K：评论区关键词气泡（真实词频驱动大小，逐条弹入）+ 真实股吧原话卡片
+const KEYWORDS=[  // 来自 sentiment_20261222.json kw_hits（393帖）
+  ["跌",51],["涨",26],["卖",16],["亏",13],["买",12],["割",5],
+  ["套",4],["跑",4],["抄底",3],["怕",3],["割肉",3],["慌",2],["韭菜",2],["躺平",1],["怀疑人生",1]
+];
+const KPOS=[  // 确定性错落排布（无 Math.random）
+  [90,470],[390,450],[760,490],[140,660],[480,640],[830,670],
+  [90,840],[360,830],[680,850],[160,1010],[470,1000],[790,1020],[120,1170],[430,1160],[720,1180]
+];
+function sceneK(sh,lt){
+  C.fillStyle=VI.ink;C.fillRect(0,0,W,H);
+  txt(sh.title,60,180,88,VI.ground,900,VI.serif);
+  txt(sh.sub,60,295,32,VI.lightMuted,400,VI.sans);
+  // 关键词气泡：按词频定字号，逐条弹入（错开 0.16s）
+  KEYWORDS.forEach((kw,i)=>{
+    const t=lt-0.15-i*0.16, s=pop(t/0.35);
+    if(s<=0)return;
+    const [word,freq]=kw,[x,y]=KPOS[i];
+    const fs=Math.round(28+Math.min(freq,51)*0.72);  // 28..65px
+    C.save();C.font=`900 ${fs}px ${VI.serif}`;const w=Math.max(100,C.measureText(word).width+44);C.restore();
+    C.save();C.globalAlpha=clamp(t/0.2,0,1);
+    C.translate(x+w/2,y+fs/2);C.scale(s,s);C.translate(-(x+w/2),-(y+fs/2));
+    const main=freq>=13;
+    card(x,y,w,fs+30,main?VI.ground:'rgba(201,164,92,0.16)',main?VI.gold:'#B8862B',2,10);
+    txt(word,x+w/2,y+12,fs,main?VI.gold:VI.ground,900,VI.serif,'center');
+    C.restore();
+  });
+  // 真实股吧原话两张卡（逐条滑入）
+  const quotes=sh.quotes||[];
+  quotes.forEach((q,i)=>{
+    const t=lt-0.8-i*0.5,op=ease(t/0.35),dy=(1-op)*40;
+    if(op<=0)return;
+    const y=1255+i*145;
+    C.save();C.globalAlpha=op;C.translate(0,dy);
+    card(60,y,960,138,VI.ground,VI.gold,2,14);
+    txt('“'+q[0]+'”',88,y+22,36,VI.ink,700,VI.serif);
+    txt('—— '+q[1],88,y+86,22,VI.muted,400,VI.sans);
+    C.restore();
+  });
+  // 情绪占比条（真实数据）
+  const t=lt-1.8,op=ease(t/0.4);
+  if(op>0){
+    C.save();C.globalAlpha=op;
+    txt('情绪分布：吐槽 88.8% · 贪婪 6.4% · 恐慌 4.3%',60,1565,24,VI.ground,700,VI.sans);
+    txt('来源：雪球公开帖 + 东方财富股吧公开帖 · 393 帖',60,1602,20,VI.lightMuted,400,VI.sans);
+    C.restore();
+  }
+  chrome(false,sh.caption);
+}
+
+// M：MG 情绪互动镜（真实截图贴纸化 + 综艺花字 + 真实股民原话卡 + 互动气泡）
+function sceneM(sh,lt){
+  const light=!!sh.light;
+  C.fillStyle=light?VI.ink:VI.ground;C.fillRect(0,0,W,H);
+  const fg=light?VI.ground:VI.ink, bg=light?'#E2DAC8':VI.surface, acc=light?'#B8862B':VI.gold;
+  txt(sh.title,60,180,80,fg,900,VI.serif);
+  txt(sh.sub,60,285,32,light?VI.lightMuted:VI.muted,400,VI.sans);
+  // 真实截图贴纸化（粗描边+阴影+倾斜入场）
+  sticker(IMG[sh.img],60,390,600,1100,-0.02,lt,0.05);
+  // 右栏：综艺花字（不压截图）
+  if(sh.huazi)huazi(sh.huazi,830,420,sh.huaziSize||60,lt,0.35,VI.gold,0.05);
+  // 右栏：真实股民原话卡（来源真实，替代手工画的假表情）
+  if(sh.quote){
+    const op=ease((lt-0.7)/0.4),dy=(1-op)*30;
+    if(op>0){C.save();C.globalAlpha=op;C.translate(0,dy);
+      card(700,650,320,560,bg,acc,2,16);
+      card(722,676,150,46,acc,acc,0,6);
+      txt('股民怎么说',797,686,24,light?VI.ink:VI.ground,900,VI.sans,'center');
+      // 引文按宽度折行
+      const q='“'+sh.quote[0]+'”';
+      const lines=wrapText(q,276,34,700,VI.serif);
+      lines.forEach((ln,i)=>txt(ln,722,756+i*52,34,fg,700,VI.serif));
+      txt('—— '+sh.quote[1],722,1150,20,light?VI.lightMuted:VI.muted,400,VI.sans);
+      C.restore();}
+  }
+  // 互动气泡（跟观众对话）
+  if(sh.ask){
+    const op=ease((lt-1.0)/0.4);
+    if(op>0){C.save();C.globalAlpha=op;
+      card(60,1500,960,130,light?VI.ground:VI.surface,VI.gold,2,18);
+      const fs=fit(sh.ask,44,880,900,VI.serif);
+      txt(sh.ask,W/2,1530,fs,VI.gold,900,VI.serif,'center');C.restore();}
+  }
+  chrome(!light,sh.caption);
+}
+function wrapText(s,maxw,size,weight,font){
+  C.save();C.font=`${weight} ${size}px ${font}`;
+  const lines=[];let cur='';
+  for(const ch of Array.from(s)){
+    if(C.measureText(cur+ch).width>maxw&&cur){lines.push(cur);cur=ch;}
+    else cur+=ch;
+  }
+  if(cur)lines.push(cur);C.restore();return lines;
+}
+
+window.renderFrame=(frame)=>{
+  const sh=SB.shots.find(s=>frame>=s.fromFrame&&frame<s.toFrame)||SB.shots[SB.shots.length-1];
+  const lt=(frame-sh.fromFrame)/SB.fps;
+  if(sh.scene==='A')sceneA(sh,lt);else if(sh.scene==='B')sceneB(sh,lt);else if(sh.scene==='K')sceneK(sh,lt);else if(sh.scene==='M')sceneM(sh,lt);else sceneC(sh,lt);
+  return sh.scene;
+};
+</script></body></html>

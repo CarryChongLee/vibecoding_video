@@ -1,0 +1,61 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 7.54
+  },
+  "thesis": {
+    "start_sec": 7.89,
+    "duration_sec": 8.55
+  },
+  "breadth_def": {
+    "start_sec": 16.79,
+    "duration_sec": 8.2
+  },
+  "threshold_noise": {
+    "start_sec": 25.34,
+    "duration_sec": 11.6
+  },
+  "weak_ma60": {
+    "start_sec": 37.29,
+    "duration_sec": 6.37
+  },
+  "trend_check": {
+    "start_sec": 44.01,
+    "duration_sec": 11.94
+  },
+  "narrow_dist": {
+    "start_sec": 56.3,
+    "duration_sec": 20.14
+  },
+  "independence": {
+    "start_sec": 76.79,
+    "duration_sec": 8.17
+  },
+  "etf": {
+    "start_sec": 85.31,
+    "duration_sec": 17.45
+  },
+  "etf_caveat": {
+    "start_sec": 103.11,
+    "duration_sec": 11.19
+  },
+  "recap": {
+    "start_sec": 114.65,
+    "duration_sec": 11.23
+  },
+  "verify": {
+    "start_sec": 126.23,
+    "duration_sec": 19.24
+  },
+  "outro": {
+    "start_sec": 145.82,
+    "duration_sec": 6.34
+  },
+  "_total": {
+    "audio_duration_sec": 152.16,
+    "video_duration_sec": 152.16,
+    "gap_sec": 0.35,
+    "fps": 30,
+    "total_frames": 4565
+  }
+}

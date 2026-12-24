@@ -1,0 +1,40 @@
+{
+  "grammar": "t3_finance_chart",
+  "duration": 4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "name": "ink",
+    "bg": "#0E1512",
+    "surface": "#1E2A25",
+    "ink": "#E9E2D0",
+    "sub": "#8FA095",
+    "accent": "#C9A45C",
+    "accent2": "#8FA095"
+  },
+  "data": {
+    "title": "高开低走，量来了价没接住",
+    "unit": "上证指数分时 · 12/22",
+    "source": "来源：东方财富 15:00 · 示意走势",
+    "chart": "line",
+    "decimals": 2,
+    "series": [
+      { "label": "09:30", "value": 3620 },
+      { "label": "10:00", "value": 3627 },
+      { "label": "10:30", "value": 3618 },
+      { "label": "11:00", "value": 3612 },
+      { "label": "11:30", "value": 3615 },
+      { "label": "13:00", "value": 3610 },
+      { "label": "13:30", "value": 3605 },
+      { "label": "14:00", "value": 3600 },
+      { "label": "14:30", "value": 3606 },
+      { "label": "15:00", "value": 3603 }
+    ],
+    "highlight": { "index": 9, "text": "3603", "sub": "收盘 -0.58%" }
+  },
+  "cues": [
+    { "at": 0.4, "kind": "line" },
+    { "at": 3.0, "kind": "highlight" }
+  ]
+}

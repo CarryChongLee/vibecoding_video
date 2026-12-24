@@ -1,0 +1,57 @@
+{
+  "schema": "koubo.profile/1",
+  "projectId": "china-industry-map",
+  "budget": {
+    "targetChars": 1650, "hardMin": 1450, "hardMax": 2200,
+    "charsPerSec": 3.6, "estDurationSec": [400, 520], "maxSubChars": 16
+  },
+  "opener": {
+    "mode": "wangzha",
+    "thesisAt": "none",
+    "note": "首句事件/反差/人物动作，禁铺垫；不得从栏目名或『纸』派生隐喻"
+  },
+  "structure": {
+    "freedom": "long-narrative",
+    "requiredBeats": ["hook"],
+    "note": "长稿分段写，每段 ≤30 句；不要求一次成稿"
+  },
+  "naming": {
+    "stockName": "forbidden",
+    "stockCode": "forbidden",
+    "sectorName": "allowed",
+    "enterprise": "allowed",
+    "person": "forbidden",
+    "namingBlacklist": [],
+    "namingPatterns": [],
+    "note": "可点企业，但只陈述已发生（建厂/投产/拆除/搬迁），不做意图归因（『为了…』『想…』）；在世人物不评价动机"
+  },
+  "forbidden": ["烧字", "画图表", "必然", "一定会", "肯定", "见底了", "到顶了", "反转了", "稳了"],
+  "forbiddenAssert": ["必涨", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了", "必然", "绝对"],
+  "forbiddenPaddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者", "欢迎来到"],
+  "requiredPhrases": {
+    "inScript": [],
+    "inVideo": ["人工智能生成合成"],
+    "note": "『人工智能生成合成』只在起始画面右下角一次（≥54px、≥2s）；来源只在片尾资料卡一次给全。均为装帧层，不进口播"
+  },
+  "claim": { "requireNumericPatterns": ["\\d"] },
+  "subtitle": { "requireEndPunct": false, "note": "现行字幕无句末标点，保持一致" },
+  "visual": {
+    "coverage": "optional",
+    "note": "第一版只标 noun + intent + type；详细生图提示词、坐标、描线要求仍由分镜阶段（kit/逐句分镜提示词.md）做"
+  },
+  "continuity": {
+    "type": "next-city",
+    "source": "projects/china-industry-map/kit/",
+    "readOnly": true,
+    "note": "上一期『下一座城市』由项目自管；技能只读不写"
+  },
+  "dataSource": {
+    "type": "archive",
+    "name": "史料 + kit/sources 授权台账",
+    "note": "数字句挂 sourceId；查不到来源就删数字或改定性表述，不留占位符"
+  },
+  "notes": [
+    "数字句画面画『叙事示意』器物或符号，不画图表、不烧数字；数据卡由代码层另做",
+    "涉及 GDP/占比/人口/产能的句子在 claim.caveat 标『叙事示意，非统计口径』"
+  ]
+}

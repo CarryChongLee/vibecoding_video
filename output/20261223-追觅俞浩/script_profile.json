@@ -1,0 +1,68 @@
+{
+  "schema": "koubo.profile/1",
+  "projectId": "general-commentary",
+  "budget": {
+    "targetChars": 1350,
+    "hardMin": 600,
+    "hardMax": 1600,
+    "charsPerSec": 3.6,
+    "estDurationSec": [160, 460],
+    "maxSubChars": 16,
+    "note": "主编制定的优先级：口播连贯性优先于视频时长，180 秒不是硬限制。此处预算仅作防极端膨胀的宽护栏；语速 3.6 字/秒用于估算时长参考，不参与压稿。"
+  },
+  "opener": {
+    "mode": "wangzha",
+    "thesisAt": "none",
+    "note": "王炸起头：首句给具体人物动作与数字，禁铺垫；不设抽象词覆盖"
+  },
+  "structure": {
+    "freedom": "long-narrative",
+    "allowedBeats": ["hook", "receipt", "context", "timeline", "peak", "precedent", "question", "cta"],
+    "requiredBeats": ["hook", "timeline", "peak", "precedent", "question"],
+    "note": "王炸 → 时间线 → 爆点 → 先例猜想 → 人物打问号（夸东哥置于收尾段前部）"
+  },
+  "naming": {
+    "stockName": "forbidden",
+    "stockCode": "forbidden",
+    "sectorName": "allowed",
+    "enterprise": "allowed",
+    "person": "allowed",
+    "namingBlacklist": [],
+    "namingPatterns": ["\\d{6}"],
+    "note": "本稿讲企业与人物，不讲个股：点名企业与在世人物允许（只陈述已发生），禁股票代码"
+  },
+  "forbidden": [
+    "崩盘", "完了", "跑路", "破产", "骗局", "诈骗", "血本无归", "割韭菜", "退市"
+  ],
+  "forbiddenAssert": ["必涨", "一定", "肯定", "见底了", "到顶了", "反转了", "稳了", "必然", "绝对"],
+  "forbiddenPaddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者", "家人们", "大家好啊"],
+  "requiredPhrases": {
+    "inScript": [],
+    "inVideo": []
+  },
+  "claim": {
+    "requireNumericPatterns": ["\\d"]
+  },
+  "subtitle": {
+    "requireEndPunct": true
+  },
+  "visual": {
+    "coverage": "optional"
+  },
+  "continuity": {
+    "type": "none",
+    "source": "",
+    "readOnly": true,
+    "note": "非系列项目，无连续性台账"
+  },
+  "dataSource": {
+    "type": "public-quote",
+    "name": "公开报道与企业声明",
+    "tools": [],
+    "note": "数据截至 2026-12-23；只用公开报道与企业声明原文，未披露金额不写"
+  },
+  "notes": [
+    "本 profile 仅供本选题（追觅俞浩热点解读）使用，非 projects/ 下任何项目的正式口径",
+    "主编 2026-12-23 明确：不得为了视频时长丢失口播稿连贯性，180s 不是硬限制"
+  ]
+}

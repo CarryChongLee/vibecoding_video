@@ -1,8 +1,0 @@
-[capture&size=1920x1080] build 1964 ms, pieces 226, 554 prints 1263 ms (3.4 Mpx) | frame 1920x1080, fovY 26.0, mag 1.00, print x1.03
-       271 ms   126 x    2.2 ms  buildWorld scene.js:264
-       255 ms    94 x    2.7 ms  banner scene.js:127
-       195 ms    72 x    2.7 ms  houseOf scene.js:109
-       134 ms    20 x    6.7 ms  buildWorld scene.js:207
-       124 ms   100 x    1.2 ms  crate scene.js:178
-timeline: PNG frames instead of the WebCodecs stream (the encoder's colours could not be verified)
-  ffmpeg failed: 

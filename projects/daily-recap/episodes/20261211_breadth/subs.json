@@ -1,0 +1,979 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "今天最反直觉：|指数全线跌，|站上二十日线的|股票占比，|却创了这轮反弹新高。",
+      "chunks": [
+        "今天最反直觉：",
+        "指数全线跌，",
+        "站上二十日线的",
+        "股票占比，",
+        "却创了这轮反弹新高。"
+      ],
+      "tts_text": "今天最反直觉：指数全线跌，站上二十日线的股票占比，却创了这轮反弹新高。",
+      "start_sec": 0.0,
+      "duration_sec": 6.96,
+      "speech_end_sec": 6.842,
+      "tail_silence_sec": 0.118,
+      "blocks": [
+        {
+          "text": "今天最反直觉",
+          "spoken": "今天最反直觉：",
+          "from": 1,
+          "to": 41,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 1.372,
+          "size": 44
+        },
+        {
+          "text": "指数全线跌",
+          "spoken": "指数全线跌，",
+          "from": 42,
+          "to": 77,
+          "local_start_sec": 1.372,
+          "global_start_sec": 1.372,
+          "global_end_sec": 2.564,
+          "size": 44
+        },
+        {
+          "text": "站上二十日线的",
+          "spoken": "站上二十日线的",
+          "from": 78,
+          "to": 123,
+          "local_start_sec": 2.564,
+          "global_start_sec": 2.564,
+          "global_end_sec": 4.104,
+          "size": 44
+        },
+        {
+          "text": "股票占比",
+          "spoken": "股票占比，",
+          "from": 124,
+          "to": 153,
+          "local_start_sec": 4.104,
+          "global_start_sec": 4.104,
+          "global_end_sec": 5.111,
+          "size": 44
+        },
+        {
+          "text": "却创了这轮反弹新高",
+          "spoken": "却创了这轮反弹新高。",
+          "from": 154,
+          "to": 205,
+          "local_start_sec": 5.111,
+          "global_start_sec": 5.111,
+          "global_end_sec": 6.842,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "thesis",
+      "text": "先给结论：|不是崩盘，|是退潮。|钱在跑，|人气没跑。",
+      "chunks": [
+        "先给结论：",
+        "不是崩盘，",
+        "是退潮。",
+        "钱在跑，",
+        "人气没跑。"
+      ],
+      "tts_text": "先给结论：不是崩盘，是退潮。钱在跑，人气没跑。",
+      "start_sec": 7.31,
+      "duration_sec": 5.09,
+      "speech_end_sec": 4.965,
+      "tail_silence_sec": 0.125,
+      "blocks": [
+        {
+          "text": "先给结论",
+          "spoken": "先给结论：",
+          "from": 1,
+          "to": 29,
+          "local_start_sec": 0.0,
+          "global_start_sec": 7.31,
+          "global_end_sec": 8.26,
+          "size": 44
+        },
+        {
+          "text": "不是崩盘",
+          "spoken": "不是崩盘，",
+          "from": 30,
+          "to": 58,
+          "local_start_sec": 0.95,
+          "global_start_sec": 8.26,
+          "global_end_sec": 9.244,
+          "size": 44
+        },
+        {
+          "text": "是退潮",
+          "spoken": "是退潮。",
+          "from": 59,
+          "to": 93,
+          "local_start_sec": 1.934,
+          "global_start_sec": 9.244,
+          "global_end_sec": 10.421,
+          "size": 44
+        },
+        {
+          "text": "钱在跑",
+          "spoken": "钱在跑，",
+          "from": 94,
+          "to": 124,
+          "local_start_sec": 3.111,
+          "global_start_sec": 10.421,
+          "global_end_sec": 11.439,
+          "size": 44
+        },
+        {
+          "text": "人气没跑",
+          "spoken": "人气没跑。",
+          "from": 125,
+          "to": 149,
+          "local_start_sec": 4.129,
+          "global_start_sec": 11.439,
+          "global_end_sec": 12.275,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "intraday",
+      "text": "创业板盘中|最低跌百分之三点三，|收盘只跌|百分之零点九六，|从低点拉回|两点四个点。|上证最低三千六百零四，|收在三千六百二十九。",
+      "chunks": [
+        "创业板盘中",
+        "最低跌百分之三点三，",
+        "收盘只跌",
+        "百分之零点九六，",
+        "从低点拉回",
+        "两点四个点。",
+        "上证最低三千六百零四，",
+        "收在三千六百二十九。"
+      ],
+      "tts_text": "创业板盘中最低跌百分之三点三，收盘只跌百分之零点九六，从低点拉回两点四个点。上证最低三千六百零四，收在三千六百二十九。",
+      "start_sec": 12.75,
+      "duration_sec": 11.87,
+      "speech_end_sec": 11.754,
+      "tail_silence_sec": 0.116,
+      "blocks": [
+        {
+          "text": "创业板盘中",
+          "spoken": "创业板盘中",
+          "from": 1,
+          "to": 35,
+          "local_start_sec": 0.0,
+          "global_start_sec": 12.75,
+          "global_end_sec": 13.904,
+          "size": 44
+        },
+        {
+          "text": "最低跌百分之三点三",
+          "spoken": "最低跌百分之三点三，",
+          "from": 36,
+          "to": 85,
+          "local_start_sec": 1.154,
+          "global_start_sec": 13.904,
+          "global_end_sec": 15.571,
+          "size": 44
+        },
+        {
+          "text": "收盘只跌",
+          "spoken": "收盘只跌",
+          "from": 86,
+          "to": 118,
+          "local_start_sec": 2.821,
+          "global_start_sec": 15.571,
+          "global_end_sec": 16.682,
+          "size": 44
+        },
+        {
+          "text": "百分之零点九六",
+          "spoken": "百分之零点九六，",
+          "from": 119,
+          "to": 160,
+          "local_start_sec": 3.932,
+          "global_start_sec": 16.682,
+          "global_end_sec": 18.082,
+          "size": 44
+        },
+        {
+          "text": "从低点拉回",
+          "spoken": "从低点拉回",
+          "from": 161,
+          "to": 199,
+          "local_start_sec": 5.332,
+          "global_start_sec": 18.082,
+          "global_end_sec": 19.39,
+          "size": 44
+        },
+        {
+          "text": "两点四个点",
+          "spoken": "两点四个点。",
+          "from": 200,
+          "to": 241,
+          "local_start_sec": 6.64,
+          "global_start_sec": 19.39,
+          "global_end_sec": 20.775,
+          "size": 44
+        },
+        {
+          "text": "上证最低三千六百零四",
+          "spoken": "上证最低三千六百零四，",
+          "from": 242,
+          "to": 305,
+          "local_start_sec": 8.025,
+          "global_start_sec": 20.775,
+          "global_end_sec": 22.916,
+          "size": 44
+        },
+        {
+          "text": "收在三千六百二十九",
+          "spoken": "收在三千六百二十九。",
+          "from": 306,
+          "to": 353,
+          "local_start_sec": 10.166,
+          "global_start_sec": 22.916,
+          "global_end_sec": 24.504,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "limitup",
+      "text": "恐慌盘有没有？|有。|但低点被接住了。|这是退潮，|不是踩踏。",
+      "chunks": [
+        "恐慌盘有没有？",
+        "有。",
+        "但低点被接住了。",
+        "这是退潮，",
+        "不是踩踏。"
+      ],
+      "tts_text": "恐慌盘有没有？有。但低点被接住了。这是退潮，不是踩踏。",
+      "start_sec": 24.97,
+      "duration_sec": 6.42,
+      "speech_end_sec": 6.301,
+      "tail_silence_sec": 0.119,
+      "blocks": [
+        {
+          "text": "恐慌盘有没有",
+          "spoken": "恐慌盘有没有？",
+          "from": 1,
+          "to": 54,
+          "local_start_sec": 0.0,
+          "global_start_sec": 24.97,
+          "global_end_sec": 26.778,
+          "size": 44
+        },
+        {
+          "text": "有",
+          "spoken": "有。",
+          "from": 55,
+          "to": 78,
+          "local_start_sec": 1.808,
+          "global_start_sec": 26.778,
+          "global_end_sec": 27.577,
+          "size": 44
+        },
+        {
+          "text": "但低点被接住了",
+          "spoken": "但低点被接住了。",
+          "from": 79,
+          "to": 133,
+          "local_start_sec": 2.607,
+          "global_start_sec": 27.577,
+          "global_end_sec": 29.405,
+          "size": 44
+        },
+        {
+          "text": "这是退潮",
+          "spoken": "这是退潮，",
+          "from": 134,
+          "to": 163,
+          "local_start_sec": 4.435,
+          "global_start_sec": 29.405,
+          "global_end_sec": 30.412,
+          "size": 44
+        },
+        {
+          "text": "不是踩踏",
+          "spoken": "不是踩踏。",
+          "from": 164,
+          "to": 189,
+          "local_start_sec": 5.442,
+          "global_start_sec": 30.412,
+          "global_end_sec": 31.271,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "text": "昨天涨停的五十三只，|今天平均还涨|百分之二点八二，|胜率百分之六十二。|前天胜率还有|百分之四十四，|中位收益|负百分之零点五六。|两天翻转。",
+      "chunks": [
+        "昨天涨停的五十三只，",
+        "今天平均还涨",
+        "百分之二点八二，",
+        "胜率百分之六十二。",
+        "前天胜率还有",
+        "百分之四十四，",
+        "中位收益",
+        "负百分之零点五六。",
+        "两天翻转。"
+      ],
+      "tts_text": "昨天涨停的五十三只，今天平均还涨百分之二点八二，胜率百分之六十二。前天胜率还有百分之四十四，中位收益负百分之零点五六。两天翻转。",
+      "start_sec": 31.74,
+      "duration_sec": 12.79,
+      "speech_end_sec": 12.669,
+      "tail_silence_sec": 0.121,
+      "blocks": [
+        {
+          "text": "昨天涨停的五十三只",
+          "spoken": "昨天涨停的五十三只，",
+          "from": 1,
+          "to": 54,
+          "local_start_sec": 0.0,
+          "global_start_sec": 31.74,
+          "global_end_sec": 33.554,
+          "size": 44
+        },
+        {
+          "text": "今天平均还涨",
+          "spoken": "今天平均还涨",
+          "from": 55,
+          "to": 97,
+          "local_start_sec": 1.814,
+          "global_start_sec": 33.554,
+          "global_end_sec": 34.978,
+          "size": 44
+        },
+        {
+          "text": "百分之二点八二",
+          "spoken": "百分之二点八二，",
+          "from": 98,
+          "to": 135,
+          "local_start_sec": 3.238,
+          "global_start_sec": 34.978,
+          "global_end_sec": 36.251,
+          "size": 44
+        },
+        {
+          "text": "胜率百分之六十二",
+          "spoken": "胜率百分之六十二。",
+          "from": 136,
+          "to": 189,
+          "local_start_sec": 4.511,
+          "global_start_sec": 36.251,
+          "global_end_sec": 38.053,
+          "size": 44
+        },
+        {
+          "text": "前天胜率还有",
+          "spoken": "前天胜率还有",
+          "from": 190,
+          "to": 227,
+          "local_start_sec": 6.313,
+          "global_start_sec": 38.053,
+          "global_end_sec": 39.314,
+          "size": 44
+        },
+        {
+          "text": "百分之四十四",
+          "spoken": "百分之四十四，",
+          "from": 228,
+          "to": 264,
+          "local_start_sec": 7.574,
+          "global_start_sec": 39.314,
+          "global_end_sec": 40.553,
+          "size": 44
+        },
+        {
+          "text": "中位收益",
+          "spoken": "中位收益",
+          "from": 265,
+          "to": 294,
+          "local_start_sec": 8.813,
+          "global_start_sec": 40.553,
+          "global_end_sec": 41.536,
+          "size": 44
+        },
+        {
+          "text": "负百分之零点五六",
+          "spoken": "负百分之零点五六。",
+          "from": 295,
+          "to": 355,
+          "local_start_sec": 9.796,
+          "global_start_sec": 41.536,
+          "global_end_sec": 43.562,
+          "size": 44
+        },
+        {
+          "text": "两天翻转",
+          "spoken": "两天翻转。",
+          "from": 356,
+          "to": 380,
+          "local_start_sec": 11.822,
+          "global_start_sec": 43.562,
+          "global_end_sec": 44.409,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "breadth",
+      "text": "按上一个交易日的数据，|赚钱效应的两个拐点——|涨停溢价连续三天为正，|R20 收益回升——|第一次同时成立。|跌的是指数，|活的是人气。",
+      "chunks": [
+        "按上一个交易日的数据，",
+        "赚钱效应的两个拐点——",
+        "涨停溢价连续三天为正，",
+        "R20 收益回升——",
+        "第一次同时成立。",
+        "跌的是指数，",
+        "活的是人气。"
+      ],
+      "tts_text": "按上一个交易日的数据，赚钱效应的两个拐点——涨停溢价连续三天为正，R20 收益回升——第一次同时成立。跌的是指数，活的是人气。",
+      "start_sec": 44.88,
+      "duration_sec": 10.83,
+      "speech_end_sec": 10.704,
+      "tail_silence_sec": 0.126,
+      "blocks": [
+        {
+          "text": "按上一个交易日的数据",
+          "spoken": "按上一个交易日的数据，",
+          "from": 1,
+          "to": 54,
+          "local_start_sec": 0.0,
+          "global_start_sec": 44.88,
+          "global_end_sec": 46.683,
+          "size": 44
+        },
+        {
+          "text": "赚钱效应的两个拐点——",
+          "spoken": "赚钱效应的两个拐点——",
+          "from": 55,
+          "to": 109,
+          "local_start_sec": 1.803,
+          "global_start_sec": 46.683,
+          "global_end_sec": 48.511,
+          "size": 44
+        },
+        {
+          "text": "涨停溢价连续三天为正",
+          "spoken": "涨停溢价连续三天为正，",
+          "from": 110,
+          "to": 168,
+          "local_start_sec": 3.631,
+          "global_start_sec": 48.511,
+          "global_end_sec": 50.468,
+          "size": 44
+        },
+        {
+          "text": "R20收益回升——",
+          "spoken": "R20 收益回升——",
+          "from": 169,
+          "to": 209,
+          "local_start_sec": 5.588,
+          "global_start_sec": 50.468,
+          "global_end_sec": 51.845,
+          "size": 44
+        },
+        {
+          "text": "第一次同时成立",
+          "spoken": "第一次同时成立。",
+          "from": 210,
+          "to": 260,
+          "local_start_sec": 6.965,
+          "global_start_sec": 51.845,
+          "global_end_sec": 53.543,
+          "size": 44
+        },
+        {
+          "text": "跌的是指数",
+          "spoken": "跌的是指数，",
+          "from": 261,
+          "to": 295,
+          "local_start_sec": 8.662,
+          "global_start_sec": 53.543,
+          "global_end_sec": 54.7,
+          "size": 44
+        },
+        {
+          "text": "活的是人气",
+          "spoken": "活的是人气。",
+          "from": 296,
+          "to": 321,
+          "local_start_sec": 9.82,
+          "global_start_sec": 54.7,
+          "global_end_sec": 55.584,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "text": "但百分之六十八点七的宽度，|别当成普涨。|它只说明昨天站上线的，|今天这点跌幅|还没打回线下。|票还在线上，|钱已经不在场内。",
+      "chunks": [
+        "但百分之六十八点七的宽度，",
+        "别当成普涨。",
+        "它只说明昨天站上线的，",
+        "今天这点跌幅",
+        "还没打回线下。",
+        "票还在线上，",
+        "钱已经不在场内。"
+      ],
+      "tts_text": "但百分之六十八点七的宽度，别当成普涨。它只说明昨天站上线的，今天这点跌幅还没打回线下。票还在线上，钱已经不在场内。",
+      "start_sec": 56.06,
+      "duration_sec": 11.28,
+      "speech_end_sec": 11.156,
+      "tail_silence_sec": 0.124,
+      "blocks": [
+        {
+          "text": "但百分之六十八点七的宽度",
+          "spoken": "但百分之六十八点七的宽度，",
+          "from": 1,
+          "to": 66,
+          "local_start_sec": 0.0,
+          "global_start_sec": 56.06,
+          "global_end_sec": 58.259,
+          "size": 44
+        },
+        {
+          "text": "别当成普涨",
+          "spoken": "别当成普涨。",
+          "from": 67,
+          "to": 111,
+          "local_start_sec": 2.199,
+          "global_start_sec": 58.259,
+          "global_end_sec": 59.748,
+          "size": 44
+        },
+        {
+          "text": "它只说明昨天站上线的",
+          "spoken": "它只说明昨天站上线的，",
+          "from": 112,
+          "to": 176,
+          "local_start_sec": 3.688,
+          "global_start_sec": 59.748,
+          "global_end_sec": 61.924,
+          "size": 44
+        },
+        {
+          "text": "今天这点跌幅",
+          "spoken": "今天这点跌幅",
+          "from": 177,
+          "to": 215,
+          "local_start_sec": 5.864,
+          "global_start_sec": 61.924,
+          "global_end_sec": 63.22,
+          "size": 44
+        },
+        {
+          "text": "还没打回线下",
+          "spoken": "还没打回线下。",
+          "from": 216,
+          "to": 262,
+          "local_start_sec": 7.16,
+          "global_start_sec": 63.22,
+          "global_end_sec": 64.806,
+          "size": 44
+        },
+        {
+          "text": "票还在线上",
+          "spoken": "票还在线上，",
+          "from": 263,
+          "to": 297,
+          "local_start_sec": 8.746,
+          "global_start_sec": 64.806,
+          "global_end_sec": 65.963,
+          "size": 44
+        },
+        {
+          "text": "钱已经不在场内",
+          "spoken": "钱已经不在场内。",
+          "from": 298,
+          "to": 335,
+          "local_start_sec": 9.903,
+          "global_start_sec": 65.963,
+          "global_end_sec": 67.216,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "text": "宽度测的是|价格站在哪儿，|不是钱流到哪儿。|技术上，|上证、创业板、科创五十，|昨日关键位|今天全部失守。",
+      "chunks": [
+        "宽度测的是",
+        "价格站在哪儿，",
+        "不是钱流到哪儿。",
+        "技术上，",
+        "上证、创业板、科创五十，",
+        "昨日关键位",
+        "今天全部失守。"
+      ],
+      "tts_text": "宽度测的是价格站在哪儿，不是钱流到哪儿。技术上，上证、创业板、科创五十，昨日关键位今天全部失守。",
+      "start_sec": 67.69,
+      "duration_sec": 9.98,
+      "speech_end_sec": 9.864,
+      "tail_silence_sec": 0.116,
+      "blocks": [
+        {
+          "text": "宽度测的是",
+          "spoken": "宽度测的是",
+          "from": 1,
+          "to": 36,
+          "local_start_sec": 0.0,
+          "global_start_sec": 67.69,
+          "global_end_sec": 68.9,
+          "size": 44
+        },
+        {
+          "text": "价格站在哪儿",
+          "spoken": "价格站在哪儿，",
+          "from": 37,
+          "to": 74,
+          "local_start_sec": 1.21,
+          "global_start_sec": 68.9,
+          "global_end_sec": 70.173,
+          "size": 44
+        },
+        {
+          "text": "不是钱流到哪儿",
+          "spoken": "不是钱流到哪儿。",
+          "from": 75,
+          "to": 125,
+          "local_start_sec": 2.483,
+          "global_start_sec": 70.173,
+          "global_end_sec": 71.871,
+          "size": 44
+        },
+        {
+          "text": "技术上",
+          "spoken": "技术上，",
+          "from": 126,
+          "to": 147,
+          "local_start_sec": 4.181,
+          "global_start_sec": 71.871,
+          "global_end_sec": 72.6,
+          "size": 44
+        },
+        {
+          "text": "上证、创业板、科创五十",
+          "spoken": "上证、创业板、科创五十，",
+          "from": 148,
+          "to": 221,
+          "local_start_sec": 4.91,
+          "global_start_sec": 72.6,
+          "global_end_sec": 75.065,
+          "size": 44
+        },
+        {
+          "text": "昨日关键位",
+          "spoken": "昨日关键位",
+          "from": 222,
+          "to": 256,
+          "local_start_sec": 7.375,
+          "global_start_sec": 75.065,
+          "global_end_sec": 76.234,
+          "size": 44
+        },
+        {
+          "text": "今天全部失守",
+          "spoken": "今天全部失守。",
+          "from": 257,
+          "to": 296,
+          "local_start_sec": 8.544,
+          "global_start_sec": 76.234,
+          "global_end_sec": 77.554,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "discipline",
+      "text": "芯片 ETF 跌破十日线，|从周四高点下来|近七个点。|逻辑没错，|但逻辑对，|不等于现在买对。",
+      "chunks": [
+        "芯片 ETF 跌破十日线，",
+        "从周四高点下来",
+        "近七个点。",
+        "逻辑没错，",
+        "但逻辑对，",
+        "不等于现在买对。"
+      ],
+      "tts_text": "芯片 ETF 跌破十日线，从周四高点下来近七个点。逻辑没错，但逻辑对，不等于现在买对。",
+      "start_sec": 78.02,
+      "duration_sec": 7.61,
+      "speech_end_sec": 7.492,
+      "tail_silence_sec": 0.118,
+      "blocks": [
+        {
+          "text": "芯片ETF跌破十日线",
+          "spoken": "芯片 ETF 跌破十日线，",
+          "from": 1,
+          "to": 59,
+          "local_start_sec": 0.0,
+          "global_start_sec": 78.02,
+          "global_end_sec": 79.994,
+          "size": 44
+        },
+        {
+          "text": "从周四高点下来",
+          "spoken": "从周四高点下来",
+          "from": 60,
+          "to": 99,
+          "local_start_sec": 1.974,
+          "global_start_sec": 79.994,
+          "global_end_sec": 81.325,
+          "size": 44
+        },
+        {
+          "text": "近七个点",
+          "spoken": "近七个点。",
+          "from": 100,
+          "to": 137,
+          "local_start_sec": 3.305,
+          "global_start_sec": 81.325,
+          "global_end_sec": 82.595,
+          "size": 44
+        },
+        {
+          "text": "逻辑没错",
+          "spoken": "逻辑没错，",
+          "from": 138,
+          "to": 164,
+          "local_start_sec": 4.575,
+          "global_start_sec": 82.595,
+          "global_end_sec": 83.486,
+          "size": 44
+        },
+        {
+          "text": "但逻辑对",
+          "spoken": "但逻辑对，",
+          "from": 165,
+          "to": 190,
+          "local_start_sec": 5.466,
+          "global_start_sec": 83.486,
+          "global_end_sec": 84.342,
+          "size": 44
+        },
+        {
+          "text": "不等于现在买对",
+          "spoken": "不等于现在买对。",
+          "from": 191,
+          "to": 225,
+          "local_start_sec": 6.322,
+          "global_start_sec": 84.342,
+          "global_end_sec": 85.512,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "text": "所以今天不动。|人气在、资金退、形态破——|三层没对齐，|空仓也是一种操作。|今天是周五，|市场关门两天，|你的账户不会跑。",
+      "chunks": [
+        "所以今天不动。",
+        "人气在、资金退、形态破——",
+        "三层没对齐，",
+        "空仓也是一种操作。",
+        "今天是周五，",
+        "市场关门两天，",
+        "你的账户不会跑。"
+      ],
+      "tts_text": "所以今天不动。人气在、资金退、形态破——三层没对齐，空仓也是一种操作。今天是周五，市场关门两天，你的账户不会跑。",
+      "start_sec": 85.98,
+      "duration_sec": 11.2,
+      "speech_end_sec": 11.082,
+      "tail_silence_sec": 0.118,
+      "blocks": [
+        {
+          "text": "所以今天不动",
+          "spoken": "所以今天不动。",
+          "from": 1,
+          "to": 47,
+          "local_start_sec": 0.0,
+          "global_start_sec": 85.98,
+          "global_end_sec": 87.53,
+          "size": 44
+        },
+        {
+          "text": "人气在、资金退、形态破——",
+          "spoken": "人气在、资金退、形态破——",
+          "from": 48,
+          "to": 121,
+          "local_start_sec": 1.55,
+          "global_start_sec": 87.53,
+          "global_end_sec": 90.007,
+          "size": 44
+        },
+        {
+          "text": "三层没对齐",
+          "spoken": "三层没对齐，",
+          "from": 122,
+          "to": 156,
+          "local_start_sec": 4.027,
+          "global_start_sec": 90.007,
+          "global_end_sec": 91.176,
+          "size": 44
+        },
+        {
+          "text": "空仓也是一种操作",
+          "spoken": "空仓也是一种操作。",
+          "from": 157,
+          "to": 214,
+          "local_start_sec": 5.196,
+          "global_start_sec": 91.176,
+          "global_end_sec": 93.121,
+          "size": 44
+        },
+        {
+          "text": "今天是周五",
+          "spoken": "今天是周五，",
+          "from": 215,
+          "to": 250,
+          "local_start_sec": 7.141,
+          "global_start_sec": 93.121,
+          "global_end_sec": 94.324,
+          "size": 44
+        },
+        {
+          "text": "市场关门两天",
+          "spoken": "市场关门两天，",
+          "from": 251,
+          "to": 295,
+          "local_start_sec": 8.344,
+          "global_start_sec": 94.324,
+          "global_end_sec": 95.817,
+          "size": 44
+        },
+        {
+          "text": "你的账户不会跑",
+          "spoken": "你的账户不会跑。",
+          "from": 296,
+          "to": 332,
+          "local_start_sec": 9.837,
+          "global_start_sec": 95.817,
+          "global_end_sec": 97.062,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "text": "周末最好的操作，|不是复盘到深夜，|是把账户关了，|睡两个好觉。|人气在慢慢回来，|不差这两天。|周一它还在，|你也还在——|这就够了。",
+      "chunks": [
+        "周末最好的操作，",
+        "不是复盘到深夜，",
+        "是把账户关了，",
+        "睡两个好觉。",
+        "人气在慢慢回来，",
+        "不差这两天。",
+        "周一它还在，",
+        "你也还在——",
+        "这就够了。"
+      ],
+      "tts_text": "周末最好的操作，不是复盘到深夜，是把账户关了，睡两个好觉。人气在慢慢回来，不差这两天。周一它还在，你也还在——这就够了。",
+      "start_sec": 97.53,
+      "duration_sec": 11.28,
+      "speech_end_sec": 11.161,
+      "tail_silence_sec": 0.119,
+      "blocks": [
+        {
+          "text": "周末最好的操作",
+          "spoken": "周末最好的操作，",
+          "from": 1,
+          "to": 41,
+          "local_start_sec": 0.0,
+          "global_start_sec": 97.53,
+          "global_end_sec": 98.881,
+          "size": 44
+        },
+        {
+          "text": "不是复盘到深夜",
+          "spoken": "不是复盘到深夜，",
+          "from": 42,
+          "to": 82,
+          "local_start_sec": 1.351,
+          "global_start_sec": 98.881,
+          "global_end_sec": 100.27,
+          "size": 44
+        },
+        {
+          "text": "是把账户关了",
+          "spoken": "是把账户关了，",
+          "from": 83,
+          "to": 121,
+          "local_start_sec": 2.74,
+          "global_start_sec": 100.27,
+          "global_end_sec": 101.578,
+          "size": 44
+        },
+        {
+          "text": "睡两个好觉",
+          "spoken": "睡两个好觉。",
+          "from": 122,
+          "to": 163,
+          "local_start_sec": 4.048,
+          "global_start_sec": 101.578,
+          "global_end_sec": 102.974,
+          "size": 44
+        },
+        {
+          "text": "人气在慢慢回来",
+          "spoken": "人气在慢慢回来，",
+          "from": 164,
+          "to": 208,
+          "local_start_sec": 5.444,
+          "global_start_sec": 102.974,
+          "global_end_sec": 104.456,
+          "size": 44
+        },
+        {
+          "text": "不差这两天",
+          "spoken": "不差这两天。",
+          "from": 209,
+          "to": 254,
+          "local_start_sec": 6.926,
+          "global_start_sec": 104.456,
+          "global_end_sec": 105.984,
+          "size": 44
+        },
+        {
+          "text": "周一它还在",
+          "spoken": "周一它还在，",
+          "from": 255,
+          "to": 286,
+          "local_start_sec": 8.454,
+          "global_start_sec": 105.984,
+          "global_end_sec": 107.072,
+          "size": 44
+        },
+        {
+          "text": "你也还在——",
+          "spoken": "你也还在——",
+          "from": 287,
+          "to": 312,
+          "local_start_sec": 9.541,
+          "global_start_sec": 107.072,
+          "global_end_sec": 107.939,
+          "size": 44
+        },
+        {
+          "text": "这就够了",
+          "spoken": "这就够了。",
+          "from": 313,
+          "to": 335,
+          "local_start_sec": 10.409,
+          "global_start_sec": 107.939,
+          "global_end_sec": 108.691,
+          "size": 44
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "_note": "用户 2026-12-14 选择「全部沿用上期」。",
+  "theme": {
+    "choice": "素白主题：暗底 #000000/#111111 + 白字；A股涨红 #E24B4A / 跌青绿 #3D9B7A",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "style": {
+    "choice": "NYT 风数据图表帧 + 瑞士网格数据帧轮换",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "form": {
+    "choice": "9:16 竖版，9 个章节场景，主视觉+章节讲解",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "voice": {
+    "choice": "edge-tts + zh-CN-YunjianNeural + 8%",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "duration_sec": {
+    "choice": "按定稿全文，以 TTS 实测为准",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "cover": {
+    "choice": "只出 9:16 竖版封面一张",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  },
+  "render_channel": {
+    "choice": "PNG-fast",
+    "decided_by": "user",
+    "at": "2026-12-14 15:42"
+  }
+}

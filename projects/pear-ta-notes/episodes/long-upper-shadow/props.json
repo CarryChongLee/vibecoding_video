@@ -1,0 +1,348 @@
+{
+  "template": "ta",
+  "theme": "terminal",
+  "brand": "梨子的技术笔记",
+  "date": "long-upper-shadow",
+  "audioSrc": "pear-ta-notes/long-upper-shadow/assets/voice.wav",
+  "durationInFrames": 1800,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "projectId": "pear-ta-notes",
+  "slug": "long-upper-shadow",
+  "episodeNo": 1,
+  "episodeTotal": 20,
+  "episodeTitle": "长上影线",
+  "alignStatus": "aligned",
+  "isFinale": false,
+  "nextEpisode": {
+    "no": 2,
+    "title": "吞没形态：阳包阴与阴包阳",
+    "slug": "engulfing",
+    "voiceHook": "下期讲吞没形态，两根 K 线怎么把一天的涨跌吃回去",
+    "screenText": "下期 · 吞没形态：阳包阴与阴包阳"
+  },
+  "disclaimer": {
+    "persistent": "案例为已走完的历史行情，仅作技术分析教学，不构成投资建议。历史不代表未来。",
+    "finaleCard": "本片全部案例取自已经走完的历史行情，仅用于技术分析方法的教学演示，不构成任何投资建议，也不构成对未来走势的预测。历史表现不代表未来收益。",
+    "dataSourceLabel": "数据来源：公开行情数据（前复权）"
+  },
+  "captions": [
+    {
+      "text": "今天讲长上影线。",
+      "startMs": 0,
+      "endMs": 2433,
+      "fromFrame": 0,
+      "toFrame": 73
+    },
+    {
+      "text": "六十秒说清怎么认。",
+      "startMs": 2433,
+      "endMs": 4933,
+      "fromFrame": 73,
+      "toFrame": 148
+    },
+    {
+      "text": "长上影线，就是一根K线。",
+      "startMs": 4933,
+      "endMs": 8100,
+      "fromFrame": 148,
+      "toFrame": 243
+    },
+    {
+      "text": "冲高之后，收盘又落回来了。",
+      "startMs": 8100,
+      "endMs": 11600,
+      "fromFrame": 243,
+      "toFrame": 348
+    },
+    {
+      "text": "上影线多长，一眼能量出来。",
+      "startMs": 11600,
+      "endMs": 15033,
+      "fromFrame": 348,
+      "toFrame": 451
+    },
+    {
+      "text": "从实体上沿量到最高价。",
+      "startMs": 15033,
+      "endMs": 18233,
+      "fromFrame": 451,
+      "toFrame": 547
+    },
+    {
+      "text": "关键看它长在什么位置。",
+      "startMs": 18233,
+      "endMs": 21300,
+      "fromFrame": 547,
+      "toFrame": 639
+    },
+    {
+      "text": "高位出现，才算数。",
+      "startMs": 21300,
+      "endMs": 24033,
+      "fromFrame": 639,
+      "toFrame": 721
+    },
+    {
+      "text": "看个历史案例。",
+      "startMs": 24033,
+      "endMs": 26200,
+      "fromFrame": 721,
+      "toFrame": 786
+    },
+    {
+      "text": "五粮液，2026年8月到11月。",
+      "startMs": 26200,
+      "endMs": 29867,
+      "fromFrame": 786,
+      "toFrame": 896
+    },
+    {
+      "text": "这一段先从68元附近反弹上来。",
+      "startMs": 29867,
+      "endMs": 33800,
+      "fromFrame": 896,
+      "toFrame": 1014
+    },
+    {
+      "text": "11月2日冲到76.30元。",
+      "startMs": 33800,
+      "endMs": 37600,
+      "fromFrame": 1014,
+      "toFrame": 1128
+    },
+    {
+      "text": "收盘几乎落在当天最低。",
+      "startMs": 37600,
+      "endMs": 40667,
+      "fromFrame": 1128,
+      "toFrame": 1220
+    },
+    {
+      "text": "后来两天，76块上方也没守住。",
+      "startMs": 40667,
+      "endMs": 44433,
+      "fromFrame": 1220,
+      "toFrame": 1333
+    },
+    {
+      "text": "记住一句：上影线越长，",
+      "startMs": 44433,
+      "endMs": 47667,
+      "fromFrame": 1333,
+      "toFrame": 1430
+    },
+    {
+      "text": "说明冲高后卖回来的越多。",
+      "startMs": 47667,
+      "endMs": 50833,
+      "fromFrame": 1430,
+      "toFrame": 1525
+    },
+    {
+      "text": "下期讲吞没形态，",
+      "startMs": 50833,
+      "endMs": 53700,
+      "fromFrame": 1525,
+      "toFrame": 1611
+    },
+    {
+      "text": "两根K线怎么吃掉一整天的涨跌。",
+      "startMs": 53700,
+      "endMs": 57367,
+      "fromFrame": 1611,
+      "toFrame": 1721
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s-title",
+      "type": "ta.title",
+      "headline": "冲高为什么没守住",
+      "sub": "K线基础 · 单根形态",
+      "startMs": 0,
+      "endMs": 4933,
+      "fromFrame": 0,
+      "toFrame": 148
+    },
+    {
+      "id": "s-schematic",
+      "type": "ta.schematic",
+      "headline": "示意 · 怎么认出来",
+      "startMs": 4933,
+      "endMs": 24033,
+      "fromFrame": 148,
+      "toFrame": 721,
+      "schematic": {
+        "shape": "candle",
+        "scale": {
+          "priceMin": 8.6,
+          "priceMax": 10.6
+        },
+        "steps": [
+          {
+            "id": "s1",
+            "label": "一根K线",
+            "fromFrame": 148,
+            "toFrame": 348,
+            "items": [
+              {
+                "kind": "candle",
+                "x": 0.58,
+                "o": 9.16,
+                "h": 10.42,
+                "l": 9.06,
+                "c": 9.24
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "label": "上影线有多长",
+            "fromFrame": 348,
+            "toFrame": 547,
+            "items": [
+              {
+                "kind": "line",
+                "points": [
+                  [
+                    0.46,
+                    10.42
+                  ],
+                  [
+                    0.7,
+                    10.42
+                  ]
+                ],
+                "dashed": true
+              },
+              {
+                "kind": "line",
+                "points": [
+                  [
+                    0.46,
+                    9.24
+                  ],
+                  [
+                    0.7,
+                    9.24
+                  ]
+                ],
+                "dashed": true
+              }
+            ]
+          },
+          {
+            "id": "s3",
+            "label": "位置才有意义",
+            "fromFrame": 547,
+            "toFrame": 721,
+            "items": [
+              {
+                "kind": "band",
+                "x": [
+                  0.08,
+                  0.42
+                ],
+                "y": [
+                  9.9,
+                  10.6
+                ]
+              },
+              {
+                "kind": "candle",
+                "x": 0.2,
+                "o": 9.5,
+                "h": 9.78,
+                "l": 9.26,
+                "c": 9.3
+              },
+              {
+                "kind": "candle",
+                "x": 0.32,
+                "o": 9.3,
+                "h": 9.46,
+                "l": 9.1,
+                "c": 9.14
+              }
+            ]
+          }
+        ],
+        "marks": [
+          {
+            "x": 0.66,
+            "y": 10.42,
+            "kind": "high",
+            "label": "最高",
+            "fromFrame": 360
+          },
+          {
+            "x": 0.66,
+            "y": 9.24,
+            "kind": "note",
+            "label": "实体上沿",
+            "fromFrame": 410
+          },
+          {
+            "x": 0.24,
+            "y": 10.3,
+            "kind": "range",
+            "label": "前期高位",
+            "fromFrame": 600
+          }
+        ],
+        "note": "示意 · 非统计口径"
+      }
+    },
+    {
+      "id": "s-replay",
+      "type": "ta.replay",
+      "headline": "真实行情 · 长什么样",
+      "startMs": 24033,
+      "endMs": 44433,
+      "fromFrame": 721,
+      "toFrame": 1333,
+      "replay": {
+        "symbol": "000858",
+        "name": "五粮液",
+        "adjust": "qfq",
+        "startDate": "2026-08-06",
+        "endDate": "2026-11-05",
+        "dataFile": "data/bars.json",
+        "markers": [
+          {
+            "date": "2026-10-27",
+            "kind": "high",
+            "label": "前期高位"
+          },
+          {
+            "date": "2026-11-02",
+            "kind": "high",
+            "label": "长上影线"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s-keypoints",
+      "type": "ta.keypoints",
+      "startMs": 44433,
+      "endMs": 50833,
+      "fromFrame": 1333,
+      "toFrame": 1525,
+      "points": [
+        "高位长上影线，冲高后被卖回。",
+        "上影越长，卖回来的越多。"
+      ]
+    },
+    {
+      "id": "s-finale",
+      "type": "ta.finale",
+      "startMs": 50833,
+      "endMs": 60000,
+      "fromFrame": 1525,
+      "toFrame": 1800
+    }
+  ]
+}

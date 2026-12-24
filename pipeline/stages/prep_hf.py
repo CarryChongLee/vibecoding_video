@@ -5,11 +5,11 @@
   python pipeline/stages/prep_hf.py --date 20261218 --srt <srt> --wav <wav> \
       --breadth <截图png> [--crop-h 670]
 
-产物（episodes/<date>_recap/hf/assets/）：
+产物（projects/daily-recap/episodes/<date>_recap/hf/assets/）：
   subs.json         SRT cue → [{start,end,text}]，start/end 秒保留两位
   voice.wav         复制自 --wav
   breadth_crop.png  从 --breadth 裁顶部 --crop-h 像素（默认 670，去掉下方个股名）
-同时保证 hf/ 目录有模板骨架（engines/template）。
+同时保证 hf/ 目录有模板骨架（engines/hyperframes）。旧线专用。
 """
 import argparse
 import json

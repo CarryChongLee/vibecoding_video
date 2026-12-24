@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/china-industry-map/kit/emphasis.schema.json",
+  "title": "分镜动效系统 · 强调清单（期私有 data/emphasis.json）",
+  "description": "其他城市按此 schema 供料即可复用整套动效层。坐标空间 viewbox:0 0 1080 1920，Region 左上角原点 {x,y,w,h}；fromFrame/toFrame 左闭右开，必须与 props.json 对应 scene 严格一致。",
+  "type": "object",
+  "required": ["version", "episode", "coordSpace", "defaults", "entries"],
+  "properties": {
+    "version": {"type": "integer", "const": 1},
+    "episode": {"type": "string", "description": "期 slug，如 yichang"},
+    "coordSpace": {"type": "string", "const": "viewbox:0 0 1080 1920"},
+    "defaults": {"$ref": "#/$defs/defaults"},
+    "entries": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/emphasisEntry"},
+      "description": "以 sceneId 为键；一帧只允许一个焦点"
+    }
+  },
+  "$defs": {
+    "point": {
+      "type": "object",
+      "required": ["x", "y"],
+      "properties": {"x": {"type": "number"}, "y": {"type": "number"}}
+    },
+    "regionRect": {
+      "type": "object",
+      "required": ["x", "y", "w", "h"],
+      "properties": {
+        "x": {"type": "number", "minimum": 0},
+        "y": {"type": "number", "minimum": 0},
+        "w": {"type": "number", "exclusiveMinimum": 0},
+        "h": {"type": "number", "exclusiveMinimum": 0}
+      }
+    },
+    "motionKind": {
+      "type": "string",
+      "enum": ["pushIn", "seal", "draw", "dim", "flow", "grow"]
+    },
+    "motionSpec": {
+      "type": "object",
+      "required": ["kind", "startFrame"],
+      "properties": {
+        "kind": {"$ref": "#/$defs/motionKind"},
+        "region": {"$ref": "#/$defs/regionRect"},
+        "at": {"$ref": "#/$defs/point"},
+        "glyph": {"type": "string", "maxLength": 4},
+        "size": {"type": "number", "minimum": 8},
+        "stroke": {"type": "string", "enum": ["ink", "accent"]},
+        "invert": {"type": "boolean"},
+        "opacity": {"type": "number", "minimum": 0, "maximum": 1},
+        "axis": {"type": "string", "enum": ["x", "y"]},
+        "amplitudePx": {"type": "number", "minimum": 0, "maximum": 24},
+        "periodFrames": {"type": "integer", "minimum": 24},
+        "origin": {"type": "string", "enum": ["bottom", "top"]},
+        "stagger": {"type": "number", "minimum": 0},
+        "sequential": {"type": "boolean"},
+        "startFrame": {"type": "integer", "minimum": 0},
+        "durationFrames": {"type": "integer", "minimum": 1},
+        "endFrame": {"type": "integer", "minimum": 0}
+      }
+    },
+    "focusSpec": {
+      "type": "object",
+      "required": ["object", "region", "shape", "method"],
+      "properties": {
+        "object": {"type": "string"},
+        "region": {"$ref": "#/$defs/regionRect"},
+        "shape": {"type": "string", "enum": ["rect", "ellipse"]},
+        "method": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["dimOthers", "brighten", "circle", "magnify", "flow", "draw", "drawArrow", "grow", "seal"]
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "keywordSpec": {
+      "type": "object",
+      "required": ["text", "at", "style", "startFrame", "durationFrames"],
+      "properties": {
+        "text": {"type": "string", "maxLength": 8},
+        "at": {"$ref": "#/$defs/point"},
+        "style": {"type": "string", "enum": ["brush", "seal"]},
+        "startFrame": {"type": "integer", "minimum": 0},
+        "durationFrames": {"type": "integer", "minimum": 1}
+      }
+    },
+    "transitionSpec": {
+      "type": "object",
+      "properties": {
+        "in": {
+          "type": "object",
+          "required": ["kind", "frames"],
+          "properties": {
+            "kind": {"type": "string", "enum": ["reveal", "displace"]},
+            "frames": {"type": "integer", "minimum": 1, "maximum": 9}
+          }
+        }
+      }
+    },
+    "emphasisEntry": {
+      "type": "object",
+      "required": ["sceneId", "sentence", "fromFrame", "toFrame", "tier", "focus", "motions", "keywords"],
+      "properties": {
+        "sceneId": {"type": "string", "pattern": "^s[0-9]{3}$"},
+        "sentence": {"type": "integer", "minimum": 1},
+        "fromFrame": {"type": "integer", "minimum": 0},
+        "toFrame": {"type": "integer", "minimum": 1},
+        "tier": {"type": "string", "enum": ["heavy", "light", "static"]},
+        "focus": {"$ref": "#/$defs/focusSpec"},
+        "motions": {"type": "array", "items": {"$ref": "#/$defs/motionSpec"}, "maxItems": 8},
+        "keywords": {"type": "array", "items": {"$ref": "#/$defs/keywordSpec"}, "maxItems": 2},
+        "transition": {"$ref": "#/$defs/transitionSpec"},
+        "note": {"type": "string"}
+      }
+    },
+    "defaults": {
+      "type": "object",
+      "required": ["transitionFramesMax", "transitionFrames", "tierRatio", "heavyCap", "dimOpacity", "magnifyMax", "flowAmplitudePx", "flowPeriodFrames"],
+      "properties": {
+        "transitionFramesMax": {"type": "integer", "minimum": 1, "maximum": 9},
+        "transitionFrames": {"type": "integer", "minimum": 1, "maximum": 9},
+        "tierRatio": {
+          "type": "object",
+          "required": ["heavy", "light", "static"],
+          "properties": {
+            "heavy": {"type": "number", "minimum": 0},
+            "light": {"type": "number", "minimum": 0},
+            "static": {"type": "number", "minimum": 0}
+          }
+        },
+        "heavyCap": {"type": "integer", "minimum": 0},
+        "dimOpacity": {"type": "number", "minimum": 0, "maximum": 1},
+        "magnifyMax": {"type": "number", "minimum": 1, "maximum": 1.06},
+        "flowAmplitudePx": {"type": "number", "minimum": 0},
+        "flowPeriodFrames": {"type": "integer", "minimum": 24}
+      }
+    }
+  }
+}

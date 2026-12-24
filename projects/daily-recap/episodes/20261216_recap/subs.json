@@ -1,0 +1,612 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "放量1.4万亿，|近3700只股票在跌。|今天收盘，|我的第一反应是：|这不像普涨。",
+      "chunks": [
+        "放量1.4万亿，",
+        "近3700只股票在跌。",
+        "今天收盘，",
+        "我的第一反应是：",
+        "这不像普涨。"
+      ],
+      "tts_text": "放量1.4万亿，近3700只股票在跌。今天收盘，我的第一反应是：这不像普涨。",
+      "start_sec": 0.0,
+      "duration_sec": 8.28,
+      "speech_end_sec": 7.598,
+      "tail_silence_sec": 0.682,
+      "blocks": [
+        {
+          "text": "放量1.4万亿",
+          "spoken": "放量1.4万亿，",
+          "from": 1,
+          "to": 51,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 1.704,
+          "size": 44
+        },
+        {
+          "text": "近3700只股票在跌",
+          "spoken": "近3700只股票在跌。",
+          "from": 52,
+          "to": 129,
+          "local_start_sec": 1.704,
+          "global_start_sec": 1.704,
+          "global_end_sec": 4.299,
+          "size": 44
+        },
+        {
+          "text": "今天收盘",
+          "spoken": "今天收盘，",
+          "from": 130,
+          "to": 160,
+          "local_start_sec": 4.299,
+          "global_start_sec": 4.299,
+          "global_end_sec": 5.344,
+          "size": 44
+        },
+        {
+          "text": "我的第一反应是",
+          "spoken": "我的第一反应是：",
+          "from": 161,
+          "to": 210,
+          "local_start_sec": 5.344,
+          "global_start_sec": 5.344,
+          "global_end_sec": 6.987,
+          "size": 44
+        },
+        {
+          "text": "这不像普涨",
+          "spoken": "这不像普涨。",
+          "from": 211,
+          "to": 228,
+          "local_start_sec": 6.987,
+          "global_start_sec": 6.987,
+          "global_end_sec": 7.598,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "text": "先看指数。|上证收3622，|跌0.15%，|创业板涨1.29%。",
+      "chunks": [
+        "先看指数。",
+        "上证收3622，",
+        "跌0.15%，",
+        "创业板涨1.29%。"
+      ],
+      "tts_text": "先看指数。上证收3622，跌0.15%，创业板涨1.29%。",
+      "start_sec": 8.28,
+      "duration_sec": 7.32,
+      "speech_end_sec": 6.795,
+      "tail_silence_sec": 0.525,
+      "blocks": [
+        {
+          "text": "先看指数",
+          "spoken": "先看指数。",
+          "from": 1,
+          "to": 40,
+          "local_start_sec": 0.0,
+          "global_start_sec": 8.28,
+          "global_end_sec": 9.62,
+          "size": 44
+        },
+        {
+          "text": "上证收3622",
+          "spoken": "上证收3622，",
+          "from": 41,
+          "to": 103,
+          "local_start_sec": 1.34,
+          "global_start_sec": 9.62,
+          "global_end_sec": 11.72,
+          "size": 44
+        },
+        {
+          "text": "跌0.15%",
+          "spoken": "跌0.15%，",
+          "from": 104,
+          "to": 147,
+          "local_start_sec": 3.44,
+          "global_start_sec": 11.72,
+          "global_end_sec": 13.186,
+          "size": 44
+        },
+        {
+          "text": "创业板涨1.29%",
+          "spoken": "创业板涨1.29%。",
+          "from": 148,
+          "to": 204,
+          "local_start_sec": 4.906,
+          "global_start_sec": 13.186,
+          "global_end_sec": 15.075,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "text": "成交额1.4万亿，|比昨天多了500亿，|但还是低于五日均量。|权重和科技硬件把指数撑住了，|个股在退。",
+      "chunks": [
+        "成交额1.4万亿，",
+        "比昨天多了500亿，",
+        "但还是低于五日均量。",
+        "权重和科技硬件把指数撑住了，",
+        "个股在退。"
+      ],
+      "tts_text": "成交额1.4万亿，比昨天多了500亿，但还是低于五日均量。权重和科技硬件把指数撑住了，个股在退。",
+      "start_sec": 15.604,
+      "duration_sec": 9.99,
+      "speech_end_sec": 9.355,
+      "tail_silence_sec": 0.635,
+      "blocks": [
+        {
+          "text": "成交额1.4万亿",
+          "spoken": "成交额1.4万亿，",
+          "from": 1,
+          "to": 54,
+          "local_start_sec": 0.0,
+          "global_start_sec": 15.604,
+          "global_end_sec": 17.388,
+          "size": 44
+        },
+        {
+          "text": "比昨天多了500亿",
+          "spoken": "比昨天多了500亿，",
+          "from": 55,
+          "to": 101,
+          "local_start_sec": 1.784,
+          "global_start_sec": 17.388,
+          "global_end_sec": 18.955,
+          "size": 44
+        },
+        {
+          "text": "但还是低于五日均量",
+          "spoken": "但还是低于五日均量。",
+          "from": 102,
+          "to": 170,
+          "local_start_sec": 3.351,
+          "global_start_sec": 18.955,
+          "global_end_sec": 21.282,
+          "size": 44
+        },
+        {
+          "text": "权重和科技硬件把指数撑住了",
+          "spoken": "权重和科技硬件把指数撑住了，",
+          "from": 171,
+          "to": 254,
+          "local_start_sec": 5.678,
+          "global_start_sec": 21.282,
+          "global_end_sec": 24.058,
+          "size": 44
+        },
+        {
+          "text": "个股在退",
+          "spoken": "个股在退。",
+          "from": 255,
+          "to": 281,
+          "local_start_sec": 8.454,
+          "global_start_sec": 24.058,
+          "global_end_sec": 24.959,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "breadth",
+      "text": "再看情绪。|上涨1416家，|下跌3699家。",
+      "chunks": [
+        "再看情绪。",
+        "上涨1416家，",
+        "下跌3699家。"
+      ],
+      "tts_text": "再看情绪。上涨1416家，下跌3699家。",
+      "start_sec": 25.598,
+      "duration_sec": 5.76,
+      "speech_end_sec": 5.228,
+      "tail_silence_sec": 0.532,
+      "blocks": [
+        {
+          "text": "再看情绪",
+          "spoken": "再看情绪。",
+          "from": 1,
+          "to": 40,
+          "local_start_sec": 0.0,
+          "global_start_sec": 25.598,
+          "global_end_sec": 26.942,
+          "size": 44
+        },
+        {
+          "text": "上涨1416家",
+          "spoken": "上涨1416家，",
+          "from": 41,
+          "to": 99,
+          "local_start_sec": 1.344,
+          "global_start_sec": 26.942,
+          "global_end_sec": 28.901,
+          "size": 44
+        },
+        {
+          "text": "下跌3699家",
+          "spoken": "下跌3699家。",
+          "from": 100,
+          "to": 157,
+          "local_start_sec": 3.303,
+          "global_start_sec": 28.901,
+          "global_end_sec": 30.826,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "sentiment",
+      "text": "昨天涨停的股票，|今天平均溢价转负，|胜率只有38%，|最高连板只有3板，|创新低的个股从42只增加到74只。|这几个数放在一起，|就是退潮第二天，|别把修复想得太早。",
+      "chunks": [
+        "昨天涨停的股票，",
+        "今天平均溢价转负，",
+        "胜率只有38%，",
+        "最高连板只有3板，",
+        "创新低的个股从42只增加到74只。",
+        "这几个数放在一起，",
+        "就是退潮第二天，",
+        "别把修复想得太早。"
+      ],
+      "tts_text": "昨天涨停的股票，今天平均溢价转负，胜率只有38%，最高连板只有3板，创新低的个股从42只增加到74只。这几个数放在一起，就是退潮第二天，别把修复想得太早。",
+      "start_sec": 31.36,
+      "duration_sec": 17.23,
+      "speech_end_sec": 16.506,
+      "tail_silence_sec": 0.724,
+      "blocks": [
+        {
+          "text": "昨天涨停的股票",
+          "spoken": "昨天涨停的股票，",
+          "from": 1,
+          "to": 41,
+          "local_start_sec": 0.0,
+          "global_start_sec": 31.36,
+          "global_end_sec": 32.731,
+          "size": 44
+        },
+        {
+          "text": "今天平均溢价转负",
+          "spoken": "今天平均溢价转负，",
+          "from": 42,
+          "to": 105,
+          "local_start_sec": 1.371,
+          "global_start_sec": 32.731,
+          "global_end_sec": 34.853,
+          "size": 44
+        },
+        {
+          "text": "胜率只有38%",
+          "spoken": "胜率只有38%，",
+          "from": 106,
+          "to": 161,
+          "local_start_sec": 3.493,
+          "global_start_sec": 34.853,
+          "global_end_sec": 36.736,
+          "size": 44
+        },
+        {
+          "text": "最高连板只有3板",
+          "spoken": "最高连板只有3板，",
+          "from": 162,
+          "to": 221,
+          "local_start_sec": 5.376,
+          "global_start_sec": 36.736,
+          "global_end_sec": 38.74,
+          "size": 44
+        },
+        {
+          "text": "创新低的个股从42只增加到74只",
+          "spoken": "创新低的个股从42只增加到74只。",
+          "from": 222,
+          "to": 346,
+          "local_start_sec": 7.38,
+          "global_start_sec": 38.74,
+          "global_end_sec": 42.895,
+          "size": 44
+        },
+        {
+          "text": "这几个数放在一起",
+          "spoken": "这几个数放在一起，",
+          "from": 347,
+          "to": 393,
+          "local_start_sec": 11.535,
+          "global_start_sec": 42.895,
+          "global_end_sec": 44.475,
+          "size": 44
+        },
+        {
+          "text": "就是退潮第二天",
+          "spoken": "就是退潮第二天，",
+          "from": 394,
+          "to": 444,
+          "local_start_sec": 13.115,
+          "global_start_sec": 44.475,
+          "global_end_sec": 46.152,
+          "size": 44
+        },
+        {
+          "text": "别把修复想得太早",
+          "spoken": "别把修复想得太早。",
+          "from": 445,
+          "to": 495,
+          "local_start_sec": 14.792,
+          "global_start_sec": 46.152,
+          "global_end_sec": 47.866,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "sectors",
+      "text": "板块上，124个二级行业只有14个收红。|科技硬件和资源在抱团，|消费全线杀跌，|红利防御也失效了。|所以我最怕的错觉，|是把创业板反弹当成全面回暖。",
+      "chunks": [
+        "板块上，124个二级行业只有14个收红。",
+        "科技硬件和资源在抱团，",
+        "消费全线杀跌，",
+        "红利防御也失效了。",
+        "所以我最怕的错觉，",
+        "是把创业板反弹当成全面回暖。"
+      ],
+      "tts_text": "板块上，124个二级行业只有14个收红。科技硬件和资源在抱团，消费全线杀跌，红利防御也失效了。所以我最怕的错觉，是把创业板反弹当成全面回暖。",
+      "start_sec": 48.587,
+      "duration_sec": 15.26,
+      "speech_end_sec": 14.529,
+      "tail_silence_sec": 0.731,
+      "blocks": [
+        {
+          "text": "板块上124个二级行业只有14个收红",
+          "spoken": "板块上，124个二级行业只有14个收红。",
+          "from": 1,
+          "to": 126,
+          "local_start_sec": 0.0,
+          "global_start_sec": 48.587,
+          "global_end_sec": 52.787,
+          "size": 44
+        },
+        {
+          "text": "科技硬件和资源在抱团",
+          "spoken": "科技硬件和资源在抱团，",
+          "from": 127,
+          "to": 190,
+          "local_start_sec": 4.2,
+          "global_start_sec": 52.787,
+          "global_end_sec": 54.908,
+          "size": 44
+        },
+        {
+          "text": "消费全线杀跌",
+          "spoken": "消费全线杀跌，",
+          "from": 191,
+          "to": 240,
+          "local_start_sec": 6.321,
+          "global_start_sec": 54.908,
+          "global_end_sec": 56.574,
+          "size": 44
+        },
+        {
+          "text": "红利防御也失效了",
+          "spoken": "红利防御也失效了。",
+          "from": 241,
+          "to": 306,
+          "local_start_sec": 7.987,
+          "global_start_sec": 56.574,
+          "global_end_sec": 58.803,
+          "size": 44
+        },
+        {
+          "text": "所以我最怕的错觉",
+          "spoken": "所以我最怕的错觉，",
+          "from": 307,
+          "to": 355,
+          "local_start_sec": 10.216,
+          "global_start_sec": 58.803,
+          "global_end_sec": 60.413,
+          "size": 44
+        },
+        {
+          "text": "是把创业板反弹当成全面回暖",
+          "spoken": "是把创业板反弹当成全面回暖。",
+          "from": 356,
+          "to": 436,
+          "local_start_sec": 11.826,
+          "global_start_sec": 60.413,
+          "global_end_sec": 63.116,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "checklist",
+      "text": "明天我只盯三个确认：|量能能不能回到1.5万亿；|跌停能不能继续减少；|上证能不能收复十日线3632。|三个没确认之前，|我只把它当结构性抱团。",
+      "chunks": [
+        "明天我只盯三个确认：",
+        "量能能不能回到1.5万亿；",
+        "跌停能不能继续减少；",
+        "上证能不能收复十日线3632。",
+        "三个没确认之前，",
+        "我只把它当结构性抱团。"
+      ],
+      "tts_text": "明天我只盯三个确认：量能能不能回到1.5万亿；跌停能不能继续减少；上证能不能收复十日线3632。三个没确认之前，我只把它当结构性抱团。",
+      "start_sec": 63.847,
+      "duration_sec": 13.46,
+      "speech_end_sec": 13.058,
+      "tail_silence_sec": 0.402,
+      "blocks": [
+        {
+          "text": "明天我只盯三个确认",
+          "spoken": "明天我只盯三个确认：",
+          "from": 1,
+          "to": 62,
+          "local_start_sec": 0.0,
+          "global_start_sec": 63.847,
+          "global_end_sec": 65.92,
+          "size": 44
+        },
+        {
+          "text": "量能能不能回到1.5万亿",
+          "spoken": "量能能不能回到1.5万亿；",
+          "from": 63,
+          "to": 129,
+          "local_start_sec": 2.073,
+          "global_start_sec": 65.92,
+          "global_end_sec": 68.141,
+          "size": 44
+        },
+        {
+          "text": "跌停能不能继续减少",
+          "spoken": "跌停能不能继续减少；",
+          "from": 130,
+          "to": 190,
+          "local_start_sec": 4.294,
+          "global_start_sec": 68.141,
+          "global_end_sec": 70.187,
+          "size": 44
+        },
+        {
+          "text": "上证能不能收复十日线3632",
+          "spoken": "上证能不能收复十日线3632。",
+          "from": 191,
+          "to": 290,
+          "local_start_sec": 6.34,
+          "global_start_sec": 70.187,
+          "global_end_sec": 73.511,
+          "size": 44
+        },
+        {
+          "text": "三个没确认之前",
+          "spoken": "三个没确认之前，",
+          "from": 291,
+          "to": 335,
+          "local_start_sec": 9.664,
+          "global_start_sec": 73.511,
+          "global_end_sec": 75.005,
+          "size": 44
+        },
+        {
+          "text": "我只把它当结构性抱团",
+          "spoken": "我只把它当结构性抱团。",
+          "from": 336,
+          "to": 392,
+          "local_start_sec": 11.158,
+          "global_start_sec": 75.005,
+          "global_end_sec": 76.905,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "text": "如果上证跌破二十日线3603，|跌停又回到30家以上，|我的纪律是先控制回撤。|这只是我自己的预案，|不是说市场一定这样。",
+      "chunks": [
+        "如果上证跌破二十日线3603，",
+        "跌停又回到30家以上，",
+        "我的纪律是先控制回撤。",
+        "这只是我自己的预案，",
+        "不是说市场一定这样。"
+      ],
+      "tts_text": "如果上证跌破二十日线3603，跌停又回到30家以上，我的纪律是先控制回撤。这只是我自己的预案，不是说市场一定这样。",
+      "start_sec": 77.306,
+      "duration_sec": 11.68,
+      "speech_end_sec": 11.055,
+      "tail_silence_sec": 0.625,
+      "blocks": [
+        {
+          "text": "如果上证跌破二十日线3603",
+          "spoken": "如果上证跌破二十日线3603，",
+          "from": 1,
+          "to": 97,
+          "local_start_sec": 0.0,
+          "global_start_sec": 77.306,
+          "global_end_sec": 80.536,
+          "size": 44
+        },
+        {
+          "text": "跌停又回到30家以上",
+          "spoken": "跌停又回到30家以上，",
+          "from": 98,
+          "to": 161,
+          "local_start_sec": 3.23,
+          "global_start_sec": 80.536,
+          "global_end_sec": 82.676,
+          "size": 44
+        },
+        {
+          "text": "我的纪律是先控制回撤",
+          "spoken": "我的纪律是先控制回撤。",
+          "from": 162,
+          "to": 237,
+          "local_start_sec": 5.37,
+          "global_start_sec": 82.676,
+          "global_end_sec": 85.213,
+          "size": 44
+        },
+        {
+          "text": "这只是我自己的预案",
+          "spoken": "这只是我自己的预案，",
+          "from": 238,
+          "to": 286,
+          "local_start_sec": 7.907,
+          "global_start_sec": 85.213,
+          "global_end_sec": 86.852,
+          "size": 44
+        },
+        {
+          "text": "不是说市场一定这样",
+          "spoken": "不是说市场一定这样。",
+          "from": 287,
+          "to": 332,
+          "local_start_sec": 9.546,
+          "global_start_sec": 86.852,
+          "global_end_sec": 88.361,
+          "size": 44
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "你觉得今天是退潮第二天，|还是反弹前的最后一杀？",
+      "chunks": [
+        "你觉得今天是退潮第二天，",
+        "还是反弹前的最后一杀？"
+      ],
+      "tts_text": "你觉得今天是退潮第二天，还是反弹前的最后一杀？",
+      "start_sec": 88.989,
+      "duration_sec": 4.25,
+      "speech_end_sec": 4.405,
+      "tail_silence_sec": 0.0,
+      "blocks": [
+        {
+          "text": "你觉得今天是退潮第二天",
+          "spoken": "你觉得今天是退潮第二天，",
+          "from": 1,
+          "to": 63,
+          "local_start_sec": 0.0,
+          "global_start_sec": 88.989,
+          "global_end_sec": 91.076,
+          "size": 44
+        },
+        {
+          "text": "还是反弹前的最后一杀",
+          "spoken": "还是反弹前的最后一杀？",
+          "from": 64,
+          "to": 128,
+          "local_start_sec": 2.087,
+          "global_start_sec": 91.076,
+          "global_end_sec": 93.239,
+          "size": 44
+        }
+      ]
+    }
+  ]
+}

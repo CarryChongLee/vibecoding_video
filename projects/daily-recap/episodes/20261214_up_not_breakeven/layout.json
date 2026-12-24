@@ -1,0 +1,45 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 6.26
+  },
+  "today": {
+    "start_sec": 6.61,
+    "duration_sec": 8.45
+  },
+  "divergence": {
+    "start_sec": 15.41,
+    "duration_sec": 14.75
+  },
+  "money": {
+    "start_sec": 30.51,
+    "duration_sec": 8.29
+  },
+  "rotation": {
+    "start_sec": 39.15,
+    "duration_sec": 12.88
+  },
+  "misread": {
+    "start_sec": 52.38,
+    "duration_sec": 4.26
+  },
+  "hold": {
+    "start_sec": 56.99,
+    "duration_sec": 3.68
+  },
+  "index": {
+    "start_sec": 61.02,
+    "duration_sec": 12.27
+  },
+  "task": {
+    "start_sec": 73.64,
+    "duration_sec": 9.89
+  },
+  "_total": {
+    "audio_duration_sec": 83.53,
+    "video_duration_sec": 83.53,
+    "gap_sec": 0.35,
+    "fps": 30,
+    "total_frames": 2506
+  }
+}

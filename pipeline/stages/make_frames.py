@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """【make_frames.py】生成一期的场景帧与 9:16 封面（素白主题，涨红跌青绿）。
 
-参数化版（由 episodes/20261217_recap/scripts 的 1217 版迁入）：
+参数化版（由 projects/daily-recap/episodes/20261217_recap/scripts 的 1217 版迁入）：
   --project  期工程目录（默认 .）
   --scenes   场景文案 JSON（默认 <project>/scenes.json；含 scenes[] 与 cover）
 

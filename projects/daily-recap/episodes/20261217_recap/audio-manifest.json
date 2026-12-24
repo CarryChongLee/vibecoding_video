@@ -1,0 +1,263 @@
+{
+  "provider": "external-file",
+  "voice": "user-recording",
+  "rate": "",
+  "trimmed": true,
+  "engine": "srt+external wav, origin=0.800s",
+  "items": [
+    {
+      "id": "hook",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/hook.mp3",
+      "bytes": 71932,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "家人们，今天这盘，就俩字——卡住了。",
+      "original_text": "家人们，今天这盘，就俩字——卡住了。",
+      "duration_sec": 4.44,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 4.44,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 3.94,
+      "tail_pad_sec": 0.5,
+      "boundaries": [
+        {
+          "text": "家人们，今天这盘，就俩字——卡住了。",
+          "offset_sec": 0.0,
+          "duration_sec": 3.94
+        }
+      ]
+    },
+    {
+      "id": "review",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/review.mp3",
+      "bytes": 277567,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天我让你们盯三件事。|跌停从37掉到25，|这个算兑现了；|上证3616，|十日线3632还是没站上；量能1.35万亿，|说好的1.5万亿没到。三件事，就兑现一件。",
+      "original_text": "昨天我让你们盯三件事。|跌停从37掉到25，|这个算兑现了；|上证3616，|十日线3632还是没站上；量能1.35万亿，|说好的1.5万亿没到。三件事，就兑现一件。",
+      "duration_sec": 17.28,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 17.28,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 16.22,
+      "tail_pad_sec": 1.06,
+      "boundaries": [
+        {
+          "text": "昨天我让你们盯三件事。",
+          "offset_sec": 0.0,
+          "duration_sec": 1.78
+        },
+        {
+          "text": "跌停从37掉到25，",
+          "offset_sec": 2.12,
+          "duration_sec": 1.96
+        },
+        {
+          "text": "这个算兑现了；",
+          "offset_sec": 4.08,
+          "duration_sec": 1.22
+        },
+        {
+          "text": "上证3616，",
+          "offset_sec": 5.68,
+          "duration_sec": 1.56
+        },
+        {
+          "text": "十日线3632还是没站上；量能1.35万亿，",
+          "offset_sec": 7.24,
+          "duration_sec": 4.18
+        },
+        {
+          "text": "说好的1.5万亿没到。三件事，就兑现一件。",
+          "offset_sec": 11.48,
+          "duration_sec": 4.74
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/relay.mp3",
+      "bytes": 155523,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "昨天涨停那批，|今天平均还赚2.8个点，|胜率59%。|接力的人是赚到了——|可指数，它就是不往上走。",
+      "original_text": "昨天涨停那批，|今天平均还赚2.8个点，|胜率59%。|接力的人是赚到了——|可指数，它就是不往上走。",
+      "duration_sec": 9.64,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 9.64,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 9.02,
+      "tail_pad_sec": 0.62,
+      "boundaries": [
+        {
+          "text": "昨天涨停那批，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.16
+        },
+        {
+          "text": "今天平均还赚2.8个点，",
+          "offset_sec": 1.16,
+          "duration_sec": 2.02
+        },
+        {
+          "text": "胜率59%。",
+          "offset_sec": 3.24,
+          "duration_sec": 1.42
+        },
+        {
+          "text": "接力的人是赚到了——",
+          "offset_sec": 5.12,
+          "duration_sec": 1.4
+        },
+        {
+          "text": "可指数，它就是不往上走。",
+          "offset_sec": 6.52,
+          "duration_sec": 2.5
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/comments.mp3",
+      "bytes": 176421,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我翻评论，|有人说每天温水煮青蛙，|连跌20多天；|也有人说今天又亏了一百多。|另一边喊——大胆买入，起飞咯。",
+      "original_text": "我翻评论，|有人说每天温水煮青蛙，|连跌20多天；|也有人说今天又亏了一百多。|另一边喊——大胆买入，起飞咯。",
+      "duration_sec": 10.96,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 10.96,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 10.3,
+      "tail_pad_sec": 0.66,
+      "boundaries": [
+        {
+          "text": "我翻评论，",
+          "offset_sec": -0.0,
+          "duration_sec": 1.1
+        },
+        {
+          "text": "有人说每天温水煮青蛙，",
+          "offset_sec": 1.2,
+          "duration_sec": 2.12
+        },
+        {
+          "text": "连跌20多天；",
+          "offset_sec": 3.32,
+          "duration_sec": 1.3
+        },
+        {
+          "text": "也有人说今天又亏了一百多。",
+          "offset_sec": 5.08,
+          "duration_sec": 2.18
+        },
+        {
+          "text": "另一边喊——大胆买入，起飞咯。",
+          "offset_sec": 7.56,
+          "duration_sec": 2.74
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/contrast.mp3",
+      "bytes": 90740,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "同一个盘，|有人怕，有人冲。|我不评判谁对。",
+      "original_text": "同一个盘，|有人怕，有人冲。|我不评判谁对。",
+      "duration_sec": 5.6,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 5.6,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 5.06,
+      "tail_pad_sec": 0.54,
+      "boundaries": [
+        {
+          "text": "同一个盘，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.46
+        },
+        {
+          "text": "有人怕，有人冲。",
+          "offset_sec": 1.64,
+          "duration_sec": 1.7
+        },
+        {
+          "text": "我不评判谁对。",
+          "offset_sec": 3.6,
+          "duration_sec": 1.46
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/rule.mp3",
+      "bytes": 129192,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "我就知道，|量没跟上的时候，|冲进去的那个，|往往是明天发帖问“怎么办”的那个。",
+      "original_text": "我就知道，|量没跟上的时候，|冲进去的那个，|往往是明天发帖问“怎么办”的那个。",
+      "duration_sec": 8.0,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 8.0,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 6.1,
+      "tail_pad_sec": 1.9,
+      "boundaries": [
+        {
+          "text": "我就知道，",
+          "offset_sec": 0.0,
+          "duration_sec": 0.86
+        },
+        {
+          "text": "量没跟上的时候，",
+          "offset_sec": 1.04,
+          "duration_sec": 1.42
+        },
+        {
+          "text": "冲进去的那个，",
+          "offset_sec": 2.48,
+          "duration_sec": 1.24
+        },
+        {
+          "text": "往往是明天发帖问“怎么办”的那个。",
+          "offset_sec": 3.72,
+          "duration_sec": 2.38
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "path": "D:/今日头条/projects/daily-recap/episodes/20261217_recap/audio/tomorrow.mp3",
+      "bytes": 114145,
+      "voice": "user-recording",
+      "rate": "",
+      "spoken_text": "明天我还盯那三个数，|一个没变。|3632站不上、量回不来，我就当它是门口的假动作。",
+      "original_text": "明天我还盯那三个数，|一个没变。|3632站不上、量回不来，我就当它是门口的假动作。",
+      "duration_sec": 7.07,
+      "lead_cut_sec": 0.0,
+      "container_duration_sec": 7.07,
+      "speech_start_sec": 0.0,
+      "speech_end_sec": 7.22,
+      "tail_pad_sec": 0.0,
+      "boundaries": [
+        {
+          "text": "明天我还盯那三个数，",
+          "offset_sec": 0.0,
+          "duration_sec": 1.58
+        },
+        {
+          "text": "一个没变。",
+          "offset_sec": 1.68,
+          "duration_sec": 0.94
+        },
+        {
+          "text": "3632站不上、量回不来，我就当它是门口的假动作。",
+          "offset_sec": 2.96,
+          "duration_sec": 4.26
+        }
+      ]
+    }
+  ]
+}

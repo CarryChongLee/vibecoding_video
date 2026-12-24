@@ -1,0 +1,605 @@
+{
+  "video_id": "20261215-01",
+  "created_at": "2026-12-15T16:47:56+08:00",
+  "template_version": "tv-00e4a0cc",
+  "analytics": true,
+  "topic": {
+    "label": null,
+    "source": null,
+    "core_fit": "adjacent"
+  },
+  "published_title": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+  "title": {
+    "text": "缩量分化情绪退潮 今天大家股市怎么样#股市复盘 #股市分析 #市场情绪 #缩量",
+    "chars": 35,
+    "has_number": false,
+    "has_question": true,
+    "has_hashtag_count": 4,
+    "style": null
+  },
+  "experiment": {
+    "experiment_id": null,
+    "variant": null,
+    "changed_variable": null
+  },
+  "lineage": {
+    "series_id": null,
+    "parent_video_id": null
+  },
+  "duration_sec": 103.95,
+  "script": {
+    "full_text": "12月15日收盘复盘。一句话：缩量、分化，情绪退潮，指数没大跌，但赚钱效应明显变差。上证指数收在3627点，跌0.14%，创业板涨0.28%，科创100涨了1.47%，而上证50跌了0.63%。大盘弱，小盘和科技强，分化很明显。成交额1.35万亿，比昨天少了近1400亿，比前五日均量低了将近14%，说明资金没有放量进攻的意思。再看情绪。上涨2000多家，下跌3000多家，跌停从昨天的16家增加到42家，最高连板从6板降到3板，炸板率34%。昨天涨停的股票今天平均还涨了3%多，说明只有最强的那批票还有溢价，其他的都在退潮。撑住市场的是两条线。第一条是机器人，空心杯电机涨了5.5%，近五天累计涨超10%，今天统计局公布，11月工业机器人产量同比增长17.2%，算是给了催化。第二条是半导体设备，涨了3.5%。有意思的是，隔夜费城半导体大跌3.1%，A股半导体设备却逆势上涨，说明资金交易的是国产替代，不是跟着外盘走。明天看上证两个位置：上方3636附近是十日线压力，下方3602是二十日线支撑。放量站上压力位，反弹延续；在区间里震荡，继续高低切换；跌破3602，情绪弱的话要小心。你觉得这轮机器人和半导体，是接力还是见顶？评论区聊聊。",
+    "total_chars": 519,
+    "sentences": [
+      {
+        "idx": 0,
+        "text": "12月15日收盘复盘",
+        "start_sec": 0.0,
+        "end_sec": 2.04,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 1,
+        "text": "一句话",
+        "start_sec": 2.04,
+        "end_sec": 2.88,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 2,
+        "text": "缩量、分化",
+        "start_sec": 2.88,
+        "end_sec": 4.12,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 3,
+        "text": "情绪退潮",
+        "start_sec": 4.12,
+        "end_sec": 5.28,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 4,
+        "text": "指数没大跌",
+        "start_sec": 5.28,
+        "end_sec": 6.28,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 5,
+        "text": "但赚钱效应明显变差",
+        "start_sec": 6.28,
+        "end_sec": 8.58,
+        "role": "hook",
+        "scene_id": "conclusion"
+      },
+      {
+        "idx": 6,
+        "text": "上证指数收在3627点",
+        "start_sec": 9.08,
+        "end_sec": 11.16,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 7,
+        "text": "跌0.14%",
+        "start_sec": 11.16,
+        "end_sec": 12.76,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 8,
+        "text": "创业板涨0.28%",
+        "start_sec": 12.76,
+        "end_sec": 14.64,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 9,
+        "text": "科创100涨了1.47%",
+        "start_sec": 14.64,
+        "end_sec": 16.92,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 10,
+        "text": "而上证50跌了0.63%",
+        "start_sec": 16.92,
+        "end_sec": 19.9,
+        "role": "body",
+        "scene_id": "index"
+      },
+      {
+        "idx": 11,
+        "text": "大盘弱小盘和科技强",
+        "start_sec": 20.4,
+        "end_sec": 22.4,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 12,
+        "text": "分化很明显",
+        "start_sec": 22.4,
+        "end_sec": 23.7,
+        "role": "body",
+        "scene_id": "divergence"
+      },
+      {
+        "idx": 13,
+        "text": "成交额1.35万亿",
+        "start_sec": 23.96,
+        "end_sec": 25.44,
+        "role": "body",
+        "scene_id": "volume"
+      },
+      {
+        "idx": 14,
+        "text": "比昨天少了近1400亿",
+        "start_sec": 25.44,
+        "end_sec": 27.28,
+        "role": "body",
+        "scene_id": "volume"
+      },
+      {
+        "idx": 15,
+        "text": "比前五日均量低了将近14%",
+        "start_sec": 27.28,
+        "end_sec": 30.44,
+        "role": "body",
+        "scene_id": "volume"
+      },
+      {
+        "idx": 16,
+        "text": "说明资金没有放量进攻的意思",
+        "start_sec": 30.44,
+        "end_sec": 33.02,
+        "role": "body",
+        "scene_id": "volume"
+      },
+      {
+        "idx": 17,
+        "text": "再看情绪",
+        "start_sec": 33.68,
+        "end_sec": 35.0,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 18,
+        "text": "上涨2000多家",
+        "start_sec": 35.0,
+        "end_sec": 36.16,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 19,
+        "text": "下跌3000多家",
+        "start_sec": 36.16,
+        "end_sec": 37.64,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 20,
+        "text": "跌停从昨天的16家",
+        "start_sec": 37.64,
+        "end_sec": 39.32,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 21,
+        "text": "增加到42家",
+        "start_sec": 39.32,
+        "end_sec": 40.84,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 22,
+        "text": "最高连板从6板降到3板",
+        "start_sec": 40.84,
+        "end_sec": 43.32,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 23,
+        "text": "炸板率34%",
+        "start_sec": 43.32,
+        "end_sec": 45.06,
+        "role": "body",
+        "scene_id": "sentiment"
+      },
+      {
+        "idx": 24,
+        "text": "昨天涨停的股票",
+        "start_sec": 45.36,
+        "end_sec": 46.48,
+        "role": "body",
+        "scene_id": "premium"
+      },
+      {
+        "idx": 25,
+        "text": "今天平均还涨了3%多",
+        "start_sec": 46.48,
+        "end_sec": 49.0,
+        "role": "body",
+        "scene_id": "premium"
+      },
+      {
+        "idx": 26,
+        "text": "说明只有最强的那批票还有溢价",
+        "start_sec": 49.0,
+        "end_sec": 51.84,
+        "role": "body",
+        "scene_id": "premium"
+      },
+      {
+        "idx": 27,
+        "text": "其他的都在退潮",
+        "start_sec": 51.84,
+        "end_sec": 53.5,
+        "role": "body",
+        "scene_id": "premium"
+      },
+      {
+        "idx": 28,
+        "text": "撑住市场的是两条线",
+        "start_sec": 53.96,
+        "end_sec": 56.04,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 29,
+        "text": "第一条是机器人",
+        "start_sec": 56.04,
+        "end_sec": 57.6,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 30,
+        "text": "空心杯电机涨了5.5%",
+        "start_sec": 57.6,
+        "end_sec": 59.76,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 31,
+        "text": "近五天累计涨超10%",
+        "start_sec": 59.76,
+        "end_sec": 62.12,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 32,
+        "text": "今天统计局公布",
+        "start_sec": 62.12,
+        "end_sec": 63.4,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 33,
+        "text": "11月工业机器人产量",
+        "start_sec": 63.4,
+        "end_sec": 64.96,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 34,
+        "text": "同比增长17.2%",
+        "start_sec": 64.96,
+        "end_sec": 67.04,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 35,
+        "text": "算是给了催化",
+        "start_sec": 67.04,
+        "end_sec": 68.22,
+        "role": "body",
+        "scene_id": "robot"
+      },
+      {
+        "idx": 36,
+        "text": "第二条是半导体设备",
+        "start_sec": 68.6,
+        "end_sec": 70.48,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 37,
+        "text": "涨了3.5%",
+        "start_sec": 70.48,
+        "end_sec": 72.64,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 38,
+        "text": "有意思的是",
+        "start_sec": 72.64,
+        "end_sec": 73.6,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 39,
+        "text": "隔夜费城半导体大跌3.1%",
+        "start_sec": 73.6,
+        "end_sec": 76.56,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 40,
+        "text": "A股半导体设备却逆势上涨",
+        "start_sec": 76.56,
+        "end_sec": 79.08,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 41,
+        "text": "说明资金交易的是国产替代",
+        "start_sec": 79.08,
+        "end_sec": 81.08,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 42,
+        "text": "不是跟着外盘走",
+        "start_sec": 81.08,
+        "end_sec": 82.54,
+        "role": "body",
+        "scene_id": "semi"
+      },
+      {
+        "idx": 43,
+        "text": "明天看上证两个位置",
+        "start_sec": 83.04,
+        "end_sec": 84.56,
+        "role": "body",
+        "scene_id": "levels"
+      },
+      {
+        "idx": 44,
+        "text": "上方3636附近是十日线压力",
+        "start_sec": 84.56,
+        "end_sec": 87.4,
+        "role": "body",
+        "scene_id": "levels"
+      },
+      {
+        "idx": 45,
+        "text": "下方3602是二十日线支撑",
+        "start_sec": 87.4,
+        "end_sec": 90.06,
+        "role": "body",
+        "scene_id": "levels"
+      },
+      {
+        "idx": 46,
+        "text": "放量站上压力位",
+        "start_sec": 90.28,
+        "end_sec": 91.72,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 47,
+        "text": "反弹延续",
+        "start_sec": 91.72,
+        "end_sec": 93.0,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 48,
+        "text": "在区间里震荡",
+        "start_sec": 93.0,
+        "end_sec": 94.08,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 49,
+        "text": "继续高低切换",
+        "start_sec": 94.08,
+        "end_sec": 95.56,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 50,
+        "text": "跌破3602",
+        "start_sec": 95.56,
+        "end_sec": 96.92,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 51,
+        "text": "情绪弱的话要小心",
+        "start_sec": 96.92,
+        "end_sec": 98.82,
+        "role": "body",
+        "scene_id": "scenarios"
+      },
+      {
+        "idx": 52,
+        "text": "你觉得这轮机器人和半导体是接力",
+        "start_sec": 99.08,
+        "end_sec": 102.033,
+        "role": "cta",
+        "scene_id": "cta"
+      },
+      {
+        "idx": 53,
+        "text": "还是见顶",
+        "start_sec": 102.033,
+        "end_sec": 103.35,
+        "role": "cta",
+        "scene_id": "cta"
+      },
+      {
+        "idx": 54,
+        "text": "评论区聊聊",
+        "start_sec": 103.35,
+        "end_sec": 103.95,
+        "role": "cta",
+        "scene_id": "cta"
+      }
+    ]
+  },
+  "structure": {
+    "hook_type": null,
+    "hook_text": "12月15日收盘复盘。一句话：缩量、分化，情绪退潮，指数没大跌，但赚钱效应明显变差。",
+    "first3s_chars": 18,
+    "has_number": true,
+    "has_question": false,
+    "cta_type": null
+  },
+  "voice": {
+    "engine": "srt+external wav, origin=0.680s",
+    "voice": "user-recording",
+    "rate": "",
+    "pitch": null,
+    "volume": null,
+    "chars_per_sec": 4.99
+  },
+  "visual": {
+    "style": null,
+    "style_version": "sv-38b45372",
+    "scenes": [
+      {
+        "scene_id": "conclusion",
+        "start_sec": 0.0,
+        "end_sec": 9.08,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "index",
+        "start_sec": 9.08,
+        "end_sec": 20.4,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "divergence",
+        "start_sec": 20.4,
+        "end_sec": 23.96,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "volume",
+        "start_sec": 23.96,
+        "end_sec": 33.68,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "sentiment",
+        "start_sec": 33.68,
+        "end_sec": 45.36,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "premium",
+        "start_sec": 45.36,
+        "end_sec": 53.96,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "robot",
+        "start_sec": 53.96,
+        "end_sec": 68.6,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "semi",
+        "start_sec": 68.6,
+        "end_sec": 83.04,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "levels",
+        "start_sec": 83.04,
+        "end_sec": 90.28,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "scenarios",
+        "start_sec": 90.28,
+        "end_sec": 99.08,
+        "asset_ids": [],
+        "camera_move": "static"
+      },
+      {
+        "scene_id": "cta",
+        "start_sec": 99.08,
+        "end_sec": 103.95,
+        "asset_ids": [],
+        "camera_move": "static"
+      }
+    ],
+    "cuts_per_min": 6.35,
+    "screen_text_density": "中",
+    "cover": {
+      "type": "9:16（cover_916.png）"
+    }
+  },
+  "audio": {
+    "bgm": "",
+    "bgm_volume": 0
+  },
+  "_schema_version": "3",
+  "_project_slug": "recap_1215",
+  "_project_dir": "D:/今日头条/projects/daily-recap/episodes/20261215_recap",
+  "_duration_source": "layout.json._total.video_duration_sec",
+  "_sentence_unit": "字幕块（≤16 字），时间取 subs.json 词级边界对齐结果",
+  "published_at": "2026-12-15 16:56:00",
+  "title_source": "douyin_actual",
+  "backfilled": true,
+  "labels_source": {
+    "hook_type": "none",
+    "cta_type": "none",
+    "topic": "none",
+    "title_style": "none",
+    "note": "写稿阶段未落 meta.json，事后不按规则推断；人工标注后改成 hindsight"
+  },
+  "douyin": {
+    "publish_time": "2026-12-15 16:56",
+    "genre": "1-3min视频",
+    "status": "公开",
+    "snapshot": "snapshot_20261216.csv"
+  }
+}

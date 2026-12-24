@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+  :root { --ground:#14161A;--ink:#F4F1EA;--accent:#FFB400;--muted:#8A8F98;--up:#E24B4A;--down:#3D9B7A;--line:rgba(244,241,234,0.14);--line-soft:rgba(244,241,234,0.08);--card:rgba(244,241,234,0.05);--font:"Source Han Sans SC","Noto Sans SC","思源黑体","Microsoft YaHei","PingFang SC",sans-serif }
+  :root{ --sub:var(--ink); }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--ground)}
+  #root{width:100%;height:100%;position:relative;font-family:var(--font);color:var(--ink)}
+  .clip{position:absolute}
+  .broll{top:340px;left:0;width:1080px;height:618px;overflow:hidden;border:2px solid var(--line);border-radius:8px}
+  .broll img{width:1080px;height:618px;object-fit:cover;display:block}
+  .bar{top:0;left:0;width:1080px;height:10px;background:var(--accent);opacity:.95}
+  .brand{top:150px;left:64px;font-size:30px;font-weight:700;color:var(--muted);letter-spacing:.12em}
+  .rule{position:absolute;top:1040px;left:470px;width:140px;height:3px;background:var(--accent);opacity:.95}
+  .sub{top:1150px;left:70px;width:940px;text-align:center;font-size:52px;font-weight:700;
+       line-height:1.45;color:var(--sub);text-shadow:0 4px 24px rgba(0,0,0,.6)}
+  .foot{bottom:180px;left:0;width:1080px;text-align:center;font-size:30px;color:var(--muted)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="68.37" data-width="1080" data-height="1920">
+  <div id="bar" class="bar" data-start="0" data-duration="68.37" style="position:absolute"></div>
+  <div id="brand" class="clip brand" data-start="0" data-duration="68.37" style="position:absolute">个人炒股日记 · 12/18 收盘</div>
+      <div id="broll1" class="clip broll" data-start="0.72" data-duration="1.75" data-track-index="1"><img src="assets/breadth_crop.png" alt="指数与涨跌家数" /></div>
+      <div id="broll2" class="clip broll" data-start="66.98" data-duration="1.39" data-track-index="1"><img src="assets/breadth_crop.png" alt="指数与涨跌家数" /></div>
+  <div id="rule" class="clip rule" data-start="0" data-duration="68.37" style="position:absolute"></div>
+      <div id="sub01" class="clip sub" data-start="0.72" data-duration="1.25" data-track-index="3">今天这盘，</div>
+      <div id="sub02" class="clip sub" data-start="1.97" data-duration="1.20" data-track-index="3">专治手痒。</div>
+      <div id="sub03" class="clip sub" data-start="3.30" data-duration="1.42" data-track-index="3">下班路上我刷了一眼，</div>
+      <div id="sub04" class="clip sub" data-start="4.96" data-duration="1.80" data-track-index="3">创业板高开1.3%，</div>
+      <div id="sub05" class="clip sub" data-start="7.14" data-duration="0.88" data-track-index="3">手就痒了。</div>
+      <div id="sub06" class="clip sub" data-start="8.51" data-duration="1.89" data-track-index="3">真的，手都放上去了。</div>
+      <div id="sub07" class="clip sub" data-start="11.13" data-duration="2.57" data-track-index="3">你们有没有这种时候——明明说好不动，</div>
+      <div id="sub08" class="clip sub" data-start="13.86" data-duration="2.34" data-track-index="3">一看高开就手贱？</div>
+      <div id="sub09" class="clip sub" data-start="16.32" data-duration="2.36" data-track-index="3">结果呢，收盘跌1.2%。</div>
+      <div id="sub10" class="clip sub" data-start="19.36" data-duration="1.31" data-track-index="3">行，我认。</div>
+      <div id="sub11" class="clip sub" data-start="21.63" data-duration="1.77" data-track-index="3">然后你猜今天涨得最好的是谁？</div>
+      <div id="sub12" class="clip sub" data-start="23.99" data-duration="2.30" data-track-index="3">旅游。昨天跌4个点，</div>
+      <div id="sub13" class="clip sub" data-start="26.44" data-duration="1.51" data-track-index="3">今天反包1.5%。</div>
+      <div id="sub14" class="clip sub" data-start="28.65" data-duration="2.30" data-track-index="3">这事吧……挺讽刺的。</div>
+      <div id="sub15" class="clip sub" data-start="32.02" data-duration="1.14" data-track-index="3">有人刷评论说，</div>
+      <div id="sub16" class="clip sub" data-start="33.35" data-duration="1.12" data-track-index="3">3600守住了，</div>
+      <div id="sub17" class="clip sub" data-start="34.77" data-duration="1.88" data-track-index="3">但多方的时间不多了。</div>
+      <div id="sub18" class="clip sub" data-start="37.19" data-duration="0.80" data-track-index="3">还有人说，</div>
+      <div id="sub19" class="clip sub" data-start="38.22" data-duration="2.73" data-track-index="3">银行股现在是哪个好出货先跌哪个，</div>
+      <div id="sub20" class="clip sub" data-start="41.16" data-duration="1.01" data-track-index="3">主力太坏了。</div>
+      <div id="sub21" class="clip sub" data-start="42.89" data-duration="2.70" data-track-index="3">你们说，是不是都觉得自己那套是对的？</div>
+      <div id="sub22" class="clip sub" data-start="47.03" data-duration="2.95" data-track-index="3">周末了，估计你们也在翻账户，</div>
+      <div id="sub23" class="clip sub" data-start="50.28" data-duration="1.45" data-track-index="3">算这周白干了多少。</div>
+      <div id="sub24" class="clip sub" data-start="52.40" data-duration="1.26" data-track-index="3">我反正已经不想看了。</div>
+      <div id="sub25" class="clip sub" data-start="54.52" data-duration="1.09" data-track-index="3">昨天那三个数，</div>
+      <div id="sub26" class="clip sub" data-start="55.84" data-duration="0.95" data-track-index="3">我就记着一个：</div>
+      <div id="sub27" class="clip sub" data-start="57.41" data-duration="2.00" data-track-index="3">跌停从25到22，</div>
+      <div id="sub28" class="clip sub" data-start="59.68" data-duration="1.95" data-track-index="3">少了。另外两个，</div>
+      <div id="sub29" class="clip sub" data-start="61.95" data-duration="0.82" data-track-index="3">你们自己看吧。</div>
+      <div id="sub30" class="clip sub" data-start="64.11" data-duration="1.33" data-track-index="3">我先把手机扔一边了。</div>
+      <div id="sub31" class="clip sub" data-start="65.94" data-duration="0.80" data-track-index="3">量没回来，</div>
+      <div id="sub32" class="clip sub" data-start="67.18" data-duration="0.79" data-track-index="3">下周一再说。</div>
+  <div id="foot" class="clip foot" data-start="0" data-duration="68.37" style="position:absolute">不构成投资建议</div>
+  <audio id="voice" src="assets/voice.wav" data-has-audio="true" data-start="0" data-duration="68.37" preload="auto"></audio>
+</div>
+<script>
+const tl=gsap.timeline({paused:true});
+      tl.fromTo("#sub01",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},0.72);
+      tl.fromTo("#sub02",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},1.97);
+      tl.fromTo("#sub03",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},3.30);
+      tl.fromTo("#sub04",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},4.96);
+      tl.fromTo("#sub05",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},7.14);
+      tl.fromTo("#sub06",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},8.51);
+      tl.fromTo("#sub07",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},11.13);
+      tl.fromTo("#sub08",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},13.86);
+      tl.fromTo("#sub09",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},16.32);
+      tl.fromTo("#sub10",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},19.36);
+      tl.fromTo("#sub11",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},21.63);
+      tl.fromTo("#sub12",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},23.99);
+      tl.fromTo("#sub13",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},26.44);
+      tl.fromTo("#sub14",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},28.65);
+      tl.fromTo("#sub15",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},32.02);
+      tl.fromTo("#sub16",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},33.35);
+      tl.fromTo("#sub17",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},34.77);
+      tl.fromTo("#sub18",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},37.19);
+      tl.fromTo("#sub19",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},38.22);
+      tl.fromTo("#sub20",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},41.16);
+      tl.fromTo("#sub21",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},42.89);
+      tl.fromTo("#sub22",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},47.03);
+      tl.fromTo("#sub23",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},50.28);
+      tl.fromTo("#sub24",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},52.40);
+      tl.fromTo("#sub25",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},54.52);
+      tl.fromTo("#sub26",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},55.84);
+      tl.fromTo("#sub27",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},57.41);
+      tl.fromTo("#sub28",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},59.68);
+      tl.fromTo("#sub29",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},61.95);
+      tl.fromTo("#sub30",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},64.11);
+      tl.fromTo("#sub31",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},65.94);
+      tl.fromTo("#sub32",{opacity:0,y:18},{opacity:1,y:0,duration:0.18,ease:"power2.out"},67.18);
+window.__timelines["main"]=tl;
+tl.seek(0);
+</script>
+</body>
+</html>

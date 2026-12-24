@@ -1,0 +1,68 @@
+[
+ {
+  "sid": "hook",
+  "start": 1,
+  "end": 4,
+  "role": "hook"
+ },
+ {
+  "sid": "solstice",
+  "start": 5,
+  "end": 7,
+  "role": "body"
+ },
+ {
+  "sid": "answer",
+  "start": 8,
+  "end": 13,
+  "role": "body"
+ },
+ {
+  "sid": "indices",
+  "start": 14,
+  "end": 17,
+  "role": "body"
+ },
+ {
+  "sid": "breadth",
+  "start": 18,
+  "end": 19,
+  "role": "body"
+ },
+ {
+  "sid": "relay",
+  "start": 20,
+  "end": 22,
+  "role": "body"
+ },
+ {
+  "sid": "position",
+  "start": 23,
+  "end": 27,
+  "role": "body"
+ },
+ {
+  "sid": "retreat",
+  "start": 28,
+  "end": 29,
+  "role": "body"
+ },
+ {
+  "sid": "volume",
+  "start": 30,
+  "end": 33,
+  "role": "body"
+ },
+ {
+  "sid": "comfort",
+  "start": 34,
+  "end": 38,
+  "role": "body"
+ },
+ {
+  "sid": "cta",
+  "start": 39,
+  "end": 42,
+  "role": "cta"
+ }
+]

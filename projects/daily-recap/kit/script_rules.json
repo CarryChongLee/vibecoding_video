@@ -1,0 +1,33 @@
+{
+  "schema": "daily-recap.script-rules/1",
+  "projectId": "daily-recap",
+  "dedupWindow": 7,
+  "dedupSimilarityLimit": 0.45,
+  "maxMemeCount": 2,
+  "maxSentenceChars": 16,
+  "paddedOpeners": ["大家好", "今天我们先", "话不多说", "首先我们来看", "各位投资者"],
+  "lifeDetailWords": ["下班", "周末", "账户", "手机", "路上", "工资", "吃饭", "熬夜", "躺平", "手痒"],
+  "emotionLabels": ["贪婪", "恐慌", "吐槽", "绝望", "焦虑", "自嘲"],
+  "breathCategories": ["吸气", "叹气", "停顿", "放空", "轻笑", "随口"],
+  "breathCoverageZones": ["开头", "中段", "结尾"],
+  "memeWhitelist": ["专治手痒", "手都放上去了", "你们自己看吧", "戒掉随手单", "说一半", "认事实", "我先把手机扔一边"],
+  "stockNameBlacklist": [
+    "平安银行", "贵州茅台", "宁德时代", "比亚迪", "中国平安", "招商银行", "五粮液",
+    "科大讯飞", "中际旭创", "寒武纪", "隆基绿能", "隆基股份", "兴业银行", "工商银行",
+    "建设银行", "农业银行", "中国银行", "美的集团", "格力电器", "三花智控", "拓普集团",
+    "生益科技", "北方华创", "海光信息", "摩尔线程", "沐曦", "伊利股份", "巨轮智能",
+    "浙大网新", "中恒电气", "兆威机电", "上海贝岭", "云南锗业", "东材科技", "吉华集团",
+    "华正新材", "东山精密", "工业富联", "中国国航", "中国人寿", "长鑫科技", "中航光电"
+  ],
+  "rules": [
+    {"id": "R1", "name": "第一句抛论点", "criterion": "首句含 frontmatter.thesis，且 paddedOpeners 命中 0"},
+    {"id": "R2", "name": "回执上期", "criterion": "receipt_of 长度>=1 且 ID 存在于 ledger open 列表；正文含兑现/认事实句"},
+    {"id": "R3", "name": "引真实原话", "criterion": "至少 1 句与 sentiment.top_quotes 逐字一致（忽略标点空白），且 quote_source 非空"},
+    {"id": "R4", "name": "埋下期钩子", "criterion": "new_hooks 长度>=1 且末 3 句内出现对应钩子句"},
+    {"id": "R5", "name": "气口标注", "criterion": "气口标签>=3 处，覆盖开头/中段/结尾，且类别>=2"},
+    {"id": "R6", "name": "情绪价值", "criterion": "命中 emotionLabels>=1 且 lifeDetailWords>=1"},
+    {"id": "R7", "name": "玩梗不硬塞", "criterion": "梗取自 memeWhitelist 或历史，全篇<=2 处且不与近 7 期梗重复"},
+    {"id": "R8", "name": "不点标的/代码", "criterion": "\\b\\d{6}\\b 命中 0；stockNameBlacklist 命中 0；行业/板块名允许"},
+    {"id": "R9", "name": "近 7 期不重复", "criterion": "viewpoints/hooks/memes 与近 7 期 Jaccard 与归一化文本相似度均 < 0.45"}
+  ]
+}

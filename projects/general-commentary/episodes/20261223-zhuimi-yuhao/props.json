@@ -1,0 +1,2224 @@
+{
+  "template": "commentary",
+  "theme": "paper",
+  "brand": "商业观察",
+  "date": "20261223-zhuimi-yuhao",
+  "projectId": "general-commentary",
+  "slug": "20261223-zhuimi-yuhao",
+  "alignStatus": "aligned",
+  "audioSrc": "general-commentary/20261223-zhuimi-yuhao/assets/voice.wav",
+  "durationInFrames": 10855,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "captions": [
+    {
+      "text": "追觅俞浩停更一百三十九天",
+      "startMs": 240,
+      "endMs": 3100,
+      "fromFrame": 7,
+      "toFrame": 93
+    },
+    {
+      "text": "开口先谢东哥",
+      "startMs": 3240,
+      "endMs": 4900,
+      "fromFrame": 97,
+      "toFrame": 147
+    },
+    {
+      "text": "十二月二十二日晚上",
+      "startMs": 5320,
+      "endMs": 6980,
+      "fromFrame": 160,
+      "toFrame": 209
+    },
+    {
+      "text": "他发了一条朋友圈",
+      "startMs": 7000,
+      "endMs": 8540,
+      "fromFrame": 210,
+      "toFrame": 256
+    },
+    {
+      "text": "感谢的只有东哥和京东",
+      "startMs": 8720,
+      "endMs": 10980,
+      "fromFrame": 262,
+      "toFrame": 329
+    },
+    {
+      "text": "同一天下午",
+      "startMs": 11360,
+      "endMs": 12580,
+      "fromFrame": 341,
+      "toFrame": 377
+    },
+    {
+      "text": "京东已经先出招",
+      "startMs": 12600,
+      "endMs": 14180,
+      "fromFrame": 378,
+      "toFrame": 425
+    },
+    {
+      "text": "决定向追觅注资",
+      "startMs": 14520,
+      "endMs": 16100,
+      "fromFrame": 436,
+      "toFrame": 483
+    },
+    {
+      "text": "帮它恢复经营连续性",
+      "startMs": 16120,
+      "endMs": 18100,
+      "fromFrame": 484,
+      "toFrame": 543
+    },
+    {
+      "text": "一个在社交平台沉默了四个多月的人",
+      "startMs": 18440,
+      "endMs": 21360,
+      "fromFrame": 553,
+      "toFrame": 641
+    },
+    {
+      "text": "和一家写着纾困的平台",
+      "startMs": 21360,
+      "endMs": 23460,
+      "fromFrame": 641,
+      "toFrame": 704
+    },
+    {
+      "text": "撞在同一天",
+      "startMs": 23560,
+      "endMs": 24860,
+      "fromFrame": 707,
+      "toFrame": 746
+    },
+    {
+      "text": "把时间倒回今年",
+      "startMs": 25000,
+      "endMs": 26240,
+      "fromFrame": 750,
+      "toFrame": 787
+    },
+    {
+      "text": "二月四日年会上",
+      "startMs": 26240,
+      "endMs": 28360,
+      "fromFrame": 787,
+      "toFrame": 851
+    },
+    {
+      "text": "俞浩报的家底是二零二五年营收超四百亿元",
+      "startMs": 28360,
+      "endMs": 32700,
+      "fromFrame": 851,
+      "toFrame": 981
+    },
+    {
+      "text": "净利三十亿元",
+      "startMs": 32760,
+      "endMs": 34140,
+      "fromFrame": 983,
+      "toFrame": 1024
+    },
+    {
+      "text": "他还当众许愿二零二六年营收做到千亿",
+      "startMs": 34440,
+      "endMs": 38360,
+      "fromFrame": 1033,
+      "toFrame": 1151
+    },
+    {
+      "text": "二零二八年冲破万亿",
+      "startMs": 38360,
+      "endMs": 40500,
+      "fromFrame": 1151,
+      "toFrame": 1215
+    },
+    {
+      "text": "是那句人类历史上第一个百万亿美元的公司生态",
+      "startMs": 42280,
+      "endMs": 46580,
+      "fromFrame": 1268,
+      "toFrame": 1397
+    },
+    {
+      "text": "三月的展会上",
+      "startMs": 47000,
+      "endMs": 48340,
+      "fromFrame": 1410,
+      "toFrame": 1450
+    },
+    {
+      "text": "追觅包下整馆",
+      "startMs": 48360,
+      "endMs": 49780,
+      "fromFrame": 1451,
+      "toFrame": 1493
+    },
+    {
+      "text": "宣布规划发射两百万颗算力卫星",
+      "startMs": 49880,
+      "endMs": 52700,
+      "fromFrame": 1496,
+      "toFrame": 1581
+    },
+    {
+      "text": "到五月据财经杂志报道",
+      "startMs": 53040,
+      "endMs": 55500,
+      "fromFrame": 1591,
+      "toFrame": 1665
+    },
+    {
+      "text": "业务摊子铺到了两百多个业务单元",
+      "startMs": 55600,
+      "endMs": 58260,
+      "fromFrame": 1668,
+      "toFrame": 1748
+    },
+    {
+      "text": "手机汽车芯片商业航天",
+      "startMs": 58440,
+      "endMs": 61600,
+      "fromFrame": 1753,
+      "toFrame": 1848
+    },
+    {
+      "text": "甚至奶茶店都在这张名单上",
+      "startMs": 61600,
+      "endMs": 64140,
+      "fromFrame": 1848,
+      "toFrame": 1924
+    },
+    {
+      "text": "转折点在年中",
+      "startMs": 64240,
+      "endMs": 65780,
+      "fromFrame": 1927,
+      "toFrame": 1973
+    },
+    {
+      "text": "六月五日",
+      "startMs": 66200,
+      "endMs": 67240,
+      "fromFrame": 1986,
+      "toFrame": 2017
+    },
+    {
+      "text": "俞浩的微博因违规被禁言",
+      "startMs": 67240,
+      "endMs": 69780,
+      "fromFrame": 2017,
+      "toFrame": 2093
+    },
+    {
+      "text": "六月十八日",
+      "startMs": 70240,
+      "endMs": 71420,
+      "fromFrame": 2107,
+      "toFrame": 2143
+    },
+    {
+      "text": "追觅宣布战略调整",
+      "startMs": 71480,
+      "endMs": 73380,
+      "fromFrame": 2144,
+      "toFrame": 2201
+    },
+    {
+      "text": "两百多个业务单元精简成四大板块",
+      "startMs": 73600,
+      "endMs": 76740,
+      "fromFrame": 2208,
+      "toFrame": 2302
+    },
+    {
+      "text": "八月五日",
+      "startMs": 77240,
+      "endMs": 78340,
+      "fromFrame": 2317,
+      "toFrame": 2350
+    },
+    {
+      "text": "他在小红书发出全平台最后一条公开内容",
+      "startMs": 78360,
+      "endMs": 82100,
+      "fromFrame": 2351,
+      "toFrame": 2463
+    },
+    {
+      "text": "此后个人账号沉默",
+      "startMs": 82280,
+      "endMs": 84380,
+      "fromFrame": 2468,
+      "toFrame": 2531
+    },
+    {
+      "text": "八月二十五日",
+      "startMs": 84840,
+      "endMs": 86180,
+      "fromFrame": 2545,
+      "toFrame": 2585
+    },
+    {
+      "text": "官方微博发出关于公司战略聚焦及业务发展的说明",
+      "startMs": 86240,
+      "endMs": 90740,
+      "fromFrame": 2587,
+      "toFrame": 2722
+    },
+    {
+      "text": "十二月一日",
+      "startMs": 91200,
+      "endMs": 92300,
+      "fromFrame": 2736,
+      "toFrame": 2769
+    },
+    {
+      "text": "针对停摆传闻",
+      "startMs": 92360,
+      "endMs": 93880,
+      "fromFrame": 2771,
+      "toFrame": 2816
+    },
+    {
+      "text": "追觅回应不实",
+      "startMs": 93880,
+      "endMs": 95860,
+      "fromFrame": 2816,
+      "toFrame": 2876
+    },
+    {
+      "text": "十二月十九日",
+      "startMs": 96280,
+      "endMs": 97440,
+      "fromFrame": 2888,
+      "toFrame": 2923
+    },
+    {
+      "text": "又确认退出明年的CES展会",
+      "startMs": 97440,
+      "endMs": 100300,
+      "fromFrame": 2923,
+      "toFrame": 3009
+    },
+    {
+      "text": "三天之后",
+      "startMs": 100720,
+      "endMs": 101820,
+      "fromFrame": 3022,
+      "toFrame": 3055
+    },
+    {
+      "text": "十二月二十二日",
+      "startMs": 101880,
+      "endMs": 103300,
+      "fromFrame": 3056,
+      "toFrame": 3099
+    },
+    {
+      "text": "那条朋友圈致谢出现了",
+      "startMs": 103320,
+      "endMs": 105900,
+      "fromFrame": 3100,
+      "toFrame": 3177
+    },
+    {
+      "text": "这条朋友圈的爆点",
+      "startMs": 105920,
+      "endMs": 107400,
+      "fromFrame": 3178,
+      "toFrame": 3222
+    },
+    {
+      "text": "不在感谢",
+      "startMs": 107400,
+      "endMs": 108620,
+      "fromFrame": 3222,
+      "toFrame": 3259
+    },
+    {
+      "text": "在紧跟着的四个字深刻反思",
+      "startMs": 108760,
+      "endMs": 112060,
+      "fromFrame": 3263,
+      "toFrame": 3362
+    },
+    {
+      "text": "原话是过去一段时间",
+      "startMs": 112440,
+      "endMs": 114920,
+      "fromFrame": 3373,
+      "toFrame": 3448
+    },
+    {
+      "text": "我对自己的经营决策和管理方式进行了深刻反思",
+      "startMs": 114920,
+      "endMs": 119380,
+      "fromFrame": 3448,
+      "toFrame": 3581
+    },
+    {
+      "text": "从这句话看",
+      "startMs": 119800,
+      "endMs": 121020,
+      "fromFrame": 3594,
+      "toFrame": 3631
+    },
+    {
+      "text": "俞浩把追觅这一年",
+      "startMs": 121200,
+      "endMs": 122640,
+      "fromFrame": 3636,
+      "toFrame": 3679
+    },
+    {
+      "text": "的问题明确归到了经营决策和管理方式上",
+      "startMs": 122640,
+      "endMs": 126420,
+      "fromFrame": 3679,
+      "toFrame": 3793
+    },
+    {
+      "text": "他给出的下一步是坚定聚焦主业",
+      "startMs": 126720,
+      "endMs": 130020,
+      "fromFrame": 3802,
+      "toFrame": 3901
+    },
+    {
+      "text": "完善公司治理",
+      "startMs": 130040,
+      "endMs": 131500,
+      "fromFrame": 3901,
+      "toFrame": 3945
+    },
+    {
+      "text": "踏踏实实做好技术产品和经营",
+      "startMs": 131560,
+      "endMs": 134860,
+      "fromFrame": 3947,
+      "toFrame": 4046
+    },
+    {
+      "text": "最后落点是那句当前最重要的事情是恢复生产",
+      "startMs": 135240,
+      "endMs": 139800,
+      "fromFrame": 4057,
+      "toFrame": 4194
+    },
+    {
+      "text": "稳住团队",
+      "startMs": 139800,
+      "endMs": 140900,
+      "fromFrame": 4194,
+      "toFrame": 4227
+    },
+    {
+      "text": "逐步解决历史问题",
+      "startMs": 141000,
+      "endMs": 142780,
+      "fromFrame": 4230,
+      "toFrame": 4283
+    },
+    {
+      "text": "京东的声明同样没给他留面子",
+      "startMs": 142920,
+      "endMs": 145660,
+      "fromFrame": 4288,
+      "toFrame": 4370
+    },
+    {
+      "text": "这些年追觅确有失误",
+      "startMs": 146000,
+      "endMs": 148460,
+      "fromFrame": 4380,
+      "toFrame": 4454
+    },
+    {
+      "text": "也付出了沉重的代价",
+      "startMs": 148480,
+      "endMs": 150380,
+      "fromFrame": 4454,
+      "toFrame": 4511
+    },
+    {
+      "text": "可同一份声明转头又补了一句",
+      "startMs": 151040,
+      "endMs": 154140,
+      "fromFrame": 4531,
+      "toFrame": 4624
+    },
+    {
+      "text": "它是为数不多跑通出海之路的中国品牌之一",
+      "startMs": 154440,
+      "endMs": 158420,
+      "fromFrame": 4633,
+      "toFrame": 4753
+    },
+    {
+      "text": "声明还援引第三方数据说",
+      "startMs": 159000,
+      "endMs": 161420,
+      "fromFrame": 4770,
+      "toFrame": 4843
+    },
+    {
+      "text": "追觅海外营收占比近八成",
+      "startMs": 161520,
+      "endMs": 164180,
+      "fromFrame": 4846,
+      "toFrame": 4925
+    },
+    {
+      "text": "覆盖一百二十多个国家",
+      "startMs": 164280,
+      "endMs": 166260,
+      "fromFrame": 4928,
+      "toFrame": 4988
+    },
+    {
+      "text": "一手承认确有失误",
+      "startMs": 166880,
+      "endMs": 168720,
+      "fromFrame": 5006,
+      "toFrame": 5062
+    },
+    {
+      "text": "一手认它的产品和海外盘子",
+      "startMs": 168720,
+      "endMs": 171460,
+      "fromFrame": 5062,
+      "toFrame": 5144
+    },
+    {
+      "text": "这就是京东的态度",
+      "startMs": 171600,
+      "endMs": 173300,
+      "fromFrame": 5148,
+      "toFrame": 5199
+    },
+    {
+      "text": "所以今年最狠的对照是",
+      "startMs": 173760,
+      "endMs": 176020,
+      "fromFrame": 5213,
+      "toFrame": 5281
+    },
+    {
+      "text": "年初还在讲万亿和百万亿美元生态",
+      "startMs": 176200,
+      "endMs": 179580,
+      "fromFrame": 5286,
+      "toFrame": 5387
+    },
+    {
+      "text": "年末讲的是聚焦主业",
+      "startMs": 179720,
+      "endMs": 181880,
+      "fromFrame": 5392,
+      "toFrame": 5456
+    },
+    {
+      "text": "逐步解决历史问题",
+      "startMs": 181880,
+      "endMs": 183820,
+      "fromFrame": 5456,
+      "toFrame": 5515
+    },
+    {
+      "text": "电商平台伸手拉实体企业",
+      "startMs": 183880,
+      "endMs": 186500,
+      "fromFrame": 5516,
+      "toFrame": 5595
+    },
+    {
+      "text": "以前有过吗",
+      "startMs": 186520,
+      "endMs": 187740,
+      "fromFrame": 5596,
+      "toFrame": 5632
+    },
+    {
+      "text": "有过但味道不太一样",
+      "startMs": 188240,
+      "endMs": 190500,
+      "fromFrame": 5647,
+      "toFrame": 5715
+    },
+    {
+      "text": "二零一五年",
+      "startMs": 190880,
+      "endMs": 192040,
+      "fromFrame": 5726,
+      "toFrame": 5761
+    },
+    {
+      "text": "京东拿出四十三点一亿元入股永辉超市",
+      "startMs": 192040,
+      "endMs": 195660,
+      "fromFrame": 5761,
+      "toFrame": 5870
+    },
+    {
+      "text": "同一年阿里二百八十三亿元入股苏宁",
+      "startMs": 195840,
+      "endMs": 199380,
+      "fromFrame": 5875,
+      "toFrame": 5981
+    },
+    {
+      "text": "在我看来",
+      "startMs": 199920,
+      "endMs": 200840,
+      "fromFrame": 5998,
+      "toFrame": 6025
+    },
+    {
+      "text": "这两笔更像战略联姻",
+      "startMs": 200840,
+      "endMs": 202960,
+      "fromFrame": 6025,
+      "toFrame": 6089
+    },
+    {
+      "text": "不像救火",
+      "startMs": 202960,
+      "endMs": 204100,
+      "fromFrame": 6089,
+      "toFrame": 6123
+    },
+    {
+      "text": "二零二零年",
+      "startMs": 204560,
+      "endMs": 205740,
+      "fromFrame": 6137,
+      "toFrame": 6172
+    },
+    {
+      "text": "京东和拼多多先后认购国美零售可转债合计三亿美元",
+      "startMs": 205840,
+      "endMs": 210940,
+      "fromFrame": 6175,
+      "toFrame": 6328
+    },
+    {
+      "text": "但据当时媒体记述",
+      "startMs": 211280,
+      "endMs": 212960,
+      "fromFrame": 6338,
+      "toFrame": 6389
+    },
+    {
+      "text": "到二零二二年国美陷入资金链危机时",
+      "startMs": 212960,
+      "endMs": 216180,
+      "fromFrame": 6389,
+      "toFrame": 6485
+    },
+    {
+      "text": "这两家平台没有再出手",
+      "startMs": 216200,
+      "endMs": 218380,
+      "fromFrame": 6486,
+      "toFrame": 6551
+    },
+    {
+      "text": "二零二一年苏宁遇困",
+      "startMs": 218840,
+      "endMs": 220900,
+      "fromFrame": 6565,
+      "toFrame": 6627
+    },
+    {
+      "text": "是阿里联合江苏国资",
+      "startMs": 221000,
+      "endMs": 222920,
+      "fromFrame": 6630,
+      "toFrame": 6688
+    },
+    {
+      "text": "以及海尔、美的、小米等",
+      "startMs": 222920,
+      "endMs": 225480,
+      "fromFrame": 6688,
+      "toFrame": 6764
+    },
+    {
+      "text": "通过联合基金以八十八亿元入股",
+      "startMs": 225480,
+      "endMs": 228300,
+      "fromFrame": 6764,
+      "toFrame": 6849
+    },
+    {
+      "text": "多方一起扛",
+      "startMs": 228320,
+      "endMs": 230560,
+      "fromFrame": 6850,
+      "toFrame": 6917
+    },
+    {
+      "text": "疫情那几年平台对中小企业的帮扶",
+      "startMs": 230560,
+      "endMs": 233580,
+      "fromFrame": 6917,
+      "toFrame": 7007
+    },
+    {
+      "text": "更多是账期金融和资源上的扶持",
+      "startMs": 233600,
+      "endMs": 237180,
+      "fromFrame": 7008,
+      "toFrame": 7115
+    },
+    {
+      "text": "不是直接注资单家企业",
+      "startMs": 237240,
+      "endMs": 239380,
+      "fromFrame": 7117,
+      "toFrame": 7181
+    },
+    {
+      "text": "跟这些先例放在一起看",
+      "startMs": 239680,
+      "endMs": 241540,
+      "fromFrame": 7190,
+      "toFrame": 7246
+    },
+    {
+      "text": "这次京东把纾困写进声明",
+      "startMs": 241680,
+      "endMs": 243840,
+      "fromFrame": 7250,
+      "toFrame": 7315
+    },
+    {
+      "text": "标题还点明了员工供应商和地方国资",
+      "startMs": 243840,
+      "endMs": 247900,
+      "fromFrame": 7315,
+      "toFrame": 7437
+    },
+    {
+      "text": "确实少见",
+      "startMs": 247960,
+      "endMs": 249100,
+      "fromFrame": 7439,
+      "toFrame": 7473
+    },
+    {
+      "text": "这次看起来也不是入股渠道",
+      "startMs": 249560,
+      "endMs": 251940,
+      "fromFrame": 7487,
+      "toFrame": 7558
+    },
+    {
+      "text": "而是直接注资支持企业恢复经营",
+      "startMs": 251960,
+      "endMs": 254980,
+      "fromFrame": 7559,
+      "toFrame": 7649
+    },
+    {
+      "text": "难怪大家会猜",
+      "startMs": 255280,
+      "endMs": 256780,
+      "fromFrame": 7658,
+      "toFrame": 7703
+    },
+    {
+      "text": "这到底是情义还是算账",
+      "startMs": 256880,
+      "endMs": 259260,
+      "fromFrame": 7706,
+      "toFrame": 7778
+    },
+    {
+      "text": "一个值得注意的背景是",
+      "startMs": 259560,
+      "endMs": 261420,
+      "fromFrame": 7787,
+      "toFrame": 7843
+    },
+    {
+      "text": "京东今年十一月刚控股欧洲一家消费电子零售集团",
+      "startMs": 261600,
+      "endMs": 265980,
+      "fromFrame": 7848,
+      "toFrame": 7979
+    },
+    {
+      "text": "旗下有一千多家门店",
+      "startMs": 266160,
+      "endMs": 268060,
+      "fromFrame": 7985,
+      "toFrame": 8042
+    },
+    {
+      "text": "京东在声明里自己解释",
+      "startMs": 268640,
+      "endMs": 270620,
+      "fromFrame": 8059,
+      "toFrame": 8119
+    },
+    {
+      "text": "这与其全球化布局高度契合",
+      "startMs": 270760,
+      "endMs": 273380,
+      "fromFrame": 8123,
+      "toFrame": 8201
+    },
+    {
+      "text": "会用海外仓跨境履约和供应链能力去帮",
+      "startMs": 273400,
+      "endMs": 277140,
+      "fromFrame": 8202,
+      "toFrame": 8314
+    },
+    {
+      "text": "每日经济新闻的评论也说得直接",
+      "startMs": 277520,
+      "endMs": 280180,
+      "fromFrame": 8326,
+      "toFrame": 8405
+    },
+    {
+      "text": "情分与利益并不矛盾",
+      "startMs": 280400,
+      "endMs": 282860,
+      "fromFrame": 8412,
+      "toFrame": 8486
+    },
+    {
+      "text": "夸一句京东不过分",
+      "startMs": 282960,
+      "endMs": 284860,
+      "fromFrame": 8489,
+      "toFrame": 8546
+    },
+    {
+      "text": "在墙倒众人推的时候",
+      "startMs": 285240,
+      "endMs": 286720,
+      "fromFrame": 8557,
+      "toFrame": 8602
+    },
+    {
+      "text": "肯伸手说一句雪中送炭",
+      "startMs": 286720,
+      "endMs": 289320,
+      "fromFrame": 8602,
+      "toFrame": 8680
+    },
+    {
+      "text": "往往需要更大的勇气",
+      "startMs": 289320,
+      "endMs": 291220,
+      "fromFrame": 8680,
+      "toFrame": 8737
+    },
+    {
+      "text": "这话立得住",
+      "startMs": 291280,
+      "endMs": 292540,
+      "fromFrame": 8738,
+      "toFrame": 8776
+    },
+    {
+      "text": "声明里那句愿意以一捧微火",
+      "startMs": 293000,
+      "endMs": 295960,
+      "fromFrame": 8790,
+      "toFrame": 8879
+    },
+    {
+      "text": "尽力帮追觅走过这个冬天",
+      "startMs": 295960,
+      "endMs": 298260,
+      "fromFrame": 8879,
+      "toFrame": 8948
+    },
+    {
+      "text": "写得有温度",
+      "startMs": 298360,
+      "endMs": 299540,
+      "fromFrame": 8951,
+      "toFrame": 8986
+    },
+    {
+      "text": "但字也用得很稳",
+      "startMs": 299640,
+      "endMs": 301580,
+      "fromFrame": 8989,
+      "toFrame": 9047
+    },
+    {
+      "text": "是尽力",
+      "startMs": 301920,
+      "endMs": 303020,
+      "fromFrame": 9058,
+      "toFrame": 9091
+    },
+    {
+      "text": "夸完东哥",
+      "startMs": 303560,
+      "endMs": 304520,
+      "fromFrame": 9107,
+      "toFrame": 9136
+    },
+    {
+      "text": "该给俞浩打个问号了",
+      "startMs": 304520,
+      "endMs": 306460,
+      "fromFrame": 9136,
+      "toFrame": 9194
+    },
+    {
+      "text": "第一问说的是聚焦主业",
+      "startMs": 307240,
+      "endMs": 310620,
+      "fromFrame": 9217,
+      "toFrame": 9319
+    },
+    {
+      "text": "那今年铺出去的那些探索业务边界怎么收",
+      "startMs": 310920,
+      "endMs": 315200,
+      "fromFrame": 9328,
+      "toFrame": 9456
+    },
+    {
+      "text": "收多快",
+      "startMs": 315200,
+      "endMs": 316140,
+      "fromFrame": 9456,
+      "toFrame": 9484
+    },
+    {
+      "text": "第二问",
+      "startMs": 317040,
+      "endMs": 317900,
+      "fromFrame": 9511,
+      "toFrame": 9537
+    },
+    {
+      "text": "历史问题",
+      "startMs": 318480,
+      "endMs": 319440,
+      "fromFrame": 9554,
+      "toFrame": 9583
+    },
+    {
+      "text": "只说了逐步解决",
+      "startMs": 319440,
+      "endMs": 321100,
+      "fromFrame": 9583,
+      "toFrame": 9633
+    },
+    {
+      "text": "没有给时间表",
+      "startMs": 321120,
+      "endMs": 322580,
+      "fromFrame": 9634,
+      "toFrame": 9677
+    },
+    {
+      "text": "员工供应商还有已经买了产品的用户",
+      "startMs": 322920,
+      "endMs": 326820,
+      "fromFrame": 9688,
+      "toFrame": 9805
+    },
+    {
+      "text": "分别要等多久",
+      "startMs": 326920,
+      "endMs": 328540,
+      "fromFrame": 9808,
+      "toFrame": 9856
+    },
+    {
+      "text": "第三问",
+      "startMs": 329240,
+      "endMs": 330220,
+      "fromFrame": 9877,
+      "toFrame": 9907
+    },
+    {
+      "text": "完善公司治理",
+      "startMs": 330840,
+      "endMs": 332160,
+      "fromFrame": 9925,
+      "toFrame": 9965
+    },
+    {
+      "text": "具体改什么",
+      "startMs": 332160,
+      "endMs": 333540,
+      "fromFrame": 9965,
+      "toFrame": 10006
+    },
+    {
+      "text": "谁对扩张决策说不",
+      "startMs": 333920,
+      "endMs": 336020,
+      "fromFrame": 10018,
+      "toFrame": 10081
+    },
+    {
+      "text": "这三个问号现在都没有答案",
+      "startMs": 336920,
+      "endMs": 339780,
+      "fromFrame": 10108,
+      "toFrame": 10193
+    },
+    {
+      "text": "因为注资的具体金额持股比例和治理安排",
+      "startMs": 340080,
+      "endMs": 344340,
+      "fromFrame": 10202,
+      "toFrame": 10330
+    },
+    {
+      "text": "双方都还没有披露",
+      "startMs": 344440,
+      "endMs": 346420,
+      "fromFrame": 10333,
+      "toFrame": 10393
+    },
+    {
+      "text": "钱可以从外部借来",
+      "startMs": 347280,
+      "endMs": 349500,
+      "fromFrame": 10418,
+      "toFrame": 10485
+    },
+    {
+      "text": "方向得自己定",
+      "startMs": 349680,
+      "endMs": 351700,
+      "fromFrame": 10490,
+      "toFrame": 10551
+    },
+    {
+      "text": "下一条朋友圈写什么并不重要",
+      "startMs": 352680,
+      "endMs": 355740,
+      "fromFrame": 10580,
+      "toFrame": 10672
+    },
+    {
+      "text": "重要的是恢复生产",
+      "startMs": 356080,
+      "endMs": 358340,
+      "fromFrame": 10682,
+      "toFrame": 10750
+    },
+    {
+      "text": "稳住团队的进度",
+      "startMs": 358400,
+      "endMs": 360140,
+      "fromFrame": 10752,
+      "toFrame": 10804
+    },
+    {
+      "text": "能不能一条条对上",
+      "startMs": 360280,
+      "endMs": 361986,
+      "fromFrame": 10808,
+      "toFrame": 10855
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s001",
+      "type": "explainer.photoCard",
+      "fromFrame": 0,
+      "toFrame": 160,
+      "startMs": 0,
+      "endMs": 5333,
+      "headline": "停更 139 天 · 开口先谢东哥",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_head.png",
+        "kicker": "澎湃新闻报道",
+        "title": "停更 139 天后的朋友圈",
+        "caption": "12 月 22 日致谢东哥与京东；139 天为日历天数差",
+        "credit": "页面截图：澎湃新闻",
+        "chips": []
+      }
+    },
+    {
+      "id": "s002",
+      "type": "explainer.photoCard",
+      "fromFrame": 160,
+      "toFrame": 341,
+      "startMs": 5333,
+      "endMs": 11367,
+      "headline": "12 月 22 日晚 · 朋友圈致谢",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "感谢的只有东哥和京东",
+        "caption": "朋友圈致谢原文",
+        "credit": "页面截图：澎湃新闻",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 10,
+            "w": 84,
+            "h": 14
+          }
+        ],
+        "quote": "感谢东哥和京东在追觅最困难的时候给予的信任和支持",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s003",
+      "type": "explainer.photoCard",
+      "fromFrame": 341,
+      "toFrame": 553,
+      "startMs": 11367,
+      "endMs": 18433,
+      "headline": "京东决定注资 · 恢复经营连续性",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_head.png",
+        "kicker": "京东声明原文",
+        "title": "京东同日先出招",
+        "caption": "决定向追觅注资，帮它恢复经营连续性",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 38,
+            "w": 84,
+            "h": 18
+          }
+        ],
+        "quote": "帮助这家企业尽可能走出眼下的困境，恢复经营的连续性",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s004",
+      "type": "explainer.photoCard",
+      "fromFrame": 553,
+      "toFrame": 750,
+      "startMs": 18433,
+      "endMs": 25000,
+      "headline": "停更四个多月 vs 纾困声明",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_header.png",
+        "kicker": "中新经纬报道",
+        "title": "两条时间线撞在同一天",
+        "caption": "社交平台沉默四个多月 · 京东声明标题写着纾困",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s005",
+      "type": "explainer.nodeDiagram",
+      "fromFrame": 750,
+      "toFrame": 1033,
+      "startMs": 25000,
+      "endMs": 34433,
+      "headline": "2025 营收超 400 亿 · 净利 30 亿",
+      "explainer": {
+        "kind": "nodeDiagram",
+        "kicker": "2 月 4 日 · 年会",
+        "title": "年会报的家底",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "400 亿",
+            "sub": "2025 营收超",
+            "col": 0,
+            "row": 0,
+            "tone": "accent"
+          },
+          {
+            "id": "n2",
+            "label": "30 亿",
+            "sub": "2025 净利",
+            "col": 1,
+            "row": 0
+          }
+        ],
+        "edges": [],
+        "note": "公司年会口径，未经审计"
+      }
+    },
+    {
+      "id": "s006",
+      "type": "explainer.timeline",
+      "fromFrame": 1033,
+      "toFrame": 1268,
+      "startMs": 34433,
+      "endMs": 42267,
+      "headline": "2026 千亿 / 2028 破万亿",
+      "explainer": {
+        "kind": "timeline",
+        "title": "年会上的许愿",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会报家底"
+          },
+          {
+            "year": "2.04",
+            "label": "许愿千亿·万亿",
+            "focus": true
+          }
+        ],
+        "note": "公司年会许愿口径，非已实现数字"
+      }
+    },
+    {
+      "id": "s007",
+      "type": "explainer.scaleLadder",
+      "fromFrame": 1268,
+      "toFrame": 1410,
+      "startMs": 42267,
+      "endMs": 47000,
+      "headline": "「百万亿美元的公司生态」",
+      "explainer": {
+        "kind": "scaleLadder",
+        "kicker": "2 月 4 日 · 年会",
+        "title": "许愿的台阶",
+        "axisLabel": "营收 · 人民币",
+        "breakLabel": "换口径 · 美元 / 公司生态",
+        "quote": "人类历史上第一个",
+        "rungs": [
+          {
+            "value": "400 亿",
+            "label": "2025 营收",
+            "weight": 0.04
+          },
+          {
+            "value": "千亿",
+            "label": "2026 许愿",
+            "gap": "2.5×",
+            "weight": 0.1
+          },
+          {
+            "value": "万亿",
+            "label": "2028 许愿",
+            "gap": "10×",
+            "weight": 1
+          },
+          {
+            "value": "百万亿美元",
+            "label": "生态愿景",
+            "weight": 1,
+            "break": true,
+            "tone": "accent"
+          }
+        ],
+        "note": "据中新经纬报道，年会原话节引；属许愿口径，非已实现数字"
+      }
+    },
+    {
+      "id": "s008",
+      "type": "explainer.timeline",
+      "fromFrame": 1410,
+      "toFrame": 1591,
+      "startMs": 47000,
+      "endMs": 53033,
+      "headline": "整馆包场 · 200 万颗算力卫星",
+      "explainer": {
+        "kind": "timeline",
+        "title": "三月展会",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会放话"
+          },
+          {
+            "year": "3 月",
+            "label": "包馆发卫星",
+            "focus": true
+          }
+        ],
+        "note": "规划发射 200 万颗算力卫星（规划口径）"
+      }
+    },
+    {
+      "id": "s009",
+      "type": "explainer.timeline",
+      "fromFrame": 1591,
+      "toFrame": 1753,
+      "startMs": 53033,
+      "endMs": 58433,
+      "headline": "200 多个业务单元",
+      "explainer": {
+        "kind": "timeline",
+        "title": "摊子铺开",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会放话"
+          },
+          {
+            "year": "3 月",
+            "label": "包馆发卫星"
+          },
+          {
+            "year": "5 月",
+            "label": "二百多单元",
+            "focus": true
+          }
+        ],
+        "note": "据《财经》报道，业务单元数"
+      }
+    },
+    {
+      "id": "s010",
+      "type": "explainer.nodeDiagram",
+      "fromFrame": 1753,
+      "toFrame": 1927,
+      "startMs": 58433,
+      "endMs": 64233,
+      "headline": "手机 · 汽车 · 芯片 · 航天 · 奶茶",
+      "explainer": {
+        "kind": "nodeDiagram",
+        "kicker": "5 月 · 业务名单",
+        "title": "名单里都有什么",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "手机",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "id": "n2",
+            "label": "汽车",
+            "col": 1,
+            "row": 0
+          },
+          {
+            "id": "n3",
+            "label": "芯片",
+            "col": 0,
+            "row": 1
+          },
+          {
+            "id": "n4",
+            "label": "商业航天",
+            "col": 1,
+            "row": 1
+          },
+          {
+            "id": "n5",
+            "label": "奶茶店",
+            "col": 0,
+            "row": 2,
+            "tone": "accent"
+          }
+        ],
+        "edges": [],
+        "note": "据公开报道整理，非原话引文"
+      }
+    },
+    {
+      "id": "s011",
+      "type": "explainer.timeline",
+      "fromFrame": 1927,
+      "toFrame": 2107,
+      "startMs": 64233,
+      "endMs": 70233,
+      "headline": "6 月 5 日 · 微博因违规被禁言",
+      "explainer": {
+        "kind": "timeline",
+        "title": "转折点在年中",
+        "steps": [
+          {
+            "year": "3 月",
+            "label": "包馆发卫星"
+          },
+          {
+            "year": "5 月",
+            "label": "业务铺开"
+          },
+          {
+            "year": "6.05",
+            "label": "微博禁言",
+            "focus": true
+          }
+        ],
+        "note": "据中新经纬报道，因违规被禁言"
+      }
+    },
+    {
+      "id": "s012",
+      "type": "explainer.timeline",
+      "fromFrame": 2107,
+      "toFrame": 2317,
+      "startMs": 70233,
+      "endMs": 77233,
+      "headline": "200 多个业务单元 → 四大板块",
+      "explainer": {
+        "kind": "timeline",
+        "title": "战略调整",
+        "steps": [
+          {
+            "year": "5 月",
+            "label": "业务铺开"
+          },
+          {
+            "year": "6.05",
+            "label": "微博禁言"
+          },
+          {
+            "year": "6.18",
+            "label": "精简四板块",
+            "focus": true
+          }
+        ],
+        "note": "200 多个业务单元精简成四大板块"
+      }
+    },
+    {
+      "id": "s013",
+      "type": "explainer.timeline",
+      "fromFrame": 2317,
+      "toFrame": 2545,
+      "startMs": 77233,
+      "endMs": 84833,
+      "headline": "8 月 5 日后 · 账号沉默",
+      "explainer": {
+        "kind": "timeline",
+        "title": "个人账号沉默",
+        "steps": [
+          {
+            "year": "6.05",
+            "label": "微博禁言"
+          },
+          {
+            "year": "6.18",
+            "label": "精简四板块"
+          },
+          {
+            "year": "8.05",
+            "label": "最后公开内容",
+            "focus": true
+          }
+        ],
+        "note": "小红书最后一条公开内容，此后沉默"
+      }
+    },
+    {
+      "id": "s014",
+      "type": "explainer.timeline",
+      "fromFrame": 2545,
+      "toFrame": 2736,
+      "startMs": 84833,
+      "endMs": 91200,
+      "headline": "8 月 25 日 · 战略聚焦与业务发展说明",
+      "explainer": {
+        "kind": "timeline",
+        "title": "官方发声",
+        "steps": [
+          {
+            "year": "6.18",
+            "label": "精简四板块"
+          },
+          {
+            "year": "8.05",
+            "label": "账号沉默"
+          },
+          {
+            "year": "8.25",
+            "label": "官方说明",
+            "focus": true
+          }
+        ],
+        "note": "《关于公司战略聚焦及业务发展的说明》"
+      }
+    },
+    {
+      "id": "s015",
+      "type": "explainer.timeline",
+      "fromFrame": 2736,
+      "toFrame": 2888,
+      "startMs": 91200,
+      "endMs": 96267,
+      "headline": "12 月 1 日 · 回应「停摆」不实",
+      "explainer": {
+        "kind": "timeline",
+        "title": "回应停摆传闻",
+        "steps": [
+          {
+            "year": "8.05",
+            "label": "账号沉默"
+          },
+          {
+            "year": "8.25",
+            "label": "官方说明"
+          },
+          {
+            "year": "12.01",
+            "label": "否认停摆",
+            "focus": true
+          }
+        ],
+        "note": "据 21 世纪经济报道，追觅回应不实"
+      }
+    },
+    {
+      "id": "s016",
+      "type": "explainer.timeline",
+      "fromFrame": 2888,
+      "toFrame": 3022,
+      "startMs": 96267,
+      "endMs": 100733,
+      "headline": "12 月 19 日 · 确认退出 CES",
+      "explainer": {
+        "kind": "timeline",
+        "title": "退出明年 CES",
+        "steps": [
+          {
+            "year": "8.25",
+            "label": "官方说明"
+          },
+          {
+            "year": "12.01",
+            "label": "否认停摆"
+          },
+          {
+            "year": "12.19",
+            "label": "退出 CES",
+            "focus": true
+          }
+        ],
+        "note": "据中新经纬报道，与年初包馆形成反差"
+      }
+    },
+    {
+      "id": "s017",
+      "type": "explainer.photoCard",
+      "fromFrame": 3022,
+      "toFrame": 3178,
+      "startMs": 100733,
+      "endMs": 105933,
+      "headline": "三天后 · 朋友圈致谢",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_head.png",
+        "kicker": "澎湃新闻报道",
+        "title": "12 月 22 日，朋友圈致谢",
+        "caption": "三天之后，那条致谢朋友圈出现了",
+        "credit": "页面截图：澎湃新闻",
+        "chips": []
+      }
+    },
+    {
+      "id": "s018",
+      "type": "explainer.photoCard",
+      "fromFrame": 3178,
+      "toFrame": 3373,
+      "startMs": 105933,
+      "endMs": 112433,
+      "headline": "爆点：深刻反思",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "爆点在「深刻反思」",
+        "caption": "不在感谢，在紧跟着的四个字",
+        "credit": "页面截图：澎湃新闻",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 30,
+            "w": 84,
+            "h": 18
+          }
+        ]
+      }
+    },
+    {
+      "id": "s019",
+      "type": "explainer.photoCard",
+      "fromFrame": 3373,
+      "toFrame": 3594,
+      "startMs": 112433,
+      "endMs": 119800,
+      "headline": "「深刻反思」朋友圈原句",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "俞浩朋友圈原文",
+        "caption": "过去一段时间，我对自己的经营决策和管理方式进行了深刻反思",
+        "credit": "页面截图：澎湃新闻",
+        "chips": [],
+        "quote": "过去一段时间，我对自己的经营决策和管理方式进行了深刻反思",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s020",
+      "type": "explainer.photoCard",
+      "fromFrame": 3594,
+      "toFrame": 3802,
+      "startMs": 119800,
+      "endMs": 126733,
+      "headline": "问题归到「经营决策和管理方式」",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "问题归到经营决策与管理",
+        "caption": "从朋友圈原话看，归因写得很明确",
+        "credit": "页面截图：澎湃新闻",
+        "chips": []
+      }
+    },
+    {
+      "id": "s021",
+      "type": "explainer.photoCard",
+      "fromFrame": 3802,
+      "toFrame": 4057,
+      "startMs": 126733,
+      "endMs": 135233,
+      "headline": "聚焦主业 · 完善治理 · 做好产品经营",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_notice.png",
+        "kicker": "追觅官方说明截图",
+        "title": "下一步三项表态",
+        "caption": "聚焦主业、完善公司治理、做好技术产品与经营",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": [],
+        "quote": "坚定聚焦主业，完善公司治理，踏踏实实做好技术、产品和经营",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s022",
+      "type": "explainer.photoCard",
+      "fromFrame": 4057,
+      "toFrame": 4288,
+      "startMs": 135233,
+      "endMs": 142933,
+      "headline": "恢复生产 · 稳住团队 · 解决历史问题",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "当前最重要的事",
+        "caption": "恢复生产、稳住团队、逐步解决历史问题",
+        "credit": "页面截图：澎湃新闻",
+        "chips": [],
+        "quote": "当前最重要的事情是恢复生产、稳住团队、逐步解决历史问题",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s023",
+      "type": "explainer.photoCard",
+      "fromFrame": 4288,
+      "toFrame": 4531,
+      "startMs": 142933,
+      "endMs": 151033,
+      "headline": "确有失误 · 付出沉重代价",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_p3p4.png",
+        "kicker": "京东声明原文",
+        "title": "京东声明：确有失误",
+        "caption": "这些年追觅确有失误，也付出了沉重的代价",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 8,
+            "w": 88,
+            "h": 35
+          }
+        ],
+        "quote": "追觅确有失误",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s024",
+      "type": "explainer.photoCard",
+      "fromFrame": 4531,
+      "toFrame": 4770,
+      "startMs": 151033,
+      "endMs": 159000,
+      "headline": "又是声明：「跑通出海之路」",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/photos/A01.jpg",
+        "kicker": "公开授权实拍 · 门店",
+        "title": "跑通出海之路",
+        "caption": "追觅专卖店实景与展陈产品（公开资料实拍）",
+        "credit": "图片：Wikimedia Commons / Lhzss8 / CC BY-SA 4.0",
+        "chips": [],
+        "quote": "为数不多跑通出海之路的中国品牌之一",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s025",
+      "type": "explainer.photoCard",
+      "fromFrame": 4770,
+      "toFrame": 5006,
+      "startMs": 159000,
+      "endMs": 166867,
+      "headline": "海外营收占比近八成 · 覆盖 120 多国",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_MAP.png",
+        "kicker": "全球市场示意",
+        "title": "覆盖 120 多个国家",
+        "caption": "9 个公开点名重点市场示意（非完整名单）",
+        "credit": "底图：Natural Earth（公有领域）；点位标注：商业观察",
+        "chips": []
+      }
+    },
+    {
+      "id": "s026",
+      "type": "explainer.photoCard",
+      "fromFrame": 5006,
+      "toFrame": 5213,
+      "startMs": 166867,
+      "endMs": 173767,
+      "headline": "承认失误 · 认可产品与出海盘子",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_body.png",
+        "kicker": "京东声明原文",
+        "title": "京东态度的两面",
+        "caption": "一手承认失误，一手认产品与海外盘子",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s027",
+      "type": "explainer.photoCard",
+      "fromFrame": 5213,
+      "toFrame": 5516,
+      "startMs": 173767,
+      "endMs": 183867,
+      "headline": "年初万亿生态 / 年末聚焦主业",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_annual.png",
+        "kicker": "中新经纬报道",
+        "title": "年初与年末的对照",
+        "caption": "从万亿生态到聚焦主业、逐步解决历史问题",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s028",
+      "type": "explainer.photoCard",
+      "fromFrame": 5516,
+      "toFrame": 5726,
+      "startMs": 183867,
+      "endMs": 190867,
+      "headline": "平台拉实体：先例盘点",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S5_head.png",
+        "kicker": "新财富 · 澎湃转载",
+        "title": "电商拉实体企业，以前有过吗",
+        "caption": "有过，但味道不太一样",
+        "credit": "页面截图：新财富（澎湃转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s029",
+      "type": "explainer.photoCard",
+      "fromFrame": 5726,
+      "toFrame": 5875,
+      "startMs": 190867,
+      "endMs": 195833,
+      "headline": "2015：43.1 亿元入股永辉",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S5_chart.png",
+        "kicker": "京东投资图",
+        "title": "2015：京东入股永辉",
+        "caption": "新财富整理：总投资 43.1 亿元",
+        "credit": "页面截图：新财富（澎湃转载）",
+        "chips": [],
+        "quote": "累计持有永辉超市10%股权，总投资金额为43.1亿元",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s030",
+      "type": "explainer.photoCard",
+      "fromFrame": 5875,
+      "toFrame": 5998,
+      "startMs": 195833,
+      "endMs": 199933,
+      "headline": "2015：283 亿元入股苏宁",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S5_chart.png",
+        "kicker": "新财富 · 京东投资图",
+        "title": "2015：阿里入股苏宁",
+        "caption": "口播称 283 亿元；S5 原文未载该数字，仅作口播标注",
+        "credit": "页面截图：新财富（澎湃转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s031",
+      "type": "explainer.photoCard",
+      "fromFrame": 5998,
+      "toFrame": 6137,
+      "startMs": 199933,
+      "endMs": 204567,
+      "headline": "战略联姻，不像救火（作者判断）",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S5_chart.png",
+        "kicker": "新财富 · 京东投资图",
+        "title": "更像战略联姻，不像救火",
+        "caption": "新财富整理京东投资活动现金流",
+        "credit": "页面截图：新财富（澎湃转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s032",
+      "type": "explainer.photoCard",
+      "fromFrame": 6137,
+      "toFrame": 6338,
+      "startMs": 204567,
+      "endMs": 211267,
+      "headline": "2020：3 亿美元可转债",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S6_head.png",
+        "kicker": "36氪 · 腾讯新闻",
+        "title": "2020：国美可转债 3 亿美元",
+        "caption": "京东和拼多多先后认购国美零售可转债",
+        "credit": "页面截图：36氪（腾讯新闻转载）",
+        "chips": [],
+        "quote": "两大电商平台甚至在2020年上半年先后认购国美可转债，总金额达3亿美元",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s033",
+      "type": "explainer.photoCard",
+      "fromFrame": 6338,
+      "toFrame": 6565,
+      "startMs": 211267,
+      "endMs": 218833,
+      "headline": "2022：媒体称两家未再出手",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S6_gome.png",
+        "kicker": "36氪 · 门店图",
+        "title": "国美电器门店",
+        "caption": "2022 年资金链危机时，两家平台没有再出手",
+        "credit": "页面截图：36氪（腾讯新闻转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s034",
+      "type": "explainer.photoCard",
+      "fromFrame": 6565,
+      "toFrame": 6917,
+      "startMs": 218833,
+      "endMs": 230567,
+      "headline": "2021：联合基金 88 亿元入股",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S8_head.png",
+        "kicker": "人民网海南",
+        "title": "2021：多方联合入股苏宁",
+        "caption": "阿里联合江苏国资、海尔、美的、小米等 88 亿元",
+        "credit": "页面截图：人民网海南",
+        "chips": []
+      }
+    },
+    {
+      "id": "s035",
+      "type": "explainer.photoCard",
+      "fromFrame": 6917,
+      "toFrame": 7190,
+      "startMs": 230567,
+      "endMs": 239667,
+      "headline": "疫情帮扶：账期、金融、资源",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S8_head.png",
+        "kicker": "人民网海南",
+        "title": "账期、金融与资源扶持",
+        "caption": "疫情那几年平台对中小企业的帮扶方式",
+        "credit": "页面截图：人民网海南",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 55,
+            "w": 88,
+            "h": 24
+          }
+        ],
+        "quote": "缩短中小企业账期，不截流不拖欠",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s036",
+      "type": "explainer.photoCard",
+      "fromFrame": 7190,
+      "toFrame": 7487,
+      "startMs": 239667,
+      "endMs": 249567,
+      "headline": "「纾困」＋员工/供应商/地方国资",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_head.png",
+        "kicker": "京东声明原文",
+        "title": "「纾困」写进声明标题",
+        "caption": "还点名员工、供应商和地方国资",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 28,
+            "w": 88,
+            "h": 28
+          }
+        ]
+      }
+    },
+    {
+      "id": "s037",
+      "type": "explainer.photoCard",
+      "fromFrame": 7487,
+      "toFrame": 7658,
+      "startMs": 249567,
+      "endMs": 255267,
+      "headline": "直接注资支持恢复经营（对比推断）",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_body.png",
+        "kicker": "京东声明原文",
+        "title": "直接注资支持恢复经营",
+        "caption": "不是入股渠道，而是直接注资",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s038",
+      "type": "explainer.photoCard",
+      "fromFrame": 7658,
+      "toFrame": 7787,
+      "startMs": 255267,
+      "endMs": 259567,
+      "headline": "情义，还是算账？",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S9_head.png",
+        "kicker": "每经热评",
+        "title": "情义，还是算账？",
+        "caption": "京东不忍袖手旁观，追觅要靠的不只是雪中送炭",
+        "credit": "页面截图：每日经济新闻（腾讯新闻转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s039",
+      "type": "explainer.photoCard",
+      "fromFrame": 7787,
+      "toFrame": 8059,
+      "startMs": 259567,
+      "endMs": 268633,
+      "headline": "11 月 · 控股欧洲零售集团",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S9_comment.png",
+        "kicker": "每经热评",
+        "title": "11 月控股欧洲零售集团",
+        "caption": "旗下有一千多家门店",
+        "credit": "页面截图：每日经济新闻（腾讯新闻转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s040",
+      "type": "explainer.photoCard",
+      "fromFrame": 8059,
+      "toFrame": 8326,
+      "startMs": 268633,
+      "endMs": 277533,
+      "headline": "与京东全球化布局高度契合",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_p3p4.png",
+        "kicker": "京东声明原文",
+        "title": "海外仓、跨境履约与供应链",
+        "caption": "京东解释这与其全球化布局高度契合",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s041",
+      "type": "explainer.photoCard",
+      "fromFrame": 8326,
+      "toFrame": 8489,
+      "startMs": 277533,
+      "endMs": 282967,
+      "headline": "情分与利益并不矛盾",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S9_comment.png",
+        "kicker": "每经热评",
+        "title": "情分与利益并不矛盾",
+        "caption": "商业世界里，锦上添花不难，难的是雪中送炭",
+        "credit": "页面截图：每日经济新闻（腾讯新闻转载）",
+        "chips": [],
+        "quote": "情分与利益并不矛盾",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s042",
+      "type": "explainer.photoCard",
+      "fromFrame": 8489,
+      "toFrame": 8790,
+      "startMs": 282967,
+      "endMs": 293000,
+      "headline": "雪中送炭往往需要更大的勇气",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_p6long.png",
+        "kicker": "京东声明原文",
+        "title": "雪中送炭需要更大勇气",
+        "caption": "在「墙倒众人推」的时候肯伸手",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "quote": "“墙倒众人推”，雪中送炭往往需要更大的勇气",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s043",
+      "type": "explainer.photoCard",
+      "fromFrame": 8790,
+      "toFrame": 9107,
+      "startMs": 293000,
+      "endMs": 303567,
+      "headline": "「愿意以一捧微火…走过这个冬天」",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_p6long.png",
+        "kicker": "京东声明原文",
+        "title": "愿意以一捧微火",
+        "caption": "尽力帮追觅走过这个冬天",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "quote": "愿意以一捧微火，尽力帮追觅走过这个冬天",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s044",
+      "type": "explainer.photoCard",
+      "fromFrame": 9107,
+      "toFrame": 9217,
+      "startMs": 303567,
+      "endMs": 307233,
+      "headline": "给俞浩打个问号",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_head.png",
+        "kicker": "澎湃新闻报道",
+        "title": "该给俞浩打问号了",
+        "caption": "夸完东哥，三个问题现在都没有答案",
+        "credit": "页面截图：澎湃新闻",
+        "chips": []
+      }
+    },
+    {
+      "id": "s045",
+      "type": "explainer.photoCard",
+      "fromFrame": 9217,
+      "toFrame": 9511,
+      "startMs": 307233,
+      "endMs": 317033,
+      "headline": "一问：探索业务边界怎么收、收多快？",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_notice.png",
+        "kicker": "追觅官方说明截图",
+        "title": "第一问：探索业务边界怎么收",
+        "caption": "说的是聚焦主业，收多快？",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s046",
+      "type": "explainer.photoCard",
+      "fromFrame": 9511,
+      "toFrame": 9877,
+      "startMs": 317033,
+      "endMs": 329233,
+      "headline": "二问：逐步解决，没有时间表",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S2_moments.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "第二问：时间表在哪",
+        "caption": "「历史问题」只说了「逐步解决」",
+        "credit": "页面截图：澎湃新闻",
+        "chips": [],
+        "quote": "恢复生产、稳住团队、逐步解决历史问题",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s047",
+      "type": "explainer.photoCard",
+      "fromFrame": 9877,
+      "toFrame": 10108,
+      "startMs": 329233,
+      "endMs": 336933,
+      "headline": "三问：谁对扩张决策说不？",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_notice.png",
+        "kicker": "追觅官方说明截图",
+        "title": "第三问：谁对扩张决策说不",
+        "caption": "完善公司治理具体改什么？",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s048",
+      "type": "explainer.photoCard",
+      "fromFrame": 10108,
+      "toFrame": 10418,
+      "startMs": 336933,
+      "endMs": 347267,
+      "headline": "金额 / 持股 / 治理：均未披露",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_head.png",
+        "kicker": "京东声明原文",
+        "title": "注资金额与持股未披露",
+        "caption": "三个问号现在都没有答案",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": [],
+        "quote": "京东尚未披露具体注资金额、持股比例及公司治理安排",
+        "note": "节引"
+      }
+    },
+    {
+      "id": "s049",
+      "type": "explainer.photoCard",
+      "fromFrame": 10418,
+      "toFrame": 10580,
+      "startMs": 347267,
+      "endMs": 352667,
+      "headline": "钱从外部借 · 方向自己定",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S3_p6long.png",
+        "kicker": "京东声明原文",
+        "title": "方向得自己定",
+        "caption": "钱可以从外部借来，方向得自己定",
+        "credit": "页面截图：京东集团声明（中国经济网转载）",
+        "chips": []
+      }
+    },
+    {
+      "id": "s050",
+      "type": "explainer.photoCard",
+      "fromFrame": 10580,
+      "toFrame": 10855,
+      "startMs": 352667,
+      "endMs": 361833,
+      "headline": "恢复生产 · 稳住团队（看进度）",
+      "explainer": {
+        "kind": "photoCard",
+        "src": "general-commentary/20261223-zhuimi-yuhao/assets/evidence/E_S1_notice.png",
+        "kicker": "追觅官方说明截图",
+        "title": "看下一条朋友圈的进度",
+        "caption": "重点是「恢复生产、稳住团队」能不能对上",
+        "credit": "页面截图：中新经纬（大众网转载）",
+        "chips": [],
+        "quote": "恢复生产、稳住团队",
+        "note": "节引"
+      }
+    }
+  ],
+  "endSources": [
+    {
+      "label": "中新经纬《追觅：放最狠的话，撤最急的展》",
+      "asOf": "2026-12-21"
+    },
+    {
+      "label": "澎湃新闻《追觅CEO俞浩回应京东注资》",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "京东集团《关于助力追觅科技纾困发展的声明》全文（中国经济网转载）",
+      "asOf": "2026-12-22"
+    },
+    {
+      "label": "21世纪经济报道《追觅科技开始复工复产》",
+      "asOf": "2026-12-07"
+    },
+    {
+      "label": "新财富《295家，1900亿元！刘强东夫妇悄悄在做这些事》（澎湃转载）",
+      "asOf": "2020-09-04"
+    },
+    {
+      "label": "腾讯新闻（36氪）《黄光裕没有真朋友》",
+      "asOf": "2022-11-08"
+    },
+    {
+      "label": "界面新闻《京东救追觅，一口气算清三本大账》",
+      "asOf": "2026-12-23"
+    },
+    {
+      "label": "人民网海南《苏宁开放资源能力协同提振消费 企业“救市”新招不断》",
+      "asOf": "2020-03-06"
+    },
+    {
+      "label": "每日经济新闻热评《京东不忍袖手旁观，追觅要靠的不只是雪中送炭》",
+      "asOf": "2026-12-23"
+    }
+  ],
+  "endCardFromFrame": 10855
+}

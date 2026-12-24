@@ -1,0 +1,78 @@
+{
+  "schema": "koubo.map-demo-sources/1",
+  "sources": [
+    {
+      "id": "D1",
+      "label": "追觅官网 About（ dreametech.com.hk ）",
+      "url": "https://www.dreametech.com.hk/pages/about-dreame",
+      "quote": "目前在...120多个国家地区，包括中国、美国、德国、法国、韩国等",
+      "retrievedAt": "2026-12-24T08:52:32+08:00",
+      "verifiedBy": "lead WebSearch 核对（公开网页原文表述）",
+      "directFetchStatus": "failed",
+      "reason": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
+    },
+    {
+      "id": "D2",
+      "label": "追觅商城发展历程（ mall.dreame.tech ）",
+      "url": "https://mall.dreame.tech/introDetail/9",
+      "quote": "覆盖中国、美国、德国、日本等100余个国家和地区；2023年进驻中东非、印度、南美等新兴市场；2025年将在北美、法国、西班牙、日本、韩国、澳大利亚、东南亚、中东等国家和地区开设全新的销售和服务中心",
+      "retrievedAt": "2026-12-24T08:52:32+08:00",
+      "verifiedBy": "lead WebSearch 核对（公开网页原文表述）",
+      "directFetchStatus": "ok",
+      "httpStatus": 200,
+      "matchedTerms": [
+        "中国",
+        "美国",
+        "德国",
+        "日本",
+        "印度",
+        "西班牙",
+        "澳大利亚",
+        "韩国",
+        "法国"
+      ],
+      "matchedSnippet": "吸尘器、智能洗地机、高速吹风机、智能割草机器人等品类。 追觅科技旗下产品已经覆盖100余个国家和地区，包括中国、美国、德国、法国、韩国等，全球线下实体门店入驻已超6000家。截至2025年5月31日，追觅科技"
+    },
+    {
+      "id": "D3",
+      "label": "华商网 2026-06-24 达沃斯报道（来源追觅科技）",
+      "url": "https://news.hsw.cn/system/2026/0624/1939120.shtml",
+      "quote": "旗下产品覆盖120余个国家和地区，包括中国、美国、德国、法国、韩国等；2025年海外营收占比近80%",
+      "retrievedAt": "2026-12-24T08:52:32+08:00",
+      "verifiedBy": "lead WebSearch 核对（公开网页原文表述）",
+      "directFetchStatus": "ok",
+      "httpStatus": 200,
+      "matchedTerms": [
+        "120",
+        "中国",
+        "美国",
+        "德国",
+        "法国",
+        "韩国",
+        "80%"
+      ],
+      "matchedSnippet": "智能家庭、户外庭院、智能出行、具身智能四大场景已经形成核心业务布局，旗下产品覆盖120余个国家和地区，包括中国、美国、德国、法国、韩国等。 核心技术与产品的最终价值，需要通过市场验证来实现商业化闭环。据了解"
+    },
+    {
+      "id": "D4",
+      "label": "追觅介绍页（ dreametechcn.com ）",
+      "url": "https://dreametechcn.com/about.html",
+      "quote": "在德国、美国、日本、韩国等国家设立了海外分公司或办事处",
+      "retrievedAt": "2026-12-24T08:52:32+08:00",
+      "verifiedBy": "lead WebSearch 核对（公开网页原文表述）",
+      "directFetchStatus": "failed",
+      "reason": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
+    },
+    {
+      "id": "ICON",
+      "label": "追觅地图示意标记图标",
+      "iconNote": "assets/photos/dreame_pin.svg 为自制「示意标记，非官方商标文件，可替换」；Wikimedia Commons 检索到 File:Logo of Dreame.svg（CC BY-SA 4.0，https://commons.wikimedia.org/wiki/File:Logo_of_Dreame.svg ，作者 Dreame Technology，需署名且相同方式共享），但当前网络无法下载 upload.wikimedia.org 文件，且该图为 120x16 文字标而非地图圆徽，故未直接嵌入。用户如需官方商标请自行替换并遵守 CC BY-SA 4.0 署名要求。",
+      "commonsSearch": {
+        "api": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6&gsrlimit=10&gsrsearch=Dreame%20logo&prop=imageinfo&iiprop=url|extmetadata",
+        "reachable": "via WebFetch",
+        "candidate": "File:Logo of Dreame.svg (CC BY-SA 4.0, 120x16)",
+        "directDownload": "failed (upload.wikimedia.org unreachable from local urllib/WebFetch)"
+      }
+    }
+  ]
+}

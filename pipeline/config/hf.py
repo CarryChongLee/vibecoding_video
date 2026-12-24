@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HyperFrames 期工程初始化：从 engines/template 复制最小骨架（不覆盖已有文件）。"""
+"""HyperFrames 期工程初始化：从 engines/hyperframes 复制最小骨架（不覆盖已有文件）。旧线专用。"""
 import shutil
 from pathlib import Path
 
@@ -12,7 +12,7 @@ def ensure_project(project):
     """确保 project 目录存在且有模板文件与 assets/（缺什么补什么，不覆盖已有）。"""
     project = Path(project)
     project.mkdir(parents=True, exist_ok=True)
-    tpl = Path(paths.ENGINES) / "template"
+    tpl = Path(paths.HYPERFRAMES)
     copied = []
     for rel in TEMPLATE_FILES:
         dst = project / rel

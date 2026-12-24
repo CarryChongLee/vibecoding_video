@@ -1,0 +1,1557 @@
+{
+  "schema": "koubo.card-plan/1",
+  "scriptFile": "projects/general-commentary/episodes/20261223-zhuimi-yuhao/script.json",
+  "scriptSha256": "e589a0c30c8d38ab09741dcbf0528b75576fd3b56f08a1e2db3736f67bba5ade",
+  "project": "general-commentary",
+  "episode": "20261223-zhuimi-yuhao",
+  "cards": [
+    {
+      "cardId": "c_s001",
+      "lineIds": [
+        "s001"
+      ],
+      "fps": {
+        "s001": "9412690d"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃新闻报道",
+        "title": "停更 139 天后的朋友圈",
+        "caption": "12 月 22 日致谢东哥与京东；139 天为日历天数差",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S2_head",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s002",
+      "lineIds": [
+        "s002"
+      ],
+      "fps": {
+        "s002": "130d17ed"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "感谢的只有东哥和京东",
+        "caption": "朋友圈致谢原文",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 10,
+            "w": 84,
+            "h": 14
+          }
+        ],
+        "quote": "感谢东哥和京东在追觅最困难的时候给予的信任和支持",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 42,
+        "charEnd": 66,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s003",
+      "lineIds": [
+        "s003"
+      ],
+      "fps": {
+        "s003": "1bc0d223"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "京东同日先出招",
+        "caption": "决定向追觅注资，帮它恢复经营连续性",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 38,
+            "w": 84,
+            "h": 18
+          }
+        ],
+        "quote": "帮助这家企业尽可能走出眼下的困境，恢复经营的连续性",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S3",
+        "snapshotFile": "data/source_texts/S3__b28dd913eb12.txt",
+        "snapshotSha256": "b28dd913eb12d96c4edd822a99a9094b6d9d92c37da1aa3df04dac8489901401",
+        "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 14,
+        "charEnd": 39,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S3_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s004",
+      "lineIds": [
+        "s004"
+      ],
+      "fps": {
+        "s004": "12a6180d"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "中新经纬报道",
+        "title": "两条时间线撞在同一天",
+        "caption": "社交平台沉默四个多月 · 京东声明标题写着纾困",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S1_header",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s005",
+      "lineIds": [
+        "s005"
+      ],
+      "fps": {
+        "s005": "92a03389"
+      },
+      "explainerSpec": {
+        "kind": "nodeDiagram",
+        "kicker": "2 月 4 日 · 年会",
+        "title": "年会报的家底",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "400 亿",
+            "sub": "2025 营收超",
+            "col": 0,
+            "row": 0,
+            "tone": "accent"
+          },
+          {
+            "id": "n2",
+            "label": "30 亿",
+            "sub": "2025 净利",
+            "col": 1,
+            "row": 0
+          }
+        ],
+        "edges": [],
+        "note": "公司年会口径，未经审计"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s006",
+      "lineIds": [
+        "s006"
+      ],
+      "fps": {
+        "s006": "4076d7a6"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "年会上的许愿",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会报家底"
+          },
+          {
+            "year": "2.04",
+            "label": "许愿千亿·万亿",
+            "focus": true
+          }
+        ],
+        "note": "公司年会许愿口径，非已实现数字"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s007",
+      "lineIds": [
+        "s007"
+      ],
+      "fps": {
+        "s007": "ce94a3d3"
+      },
+      "explainerSpec": {
+        "kind": "scaleLadder",
+        "kicker": "2 月 4 日 · 年会",
+        "title": "许愿的台阶",
+        "axisLabel": "营收 · 人民币",
+        "breakLabel": "换口径 · 美元 / 公司生态",
+        "quote": "人类历史上第一个",
+        "rungs": [
+          {
+            "value": "400 亿",
+            "label": "2025 营收",
+            "weight": 0.04
+          },
+          {
+            "value": "千亿",
+            "label": "2026 许愿",
+            "gap": "2.5×",
+            "weight": 0.1
+          },
+          {
+            "value": "万亿",
+            "label": "2028 许愿",
+            "gap": "10×",
+            "weight": 1
+          },
+          {
+            "value": "百万亿美元",
+            "label": "生态愿景",
+            "weight": 1,
+            "break": true,
+            "tone": "accent"
+          }
+        ],
+        "note": "据中新经纬报道，年会原话节引；属许愿口径，非已实现数字"
+      },
+      "sourceRef": {
+        "sourceId": "S1",
+        "snapshotFile": "data/source_texts/S1__a31208cd5ff7.txt",
+        "snapshotSha256": "a31208cd5ff741458c95066ba1f7099f3048c89c105a7e08bbd463b81d34e8eb",
+        "url": "https://www.dzwww.com/news/yw/202612/t20261221_18407924.htm",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 564,
+        "charEnd": 572,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S1_million",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s008",
+      "lineIds": [
+        "s008"
+      ],
+      "fps": {
+        "s008": "4066bb94"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "三月展会",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会放话"
+          },
+          {
+            "year": "3 月",
+            "label": "包馆发卫星",
+            "focus": true
+          }
+        ],
+        "note": "规划发射 200 万颗算力卫星（规划口径）"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s009",
+      "lineIds": [
+        "s009"
+      ],
+      "fps": {
+        "s009": "5cbd9ddd"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "摊子铺开",
+        "steps": [
+          {
+            "year": "2.04",
+            "label": "年会放话"
+          },
+          {
+            "year": "3 月",
+            "label": "包馆发卫星"
+          },
+          {
+            "year": "5 月",
+            "label": "二百多单元",
+            "focus": true
+          }
+        ],
+        "note": "据《财经》报道，业务单元数"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s010",
+      "lineIds": [
+        "s010"
+      ],
+      "fps": {
+        "s010": "69fee607"
+      },
+      "explainerSpec": {
+        "kind": "nodeDiagram",
+        "kicker": "5 月 · 业务名单",
+        "title": "名单里都有什么",
+        "layout": "grid",
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "手机",
+            "col": 0,
+            "row": 0
+          },
+          {
+            "id": "n2",
+            "label": "汽车",
+            "col": 1,
+            "row": 0
+          },
+          {
+            "id": "n3",
+            "label": "芯片",
+            "col": 0,
+            "row": 1
+          },
+          {
+            "id": "n4",
+            "label": "商业航天",
+            "col": 1,
+            "row": 1
+          },
+          {
+            "id": "n5",
+            "label": "奶茶店",
+            "col": 0,
+            "row": 2,
+            "tone": "accent"
+          }
+        ],
+        "edges": [],
+        "note": "据公开报道整理，非原话引文"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s011",
+      "lineIds": [
+        "s011"
+      ],
+      "fps": {
+        "s011": "4e107fdc"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "转折点在年中",
+        "steps": [
+          {
+            "year": "3 月",
+            "label": "包馆发卫星"
+          },
+          {
+            "year": "5 月",
+            "label": "业务铺开"
+          },
+          {
+            "year": "6.05",
+            "label": "微博禁言",
+            "focus": true
+          }
+        ],
+        "note": "据中新经纬报道，因违规被禁言"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s012",
+      "lineIds": [
+        "s012"
+      ],
+      "fps": {
+        "s012": "211fea23"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "战略调整",
+        "steps": [
+          {
+            "year": "5 月",
+            "label": "业务铺开"
+          },
+          {
+            "year": "6.05",
+            "label": "微博禁言"
+          },
+          {
+            "year": "6.18",
+            "label": "精简四板块",
+            "focus": true
+          }
+        ],
+        "note": "200 多个业务单元精简成四大板块"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s013",
+      "lineIds": [
+        "s013"
+      ],
+      "fps": {
+        "s013": "45095290"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "个人账号沉默",
+        "steps": [
+          {
+            "year": "6.05",
+            "label": "微博禁言"
+          },
+          {
+            "year": "6.18",
+            "label": "精简四板块"
+          },
+          {
+            "year": "8.05",
+            "label": "最后公开内容",
+            "focus": true
+          }
+        ],
+        "note": "小红书最后一条公开内容，此后沉默"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s014",
+      "lineIds": [
+        "s014"
+      ],
+      "fps": {
+        "s014": "57b8d758"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "官方发声",
+        "steps": [
+          {
+            "year": "6.18",
+            "label": "精简四板块"
+          },
+          {
+            "year": "8.05",
+            "label": "账号沉默"
+          },
+          {
+            "year": "8.25",
+            "label": "官方说明",
+            "focus": true
+          }
+        ],
+        "note": "《关于公司战略聚焦及业务发展的说明》"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s015",
+      "lineIds": [
+        "s015"
+      ],
+      "fps": {
+        "s015": "c45145d7"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "回应停摆传闻",
+        "steps": [
+          {
+            "year": "8.05",
+            "label": "账号沉默"
+          },
+          {
+            "year": "8.25",
+            "label": "官方说明"
+          },
+          {
+            "year": "12.01",
+            "label": "否认停摆",
+            "focus": true
+          }
+        ],
+        "note": "据 21 世纪经济报道，追觅回应不实"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s016",
+      "lineIds": [
+        "s016"
+      ],
+      "fps": {
+        "s016": "a699f9fc"
+      },
+      "explainerSpec": {
+        "kind": "timeline",
+        "title": "退出明年 CES",
+        "steps": [
+          {
+            "year": "8.25",
+            "label": "官方说明"
+          },
+          {
+            "year": "12.01",
+            "label": "否认停摆"
+          },
+          {
+            "year": "12.19",
+            "label": "退出 CES",
+            "focus": true
+          }
+        ],
+        "note": "据中新经纬报道，与年初包馆形成反差"
+      },
+      "sourceRef": null,
+      "assetId": null,
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s017",
+      "lineIds": [
+        "s017"
+      ],
+      "fps": {
+        "s017": "3213e482"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃新闻报道",
+        "title": "12 月 22 日，朋友圈致谢",
+        "caption": "三天之后，那条致谢朋友圈出现了",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S2_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s018",
+      "lineIds": [
+        "s018"
+      ],
+      "fps": {
+        "s018": "7083d63e"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "爆点在「深刻反思」",
+        "caption": "不在感谢，在紧跟着的四个字",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 8,
+            "y": 30,
+            "w": 84,
+            "h": 18
+          }
+        ]
+      },
+      "sourceRef": null,
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s019",
+      "lineIds": [
+        "s019"
+      ],
+      "fps": {
+        "s019": "7d753a79"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "俞浩朋友圈原文",
+        "caption": "过去一段时间，我对自己的经营决策和管理方式进行了深刻反思",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "过去一段时间，我对自己的经营决策和管理方式进行了深刻反思",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 95,
+        "charEnd": 123,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s020",
+      "lineIds": [
+        "s020"
+      ],
+      "fps": {
+        "s020": "317b07d9"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "问题归到经营决策与管理",
+        "caption": "从朋友圈原话看，归因写得很明确",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s021",
+      "lineIds": [
+        "s021"
+      ],
+      "fps": {
+        "s021": "c477ff6e"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "追觅官方说明截图",
+        "title": "下一步三项表态",
+        "caption": "聚焦主业、完善公司治理、做好技术产品与经营",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "坚定聚焦主业，完善公司治理，踏踏实实做好技术、产品和经营",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 131,
+        "charEnd": 159,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S1_notice",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s022",
+      "lineIds": [
+        "s022"
+      ],
+      "fps": {
+        "s022": "8e920779"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "当前最重要的事",
+        "caption": "恢复生产、稳住团队、逐步解决历史问题",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "当前最重要的事情是恢复生产、稳住团队、逐步解决历史问题",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 160,
+        "charEnd": 187,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s023",
+      "lineIds": [
+        "s023"
+      ],
+      "fps": {
+        "s023": "6417fb56"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "京东声明：确有失误",
+        "caption": "这些年追觅确有失误，也付出了沉重的代价",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 8,
+            "w": 88,
+            "h": 35
+          }
+        ],
+        "quote": "追觅确有失误",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S3",
+        "snapshotFile": "data/source_texts/S3__b28dd913eb12.txt",
+        "snapshotSha256": "b28dd913eb12d96c4edd822a99a9094b6d9d92c37da1aa3df04dac8489901401",
+        "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 291,
+        "charEnd": 297,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S3_p3p4",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s024",
+      "lineIds": [
+        "s024"
+      ],
+      "fps": {
+        "s024": "d74b9f20"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "公开授权实拍 · 门店",
+        "title": "跑通出海之路",
+        "caption": "追觅专卖店实景与展陈产品（公开资料实拍）",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "为数不多跑通出海之路的中国品牌之一",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S3",
+        "snapshotFile": "data/source_texts/S3__b28dd913eb12.txt",
+        "snapshotSha256": "b28dd913eb12d96c4edd822a99a9094b6d9d92c37da1aa3df04dac8489901401",
+        "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 381,
+        "charEnd": 398,
+        "origin": "verbatim"
+      },
+      "assetId": "A01",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s025",
+      "lineIds": [
+        "s025"
+      ],
+      "fps": {
+        "s025": "56e2e362"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "全球市场示意",
+        "title": "覆盖 120 多个国家",
+        "caption": "9 个公开点名重点市场示意（非完整名单）",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_MAP",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s026",
+      "lineIds": [
+        "s026"
+      ],
+      "fps": {
+        "s026": "ad336673"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "京东态度的两面",
+        "caption": "一手承认失误，一手认产品与海外盘子",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S3_body",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s027",
+      "lineIds": [
+        "s027"
+      ],
+      "fps": {
+        "s027": "315ab465"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "中新经纬报道",
+        "title": "年初与年末的对照",
+        "caption": "从万亿生态到聚焦主业、逐步解决历史问题",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S1_annual",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s028",
+      "lineIds": [
+        "s028"
+      ],
+      "fps": {
+        "s028": "98bdabe1"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "新财富 · 澎湃转载",
+        "title": "电商拉实体企业，以前有过吗",
+        "caption": "有过，但味道不太一样",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S5_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s029",
+      "lineIds": [
+        "s029"
+      ],
+      "fps": {
+        "s029": "c3ddd437"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东投资图",
+        "title": "2015：京东入股永辉",
+        "caption": "新财富整理：总投资 43.1 亿元",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "累计持有永辉超市10%股权，总投资金额为43.1亿元",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S5",
+        "snapshotFile": "data/source_texts/S5__c3f37187ffa3.txt",
+        "snapshotSha256": "c3f37187ffa371f4cec3de2cf97402672bd61b76ab6c3238215c5f93c3079ace",
+        "url": "https://www.thepaper.cn/newsDetail_forward_9024839",
+        "fetchedAt": "2026-12-23T23:39:32+08:00",
+        "charStart": 4325,
+        "charEnd": 4351,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S5_chart",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s030",
+      "lineIds": [
+        "s030"
+      ],
+      "fps": {
+        "s030": "50d4efe8"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "新财富 · 京东投资图",
+        "title": "2015：阿里入股苏宁",
+        "caption": "口播称 283 亿元；S5 原文未载该数字，仅作口播标注",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S5_chart",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s031",
+      "lineIds": [
+        "s031"
+      ],
+      "fps": {
+        "s031": "d44864bb"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "新财富 · 京东投资图",
+        "title": "更像战略联姻，不像救火",
+        "caption": "新财富整理京东投资活动现金流",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S5_chart",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s032",
+      "lineIds": [
+        "s032"
+      ],
+      "fps": {
+        "s032": "36baa284"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "36氪 · 腾讯新闻",
+        "title": "2020：国美可转债 3 亿美元",
+        "caption": "京东和拼多多先后认购国美零售可转债",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "两大电商平台甚至在2020年上半年先后认购国美可转债，总金额达3亿美元",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S6",
+        "snapshotFile": "data/source_texts/S6__37e71ee64b43.txt",
+        "snapshotSha256": "37e71ee64b43877805fa6a19e246e08ff865d833b6bfc4a81e3ecff86f0f4355",
+        "url": "https://news.qq.com/rain/a/20221108A06YI700",
+        "fetchedAt": "2026-12-23T23:39:56+08:00",
+        "charStart": 1710,
+        "charEnd": 1745,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S6_head",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s033",
+      "lineIds": [
+        "s033"
+      ],
+      "fps": {
+        "s033": "78f70f89"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "36氪 · 门店图",
+        "title": "国美电器门店",
+        "caption": "2022 年资金链危机时，两家平台没有再出手",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S6_gome",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s034",
+      "lineIds": [
+        "s034"
+      ],
+      "fps": {
+        "s034": "cec4cd83"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "人民网海南",
+        "title": "2021：多方联合入股苏宁",
+        "caption": "阿里联合江苏国资、海尔、美的、小米等 88 亿元",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S8_head",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s035",
+      "lineIds": [
+        "s035"
+      ],
+      "fps": {
+        "s035": "578ed12b"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "人民网海南",
+        "title": "账期、金融与资源扶持",
+        "caption": "疫情那几年平台对中小企业的帮扶方式",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 55,
+            "w": 88,
+            "h": 24
+          }
+        ],
+        "quote": "缩短中小企业账期，不截流不拖欠",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S8",
+        "snapshotFile": "data/source_texts/S8__036e8e0eea8f.txt",
+        "snapshotSha256": "036e8e0eea8f618f0559cd0beb9cd5d5096ce19c2026ae23c7929eaff3fd63b5",
+        "url": "http://hi.people.com.cn/GB/n2/2020/0306/c231190-33855858.html",
+        "fetchedAt": "2026-12-23T23:39:32+08:00",
+        "charStart": 473,
+        "charEnd": 488,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S8_head",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s036",
+      "lineIds": [
+        "s036"
+      ],
+      "fps": {
+        "s036": "4459412b"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "「纾困」写进声明标题",
+        "caption": "还点名员工、供应商和地方国资",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "highlight": [
+          {
+            "x": 6,
+            "y": 28,
+            "w": 88,
+            "h": 28
+          }
+        ]
+      },
+      "sourceRef": null,
+      "assetId": "E_S3_head",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s037",
+      "lineIds": [
+        "s037"
+      ],
+      "fps": {
+        "s037": "3e9a7afe"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "直接注资支持恢复经营",
+        "caption": "不是入股渠道，而是直接注资",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S3_body",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s038",
+      "lineIds": [
+        "s038"
+      ],
+      "fps": {
+        "s038": "ce848f57"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "每经热评",
+        "title": "情义，还是算账？",
+        "caption": "京东不忍袖手旁观，追觅要靠的不只是雪中送炭",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S9_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s039",
+      "lineIds": [
+        "s039"
+      ],
+      "fps": {
+        "s039": "f4fdf595"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "每经热评",
+        "title": "11 月控股欧洲零售集团",
+        "caption": "旗下有一千多家门店",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S9_comment",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s040",
+      "lineIds": [
+        "s040"
+      ],
+      "fps": {
+        "s040": "af9e4ca1"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "海外仓、跨境履约与供应链",
+        "caption": "京东解释这与其全球化布局高度契合",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S3_p3p4",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s041",
+      "lineIds": [
+        "s041"
+      ],
+      "fps": {
+        "s041": "46860836"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "每经热评",
+        "title": "情分与利益并不矛盾",
+        "caption": "商业世界里，锦上添花不难，难的是雪中送炭",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "情分与利益并不矛盾",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S9",
+        "snapshotFile": "data/source_texts/S9__6965c34dc605.txt",
+        "snapshotSha256": "6965c34dc605f9993e3bff4a960651b3bc3d1574fbc7304aef0a5a40e65dcbf8",
+        "url": "https://news.qq.com/rain/a/20261223A0C3PJ00",
+        "fetchedAt": "2026-12-23T23:39:33+08:00",
+        "charStart": 1015,
+        "charEnd": 1024,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S9_comment",
+      "fallback": null,
+      "noteSource": "claim.caveat",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s042",
+      "lineIds": [
+        "s042"
+      ],
+      "fps": {
+        "s042": "08df1f7c"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "雪中送炭需要更大勇气",
+        "caption": "在「墙倒众人推」的时候肯伸手",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "“墙倒众人推”，雪中送炭往往需要更大的勇气",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S3",
+        "snapshotFile": "data/source_texts/S3__b28dd913eb12.txt",
+        "snapshotSha256": "b28dd913eb12d96c4edd822a99a9094b6d9d92c37da1aa3df04dac8489901401",
+        "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 778,
+        "charEnd": 799,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S3_p6long",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s043",
+      "lineIds": [
+        "s043"
+      ],
+      "fps": {
+        "s043": "1a1ca684"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "愿意以一捧微火",
+        "caption": "尽力帮追觅走过这个冬天",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "愿意以一捧微火，尽力帮追觅走过这个冬天",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S3",
+        "snapshotFile": "data/source_texts/S3__b28dd913eb12.txt",
+        "snapshotSha256": "b28dd913eb12d96c4edd822a99a9094b6d9d92c37da1aa3df04dac8489901401",
+        "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 802,
+        "charEnd": 821,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S3_p6long",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s044",
+      "lineIds": [
+        "s044"
+      ],
+      "fps": {
+        "s044": "1744a446"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃新闻报道",
+        "title": "该给俞浩打问号了",
+        "caption": "夸完东哥，三个问题现在都没有答案",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S2_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s045",
+      "lineIds": [
+        "s045"
+      ],
+      "fps": {
+        "s045": "b354faeb"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "追觅官方说明截图",
+        "title": "第一问：探索业务边界怎么收",
+        "caption": "说的是聚焦主业，收多快？",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S1_notice",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s046",
+      "lineIds": [
+        "s046"
+      ],
+      "fps": {
+        "s046": "fd40aa7a"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "澎湃报道 · 朋友圈截图",
+        "title": "第二问：时间表在哪",
+        "caption": "「历史问题」只说了「逐步解决」",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "恢复生产、稳住团队、逐步解决历史问题",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 169,
+        "charEnd": 187,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S2_moments",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s047",
+      "lineIds": [
+        "s047"
+      ],
+      "fps": {
+        "s047": "18dc06f3"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "追觅官方说明截图",
+        "title": "第三问：谁对扩张决策说不",
+        "caption": "完善公司治理具体改什么？",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S1_notice",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s048",
+      "lineIds": [
+        "s048"
+      ],
+      "fps": {
+        "s048": "c5097e5d"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "注资金额与持股未披露",
+        "caption": "三个问号现在都没有答案",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "京东尚未披露具体注资金额、持股比例及公司治理安排",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S7",
+        "snapshotFile": "data/source_texts/S7__3c7fc3875aa8.txt",
+        "snapshotSha256": "3c7fc3875aa8b67237eb34e55e0e6efae9d6b5c415f13c1f7833172a4871394d",
+        "url": "https://www.jiemian.com/article/15479673.html",
+        "fetchedAt": "2026-12-23T23:51:46+08:00",
+        "charStart": 1678,
+        "charEnd": 1702,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S3_head",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s049",
+      "lineIds": [
+        "s049"
+      ],
+      "fps": {
+        "s049": "c4b666b1"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "京东声明原文",
+        "title": "方向得自己定",
+        "caption": "钱可以从外部借来，方向得自己定",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": []
+      },
+      "sourceRef": null,
+      "assetId": "E_S3_p6long",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    },
+    {
+      "cardId": "c_s050",
+      "lineIds": [
+        "s050"
+      ],
+      "fps": {
+        "s050": "d88a70dd"
+      },
+      "explainerSpec": {
+        "kind": "photoCard",
+        "src": "placeholder/overwritten-by-ledger.png",
+        "kicker": "追觅官方说明截图",
+        "title": "看下一条朋友圈的进度",
+        "caption": "重点是「恢复生产、稳住团队」能不能对上",
+        "credit": "placeholder/overwritten-by-ledger",
+        "chips": [],
+        "quote": "恢复生产、稳住团队",
+        "note": "节引"
+      },
+      "sourceRef": {
+        "sourceId": "S2",
+        "snapshotFile": "data/source_texts/S2__8c9c5c0ce7df.txt",
+        "snapshotSha256": "8c9c5c0ce7df6ad3062668be9ed2cb593ecfe8612bff377d1616482332f48d41",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+        "fetchedAt": "2026-12-23T23:39:31+08:00",
+        "charStart": 169,
+        "charEnd": 178,
+        "origin": "verbatim"
+      },
+      "assetId": "E_S1_notice",
+      "fallback": null,
+      "noteSource": "manual-review",
+      "humanChecked": true
+    }
+  ]
+}

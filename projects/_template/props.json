@@ -1,0 +1,15 @@
+{
+  "template": "recap",
+  "theme": "amber",
+  "brand": "个人炒股日记",
+  "date": "20261222",
+  "audioSrc": "",
+  "captions": [
+    {"text": "今天这盘，专治手痒。", "startMs": 0, "endMs": 2000}
+  ],
+  "scenes": [],
+  "durationInFrames": 60,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920
+}

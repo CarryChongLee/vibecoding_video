@@ -1,0 +1,83 @@
+{
+ "date_label": "1222",
+ "scenes": [
+  {
+   "sid": "hook",
+   "kicker": "1222 收盘复盘",
+   "chap": "01 / 一下午都在开会",
+   "body": "<div class=\"big r0\">今儿一下午，都在开会</div>\n<div class=\"hero sm em r1\">没盯盘</div>\n<div class=\"big r2\">刷了眼昨天那条视频</div>\n<div class=\"big r3\">评论区，都在笑话我</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('我chovy今儿一下午都在开会'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('都没得时间盯盘'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('刷了下昨天那条视频'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('好多家人们跑底下笑话我'));"
+  },
+  {
+   "sid": "solstice",
+   "kicker": "今儿冬至",
+   "chap": "02 / 先过个节",
+   "body": "<div class=\"big r0\">今儿冬至，先开开心心过节哈</div>\n<div class=\"chips r1\">\n  <div class=\"chip\"><b style=\"font-size:64px\">饺子</b><span>吃这个？</span></div>\n  <div class=\"chip\"><b style=\"font-size:64px\">汤圆</b><span>还是这个？</span></div>\n</div>\n<div class=\"big em r2\">评论区打出来</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('今儿冬至先开开心心过节哈'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('大家今天吃的是饺子还是汤圆'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('评论区打出来'));"
+  },
+  {
+   "sid": "answer",
+   "kicker": "不过账还是得记一笔",
+   "chap": "03 / 昨天的两个问题",
+   "body": "<div class=\"big r0\">不过账，还是得记一笔</div>\n<div class=\"big r1\">昨天我说，看两件事</div>\n<div class=\"node n1\"><i>01</i><div class=\"txt\"><b>十日线</b><small>能不能站上？</small></div></div>\n<div class=\"node n2\"><i>02</i><div class=\"txt\"><b>量能</b><small>能不能续上？</small></div></div>\n<div class=\"big em r3\">今天答案来了：量，续上了</div>\n<div class=\"big down r4\">方向，是往下</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('不过账还是得记一笔'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天我说看两件事'));\ntl.fromTo('.n1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('十日线能不能站上'));\ntl.fromTo('.n2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('量能不能续上'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('今天答案来了'));\ntl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('方向是往下'));"
+  },
+  {
+   "sid": "indices",
+   "kicker": "三大指数",
+   "chap": "04 / 全线下挫",
+   "body": "<div class=\"chips r0\">\n  <div class=\"chip\"><b class=\"down\" data-k=\"shp\">−0.58%</b><span>上证 <i data-k=\"sh\" style=\"font-style:normal;color:inherit\">3603</i></span></div>\n  <div class=\"chip\"><b class=\"down\" data-k=\"cybp\">−3.40%</b><span>创业板 <i data-k=\"cyb\" style=\"font-style:normal;color:inherit\">2284.84</i></span></div>\n  <div class=\"chip\"><b class=\"down\" data-k=\"kcp\">−3.73%</b><span>科创50 <i data-k=\"kc\" style=\"font-style:normal;color:inherit\">1280.35</i></span></div>\n</div>\n<div class=\"r1\" style=\"display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;padding:0 6px\">\n  <div><div style=\"border-radius:12px;overflow:hidden;border:1px solid var(--line)\"><img src=\"../assets/sh.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div><div style=\"font-size:21px;color:var(--text-dim);text-align:center;margin-top:4px\">上证指数</div></div>\n  <div><div style=\"border-radius:12px;overflow:hidden;border:1px solid var(--line)\"><img src=\"../assets/sz.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div><div style=\"font-size:21px;color:var(--text-dim);text-align:center;margin-top:4px\">深证成指</div></div>\n  <div><div style=\"border-radius:12px;overflow:hidden;border:1px solid var(--line)\"><img src=\"../assets/cyb.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div><div style=\"font-size:21px;color:var(--text-dim);text-align:center;margin-top:4px\">创业板指</div></div>\n  <div><div style=\"border-radius:12px;overflow:hidden;border:1px solid var(--line)\"><img src=\"../assets/cyb50.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div><div style=\"font-size:21px;color:var(--text-dim);text-align:center;margin-top:4px\">创业板50</div></div>\n</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('上证收3603'));\ntl.fromTo('.r1',{opacity:0},{opacity:1,duration:0.5,ease:'power2.out'},B('创业板跌3.4%')+0.15);"
+  },
+  {
+   "sid": "breadth",
+   "kicker": "涨跌家数",
+   "chap": "05 / 剩下的不多了",
+   "body": "<div class=\"cols r0\">\n  <div class=\"col up cu\"><b data-k=\"up\">1048</b><span>家上涨</span></div>\n  <div class=\"col down cd\"><b data-k=\"down\">4078</b><span>家下跌</span></div>\n</div>\n<div class=\"big r1\">涨跌比，差不多 <em class=\"em\">1 : 4</em></div>",
+   "anim": "tl.fromTo('.cu',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('涨的只剩1048家'));\ntl.fromTo('.cd',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('跌的4078家'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('跌的4078家')+0.4);"
+  },
+  {
+   "sid": "relay",
+   "kicker": "昨天涨停那批",
+   "chap": "06 / 接力不好接",
+   "body": "<div class=\"big r0\">昨天涨停那批，今天怎么样</div>\n<div class=\"chips r1\">\n  <div class=\"chip\"><b class=\"down\" data-k=\"relay\">−1.6个点</b><span>今天平均</span></div>\n  <div class=\"chip\"><b class=\"down\" data-k=\"win\">42%</b><span>胜率</span></div>\n</div>\n<div class=\"big r2\">接力，今天不好接</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天涨停那批'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('今天平均亏1.6个点'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('胜率42%'));"
+  },
+  {
+   "sid": "position",
+   "kicker": "位置上也简单",
+   "chap": "07 / 三条线，全丢了",
+   "body": "<div class=\"big r0\">位置上也简单</div>\n<div class=\"chips r1\">\n  <div class=\"chip c5\"><b class=\"down\" data-k=\"ma5\">3617</b><span>五日线</span></div>\n  <div class=\"chip c10\"><b class=\"down\" data-k=\"ma10\">3626</b><span>十日线</span></div>\n  <div class=\"chip c20\"><b class=\"down\" data-k=\"ma20\">3617</b><span>二十日线</span></div>\n</div>\n<div class=\"big em r2\">全丢了</div>\n<div class=\"r3\" style=\"border-radius:14px;overflow:hidden;border:1px solid var(--line);margin:0 auto;width:620px\"><img src=\"../assets/sh.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('位置上也简单'));\ntl.fromTo('.r3',{opacity:0},{opacity:1,duration:0.5,ease:'power2.out'},B('位置上也简单')+0.55);\ntl.fromTo('.c5',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('五日线3617'));\ntl.fromTo('.c10',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('十日线3626'));\ntl.fromTo('.c20',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('二十日线3617'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('全丢了'));"
+  },
+  {
+   "sid": "retreat",
+   "kicker": "昨天那个坎",
+   "chap": "08 / 退回来了",
+   "body": "<div class=\"big r0\">昨天我还说，那个坎摸到了，没过去</div>\n<div class=\"huge em r1\">今天不是没过去</div>\n<div class=\"hero sm down r2\">是退回来了</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天我还说那个坎'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天我还说那个坎')+2.7);\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('是退回来了'));"
+  },
+  {
+   "sid": "volume",
+   "kicker": "成交 1.43 万亿",
+   "chap": "09 / 量来了，价没接住",
+   "body": "<div class=\"row xl r0\"><b data-k=\"amt\">1.43万亿</b><span>成交 · 比昨天多</span></div>\n<div class=\"big em r1\">量来了</div>\n<div class=\"big r2\">可价格，没接住</div>\n<div class=\"big r3\">这个，我认</div>\n<div class=\"r4\" style=\"border-radius:12px;overflow:hidden;border:1px solid var(--line);margin:0 auto;width:560px\"><img src=\"../assets/amount.png\" alt=\"\" style=\"display:block;width:100%;height:auto\"></div>\n<div class=\"note r5\" style=\"font-size:22px;padding-left:14px\">截图：东财三市口径 1.44 万亿（含北交所）；口播 1.43 万亿为沪深两市</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('成交1.43万亿'));\ntl.fromTo('.r4',{opacity:0},{opacity:1,duration:0.5,ease:'power2.out'},B('比昨天多')+0.4);\ntl.fromTo('.r5',{opacity:0},{opacity:1,duration:0.5,ease:'power2.out'},B('比昨天多')+0.4);\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('比昨天多'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('可价格没接住'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('这个我认'));"
+  },
+  {
+   "sid": "comfort",
+   "kicker": "我知道这两天不好受",
+   "chap": "10 / 最磨人",
+   "body": "<div class=\"big r0\">我知道，这两天有人不好受</div>\n<div class=\"big r1\">昨天刚回的一点</div>\n<div class=\"big r2\">今天，又还回去了</div>\n<div class=\"big em r3\">这种来来回回，最磨人</div>\n<div class=\"big r4\">过节，就先别较劲了</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('我知道这两天有人不好受'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('昨天刚回的一点'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('今天又还回去'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('这种来来回回'));\ntl.fromTo('.r4',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('最磨人')+0.55);"
+  },
+  {
+   "sid": "cta",
+   "kicker": "明天就看一个数",
+   "chap": "11 / 二十日线",
+   "body": "<div class=\"big r0\">我不下结论</div>\n<div class=\"big r1\">明天，就看一个数</div>\n<div class=\"row xl r2\"><b class=\"em\" data-k=\"ma20\">3617</b><span>二十日线 · 能不能收回来</span></div>\n<div class=\"big r3\">别的，咱慢慢看</div>",
+   "anim": "tl.fromTo('.r0',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('我不下结论'));\ntl.fromTo('.r1',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('明天我就看一个数'));\ntl.fromTo('.r2',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'back.out(1.5)'},B('二十日线3617'));\ntl.fromTo('.r3',{opacity:0,y:28},{opacity:1,y:0,duration:.6,ease:'power3.out'},B('别的咱慢慢看'));"
+  }
+ ],
+ "cover": "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charset=\"utf-8\"><title>cover_916 · 1222收盘复盘</title>\n<link rel=\"stylesheet\" href=\"../theme.css\"><style>\n*{margin:0;padding:0;box-sizing:border-box}\nhtml,body{width:1080px;height:1920px;overflow:hidden;background:var(--bg-0);\n font-family:'Microsoft YaHei','PingFang SC','Noto Sans CJK SC','Source Han Sans SC',sans-serif;color:var(--text);-webkit-font-smoothing:antialiased}\n.bg{position:absolute;inset:0;background:var(--bg-radial)}\n.grid{position:absolute;inset:0;opacity:.3;background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);background-size:90px 90px}\n.glow{position:absolute;left:50%;top:420px;width:900px;height:900px;transform:translateX(-50%);background:radial-gradient(circle,var(--accent-glow) 0%,transparent 62%);opacity:.15}\n.kicker{position:absolute;left:90px;top:210px;font-size:28px;font-weight:800;letter-spacing:.22em;color:var(--signal)}\n.tag{position:absolute;right:90px;top:214px;font-size:23px;letter-spacing:.16em;color:var(--text-faint)}\n.paradox{position:absolute;left:90px;right:90px;top:420px;display:flex;flex-direction:column;gap:24px}\n.prow{background:var(--card-bg);border:1px solid var(--line);border-left:6px solid var(--down);border-radius:14px;padding:24px 30px;display:flex;align-items:baseline;justify-content:space-between}\n.prow.up{border-left-color:var(--up)}\n.prow.neu{border-left-color:var(--line)}\n.prow b{font-size:88px;font-weight:900;line-height:1.05;color:var(--down)}\n.prow.up b{color:var(--up)}\n.prow.neu b{color:var(--text)}\n.prow span{font-size:28px;color:var(--text-dim);text-align:right}\n.split{position:absolute;left:90px;right:90px;top:800px;height:3px;background:linear-gradient(90deg,transparent,var(--down),var(--up),transparent);opacity:.6}\n.hook{position:absolute;left:90px;right:90px;top:940px}\n.hook .l1{display:block;font-size:146px;font-weight:900;line-height:1.14;letter-spacing:-.03em;color:var(--text)}\n.hook .l2{display:block;font-size:146px;font-weight:900;line-height:1.14;letter-spacing:-.03em;color:var(--signal)}\n.info{position:absolute;left:90px;right:90px;top:1640px;font-size:27px;color:var(--text-dim);letter-spacing:.06em;line-height:1.6}\n</style></head><body>\n<div class=\"bg\"></div><div class=\"grid\"></div><div class=\"glow\"></div>\n<div class=\"kicker\">1222 收盘复盘</div><div class=\"tag\">量来了，价没接住</div>\n<div class=\"paradox\">\n <div class=\"prow\"><b>−3.40%</b><span>创业板 · 收 2284.84<br>科创50 −3.73%</span></div>\n <div class=\"prow neu\"><b>1048</b><span>家上涨 · 4078 家下跌</span></div>\n</div>\n<div class=\"split\"></div>\n<div class=\"hook\"><span class=\"l1\">量来了</span><span class=\"l2\">价没接住</span></div>\n<div class=\"info\">上证 3603，五日线 3617、十日线 3626、二十日线 3617 全丢了<br>明天就看一个数：二十日线 3617 能不能收回来</div>\n</body></html>\n"
+}

@@ -1,0 +1,480 @@
+{
+  "fps": 30.0,
+  "size": 44,
+  "safe_width": 1160,
+  "budget": {
+    "zh": 16,
+    "en": 48
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "text": "今天这盘，|专治手痒。",
+      "chunks": [
+        "今天这盘，",
+        "专治手痒。"
+      ],
+      "tts_text": "今天这盘，专治手痒。",
+      "start_sec": 0.0,
+      "duration_sec": 2.58,
+      "speech_end_sec": 2.447,
+      "tail_silence_sec": 0.133,
+      "blocks": [
+        {
+          "text": "今天这盘",
+          "spoken": "今天这盘，",
+          "from": 1,
+          "to": 38,
+          "local_start_sec": 0.0,
+          "global_start_sec": 0.0,
+          "global_end_sec": 1.253,
+          "size": 52
+        },
+        {
+          "text": "专治手痒",
+          "spoken": "专治手痒。",
+          "from": 39,
+          "to": 73,
+          "local_start_sec": 1.253,
+          "global_start_sec": 1.253,
+          "global_end_sec": 2.447,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": "下班路上我刷了一眼，|创业板高开1.3%，|手就痒了。|真的，手都放上去了。",
+      "chunks": [
+        "下班路上我刷了一眼，",
+        "创业板高开1.3%，",
+        "手就痒了。",
+        "真的，手都放上去了。"
+      ],
+      "tts_text": "下班路上我刷了一眼，创业板高开1.3%，手就痒了。真的，手都放上去了。",
+      "start_sec": 2.576,
+      "duration_sec": 7.84,
+      "speech_end_sec": 7.107,
+      "tail_silence_sec": 0.733,
+      "blocks": [
+        {
+          "text": "下班路上我刷了一眼",
+          "spoken": "下班路上我刷了一眼，",
+          "from": 1,
+          "to": 50,
+          "local_start_sec": 0.0,
+          "global_start_sec": 2.576,
+          "global_end_sec": 4.241,
+          "size": 52
+        },
+        {
+          "text": "创业板高开1.3%",
+          "spoken": "创业板高开1.3%，",
+          "from": 51,
+          "to": 115,
+          "local_start_sec": 1.665,
+          "global_start_sec": 4.241,
+          "global_end_sec": 6.42,
+          "size": 52
+        },
+        {
+          "text": "手就痒了",
+          "spoken": "手就痒了。",
+          "from": 116,
+          "to": 156,
+          "local_start_sec": 3.844,
+          "global_start_sec": 6.42,
+          "global_end_sec": 7.792,
+          "size": 52
+        },
+        {
+          "text": "真的手都放上去了",
+          "spoken": "真的，手都放上去了。",
+          "from": 157,
+          "to": 213,
+          "local_start_sec": 5.216,
+          "global_start_sec": 7.792,
+          "global_end_sec": 9.683,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "itch",
+      "text": "你们有没有这种时候——明明说好不动，|一看高开就手贱？",
+      "chunks": [
+        "你们有没有这种时候——明明说好不动，",
+        "一看高开就手贱？"
+      ],
+      "tts_text": "你们有没有这种时候——明明说好不动，一看高开就手贱？",
+      "start_sec": 10.413,
+      "duration_sec": 5.19,
+      "speech_end_sec": 5.07,
+      "tail_silence_sec": 0.12,
+      "blocks": [
+        {
+          "text": "你们有没有这种时候——明明说好不动",
+          "spoken": "你们有没有这种时候——明明说好不动，",
+          "from": 1,
+          "to": 82,
+          "local_start_sec": 0.0,
+          "global_start_sec": 10.413,
+          "global_end_sec": 13.136,
+          "size": 52
+        },
+        {
+          "text": "一看高开就手贱",
+          "spoken": "一看高开就手贱？",
+          "from": 83,
+          "to": 152,
+          "local_start_sec": 2.723,
+          "global_start_sec": 13.136,
+          "global_end_sec": 15.483,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "text": "结果呢，收盘跌1.2%。|行，我认。",
+      "chunks": [
+        "结果呢，收盘跌1.2%。",
+        "行，我认。"
+      ],
+      "tts_text": "结果呢，收盘跌1.2%。行，我认。",
+      "start_sec": 15.603,
+      "duration_sec": 5.3,
+      "speech_end_sec": 4.346,
+      "tail_silence_sec": 0.954,
+      "blocks": [
+        {
+          "text": "结果呢收盘跌1.2%",
+          "spoken": "结果呢，收盘跌1.2%。",
+          "from": 1,
+          "to": 91,
+          "local_start_sec": 0.0,
+          "global_start_sec": 15.603,
+          "global_end_sec": 18.645,
+          "size": 52
+        },
+        {
+          "text": "行我认",
+          "spoken": "行，我认。",
+          "from": 92,
+          "to": 130,
+          "local_start_sec": 3.042,
+          "global_start_sec": 18.645,
+          "global_end_sec": 19.949,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "text": "然后你猜今天涨得最好的是谁？|旅游。昨天跌4个点，|今天反包1.5%。|这事吧……挺讽刺的。",
+      "chunks": [
+        "然后你猜今天涨得最好的是谁？",
+        "旅游。昨天跌4个点，",
+        "今天反包1.5%。",
+        "这事吧……挺讽刺的。"
+      ],
+      "tts_text": "然后你猜今天涨得最好的是谁？旅游。昨天跌4个点，今天反包1.5%。这事吧……挺讽刺的。",
+      "start_sec": 20.906,
+      "duration_sec": 10.4,
+      "speech_end_sec": 9.324,
+      "tail_silence_sec": 1.076,
+      "blocks": [
+        {
+          "text": "然后你猜今天涨得最好的是谁",
+          "spoken": "然后你猜今天涨得最好的是谁？",
+          "from": 1,
+          "to": 71,
+          "local_start_sec": 0.0,
+          "global_start_sec": 20.906,
+          "global_end_sec": 23.27,
+          "size": 52
+        },
+        {
+          "text": "旅游昨天跌4个点",
+          "spoken": "旅游。昨天跌4个点，",
+          "from": 72,
+          "to": 145,
+          "local_start_sec": 2.364,
+          "global_start_sec": 23.27,
+          "global_end_sec": 25.724,
+          "size": 52
+        },
+        {
+          "text": "今天反包1.5%",
+          "spoken": "今天反包1.5%。",
+          "from": 146,
+          "to": 211,
+          "local_start_sec": 4.818,
+          "global_start_sec": 25.724,
+          "global_end_sec": 27.927,
+          "size": 52
+        },
+        {
+          "text": "这事吧……挺讽刺的",
+          "spoken": "这事吧……挺讽刺的。",
+          "from": 212,
+          "to": 280,
+          "local_start_sec": 7.021,
+          "global_start_sec": 27.927,
+          "global_end_sec": 30.23,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "comments",
+      "text": "有人刷评论说，|3600守住了，|但多方的时间不多了。|还有人说，|银行股现在是哪个好出货先跌哪个，|主力太坏了。|你们说，是不是都觉得自己那套是对的？",
+      "chunks": [
+        "有人刷评论说，",
+        "3600守住了，",
+        "但多方的时间不多了。",
+        "还有人说，",
+        "银行股现在是哪个好出货先跌哪个，",
+        "主力太坏了。",
+        "你们说，是不是都觉得自己那套是对的？"
+      ],
+      "tts_text": "有人刷评论说，3600守住了，但多方的时间不多了。还有人说，银行股现在是哪个好出货先跌哪个，主力太坏了。你们说，是不是都觉得自己那套是对的？",
+      "start_sec": 31.305,
+      "duration_sec": 15.01,
+      "speech_end_sec": 13.569,
+      "tail_silence_sec": 1.441,
+      "blocks": [
+        {
+          "text": "有人刷评论说",
+          "spoken": "有人刷评论说，",
+          "from": 1,
+          "to": 40,
+          "local_start_sec": 0.0,
+          "global_start_sec": 31.305,
+          "global_end_sec": 32.629,
+          "size": 52
+        },
+        {
+          "text": "3600守住了",
+          "spoken": "3600守住了，",
+          "from": 41,
+          "to": 82,
+          "local_start_sec": 1.324,
+          "global_start_sec": 32.629,
+          "global_end_sec": 34.055,
+          "size": 52
+        },
+        {
+          "text": "但多方的时间不多了",
+          "spoken": "但多方的时间不多了。",
+          "from": 83,
+          "to": 155,
+          "local_start_sec": 2.75,
+          "global_start_sec": 34.055,
+          "global_end_sec": 36.466,
+          "size": 52
+        },
+        {
+          "text": "还有人说",
+          "spoken": "还有人说，",
+          "from": 156,
+          "to": 186,
+          "local_start_sec": 5.161,
+          "global_start_sec": 36.466,
+          "global_end_sec": 37.496,
+          "size": 52
+        },
+        {
+          "text": "银行股现在是哪个好出货先跌哪个",
+          "spoken": "银行股现在是哪个好出货先跌哪个，",
+          "from": 187,
+          "to": 274,
+          "local_start_sec": 6.191,
+          "global_start_sec": 37.496,
+          "global_end_sec": 40.441,
+          "size": 52
+        },
+        {
+          "text": "主力太坏了",
+          "spoken": "主力太坏了。",
+          "from": 275,
+          "to": 326,
+          "local_start_sec": 9.136,
+          "global_start_sec": 40.441,
+          "global_end_sec": 42.173,
+          "size": 52
+        },
+        {
+          "text": "你们说是不是都觉得自己那套是对的",
+          "spoken": "你们说，是不是都觉得自己那套是对的？",
+          "from": 327,
+          "to": 407,
+          "local_start_sec": 10.868,
+          "global_start_sec": 42.173,
+          "global_end_sec": 44.874,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "weekend",
+      "text": "周末了，估计你们也在翻账户，|算这周白干了多少。|我反正已经不想看了。",
+      "chunks": [
+        "周末了，估计你们也在翻账户，",
+        "算这周白干了多少。",
+        "我反正已经不想看了。"
+      ],
+      "tts_text": "周末了，估计你们也在翻账户，算这周白干了多少。我反正已经不想看了。",
+      "start_sec": 46.315,
+      "duration_sec": 7.48,
+      "speech_end_sec": 6.621,
+      "tail_silence_sec": 0.859,
+      "blocks": [
+        {
+          "text": "周末了估计你们也在翻账户",
+          "spoken": "周末了，估计你们也在翻账户，",
+          "from": 1,
+          "to": 97,
+          "local_start_sec": 0.0,
+          "global_start_sec": 46.315,
+          "global_end_sec": 49.56,
+          "size": 52
+        },
+        {
+          "text": "算这周白干了多少",
+          "spoken": "算这周白干了多少。",
+          "from": 98,
+          "to": 161,
+          "local_start_sec": 3.245,
+          "global_start_sec": 49.56,
+          "global_end_sec": 51.679,
+          "size": 52
+        },
+        {
+          "text": "我反正已经不想看了",
+          "spoken": "我反正已经不想看了。",
+          "from": 162,
+          "to": 199,
+          "local_start_sec": 5.364,
+          "global_start_sec": 51.679,
+          "global_end_sec": 52.936,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "text": "昨天那三个数，|我就记着一个：|跌停从25到22，|少了。另外两个，|你们自己看吧。",
+      "chunks": [
+        "昨天那三个数，",
+        "我就记着一个：",
+        "跌停从25到22，",
+        "少了。另外两个，",
+        "你们自己看吧。"
+      ],
+      "tts_text": "昨天那三个数，我就记着一个：跌停从25到22，少了。另外两个，你们自己看吧。",
+      "start_sec": 53.795,
+      "duration_sec": 9.6,
+      "speech_end_sec": 8.256,
+      "tail_silence_sec": 1.344,
+      "blocks": [
+        {
+          "text": "昨天那三个数",
+          "spoken": "昨天那三个数，",
+          "from": 1,
+          "to": 40,
+          "local_start_sec": 0.0,
+          "global_start_sec": 53.795,
+          "global_end_sec": 55.125,
+          "size": 52
+        },
+        {
+          "text": "我就记着一个",
+          "spoken": "我就记着一个：",
+          "from": 41,
+          "to": 87,
+          "local_start_sec": 1.33,
+          "global_start_sec": 55.125,
+          "global_end_sec": 56.689,
+          "size": 52
+        },
+        {
+          "text": "跌停从25到22",
+          "spoken": "跌停从25到22，",
+          "from": 88,
+          "to": 155,
+          "local_start_sec": 2.894,
+          "global_start_sec": 56.689,
+          "global_end_sec": 58.964,
+          "size": 52
+        },
+        {
+          "text": "少了另外两个",
+          "spoken": "少了。另外两个，",
+          "from": 156,
+          "to": 223,
+          "local_start_sec": 5.169,
+          "global_start_sec": 58.964,
+          "global_end_sec": 61.225,
+          "size": 52
+        },
+        {
+          "text": "你们自己看吧",
+          "spoken": "你们自己看吧。",
+          "from": 224,
+          "to": 248,
+          "local_start_sec": 7.43,
+          "global_start_sec": 61.225,
+          "global_end_sec": 62.051,
+          "size": 52
+        }
+      ]
+    },
+    {
+      "id": "cta",
+      "text": "我先把手机扔一边了。|量没回来，|下周一再说。",
+      "chunks": [
+        "我先把手机扔一边了。",
+        "量没回来，",
+        "下周一再说。"
+      ],
+      "tts_text": "我先把手机扔一边了。量没回来，下周一再说。",
+      "start_sec": 63.39,
+      "duration_sec": 3.96,
+      "speech_end_sec": 3.857,
+      "tail_silence_sec": 0.103,
+      "blocks": [
+        {
+          "text": "我先把手机扔一边了",
+          "spoken": "我先把手机扔一边了。",
+          "from": 1,
+          "to": 55,
+          "local_start_sec": 0.0,
+          "global_start_sec": 63.39,
+          "global_end_sec": 65.219,
+          "size": 52
+        },
+        {
+          "text": "量没回来",
+          "spoken": "量没回来，",
+          "from": 56,
+          "to": 92,
+          "local_start_sec": 1.829,
+          "global_start_sec": 65.219,
+          "global_end_sec": 66.461,
+          "size": 52
+        },
+        {
+          "text": "下周一再说",
+          "spoken": "下周一再说。",
+          "from": 93,
+          "to": 116,
+          "local_start_sec": 3.071,
+          "global_start_sec": 66.461,
+          "global_end_sec": 67.247,
+          "size": 52
+        }
+      ]
+    }
+  ]
+}

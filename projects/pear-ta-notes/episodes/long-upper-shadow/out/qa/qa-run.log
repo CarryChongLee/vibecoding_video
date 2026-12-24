@@ -1,0 +1,95 @@
+﻿==== QA run (round2 regression) 2026-12-22 00:28:11 ====
+---- test_indicators: total=39 passed=39 failed=0
+test_indicators EXIT=0
+[PASS] [S01] ta 模板文件清单（19 个） — 共 19 个：['BridgeBar.tsx', 'FinaleScene.tsx', 'KeyPointsScene.tsx', 'ReplayScene.tsx', 'SchematicScene.tsx', 'TaFraming.tsx', 'TaTemplate.tsx', 'TitleScene.tsx', 'indicators.ts', 'primitives\\BandShape.tsx', 'primitives\\CandleShape.tsx', 'primitives\\ChartAxes.tsx', 'primitives\\CurveShape.tsx', 'primitives\\LineShape.tsx', 'primitives\\MarkLayer.tsx', 'primitives\\ShapeRenderer.tsx', 'taFrame.ts', 'taTypes.ts', 'useBars.ts']
+[PASS] [S02] ta 源码禁项（transition/animation/@keyframes/Math.random/Date.now/setTimeout/setInterval/repeat:-1/<img/overflow/scale(） — 去注释后 0 命中（原始文本 0 命中）
+[PASS] [S03] ta 源码无十六进制色值字面量（颜色只走 getTheme/SEMANTIC） — 0 命中（含注释 0 命中）
+[PASS] [S04] 动效只用 useCurrentFrame + interpolate/spring/帧号派生 — useCurrentFrame=1 次, interpolate=7 次, spring=0 次
+[PASS] [S05] ta 源码无写死主题名字面量（只读 props.theme） — 0 命中；getTheme( 调用 21 次
+[PASS] [S06] isSkeleton 拦截骨架主题（aurora 不可渲染） — TaTemplate 有 isSkeleton + throw
+[PASS] [S07] 字幕走 CaptionTrack 且 bottom={SAFE.bottom}（不用 map 的 130） — CaptionTrack + bottom={SAFE.bottom}；fontSize={56}
+[PASS] [S08] CHART 主视觉底边 < 字幕底边 1520（1920-SAFE.bottom） — CHART=(60, 262, 870, 1118) 底边 y=1380 < 1520（余量 140 px）
+[PASS] [S09] props.json 无 BOM + 合法 JSON + UTF-8 — 无 BOM，8311 bytes
+[PASS] [S10] props.json 无绝对路径 — 0 命中
+[PASS] [S11] props / compliance / 口播草稿 不出现「已对齐」 — 0 命中；alignStatus='placeholder'
+[PASS] [S12] props.disclaimer 三段逐字等于 PRD §3.7 — persistent/finaleCard/dataSourceLabel 逐字一致
+[PASS] [S13] kit/schedule.json 20 期顺序/标题/isFinale 与 PRD §3.5 逐字一致 — 20 项全部逐字一致（含 EP.20 isFinale=true）
+[PASS] [S14] 期号 / nextEpisode 指向排期表 EP02 逐字一致 — EP.02 engulfing · screenText='下期 · 吞没形态：阳包阴与阴包阳'
+[PASS] [S15] 场景首尾相接 0→1800、零空隙零重叠、id/type 顺序 — 5 段连续：['ta.title[0,141)', 'ta.schematic[141,713)', 'ta.replay[713,1359)', 'ta.keypoints[1359,1549)', 'ta.finale[1549,1800)']
+[PASS] [S16] 示意段 steps 覆盖区间/逐段相接/label≤8 字/note 逐字/标注帧在区间内 — 3 steps=['一根K线', '上影线有多长', '位置才有意义']；marks=3；note='示意 · 非统计口径'
+[PASS] [S17] 回放段真实标的/区间/前复权标注三元一致 + markers 命中真实交易日 — 五粮液 · 000858 · qfq · 2026-08-06~2026-11-05；markers=[('2026-10-27', '前期高位'), ('2026-11-02', '长上影线')]
+[PASS] [S18] 字幕零重叠相接/首句 0 起/每句 ≤16 字/总字数 180–220（PRD §3.8） — 18 句，末句 toFrame=1740，总字数 210
+[PASS] [S19] A 类避雷词命中 = 0（独立词表 + 含示意/回放标签的宽口径） — 0 命中（扫描 45 条文本）
+[PASS] [S20] 必现合规表达各 ≥1 次 — 4/4 均在（{'历史案例': 1, '仅作技术分析教学': 1, '不构成投资建议': 1, '历史不代表未来': 1}）
+[PASS] [S21] kit/compliance_words.json 的 A 类词表 == PRD §3.7 全表（无漏词/无多词） — 两侧各 49 词，完全一致
+[PASS] [S22] kit/compliance_words.json 的免责三段 == PRD §3.7 逐字 — 三段逐字一致
+[PASS] [S23] kit/compliance_words.json 的必现表达 == PRD 四条 — 四条一致
+[PASS] [S24] bars.json 结构与数值合法性（60 根/日期严格递增且为交易日/OHLC 关系/量>0/元数据齐） — 60 根 2026-08-06 ~ 2026-11-05；symbol=000858 五粮液；source=akshare 1.20.65 stock_zh_a_hist_sina(period=daily, adjust=qfq)
+[PASS] [S25] endDate <= fetchedAt - 30 个工作日（独立重算） — endDate=2026-11-05 → fetchedAt=2026-12-21 共 32 个工作日
+[PASS] [S26] acceptance.md 关键数字（11-02 OHLC / 上影 1.80 / 84.5% / 2.42% / 两处 76.30 / 区间极值）可复算 — 11-02 o74.50 h76.30 l74.17 c74.25；上影 1.80（振幅 84.5%，收盘 2.42%）；极值 2026-09-30/68.68 ~ 2026-08-10/76.7
+[PASS] [S27] 引擎改动向后兼容（template 联合扩 ta / Scene 可选字段 / ta→map→recap 路由 / --data 默认关） — types.ts + Composition.tsx + sync_assets.py 均为增量可选改动
+[PASS] [S28] props/data/kit 全部 UTF-8 无 BOM — 7 个 JSON/MD 均无 BOM
+[PASS] [S29] 自检记录与抽帧产物落 out/（PRD #16） — 14/14 件齐备（episode.mp4 1.30 MB）
+[PASS] [S30] compliance.json：扫描 50 条上屏文本 + alignEvidence 如实（placeholder：srt/voice 均不存在）+ note 不称取自 SRT — scannedTextCount=50；alignEvidence.srt.exists=False / voice.exists=False；note=placeholder+非 SRT 句帧号
+[PASS] [S31] kit/README.md §3 合规口径覆盖新扫描面与 aligned 证据三项（与 check_episode.py 一致） — collect_texts / marks[].label / episodeTitle / subtitles.srt / voice.wav / alignEvidence 均在文档中
+[PASS] [S32] kit/check_episode.py 可编译 + D1/D2 新实现（collect_texts / check_aligned_evidence / alignEvidence）在位 — py_compile OK；新函数与字段均在位
+---- qa_static: total=32 pass=32 fail=0
+qa_static EXIT=0
+work=D:\今日头条\projects\pear-ta-notes\episodes\long-upper-shadow\out\qa\neg
+[PASS] P01 基线 --allow-placeholder：exit 0 / fail=0 / 全量 compliance 与交付一致 / alignEvidence 如实记录 placeholder — rc=0 fail=[] warn/skip=[('C13', 'warn'), ('C16', 'skip')] identical=True scannedTextCount=50 alignEvidence.srt={'path': 'data/subtitles.srt', 'exists': False} voice={'path': 'assets/voice.wav', 'exists': False}
+[PASS] P02 不带 --allow-placeholder：placeholder 被拦（C13 fail / 非 0 退出） — rc=1 failed=['C13']
+[PASS] N01 字幕塞入 A 类避雷词「买点」 — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] N02 要点（points[]）塞入「买点」 — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] N03 常驻免责删掉一个字（。」 — rc=1 failed=['C18']（期望 ['C18']）
+[PASS] N04 片尾放大免责改字（不构成任何投资建议→不构成投资建议） — rc=1 failed=['C18']（期望 ['C18']）
+[PASS] N05 场景切点断开（scenes[2].fromFrame 713→720） — rc=1 failed=['C03']（期望 ['C03']）
+[PASS] N06 场景切点重叠（scenes[2].fromFrame 713→700） — rc=1 failed=['C03']（期望 ['C03']）
+[PASS] N07 nextEpisode.title 与排期表 EP02 不逐字一致 — rc=1 failed=['C14']（期望 ['C14']）
+[PASS] N08 bars 终点纪律：fetchedAt 改近（距 endDate 21 个工作日） — rc=1 failed=['C09']（期望 ['C09']）
+[PASS] N09 replay.markers[0].date 不在 bars[].d 中 — rc=1 failed=['C10']（期望 ['C10']）
+[PASS] N10 某句字幕 17 字（>16） — rc=1 failed=['C06']（期望 ['C06']）
+[PASS] N11 示意段 note 非逐字「示意 · 非统计口径」 — rc=1 failed=['C05']（期望 ['C05']）
+[PASS] N12 theme 改成骨架主题 aurora — rc=1 failed=['C01']（期望 ['C01']）
+[PASS] N13 props 出现绝对路径（audioSrc） — rc=1 failed=['C20']（期望 ['C20']）
+[PASS] N14 isFinale=true 且出现「下期讲」/nextEpisode=null 不一致 — rc=1 failed=['C14', 'C15']（期望 ['C14', 'C15']）
+[PASS] N15 字幕重叠（captions[3].fromFrame 240→200） — rc=1 failed=['C06']（期望 ['C06']）
+[PASS] N16 片尾静帧窗口 <30 帧（末句 toFrame→1790） — rc=1 failed=['C07']（期望 ['C07']）
+[PASS] N17 bars OHLC 非法（h=1.0） — rc=1 failed=['C08']（期望 ['C08']）
+[PASS] N18 bars 日期非递增（交换两根） — rc=1 failed=['C08']（期望 ['C08']）
+[PASS] N19 bars count 与根数不符（count=59） — rc=1 failed=['C08']（期望 ['C08']）
+[PASS] N20 replay.name 与 bars.name 不一致 — rc=1 failed=['C10']（期望 ['C10']）
+[PASS] N21 示意段 steps 断开（steps[1].fromFrame 348→400） — rc=1 failed=['C05']（期望 ['C05']）
+[PASS] N22 nextEpisode.screenText 塞入「买点」 — rc=1 failed=['C11', 'C14']（期望 ['C11']）
+[PASS] N23 durationInFrames 改成 1799 — rc=1 failed=['C01']（期望 ['C01']）
+[PASS] N24 alignStatus=aligned 且文本出现「已对齐」但无 SRT/配音 — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] N25 [原 O01] alignStatus=aligned 但无 data/subtitles.srt（D2 证据校验） — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] N26 [原 O02] 示意段 marks[0].label 塞「买点」（D1 扫描面） — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] N27 [原 O03] replay.markers[0].label 塞「卖点」（D1 扫描面） — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] N28 [原 O04] episodeTitle 改成「买点来了」（D1 扫描面） — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] R01 aligned 正向对照：自造正确 SRT + voice.wav + audioSrc → exit 0 / C13 pass — rc=0 failed=[] C13=pass/OK: aligned，证据已实测通过（SRT 句数与 captions 一致、逐句帧号误差 <=1 帧、assets/voice.wav  alignEvidence.problems=[]
+[PASS] R02 aligned + 正确 SRT，但缺 assets/voice.wav — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] R03 aligned + voice.wav，但 SRT 第 2 句结束时间偏 +200ms（帧号差 6 帧 >1） — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] R04 aligned + voice.wav + SRT，但 audioSrc 为空 — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] R05 aligned + SRT（17 句≠18）+ voice.wav — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] R06 aligned + SRT + voice.wav，但 audioSrc 为绝对路径 — rc=1 failed=['C13', 'C20']（期望 ['C13', 'C20']）
+[PASS] R07 aligned + SRT + voice.wav，但 audioSrc 指向别期路径 — rc=1 failed=['C13']（期望 ['C13']）
+[PASS] R08 replay.name = 「买点股份」 — rc=1 failed=['C10', 'C11']（期望 ['C11']）
+[PASS] R09 schematic.steps[0].label = 「买点」 — rc=1 failed=['C11']（期望 ['C11']）
+[PASS] R10 disclaimer.dataSourceLabel 追加「推荐」 — rc=1 failed=['C11', 'C18']（期望 ['C11', 'C18']）
+[PASS] R11 brand = 「买点笔记」 — rc=1 failed=['C01', 'C11']（期望 ['C01', 'C11']）
+[PASS] R12 nextEpisode.title = 「买点来了」 — rc=1 failed=['C11', 'C14']（期望 ['C11', 'C14']）
+
+---- qa_negative(round2): 原 26 例 26/26 符合；新增回归 16/16 符合；合计 42/42 符合
+cleaned work=D:\今日头条\projects\pear-ta-notes\episodes\long-upper-shadow\out\qa\neg exists=False
+qa_negative EXIT=0
+[PASS] [M01] episode.mp4 容器：60.0s / 1800 帧 / 1080x1920（纯 Python 读 mvhd+stsz，不经 ffprobe） — duration=60.00s samples(帧)=1800 1080.0x1920.0 tracks=1(handler=vide)
+[PASS] [M02] 10 张抽帧全为 1080x1920 且底色 == terminal.ground #0B0E14 — ['still-0000.png', 'still-0155.png', 'still-0200.png', 'still-0600.png', 'still-0730.png', 'still-0900.png', 'still-1300.png', 'still-1400.png', 'still-1650.png', 'still-1780.png'] 全部通过
+[PASS] [M03] 每张抽帧：左上品牌角标(accent 框) + EP.01/20(muted) + 底部常驻免责(muted) 均在位（含 f0） — 10 张全部在位
+[PASS] [M04] 版面分区隔离带纯底色：顶 160 / 主视觉底 1380 / 字幕底 1520 / 免责顶 1560（零压字） — 3 条隔离带 × 10 帧均无像素越界
+[PASS] [M05] 字幕带底边 <= 1520 且不漏不溢（有字幕帧见 ink 像素；f0 淡入中 / f1780 片尾静帧无字幕为空） — 字幕底边实测：[('still-0155.png', 1519), ('still-0200.png', 1519), ('still-0600.png', 1519), ('still-0730.png', 1519), ('still-0900.png', 1519), ('still-1300.png', 1519), ('still-1400.png', 1519), ('still-1650.png', 1519)]；f0/f1780 字幕区为空
+[PASS] [M06] 四边无裁切/出界元素（左 0–55 / 右 1025–1080 / 下 1830–1920 纯底色） — 10 张抽帧三边均纯底色
+[PASS] [M07] 回放段 K 线实体像素颜色 == SEMANTIC.up(涨红)/down(跌绿)（60 根逐根采样，采样 58 根） — 采样 58 根全部命中：涨红 34 / 跌绿 24 / 平盘 0 错色（bodyW=7.85px）
+[PASS] [M08] 示意段 candle 实体像素颜色 == SEMANTIC.up/down（含叠在区间带上的两根） — 4 个采样点全部命中
+[PASS] [M09] 回放段标头（名称/前复权/区间）+ 价格刻度 + 日期轴 + 成交量带均存在 — ink=3797 区间=2776 刻度=1844 日期=1802 量带=27403
+---- qa_media: total=9 pass=9 fail=0
+qa_media EXIT=0

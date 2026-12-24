@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "episode": "long-upper-shadow",
+  "episodeNo": 1,
+  "alignStatus": "aligned",
+  "alignEvidence": {
+    "alignStatus": "aligned",
+    "srt": {
+      "path": "data/subtitles.srt",
+      "exists": true,
+      "sentences": 18
+    },
+    "voice": {
+      "path": "assets/voice.wav",
+      "exists": true,
+      "audioSrc": "pear-ta-notes/long-upper-shadow/assets/voice.wav"
+    },
+    "problems": [],
+    "captions": 18
+  },
+  "allowPlaceholder": false,
+  "passed": true,
+  "failCount": 0,
+  "warnCount": 0,
+  "scannedTextCount": 50,
+  "forbiddenHits": [],
+  "requiredPhraseCounts": {
+    "历史案例": 1,
+    "仅作技术分析教学": 1,
+    "不构成投资建议": 1,
+    "历史不代表未来": 1
+  },
+  "checks": [
+    {
+      "id": "C01",
+      "name": "基础规格（template/theme/brand/规格）",
+      "status": "pass",
+      "detail": "OK: template=ta, theme=terminal, 1080x1920@30, 1800 帧"
+    },
+    {
+      "id": "C02",
+      "name": "期号与排期表逐字一致",
+      "status": "pass",
+      "detail": "OK: EP01 long-upper-shadow"
+    },
+    {
+      "id": "C03",
+      "name": "场景首尾相接（首 0 / 尾 1800 / 零空隙零重叠 / 含示意与回放）",
+      "status": "pass",
+      "detail": "OK: 5 段 ['ta.title', 'ta.schematic', 'ta.replay', 'ta.keypoints', 'ta.finale']"
+    },
+    {
+      "id": "C04",
+      "name": "场景 id 命名（s-title/s-schematic/s-replay/s-keypoints/s-finale）",
+      "status": "pass",
+      "detail": "OK: ['s-title', 's-schematic', 's-replay', 's-keypoints', 's-finale']"
+    },
+    {
+      "id": "C05",
+      "name": "示意段 steps 覆盖场景区间 + 声明逐字 + 标注帧在区间内",
+      "status": "pass",
+      "detail": "OK: 1 个示意场景"
+    },
+    {
+      "id": "C06",
+      "name": "字幕零重叠相接 / 首句 0 起 / 每句 <=16 字",
+      "status": "pass",
+      "detail": "OK: 18 句，末句 toFrame=1718"
+    },
+    {
+      "id": "C07",
+      "name": "片尾静帧窗口（2s 资料卡）",
+      "status": "pass",
+      "detail": "OK: 静帧 82 帧（2.7s）"
+    },
+    {
+      "id": "C08",
+      "name": "data/bars.json 完整性（schema/根数 40–80/日期递增/OHLC 合法/前复权）",
+      "status": "pass",
+      "detail": "OK: 60 根 2026-08-06~2026-11-05"
+    },
+    {
+      "id": "C09",
+      "name": "区间终点 <= fetchedAt - 30 个工作日",
+      "status": "pass",
+      "detail": "OK: endDate=2026-11-05 距 fetchedAt=2026-12-21 32 个工作日"
+    },
+    {
+      "id": "C10",
+      "name": "replay 与 bars.json 三元一致 + markers 真实命中",
+      "status": "pass",
+      "detail": "OK: 1 个回放场景"
+    },
+    {
+      "id": "C11",
+      "name": "A 类避雷词命中数 = 0",
+      "status": "pass",
+      "detail": "OK: 0 命中（扫描 50 条上屏文本）"
+    },
+    {
+      "id": "C12",
+      "name": "必现合规表达各 >=1 次",
+      "status": "pass",
+      "detail": "OK: {'历史案例': 1, '仅作技术分析教学': 1, '不构成投资建议': 1, '历史不代表未来': 1}"
+    },
+    {
+      "id": "C13",
+      "name": "alignStatus 纪律（未接 SRT 不得声称对齐；aligned 须有 SRT + 配音证据）",
+      "status": "pass",
+      "detail": "OK: aligned，证据已实测通过（SRT 句数与 captions 一致、逐句帧号误差 <=1 帧、assets/voice.wav 存在、audioSrc 指向本期 assets）"
+    },
+    {
+      "id": "C14",
+      "name": "isFinale/nextEpisode 与排期表逐字一致",
+      "status": "pass",
+      "detail": "OK: 下期 -> engulfing"
+    },
+    {
+      "id": "C15",
+      "name": "isFinale=true 时全文不得出现「下期讲」",
+      "status": "pass",
+      "detail": "OK: 非收口期，不适用（已跳过）"
+    },
+    {
+      "id": "C16",
+      "name": "插队校验（上一期预告指向本期）",
+      "status": "skip",
+      "detail": "本期是首批开篇，无上一期"
+    },
+    {
+      "id": "C17",
+      "name": "不出现当下行情类时间副词（目前/现在/当下）",
+      "status": "pass",
+      "detail": "OK: 0 命中"
+    },
+    {
+      "id": "C18",
+      "name": "免责文案逐字取自合规词表",
+      "status": "pass",
+      "detail": "OK: persistent/finaleCard/dataSourceLabel 逐字一致"
+    },
+    {
+      "id": "C19",
+      "name": "示意图元数据无色值字段（颜色由代码 kind 决定）",
+      "status": "pass",
+      "detail": "OK: 0 命中"
+    },
+    {
+      "id": "C20",
+      "name": "props.json 无绝对路径",
+      "status": "pass",
+      "detail": "OK: 0 命中"
+    }
+  ],
+  "note": "alignStatus=aligned，证据实测通过：data/subtitles.srt 与 captions 同句数、逐句起止帧号误差 <=1 帧、assets/voice.wav 存在、audioSrc 指向本期 assets"
+}

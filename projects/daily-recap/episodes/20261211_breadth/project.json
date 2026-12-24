@@ -1,0 +1,26 @@
+{
+  "slug": "breadth_1211",
+  "lang": "zh",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "gap": 0.35,
+  "order": [
+    "hook",
+    "thesis",
+    "intraday",
+    "limitup",
+    "turn",
+    "breadth",
+    "trap",
+    "tech",
+    "discipline",
+    "weekend",
+    "outro"
+  ],
+  "theme": "素白",
+  "progress": true,
+  "provider": "edge",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "+8%"
+}

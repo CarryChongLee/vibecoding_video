@@ -1,0 +1,15 @@
+{
+  "kind": "scaleLadder",
+  "kicker": "2 月 4 日 · 年会",
+  "title": "许愿的台阶",
+  "axisLabel": "营收 · 人民币",
+  "breakLabel": "换口径 · 美元 / 公司生态",
+  "quote": "人类历史上第一个",
+  "rungs": [
+    {"value": "400 亿", "label": "2025 营收", "weight": 0.04},
+    {"value": "千亿", "label": "2026 许愿", "gap": "2.5×", "weight": 0.1},
+    {"value": "万亿", "label": "2028 许愿", "gap": "10×", "weight": 1},
+    {"value": "百万亿美元", "label": "生态愿景", "weight": 1, "break": true, "tone": "accent"}
+  ],
+  "note": "许愿口径，非已实现数字；前后口径不同，不作同尺倍数比较"
+}

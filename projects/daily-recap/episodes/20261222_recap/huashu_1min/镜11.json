@@ -1,0 +1,27 @@
+{
+  "grammar": "y2_vox",
+  "duration": 4,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": "ink",
+  "cues": [
+    {
+      "at": 0.0,
+      "kind": "image",
+      "image": "assets/s10_bull_bear.jpg"
+    },
+    {
+      "at": 0.6,
+      "kind": "highlight",
+      "data": {
+        "rect": [
+          0.28,
+          0.29,
+          0.64,
+          0.15
+        ]
+      }
+    }
+  ]
+}

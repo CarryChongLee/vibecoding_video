@@ -26,7 +26,7 @@ from config import paths, guards
 
 ROOT = str(paths.ROOT)
 PIPE = str(paths.PIPELINE)
-OUT = str(paths.OUTPUT)
+VOICE_PROMPT_DIR = str(paths.OUTPUT)
 PY = sys.executable
 
 # B-roll 判定规则：稿子里出现这些词 → 截对应模块
@@ -48,21 +48,22 @@ def run(script, day):
 
 
 def prev_script(day):
-    """找最近一期已写的稿：优先 voice_prompt_*.md，退回 episodes/<date>_recap/narration.json。
+    """找最近一期已写的稿：优先 output/voice_prompt_*.md，退回 projects/daily-recap/episodes/<date>_recap/narration.json。
 
     episodes 目录名约定 <YYYYMMDD>_<slug>；只取 slug=="recap"（排除 sample 等），
     且日期严格早于 day，取最近一期。
     """
-    mds = sorted(glob.glob(os.path.join(OUT, "voice_prompt_*.md")))
+    mds = sorted(glob.glob(os.path.join(VOICE_PROMPT_DIR, "voice_prompt_*.md")))
     mds = [m for m in mds if os.path.basename(m)[13:21] < day]
     if mds:
         p = mds[-1]
         return os.path.basename(p)[13:21], open(p, encoding="utf-8").read(), "voice_prompt"
     cands = []
-    for p in glob.glob(os.path.join(str(paths.EPISODES), "*", "narration.json")):
-        m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(os.path.dirname(p)))
-        if m and m.group(2) == "recap" and m.group(1) < day:
-            cands.append((m.group(1), p))
+    for root in paths.episode_roots():
+        for p in glob.glob(os.path.join(str(root), "*", "narration.json")):
+            m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(os.path.dirname(p)))
+            if m and m.group(2) == "recap" and m.group(1) < day:
+                cands.append((m.group(1), p))
     if not cands:
         return None, "", None
     d, p = max(cands)
@@ -116,13 +117,16 @@ def cmd_brief(day):
         },
         "上一期": {"日期": pd, "来源": pkind, "承诺与判断": promises(ptxt)},
         "写稿硬规则": [
-            "第一句抛论点，不铺垫", "必须回执上一期的承诺/判断，兑现或认事实",
-            "情绪来自股评高赞，不自己编", "引入现实世界的生活细节",
+            "生活化起头，自拟人设「我 chovy」，第二段再抛论点",
+            "必须回执上一期的承诺/判断，兑现或认事实",
+            "评论与股评只用于定调，不念原文、不编动作；收盘复盘非生活 vlog",
+            "共情不嘲讽：不唱衰 A 股、不劝退、不嘲讽散户，说一半不下满结论",
+            "结构每天不同构，写前对比上一期，同构即重写",
             "鸡腿是信号灯（能吃=好，吃不着=亏），可出现可不出现，说法每次换",
-            "每天现写，句式结构全随机，不套模板", "说一半，不下满结论",
-            "短句+句末标点制造气口，不手写斜杠", "不点具体标的/代码",
+            "技术分析给均线位置与量价关系；短句+句末标点制造气口，不手写斜杠",
+            "不点具体标的/代码，不写具体星期场景，周末/节假日指向下一交易日",
         ],
-        "输出位置": os.path.join(OUT, "voice_prompt_%s.md" % day),
+        "输出位置": os.path.join(VOICE_PROMPT_DIR, "voice_prompt_%s.md" % day),
     }
     p = str(paths.data_file(day, "brief"))
     json.dump(brief, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -133,7 +137,7 @@ def cmd_brief(day):
 
 
 def cmd_broll(day):
-    md = os.path.join(OUT, "voice_prompt_%s.md" % day)
+    md = os.path.join(VOICE_PROMPT_DIR, "voice_prompt_%s.md" % day)
     if not os.path.exists(md):
         print("缺当日稿，先写 voice_prompt_%s.md" % day); return 2
     from broll_interfaces import INTERFACES
@@ -151,11 +155,11 @@ def cmd_broll(day):
                        capture_output=True, text=True, encoding="utf-8", errors="ignore")
     p = str(paths.data_file(day, "broll"))
     json.dump({"date": day, "稿命中": hit, "主用界面": primary,
-               "截图": "assets/broll/mobile/%s/" % day,
+               "截图": "projects/daily-recap/assets/broll/mobile/%s/" % day,
                "result": (r.stdout or r.stderr).strip()[-1200:]},
               open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(json.dumps({"稿": md, "命中": hit, "主用": primary,
-                      "截图目录": "assets/broll/mobile/%s/" % day}, ensure_ascii=False, indent=1))
+                      "截图目录": "projects/daily-recap/assets/broll/mobile/%s/" % day}, ensure_ascii=False, indent=1))
     return r.returncode
 
 
@@ -164,12 +168,13 @@ TEMPLATE_FILES = ["groups.json", "scenes.json", "content.json"]
 
 
 def _latest_episode_before(day, slug="recap"):
-    """扫描 episodes/<YYYYMMDD>_<slug>，返回 date<day 的最近一期 (date, dir)，无则 (None, None)。"""
+    """扫描项目内期目录，返回 date<day 的最近一期 (date, dir)，无则 (None, None)。"""
     cands = []
-    for d in glob.glob(os.path.join(str(paths.EPISODES), "*")):
-        m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(d))
-        if m and m.group(2) == slug and m.group(1) < day and os.path.isdir(d):
-            cands.append((m.group(1), d))
+    for root in paths.episode_roots():
+        for d in glob.glob(os.path.join(str(root), "*")):
+            m = re.match(r"^(\d{8})_(\w+)$", os.path.basename(d))
+            if m and m.group(2) == slug and m.group(1) < day and os.path.isdir(d):
+                cands.append((m.group(1), d))
     if not cands:
         return None, None
     return max(cands)
@@ -245,7 +250,7 @@ def cmd_check(day):
             ok.append("提示 文案已改（groups/scenes/content 与上一期不同）")
     else:
         ok.append("提示 无上一期 recap 可比（跳过文案改动提示）")
-    # 上期稿解析（动态扫描 episodes/<date>_recap/narration.json）
+    # 上期稿解析（动态扫描 projects/daily-recap/episodes/<date>_recap/narration.json）
     pd, _, pk = prev_script(day)
     if pd and str(pd) < day:
         ok.append("上期稿解析 OK %s (%s)" % (pd, pk))
@@ -261,11 +266,25 @@ def cmd_check(day):
     return 0 if not fail else 2
 
 
+def cmd_remotion(day, stage="all"):
+    """转发到 Remotion 新线编排器（engine=remotion）；旧命令全部保持不动。"""
+    r = subprocess.run([PY, os.path.join(PIPE, "run_episode.py"), "--date", day,
+                        "--stage", stage], capture_output=True, text=True,
+                       encoding="utf-8", errors="ignore")
+    tail = (r.stdout or r.stderr or "").strip()
+    print(tail[-4000:])
+    return r.returncode
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("stage", choices=["pull", "brief", "broll", "all", "check", "new"])
+    ap.add_argument("stage", choices=["pull", "brief", "broll", "all", "check", "new", "remotion"])
     ap.add_argument("date", nargs="?", default=datetime.now().strftime("%Y%m%d"))
+    ap.add_argument("--stage", dest="remotion_stage", default="all",
+                    help="仅 remotion 入口用：all/sample/full/pull/.../qc")
     a = ap.parse_args()
+    if a.stage == "remotion":
+        return cmd_remotion(a.date, a.remotion_stage)
     if a.stage == "check":
         return cmd_check(a.date)
     if a.stage == "new":

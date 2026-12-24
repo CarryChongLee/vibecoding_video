@@ -1,0 +1,82 @@
+{
+  "grammar": "t3_finance_chart",
+  "duration": 7.9,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "theme": {
+    "name": "ink",
+    "bg": "#0E1512",
+    "surface": "#1E2A25",
+    "ink": "#E9E2D0",
+    "sub": "#8FA095",
+    "accent": "#C9A45C",
+    "accent2": "#8FA095"
+  },
+  "data": {
+    "title": "\u521b\u4e1a\u677f\u8dcc 3.4%",
+    "unit": "\u521b\u4e1a\u677f\u6307\u65e5K \u00b7 12/22 \u6536 2284.84\uff08-3.40%\uff09",
+    "source": "\u6765\u6e90\uff1a\u4e1c\u65b9\u8d22\u5bcc\u884c\u60c5 15:00 \u00b7 \u7ea2\u6da8\u7eff\u8dcc",
+    "chart": "candle",
+    "decimals": 2,
+    "series": [
+      {
+        "label": "12/15",
+        "o": 2380,
+        "h": 2400,
+        "l": 2360,
+        "c": 2372
+      },
+      {
+        "label": "12/16",
+        "o": 2372,
+        "h": 2385,
+        "l": 2340,
+        "c": 2350
+      },
+      {
+        "label": "12/17",
+        "o": 2350,
+        "h": 2365,
+        "l": 2310,
+        "c": 2320
+      },
+      {
+        "label": "12/18",
+        "o": 2320,
+        "h": 2335,
+        "l": 2290,
+        "c": 2300
+      },
+      {
+        "label": "12/19",
+        "o": 2300,
+        "h": 2315,
+        "l": 2270,
+        "c": 2280
+      },
+      {
+        "label": "12/22",
+        "o": 2360,
+        "h": 2380,
+        "l": 2284,
+        "c": 2285
+      }
+    ],
+    "highlight": {
+      "index": 5,
+      "text": "2284",
+      "sub": "-3.40%"
+    }
+  },
+  "cues": [
+    {
+      "at": 0.5,
+      "kind": "candle"
+    },
+    {
+      "at": 6.0,
+      "kind": "highlight"
+    }
+  ]
+}

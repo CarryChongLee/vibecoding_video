@@ -1,0 +1,121 @@
+{
+  "schema": "koubo.docs-captures/1",
+  "assets": [
+    {
+      "id": "S1",
+      "url": "https://www.dzwww.com/news/yw/202612/t20261221_18407924.htm",
+      "label": "中新经纬《追觅：放最狠的话，撤最急的展》",
+      "file": "assets/docs/S1.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "追觅：放最狠的话，撤最急的展_推荐_大众网",
+      "sha256": "ef94d947be28770ef995b877cb735bdfcfc64e9b983d399fbf1416494eb6bf33",
+      "capturedAt": "2026-12-24T09:27:35+08:00"
+    },
+    {
+      "id": "S2",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34762830",
+      "label": "澎湃新闻《追觅CEO俞浩回应京东注资》",
+      "file": "assets/docs/S2.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "追觅CEO俞浩回应京东注资：感谢东哥信任，感谢京东支持，我对自己的经营决策和管理方式进行了深刻反思，未来坚定聚焦主业_澎湃号·媒体_澎湃新闻-The Paper",
+      "sha256": "ff43ecd838fea448ae1e4171c3496952c852c78c7cd60d0ed939c1ffb58ae7a4",
+      "capturedAt": "2026-12-24T09:27:37+08:00"
+    },
+    {
+      "id": "S3",
+      "url": "http://finance.ce.cn/home/jrzq/dc/202612/t20261223_3339423.shtml",
+      "label": "京东集团《关于助力追觅科技纾困发展的声明》全文（中国经济网转载）",
+      "file": "assets/docs/S3.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "京东集团关于助力追觅科技纾困发展的声明_中国经济网——国家经济门户",
+      "sha256": "91bfc6b37a55f849b9f831b46fa45935afd2cd78c8c41827c89a7cf030b1f762",
+      "capturedAt": "2026-12-24T09:27:40+08:00"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.21jingji.com/article/20261207/herald/822758019a6e6837c49d0da59103e2fb.html",
+      "label": "21世纪经济报道《追觅科技开始复工复产》",
+      "file": "assets/docs/S4.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "追觅科技开始复工复产 - 21经济网",
+      "sha256": "b4beba918280743e764d9e8023050a397d4d2940d4cb433a82483ec0d132460d",
+      "capturedAt": "2026-12-24T09:27:42+08:00"
+    },
+    {
+      "id": "S5",
+      "url": "https://www.thepaper.cn/newsDetail_forward_9024839",
+      "label": "新财富《295家，1900亿元！刘强东夫妇悄悄在做这些事》（澎湃转载）",
+      "file": "assets/docs/S5.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "295家，1900亿元！刘强东夫妇悄悄在做这些事_澎湃号·媒体_澎湃新闻-The Paper",
+      "sha256": "f59afd00054e089d2c73ed3f862823a21013146e4f60892704d0e46eef2b42a7",
+      "capturedAt": "2026-12-24T09:27:45+08:00"
+    },
+    {
+      "id": "S6",
+      "url": "https://news.qq.com/rain/a/20221108A06YI700",
+      "label": "腾讯新闻（36氪）《黄光裕没有真朋友》",
+      "file": "assets/docs/S6.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "黄光裕没有真朋友_腾讯新闻",
+      "sha256": "b01ec81bf09646fa1299001deb13a8cd368e5c492a628593b80491bc8d4f11fe",
+      "capturedAt": "2026-12-24T09:27:48+08:00"
+    },
+    {
+      "id": "S7",
+      "url": "https://www.jiemian.com/article/15479673.html",
+      "label": "界面新闻《京东救追觅，一口气算清三本大账》",
+      "file": "assets/docs/S7.png",
+      "status": "failed",
+      "failReason": "TimeoutError:Page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.jiemian.com/article/15479673.html\", waitin"
+    },
+    {
+      "id": "S8",
+      "url": "http://hi.people.com.cn/GB/n2/2020/0306/c231190-33855858.html",
+      "label": "人民网海南《苏宁开放资源能力协同提振消费 企业“救市”新招不断》",
+      "file": "assets/docs/S8.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "苏宁开放资源能力协同提振消费 企业“救市”新招不断",
+      "sha256": "53ded0aabca3ecc0290d777107dff233f0d8fe5f48970f6b74bd9a5ee9309c5f",
+      "capturedAt": "2026-12-24T09:28:15+08:00",
+      "failReason": "UnicodeEncodeError:'gbk' codec can't encode character '\\xa0' in position 14: illegal multibyte sequence"
+    },
+    {
+      "id": "S9",
+      "url": "https://news.qq.com/rain/a/20261223A0C3PJ00",
+      "label": "每日经济新闻热评《京东不忍袖手旁观，追觅要靠的不只是雪中送炭》",
+      "file": "assets/docs/S9.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "京东不忍“袖手旁观”，追觅要靠的不只是“雪中送炭” | 每经热评_腾讯新闻",
+      "sha256": "512b795326d3ab71c437b18238a8f10d8c96d103c3df7e86ee85e843d21dfe16",
+      "capturedAt": "2026-12-24T09:28:17+08:00"
+    },
+    {
+      "id": "D_MALL",
+      "url": "https://mall.dreame.tech/introDetail/9",
+      "label": "追觅商城 · 发展历程",
+      "file": "assets/docs/D_MALL.png",
+      "status": "ok",
+      "httpStatus": 200,
+      "title": "追觅商城-追觅商城",
+      "sha256": "261f3034f25673cb20c5fb85ca4215e4ff89c421ee80c2a5e359b8a09e85c09f",
+      "capturedAt": "2026-12-24T09:28:20+08:00"
+    },
+    {
+      "id": "D_ABOUT",
+      "url": "https://www.dreametech.com.hk/pages/about-dreame",
+      "label": "DREAME 官网 · 关于我们",
+      "file": "assets/docs/D_ABOUT.png",
+      "status": "failed",
+      "failReason": "Error:Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.dreametech.com.hk/pages/about-dreame\nCall log:\n  - navigating to"
+    }
+  ]
+}

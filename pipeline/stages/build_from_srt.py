@@ -1,6 +1,6 @@
 """【build_from_srt.py】用「外部录音 + SRT」构建对齐工程（不调用 TTS）。
 
-参数化版（由 episodes/*/scripts/build_from_srt.py 的 1217 版迁入）：
+参数化版（由 projects/daily-recap/episodes/*/scripts/build_from_srt.py 的 1217 版迁入）：
   --project  期工程目录（默认 .），不再由 __file__ 推 ROOT
   --groups   场景分组 JSON（默认 <project>/groups.json），不再写死在代码里
   --slug     project.json 的 slug（默认从期目录名推导，如 20261217_recap → recap_1217）
@@ -11,7 +11,7 @@
   · 每个字幕块的起止 = SRT cue 的原始起止（全局），块与 cue 一一对应。
 
 用法：
-  python pipeline/stages/build_from_srt.py --project episodes/20261217_recap \
+  python pipeline/stages/build_from_srt.py --project projects/daily-recap/episodes/20261217_recap \
       --srt <srt路径> --wav <wav路径>
 """
 import argparse

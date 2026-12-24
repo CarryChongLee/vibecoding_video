@@ -1,0 +1,53 @@
+{
+  "hook": {
+    "start_sec": 0.0,
+    "duration_sec": 8.313
+  },
+  "solstice": {
+    "start_sec": 8.313,
+    "duration_sec": 6.16
+  },
+  "answer": {
+    "start_sec": 14.473,
+    "duration_sec": 11.116
+  },
+  "indices": {
+    "start_sec": 25.589,
+    "duration_sec": 7.508
+  },
+  "breadth": {
+    "start_sec": 33.097,
+    "duration_sec": 3.861
+  },
+  "relay": {
+    "start_sec": 36.958,
+    "duration_sec": 5.666
+  },
+  "position": {
+    "start_sec": 42.624,
+    "duration_sec": 7.854
+  },
+  "retreat": {
+    "start_sec": 50.478,
+    "duration_sec": 6.224
+  },
+  "volume": {
+    "start_sec": 56.702,
+    "duration_sec": 7.511
+  },
+  "comfort": {
+    "start_sec": 64.213,
+    "duration_sec": 10.25
+  },
+  "cta": {
+    "start_sec": 74.463,
+    "duration_sec": 7.527
+  },
+  "_total": {
+    "audio_duration_sec": 81.99,
+    "video_duration_sec": 81.99,
+    "gap_sec": 0.0,
+    "fps": 30,
+    "total_frames": 2460
+  }
+}

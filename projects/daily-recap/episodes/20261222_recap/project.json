@@ -1,0 +1,26 @@
+{
+  "slug": "recap_1222",
+  "lang": "zh",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "gap": 0.0,
+  "order": [
+    "hook",
+    "solstice",
+    "answer",
+    "indices",
+    "breadth",
+    "relay",
+    "position",
+    "retreat",
+    "volume",
+    "comfort",
+    "cta"
+  ],
+  "theme": "素白",
+  "progress": true,
+  "provider": "external",
+  "voice": "user-recording",
+  "rate": ""
+}
