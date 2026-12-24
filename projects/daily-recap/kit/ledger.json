@@ -14,26 +14,146 @@
       "scriptPath": "episodes/20261218_recap/voice_prompt_20261218.md",
       "thesis": "今天这盘，专治手痒——高开骗人，反包是假象",
       "viewpoints": [
-        {"id": "vp-20261218-01", "text": "量没回来之前，高开都当假动作", "keywords": ["量能", "高开", "假动作"]},
-        {"id": "vp-20261218-02", "text": "跌停少了，但只说一半，不下满结论", "keywords": ["跌停", "认事实", "说一半"]}
+        {
+          "id": "vp-20261218-01",
+          "text": "量没回来之前，高开都当假动作",
+          "keywords": [
+            "量能",
+            "高开",
+            "假动作"
+          ]
+        },
+        {
+          "id": "vp-20261218-02",
+          "text": "跌停少了，但只说一半，不下满结论",
+          "keywords": [
+            "跌停",
+            "认事实",
+            "说一半"
+          ]
+        }
       ],
       "promises": [
-        {"id": "pr-20261218-01", "text": "昨天那三个数，我就记着一个：跌停从25到22，少了；另外两个你们自己看吧",
-         "dueDate": "20261221", "target": ["跌停家数", "量能"], "status": "open", "fulfilledBy": null}
+        {
+          "id": "pr-20261218-01",
+          "text": "昨天那三个数，我就记着一个：跌停从25到22，少了；另外两个你们自己看吧",
+          "dueDate": "20261221",
+          "target": [
+            "跌停家数",
+            "量能"
+          ],
+          "status": "fulfilled",
+          "fulfilledBy": "20261224",
+          "outcome": "fulfilled"
+        }
       ],
       "hooks": [
-        {"id": "hk-20261218-01", "text": "量没回来，下周一再说；下周一要是量真回来了，我倒要看看谁先慌",
-         "dueDate": "20261221", "status": "open", "fulfilledBy": null}
+        {
+          "id": "hk-20261218-01",
+          "text": "量没回来，下周一再说；下周一要是量真回来了，我倒要看看谁先慌",
+          "dueDate": "20261221",
+          "status": "fulfilled",
+          "fulfilledBy": "20261224",
+          "outcome": "acknowledged"
+        }
       ],
-      "memes": ["专治手痒", "手都放上去了", "你们自己看吧"],
+      "memes": [
+        "专治手痒",
+        "手都放上去了",
+        "你们自己看吧"
+      ],
       "quotes": [
-        {"text": "3600守住了，但多方的时间不多了", "source": "雪球/股吧公开帖", "likes": 128, "url": "https://guba.eastmoney.com/list,000001.html"},
-        {"text": "银行股现在是哪个好出货先跌哪个，主力太坏了", "source": "东方财富股吧", "likes": 96, "url": "https://guba.eastmoney.com/list,000001.html"}
+        {
+          "text": "3600守住了，但多方的时间不多了",
+          "source": "雪球/股吧公开帖",
+          "likes": 128,
+          "url": "https://guba.eastmoney.com/list,000001.html"
+        },
+        {
+          "text": "银行股现在是哪个好出货先跌哪个，主力太坏了",
+          "source": "东方财富股吧",
+          "likes": 96,
+          "url": "https://guba.eastmoney.com/list,000001.html"
+        }
       ],
       "dataRefs": [
-        {"metric": "上证指数", "value": 3619.74, "source": "腾讯 qt.gtimg.cn", "asOf": "2026-12-18 15:00:00"},
-        {"metric": "跌停家数", "value": 22.0, "source": "akshare 乐咕·东财", "asOf": "2026-12-18 15:00:00"}
+        {
+          "metric": "上证指数",
+          "value": 3619.74,
+          "source": "腾讯 qt.gtimg.cn",
+          "asOf": "2026-12-18 15:00:00"
+        },
+        {
+          "metric": "跌停家数",
+          "value": 22.0,
+          "source": "akshare 乐咕·东财",
+          "asOf": "2026-12-18 15:00:00"
+        }
       ]
+    },
+    {
+      "date": "20261224",
+      "status": "approved",
+      "scriptPath": "episodes/20261224_recap/assets/script_20261224.md",
+      "thesis": "量缩到年内最低，红盘子反倒多了",
+      "viewpoints": [
+        {
+          "id": "vp-20261224-01",
+          "text": "量缩到年内最低，红盘子反倒多了",
+          "keywords": [
+            "子反",
+            "盘子",
+            "红盘",
+            "倒多",
+            "多了",
+            "到年"
+          ]
+        },
+        {
+          "id": "vp-20261224-01",
+          "text": "省着花的一天，外头却在往远处铺",
+          "keywords": [
+            "省着",
+            "外头",
+            "往远",
+            "在往",
+            "的一",
+            "头却"
+          ]
+        }
+      ],
+      "promises": [
+        {
+          "id": "pr-20261224-01",
+          "text": "下回重点看一个数：1.2万亿这个地板能不能抬起来",
+          "dueDate": "20261225",
+          "target": [],
+          "status": "open",
+          "fulfilledBy": null
+        }
+      ],
+      "hooks": [
+        {
+          "id": "hk-20261224-01",
+          "text": "下回重点看一个数：1.2万亿这个地板能不能抬起来",
+          "dueDate": "20261225",
+          "status": "open",
+          "fulfilledBy": null
+        }
+      ],
+      "memes": [
+        "说一半"
+      ],
+      "quotes": [],
+      "dataRefs": [
+        {
+          "metric": "上证指数",
+          "value": 3583.72,
+          "source": "腾讯 qt.gtimg.cn",
+          "asOf": "2026-12-24 15:10:00"
+        }
+      ],
+      "committedAt": "2026-12-24T17:23:36+08:00"
     }
   ]
 }

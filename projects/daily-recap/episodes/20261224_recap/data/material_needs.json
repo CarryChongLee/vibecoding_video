@@ -1,0 +1,865 @@
+{
+ "schema": "video-workbench.material-needs/1",
+ "projectId": "daily-recap",
+ "episodeId": "20261224_recap",
+ "date": "20261224",
+ "scriptPath": "projects/daily-recap/episodes/20261224_recap/assets/script_20261224.md",
+ "generatedAt": "2026-12-24T17:25:45+08:00",
+ "generator": "rule-based",
+ "generatorVersion": "material-rules/1.0",
+ "sourceStatus": "approved",
+ "note": "稿已 approved，需求单可进入打板前的素材执行。",
+ "counts": {
+  "total": 12,
+  "byType": {
+   "事实证据": 4,
+   "概念解释": 2,
+   "情绪节奏空镜": 4,
+   "人物品牌": 2
+  },
+  "byRisk": {
+   "低": 5,
+   "中": 5,
+   "高": 2
+  },
+  "byStatus": {
+   "待找": 10,
+   "已找到": 2
+  }
+ },
+ "needs": [
+  {
+   "id": "MN-20261224-01-01",
+   "cue": {
+    "id": "s001",
+    "index": 1,
+    "text": "量缩到年内最低，红盘子反倒多了。两市1.2万亿，超2900只个股上涨。",
+    "breath": "随口，像刚把手机扣在桌上",
+    "emotion": "平静，带点意外"
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {
+    "publisher": "财联社",
+    "url": "https://www.cls.cn/detail/xk/2571859",
+    "title": "【每日收评】三大指数震荡收红，两市成交额萎缩至1.2万亿，机器人概产业链全线爆发",
+    "asOf": "2026-12-24",
+    "license": "需授权登记，默认不可商用；此处仅作文字口径核对",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "files": []
+   },
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "万亿"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "1.2万亿（年内新低、缩量1127亿）、超2900只上涨、沪指+0.14%/深成+0.39%/创指+0.48% 已据此核对；cls.cn 直连 403，界面截图仍需本机 capture_screenshots.py 抓取并标 asOf ｜ 受阻：finance.baidu.com 与 wap.eastmoney.com 从沙盒直连均 403；capture_screenshots.py 依赖 win32api + Edge CDP 9222，需本机 Windows 执行 ｜ 行情界面被出口策略挡（403），已用 close 快照 + 财联社收评核对文字口径；本机执行 python pipeline/capture_screenshots.py --date 20261224 --out <期>/assets/screenshots --flat --broll-date 20261224"
+  },
+  {
+   "id": "MN-20261224-02-01",
+   "cue": {
+    "id": "s002",
+    "index": 2,
+    "text": "昨天收尾说看两样：二十日线能不能收上去，涨停那批成色还在不在。今天线挪到3627，上证收3583，差四十来个点，没收回。这个我认。涨停池的数据源今天被挡了，成色我先不编。",
+    "breath": "轻吸气，把话拉回账本",
+    "emotion": "认事实，别煽情"
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "上证",
+     "涨停",
+     "十日线",
+     "二十日线"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：finance.baidu.com 与 wap.eastmoney.com 从沙盒直连均 403；capture_screenshots.py 依赖 win32api + Edge CDP 9222，需本机 Windows 执行 ｜ 行情界面被出口策略挡（403），已用 close 快照 + 财联社收评核对文字口径；本机执行 python pipeline/capture_screenshots.py --date 20261224 --out <期>/assets/screenshots --flat --broll-date 20261224"
+  },
+  {
+   "id": "MN-20261224-02-02",
+   "cue": {
+    "id": "s002",
+    "index": 2,
+    "text": "昨天收尾说看两样：二十日线能不能收上去，涨停那批成色还在不在。今天线挪到3627，上证收3583，差四十来个点，没收回。这个我认。涨停池的数据源今天被挡了，成色我先不编。",
+    "breath": "轻吸气，把话拉回账本",
+    "emotion": "认事实，别煽情"
+   },
+   "shotHint": "时间线：上期承诺 → 本期确认点，不画预测",
+   "type": "概念解释",
+   "subtype": "时间线",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自制版式，复用 ledger.json 的承诺/钩子文本，无外部版权",
+     "不下满结论，仅呈现已发生的确认点"
+    ],
+    "mitigation": "时间线只放已发生的事实，不画预测；与 ledger 的 dueDate / fulfilledBy 对齐"
+   },
+   "mustSelfProduce": true,
+   "allowPlaceholder": true,
+   "placeholderNote": "用两行文字卡占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M7",
+    "why": "句子在做跨期回执或埋钩子，适合用时间线/前后对比把『上次说→这次答』结构画出来",
+    "matched": [
+     "能不能收上去",
+     "我认",
+     "成色"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "timeline",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：自研 MG / 时间线属打板阶段，需在 10 秒样片确认风格后生成；本次只抓素材不越界渲染 ｜ 待打板：remotion_explainer 的 timeline / nodeDiagram 版式，帧号由 align.json 回填"
+  },
+  {
+   "id": "MN-20261224-03-01",
+   "cue": {
+    "id": "s003",
+    "index": 3,
+    "text": "下班顺路加满油，92号一升降了两毛二，五十升少花十一块。我捏着小票站了一会儿，觉得今天盘面也是这个路子，都在省着花。",
+    "breath": "放空停顿0.5秒",
+    "emotion": "松弛，像想起件小事"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "已找到",
+   "evidence": {
+    "publisher": "国家发展和改革委员会",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+    "title": "2026年12月24日国内成品油价格调整",
+    "asOf": "2026-12-24",
+    "license": "官方公开文件，引用需标 source + asOf",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "file": "assets/material/ndrc_oil_20261224.html",
+    "files": [
+     "assets/material/ndrc_oil_20261224.html",
+     "assets/material/ndrc_price_table.jpeg",
+     "assets/material/ce_oil_20261224.html",
+     "assets/material/oil_price_ce.jpeg"
+    ]
+   },
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "（兜底/气口判定）"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "官方原文页 + 附件价格表已抓取落盘，可标 publisher+url+asOf；引用时保留出处抬头，勿裁切 ｜ 已抓参考件与原文快照，但属央媒新闻配图，授权未登记前不可进成片；建议改用自拍加油小票/自研文字卡"
+  },
+  {
+   "id": "MN-20261224-04-01",
+   "cue": {
+    "id": "s004",
+    "index": 4,
+    "text": "可外头一点没省。央行隔夜逆回购585亿，全额满足；九部门给人形机器人定了标准；Figure那400台机器，五分钟回传一次，学到的东西同步回全体。",
+    "breath": "随口接，不铺陈",
+    "emotion": "平静，语速不匀"
+   },
+   "shotHint": "取官方素材或重绘示意：只交代事实，不做背书、不出现个股",
+   "type": "人物品牌",
+   "subtype": "官方press kit",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "official_press_kit",
+     "where": "该公司/机构官网 Media / Press / 新闻中心栏目（官方发布素材）",
+     "expect": "官方产品图、发布会图、logo 使用规范",
+     "compliance": "按官方使用条款；不得裁切成误导性背书；登记 publisher + url + asOf",
+     "license": "官方发布可引用（以页面条款为准）"
+    },
+    {
+     "priority": 2,
+     "channel": "licensed_news_wire",
+     "where": "新华社 / 财联社 / 中证网 / 科创板日报 等原文页（已有 evidence 台账可复用：data/*sources*、docs_ledger.json）",
+     "expect": "带明确发布机构与时间的原图/原视频帧",
+     "compliance": "必须可标注 publisher + url + asOf；未在授权台账登记不得进成片",
+     "license": "需授权登记，默认不可商用"
+    },
+    {
+     "priority": 3,
+     "channel": "self_redraw",
+     "where": "自研重绘：Remotion 版式卡 / 几何示意 / 文字卡",
+     "expect": "不依赖外部版权的替代画面",
+     "compliance": "标注『叙事示意，非统计口径』；不得模仿官方文件造成误认",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "高",
+    "reasons": [
+     "具名人物肖像与公司商标，新闻图多数仅 editorial use，不可商用",
+     "财经口播里出现公司名容易被理解为投资指向或背书联想"
+    ],
+    "mitigation": "优先官方 press kit 并取得 publisher+url+asOf；拿不到就重绘为示意图并标『叙事示意，非统计口径』；画面不出现 A 股个股名称/代码"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "先用文字卡/几何示意占位（标『占位·不可发布』），取得授权或重绘后替换",
+   "status": "待找",
+   "evidence": {
+    "publisher": "同花顺财经",
+    "url": "https://m.10jqka.com.cn/20261224/c683224860.shtml",
+    "title": "Figure 400台机器人练洗碗 真机数据成本谁承担",
+    "asOf": "2026-12-24",
+    "license": "媒体自制图表，需授权登记，默认不可商用；仅作自研 MG 的参数参考",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "file": "assets/material/figure_cost_compare.png",
+    "files": [
+     "assets/material/figure_cost_compare.png",
+     "assets/material/figure_revenue_sim.png",
+     "assets/material/figure_loop_params.png"
+    ]
+   },
+   "rule": {
+    "id": "M4",
+    "why": "出现具名公司/人物/产品，肖像、商标与新闻图多数不可商用，且容易被读成背书或投资指向",
+    "matched": [
+     "Figure"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "photoCard",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "已抓 3 张参数参考图（400台/5分钟一回传/Helix 微调），但属媒体自制图表不可直接商用；Figure 官方 press kit 未取得，按 M4 的 mitigation 走自研重绘，标『叙事示意，非统计口径』"
+  },
+  {
+   "id": "MN-20261224-04-02",
+   "cue": {
+    "id": "s004",
+    "index": 4,
+    "text": "可外头一点没省。央行隔夜逆回购585亿，全额满足；九部门给人形机器人定了标准；Figure那400台机器，五分钟回传一次，学到的东西同步回全体。",
+    "breath": "随口接，不铺陈",
+    "emotion": "平静，语速不匀"
+   },
+   "shotHint": "官方文件抬头 + 关键段落截图，保留出处与日期",
+   "type": "事实证据",
+   "subtype": "官方文件",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "official_document",
+     "where": "发布机构官网原文（央行公告 / 发改委 / 工信部指南 / 交易所公告）",
+     "expect": "文件标题、发文号、发布日期、关键段落截图",
+     "compliance": "核对版本与发布时间；截图保留出处抬头；不得断章取义",
+     "license": "官方公开文件，引用需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "licensed_news_wire",
+     "where": "新华社 / 财联社 / 中证网 / 科创板日报 等原文页（已有 evidence 台账可复用：data/*sources*、docs_ledger.json）",
+     "expect": "带明确发布机构与时间的原图/原视频帧",
+     "compliance": "必须可标注 publisher + url + asOf；未在授权台账登记不得进成片",
+     "license": "需授权登记，默认不可商用"
+    },
+    {
+     "priority": 3,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "文件截图需核对版本、发文号与发布时间，转述容易失真",
+     "引用需登记 publisher + url + asOf，不能只写『据报道』"
+    ],
+    "mitigation": "截图保留出处抬头与日期；未核到原文前用 docHighlight 文字卡占位，不编 URL"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用 docHighlight 文字卡占位，标『待核原文·不可发布』",
+   "status": "已找到",
+   "evidence": {
+    "publisher": "国家发展和改革委员会",
+    "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html",
+    "title": "2026年12月24日国内成品油价格调整",
+    "asOf": "2026-12-24",
+    "license": "官方公开文件，引用需标 source + asOf",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "file": "assets/material/ndrc_oil_20261224.html",
+    "files": [
+     "assets/material/ndrc_oil_20261224.html",
+     "assets/material/ndrc_price_table.jpeg"
+    ]
+   },
+   "rule": {
+    "id": "M5",
+    "why": "句子提到可查证的发布物或政策文件，优先给文件截图并标出处，胜过二手转述图",
+    "matched": [
+     "标准",
+     "央行",
+     "九部门",
+     "逆回购"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "docHighlight",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "官方原文页 + 附件价格表已抓取落盘，可标 publisher+url+asOf；引用时保留出处抬头，勿裁切 ｜ 指南全文已核（发文号 工信部联科〔2026〕285号、2026-12-10 印发、到2028年至少100项关键标准）；docHighlight 只引标题/发文号/关键句，勿断章取义 ｜ 公告全文已核（585亿元隔夜逆回购、利率1.25%、全额满足），但检索结果未给可核验 URL；按硬约束不编造 URL，待本机核官网原文页后补 evidence.url"
+  },
+  {
+   "id": "MN-20261224-05-01",
+   "cue": {
+    "id": "s005",
+    "index": 5,
+    "text": "盘面上机器人、网络安全、贵金属排在前面，大消费、油气、乳业在后面。派拓那边说，AI驱动的攻击，把安全事件的处置工时多拉出六成。",
+    "breath": "一条条理账",
+    "emotion": "平淡，不下满结论"
+   },
+   "shotHint": "取官方素材或重绘示意：只交代事实，不做背书、不出现个股",
+   "type": "人物品牌",
+   "subtype": "官方press kit",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "official_press_kit",
+     "where": "该公司/机构官网 Media / Press / 新闻中心栏目（官方发布素材）",
+     "expect": "官方产品图、发布会图、logo 使用规范",
+     "compliance": "按官方使用条款；不得裁切成误导性背书；登记 publisher + url + asOf",
+     "license": "官方发布可引用（以页面条款为准）"
+    },
+    {
+     "priority": 2,
+     "channel": "licensed_news_wire",
+     "where": "新华社 / 财联社 / 中证网 / 科创板日报 等原文页（已有 evidence 台账可复用：data/*sources*、docs_ledger.json）",
+     "expect": "带明确发布机构与时间的原图/原视频帧",
+     "compliance": "必须可标注 publisher + url + asOf；未在授权台账登记不得进成片",
+     "license": "需授权登记，默认不可商用"
+    },
+    {
+     "priority": 3,
+     "channel": "self_redraw",
+     "where": "自研重绘：Remotion 版式卡 / 几何示意 / 文字卡",
+     "expect": "不依赖外部版权的替代画面",
+     "compliance": "标注『叙事示意，非统计口径』；不得模仿官方文件造成误认",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "高",
+    "reasons": [
+     "具名人物肖像与公司商标，新闻图多数仅 editorial use，不可商用",
+     "财经口播里出现公司名容易被理解为投资指向或背书联想"
+    ],
+    "mitigation": "优先官方 press kit 并取得 publisher+url+asOf；拿不到就重绘为示意图并标『叙事示意，非统计口径』；画面不出现 A 股个股名称/代码"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "先用文字卡/几何示意占位（标『占位·不可发布』），取得授权或重绘后替换",
+   "status": "待找",
+   "evidence": {
+    "publisher": "财联社",
+    "url": "https://www.cls.cn/detail/2569830",
+    "title": "AI攻击指数级激增 全球网安厂商满负荷运转",
+    "asOf": "2026-12-24",
+    "license": "需授权登记，默认不可商用",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "files": []
+   },
+   "rule": {
+    "id": "M4",
+    "why": "出现具名公司/人物/产品，肖像、商标与新闻图多数不可商用，且容易被读成背书或投资指向",
+    "matched": [
+     "派拓"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "photoCard",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "派拓 Unit 42『2026 事件响应量增超30%、约三分之二额外工时来自 AI 驱动攻击』原文已核；具名公司属高风险，官方 press kit 未取得前用自研文字卡/重绘示意，不做背书"
+  },
+  {
+   "id": "MN-20261224-06-01",
+   "cue": {
+    "id": "s006",
+    "index": 6,
+    "text": "最磨人的不是没涨，是量缩成这样，还不知道算不算数。这两天账户来回晃，谁心里不焦虑。我不劝谁，也不唱衰，事实摆这儿。",
+    "breath": "叹气，压低",
+    "emotion": "共情，不说教"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "最磨人",
+     "谁心里",
+     "焦虑"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：通用空镜授权库尚未建立；自拍与授权登记需本机完成 ｜ 授权库未建，暂用纯色/渐变底 + 字幕静止帧占位，标『占位·不可发布』"
+  },
+  {
+   "id": "MN-20261224-07-01",
+   "cue": {
+    "id": "s007",
+    "index": 7,
+    "text": "我就说一半，不替明天打包票。",
+    "breath": "淡淡气声轻笑，收住",
+    "emotion": "自嘲，别夸张"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "（兜底/气口判定）"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：通用空镜授权库尚未建立；自拍与授权登记需本机完成 ｜ 授权库未建，暂用纯色/渐变底 + 字幕静止帧占位，标『占位·不可发布』"
+  },
+  {
+   "id": "MN-20261224-07-02",
+   "cue": {
+    "id": "s007",
+    "index": 7,
+    "text": "我就说一半，不替明天打包票。",
+    "breath": "淡淡气声轻笑，收住",
+    "emotion": "自嘲，别夸张"
+   },
+   "shotHint": "时间线：上期承诺 → 本期确认点，不画预测",
+   "type": "概念解释",
+   "subtype": "时间线",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自制版式，复用 ledger.json 的承诺/钩子文本，无外部版权",
+     "不下满结论，仅呈现已发生的确认点"
+    ],
+    "mitigation": "时间线只放已发生的事实，不画预测；与 ledger 的 dueDate / fulfilledBy 对齐"
+   },
+   "mustSelfProduce": true,
+   "allowPlaceholder": true,
+   "placeholderNote": "用两行文字卡占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M7",
+    "why": "句子在做跨期回执或埋钩子，适合用时间线/前后对比把『上次说→这次答』结构画出来",
+    "matched": [
+     "明天"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "timeline",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：自研 MG / 时间线属打板阶段，需在 10 秒样片确认风格后生成；本次只抓素材不越界渲染 ｜ 待打板：remotion_explainer 的 timeline / nodeDiagram 版式，帧号由 align.json 回填"
+  },
+  {
+   "id": "MN-20261224-08-01",
+   "cue": {
+    "id": "s008",
+    "index": 8,
+    "text": "下回重点看一个数：1.2万亿这个地板能不能抬起来。二十日线还差四十来点，也一并记着。",
+    "breath": "呼气放松",
+    "emotion": "松弛，看确认"
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {
+    "publisher": "财联社",
+    "url": "https://www.cls.cn/detail/xk/2571859",
+    "title": "【每日收评】三大指数震荡收红，两市成交额萎缩至1.2万亿，机器人概产业链全线爆发",
+    "asOf": "2026-12-24",
+    "license": "需授权登记，默认不可商用；此处仅作文字口径核对",
+    "capturedAt": "2026-12-24T17:25:46+08:00",
+    "files": []
+   },
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "万亿",
+     "十日线",
+     "二十日线"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "1.2万亿（年内新低、缩量1127亿）、超2900只上涨、沪指+0.14%/深成+0.39%/创指+0.48% 已据此核对；cls.cn 直连 403，界面截图仍需本机 capture_screenshots.py 抓取并标 asOf ｜ 受阻：finance.baidu.com 与 wap.eastmoney.com 从沙盒直连均 403；capture_screenshots.py 依赖 win32api + Edge CDP 9222，需本机 Windows 执行 ｜ 行情界面被出口策略挡（403），已用 close 快照 + 财联社收评核对文字口径；本机执行 python pipeline/capture_screenshots.py --date 20261224 --out <期>/assets/screenshots --flat --broll-date 20261224"
+  },
+  {
+   "id": "MN-20261224-09-01",
+   "cue": {
+    "id": "s009",
+    "index": 9,
+    "text": "就到这儿，我先把手机扔一边，晚上不刷了。",
+    "breath": "放空停顿，像刚想起手机还在手里",
+    "emotion": "松弛，收尾"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "（兜底/气口判定）"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   },
+   "statusNote": "受阻：通用空镜授权库尚未建立；自拍与授权登记需本机完成 ｜ 授权库未建，暂用纯色/渐变底 + 字幕静止帧占位，标『占位·不可发布』"
+  }
+ ],
+ "fetchedAt": "2026-12-24T17:25:46+08:00",
+ "fetchSource": "projects/daily-recap/episodes/20261224_recap/data/material_sources_20261224.json"
+}

@@ -1,0 +1,17 @@
+{
+ "date": "20261224",
+ "schema": "daily-recap.sentiment/1",
+ "status": "unavailable",
+ "note": "pull_sentiment.py 依赖 win32api + 可见 Edge 调试端口 9222，Linux 沙盒不可用。此文件仅记录缺测状态，不是采集结果；top_quotes 留空以免写稿误引虚构原话。补拉环境后请用真实采集结果覆盖本文件。",
+ "source": [],
+ "sources": [],
+ "bars": [],
+ "n_posts": 0,
+ "kw_hits": {},
+ "posts": [],
+ "sample": [],
+ "top_quotes": [],
+ "emotion_tags": {},
+ "samples": [],
+ "cleaned": []
+}

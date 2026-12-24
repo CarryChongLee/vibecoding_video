@@ -306,6 +306,14 @@ class ScriptGenerator:
 
         # R2 回执上期（ID 必须在 ledger open 列表；正文含兑现/认事实）
         pend_ids = {p["id"] for p in ledger.pending_receipts(self.date)}
+        # 审批后复审：台账里已被本期核销(fulfilledBy==date)的承诺也算合法回执来源，
+        # 否则 commit 之后再跑 --validate-only 会把 R2 误判成「指向非 open 承诺」。
+        if str(meta.get("status")) == "approved":
+            for ep in ledger.load().get("episodes", []):
+                for kind in ("promises", "hooks"):
+                    for it in ep.get(kind, []):
+                        if str(it.get("fulfilledBy")) == str(self.date):
+                            pend_ids.add(it.get("id"))
         receipts = meta.get("receipt_of", [])
         if not receipts:
             errors["R2"].append("receipt_of 为空")
@@ -392,11 +400,42 @@ class ScriptGenerator:
         flat = ["%s %s" % (k, "; ".join(v)) for k, v in errors.items() if v]
         return check, flat
 
+    def approve_with_waiver(self, doc, waived, note, approver="主编"):
+        """人工豁免闸：只允许豁免明确点名的规则，且必须写理由；豁免事实写进 frontmatter 可追溯。
+
+        用于数据源客观不可得（如 sentiment 需 Windows + Edge CDP）而非规则被绕过的情况。
+        不伪造任何数据：被豁免规则在 rule_check 里仍为 false，另记 waivers 数组。
+        """
+        check, errs = self.validate(doc)
+        waived = set(waived or [])
+        if not waived:
+            raise ValueError("--waive 需明确点名要豁免的规则 id，如 --waive R3")
+        if not note:
+            raise ValueError("豁免必须给 --waive-note 理由，写清数据源为何不可得")
+        bad = set(waived) - set(check)
+        if bad:
+            raise ValueError("未知规则 id：%s" % ",".join(sorted(bad)))
+        left = [e for e in errs if not any(e.startswith(r + " ") for r in waived)]
+        if left:
+            raise ValueError("仍有未豁免的失败规则，拒绝审批：" + " | ".join(left))
+        if any(check[r] for r in waived):
+            raise ValueError("被点名豁免的规则本来就通过，不必豁免")
+        doc["meta"]["waivers"] = [{
+            "rule": r, "reason": note, "approvedBy": approver,
+            "at": datetime.now().astimezone().isoformat(timespec="seconds"),
+        } for r in sorted(waived)]
+        return self.approve(doc)
+
     def approve(self, doc):
         """人工闸：全过才置 approved、同步人看稿副本、commit 台账（幂等）。"""
         check, errs = self.validate(doc)
-        if errs:
+        if errs and not doc["meta"].get("waivers"):
             raise ValueError("规则未过，拒绝审批：" + " | ".join(errs))
+        if errs:
+            waived_ids = {w["rule"] for w in doc["meta"]["waivers"]}
+            left = [e for e in errs if not any(e.startswith(r + " ") for r in waived_ids)]
+            if left:
+                raise ValueError("仍有未豁免的失败规则，拒绝审批：" + " | ".join(left))
         doc["meta"]["status"] = "approved"
         doc["meta"]["rule_check"] = check
         text = self.render(doc)
@@ -415,6 +454,8 @@ def main():
     ap.add_argument("date", nargs="?", default=datetime.now().strftime("%Y%m%d"))
     ap.add_argument("--validate-only", action="store_true", help="只校验现有稿，不写不审批")
     ap.add_argument("--approve", action="store_true", help="校验通过后审批并原子提交台账")
+    ap.add_argument("--waive", nargs="*", default=[], help="人工豁免的规则 id（需配 --waive-note），如 --waive R3")
+    ap.add_argument("--waive-note", default="", help="豁免理由，写清数据源为何客观不可得")
     a = ap.parse_args()
     gen = ScriptGenerator(a.date)
     script_path = paths.episode_script(a.date)
@@ -445,7 +486,8 @@ def main():
         else:
             doc = gen.generate()
         try:
-            p, check = gen.approve(doc)
+            p, check = (gen.approve_with_waiver(doc, a.waive, a.waive_note)
+                        if a.waive else gen.approve(doc))
         except ValueError as e:
             print(str(e))
             return 2

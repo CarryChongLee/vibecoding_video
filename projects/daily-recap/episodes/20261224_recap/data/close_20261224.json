@@ -1,0 +1,155 @@
+{
+ "date": "20261224",
+ "pull_time": "2026-12-24 15:10:46",
+ "price_scope": "full_day_with_after_hours_pricing",
+ "scope_note": "15:00 连续竞价收盘 + 15:05–15:30 盘后固定价格交易；稿件数字优先引 15:00 收盘价，成交额用全量并标口径",
+ "source": "腾讯 qt.gtimg.cn / akshare 乐咕·东财 / 东方财富行业板块与资金流",
+ "sources": {
+  "index": {
+   "name": "腾讯 qt.gtimg.cn",
+   "as_of": "2026-12-24 15:00:00"
+  },
+  "ma_sh": {
+   "name": "腾讯 ifzq.gtimg.cn",
+   "as_of": "2026-12-24 15:30:00"
+  },
+  "activity": {
+   "name": "akshare 乐咕·东财",
+   "as_of": "2026-12-24 15:00:00"
+  },
+  "sectors": {
+   "name": "东方财富行业板块（akshare）",
+   "as_of": "2026-12-24 15:30:00"
+  },
+  "capital_flow": {
+   "name": "东方财富资金流（akshare）",
+   "as_of": "2026-12-24 15:30:00"
+  }
+ },
+ "index": [
+  {
+   "code": "sh000001",
+   "name": "上证指数",
+   "price": 3583.72,
+   "pct": 0.14,
+   "amt": 5403.6918,
+   "vr": 0.94,
+   "t": "20261224151000",
+   "as_of": "2026-12-24 15:10:00",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sz399001",
+   "name": "深证成指",
+   "price": 10478.06,
+   "pct": 0.39,
+   "amt": 6579.0113,
+   "vr": 0.91,
+   "t": "20261224151003",
+   "as_of": "2026-12-24 15:10:03",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sz399006",
+   "name": "创业板指",
+   "price": 2238.04,
+   "pct": 0.48,
+   "amt": 2975.5663,
+   "vr": 0.89,
+   "t": "20261224151018",
+   "as_of": "2026-12-24 15:10:18",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000688",
+   "name": "科创50",
+   "price": 1263.06,
+   "pct": 1.35,
+   "amt": 730.7026,
+   "vr": 0.9,
+   "t": "20261224151000",
+   "as_of": "2026-12-24 15:10:00",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000300",
+   "name": "沪深300",
+   "price": 3929.5,
+   "pct": 0.0,
+   "amt": 3110.2588,
+   "vr": 0.89,
+   "t": "20261224151000",
+   "as_of": "2026-12-24 15:10:00",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000905",
+   "name": "中证500",
+   "price": 6411.65,
+   "pct": 0.55,
+   "amt": 1959.388,
+   "vr": 1.02,
+   "t": "20261224151000",
+   "as_of": "2026-12-24 15:10:00",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000852",
+   "name": "中证1000",
+   "price": 6064.37,
+   "pct": 1.17,
+   "amt": 2509.7985,
+   "vr": 0.93,
+   "t": "20261224151000",
+   "as_of": "2026-12-24 15:10:00",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "hkHSI",
+   "name": "恒生指数",
+   "price": 22697.41,
+   "pct": 0.46,
+   "amt": 934.0267765000001,
+   "vr": 21714.37,
+   "t": "2026/12/24 14:54:49",
+   "as_of": "2026-12-24 15:10:47",
+   "source": "腾讯 qt.gtimg.cn"
+  }
+ ],
+ "ma_sh": {
+  "5": 3601.88,
+  "10": 3613.68,
+  "20": 3627.47,
+  "60": 3660.8
+ },
+ "activity": [],
+ "activity_err": "No tables found",
+ "zt_prev": {},
+ "zt_prev_err": "'data'",
+ "zt_today": {},
+ "zt_today_err": "'data'",
+ "sectors": [],
+ "sectors_err": "403 Client Error: Forbidden for url: https://17.push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=1&np=1&ut=bd1d9ddb04",
+ "capital_flow": {
+  "main_net_inflow": null,
+  "top_inflow": [],
+  "top_outflow": [],
+  "source": "东方财富资金流（akshare）",
+  "as_of": "2026-12-24 15:10:46",
+  "error": "stock_sector_fund_flow_rank 已在 1.20.45 更名为 stock_fund_flow_sector_rank_em，请改用 ak.stock_fund_flow_sector_rank_em；参数与返回的列也"
+ },
+ "close_1500": {
+  "price_sh": 3583.72,
+  "amt_total": 23268.42,
+  "amt_note": "个股成交额源不可得，回退指数成交额之和（仅作参考）",
+  "as_of": "2026-12-24 15:00:00",
+  "source": "腾讯 qt.gtimg.cn"
+ },
+ "after_hours_pricing": {
+  "available": false,
+  "amt_total": 0.0,
+  "note": "盘后固定价格交易额公开源不可得；本快照取全量口径但该分项记为不可得，不用 0 冒充收盘价",
+  "as_of": "2026-12-24 15:30:00",
+  "source": "公开源不可得"
+ }
+}

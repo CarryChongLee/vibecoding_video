@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vibecoding-video.internal/schema/material-needs.schema.json",
+  "title": "口播稿 → 素材需求单",
+  "description": "一期一份，落在 projects/<项目>/episodes/<期>/data/material_needs.json。稿是唯一源头：每条需求必须回溯到具体某一句。本文件只定义契约，不含任何素材/配音/字体文件（shared/ 只放规则）。",
+  "$comment": "字段逐条说明见同目录 README；中文枚举值即落盘值，方便人工直接改，不做英文映射层。",
+  "type": "object",
+  "required": ["schema", "projectId", "episodeId", "scriptPath", "generatedAt", "generator", "counts", "needs"],
+  "properties": {
+    "schema": { "const": "video-workbench.material-needs/1", "description": "契约版本，脚本与看板据此校验" },
+    "projectId": { "type": "string", "description": "项目 id，与 projects/<项目>/project.json.id 一致，如 daily-recap / general-commentary" },
+    "episodeId": { "type": "string", "description": "期目录名，如 20261223_recap / 20261223-zhuimi-yuhao" },
+    "date": { "type": "string", "pattern": "^[0-9]{8}$", "description": "YYYYMMDD，非日期型期取稿日期" },
+    "scriptPath": { "type": "string", "description": "唯一源头口播稿的相对路径（期私有 assets/script_<date>.md 或 output/voice_prompt_<date>.md）" },
+    "generatedAt": { "type": "string", "description": "生成时刻 ISO 8601 +08:00" },
+    "generator": { "enum": ["rule-based", "ai", "manual", "mixed"], "description": "产出方式：规则引擎 / AI 按提示词模板 / 人工 / 混合，便于追溯谁拍板" },
+    "generatorVersion": { "type": "string", "description": "规则表或提示词版本，规则变了能对比历史" },
+    "sourceStatus": { "enum": ["approved", "draft", "unknown"], "description": "派生时稿的审批状态；draft 的需求单仅供预览，审批后需重跑覆盖" },
+    "note": { "type": "string", "description": "本期需求单的使用限制说明，看板直接展示" },
+    "counts": {
+      "type": "object",
+      "description": "看板顶部汇总，避免前端二次遍历；byType/byRisk/byStatus 的键与枚举一致",
+      "required": ["total", "byType", "byRisk", "byStatus"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "byType": { "type": "object", "additionalProperties": { "type": "integer" } },
+        "byRisk": { "type": "object", "additionalProperties": { "type": "integer" } },
+        "byStatus": { "type": "object", "additionalProperties": { "type": "integer" } }
+      }
+    },
+    "needs": {
+      "type": "array",
+      "description": "需求数组，按句序、句内按来源优先级排列",
+      "items": { "$ref": "#/$defs/MaterialNeed" }
+    }
+  },
+  "$defs": {
+    "MaterialNeed": {
+      "type": "object",
+      "required": ["id", "cue", "shotHint", "type", "subtype", "sources", "risk", "mustSelfProduce", "allowPlaceholder", "status", "rule"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^MN-[0-9]{8}-[0-9]{2}-[0-9]{2}$",
+          "description": "MN-<日期>-<句序两位>-<句内序号两位>，稳定 id，人工改稿后便于 diff 与状态回写"
+        },
+        "cue": {
+          "type": "object",
+          "description": "关联到口播的哪一句：三个定位字段缺一不可，防止改稿后错位",
+          "required": ["id", "index", "text"],
+          "properties": {
+            "id": { "type": "string", "description": "句 ID，如 s004 / cue-04；由稿的 #role 或句序生成" },
+            "index": { "type": "integer", "minimum": 1, "description": "句序号（1-based），与 SRT cue 序号、align.sentences 下标同源" },
+            "text": { "type": "string", "description": "该句原文，逐字复制，不做改写" },
+            "breath": { "type": "string", "description": "气口标注，用于判断是否适合放空镜" },
+            "emotion": { "type": "string", "description": "情绪状态，同上" }
+          }
+        },
+        "shotHint": { "type": "string", "description": "一句话画面描述，给人看的；不能出现 A 股个股名称/代码" },
+        "type": {
+          "enum": ["事实证据", "概念解释", "情绪节奏空镜", "人物品牌", "自己拍"],
+          "description": "画面类型主枚举（对应业内两类成片：高密度信息片 / 口播+B-roll 片）"
+        },
+        "subtype": {
+          "enum": ["盘面截图", "新闻原图", "官方文件", "自研MG", "信息图", "时间线", "节点图", "通用B-roll", "官方press kit", "可商用新闻图", "A-roll口播", "补拍空镜", "重绘示意"],
+          "description": "细分画面形态；type 与 subtype 的合法组合由规则表约束，见 extract_material_needs.py"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "description": "建议来源优先级列表：1 = 最先去试，依次降级。channel 优先复用已跑通的 interface/shot id，做到可执行而非现搜",
+          "items": { "$ref": "#/$defs/Source" }
+        },
+        "risk": { "$ref": "#/$defs/Risk" },
+        "mustSelfProduce": {
+          "type": "boolean",
+          "description": "是否必须由我们自研生成/自己拍摄（不能靠外部素材解决）。自研 MG、信息图、A-roll 为 true"
+        },
+        "allowPlaceholder": {
+          "type": "boolean",
+          "description": "是否可暂时用占位推进打板；占位一律标『占位·不可发布』，成片前必须替换或登记放弃"
+        },
+        "placeholderNote": { "type": "string", "description": "占位形态与替换条件" },
+        "status": {
+          "enum": ["待找", "已找到", "已生成", "放弃"],
+          "description": "人工在看板上标记；规则生成时一律『待找』（需求单不是产物）"
+        },
+        "statusNote": { "type": "string", "description": "放弃原因 / 已找到的具体文件，空则省略" },
+        "evidence": {
+          "$ref": "#/$defs/Evidence",
+          "description": "新闻画面/官方文件必须可标注来源：publisher + url + asOf 三要素；未取得时留空对象，禁止编造"
+        },
+        "rule": {
+          "type": "object",
+          "description": "可解释性：这条需求是哪条规则、因为哪些命中词产生的",
+          "required": ["id", "why", "matched"],
+          "properties": {
+            "id": { "type": "string", "description": "规则 id，与提示词模板 RULE_TABLE 一一对应，如 M1" },
+            "why": { "type": "string", "description": "人话解释为什么这么拆" },
+            "matched": { "type": "array", "items": { "type": "string" }, "description": "命中的词/正则，便于复核误判" }
+          }
+        },
+        "downstream": {
+          "type": "object",
+          "description": "与现有链路的衔接点，交给 broll / props 脚本消费；帧号一律由 align.json 回填，此处不写秒数",
+          "properties": {
+            "brollInterface": { "type": "string", "description": "broll_interfaces.py 的 interface id 或 capture_screenshots.py 的 shot id" },
+            "remotionScene": { "type": "string", "description": "engines/remotion 的场景/版式名，如 nodeDiagram / timeline / photoCard" },
+            "propsSceneIndex": { "type": ["integer", "null"], "description": "build_props.py 产出 scenes 的下标，未生成前为 null" },
+            "fromFrame": { "type": ["integer", "null"], "description": "由 align.json 句帧号回填，禁止按秒硬分" },
+            "toFrame": { "type": ["integer", "null"] }
+          }
+        }
+      }
+    },
+    "Source": {
+      "type": "object",
+      "required": ["priority", "channel", "where", "expect"],
+      "properties": {
+        "priority": { "type": "integer", "minimum": 1, "description": "1 最高" },
+        "channel": {
+          "enum": ["breadth", "industry_rank", "concept_rank", "flow_rank", "s01_baidu_index", "s02_baidu_breadth", "s03_baidu_flow", "s04_baidu_boards", "s05_baidu_rank", "close_snapshot", "remotion_explainer", "official_press_kit", "licensed_news_wire", "official_document", "stock_broll_library", "a_roll_capture", "self_redraw"],
+          "description": "来源渠道 id。前 9 个是仓库里已跑通、已视觉核准的界面，直接可脚本化；其余为待登记渠道"
+        },
+        "where": { "type": "string", "description": "具体去哪找：URL / 脚本命令 / 机构官网栏目，要能一眼复制去执行" },
+        "expect": { "type": "string", "description": "期望拿到的画面内容与取景范围" },
+        "compliance": { "type": "string", "description": "该渠道的合规边界，如『取景到沪深京市场标题为止，下方涨幅榜有个股名，不用』" },
+        "license": { "type": "string", "description": "授权口径：自用截图 / 官方发布可引用 / 需授权登记 / 自制无版权风险" }
+      }
+    },
+    "Risk": {
+      "type": "object",
+      "required": ["level", "reasons"],
+      "properties": {
+        "level": { "enum": ["低", "中", "高"], "description": "低=自有数据/自制；中=需授权登记或需核原文；高=具名人物公司、肖像商标、易构成背书联想" },
+        "reasons": { "type": "array", "minItems": 1, "items": { "type": "string" }, "description": "必须说明为什么是这个等级，不允许只写『有版权风险』" },
+        "mitigation": { "type": "string", "description": "降级/规避动作，高等级必填" }
+      }
+    },
+    "Evidence": {
+      "type": "object",
+      "description": "来源标注三要素 publisher/url/asOf 齐备才算『已找到』；file 为落盘后的期私有路径",
+      "properties": {
+        "publisher": { "type": "string", "description": "发布机构，如 新华社 / 财联社 / 国家发改委" },
+        "url": { "type": "string", "description": "原文或原图链接，未取得留空，禁止编造" },
+        "title": { "type": "string" },
+        "asOf": { "type": "string", "description": "发布时间或采集时间" },
+        "license": { "type": "string", "description": "授权/引用口径" },
+        "capturedAt": { "type": "string" },
+        "file": { "type": "string", "description": "主落盘文件，相对期目录路径，如 assets/screenshots/xxx/page.png" },
+        "files": { "type": "array", "items": { "type": "string" }, "description": "本期已抓取的全部落盘文件（相对期目录）；一条需求可对应多张参考件/原文快照" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

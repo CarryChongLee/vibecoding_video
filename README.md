@@ -1,0 +1,137 @@
+# 今日头条 · 视频工作台
+
+> **口播稿是唯一源头，画面从稿长出来。**
+> 项目制的财经 / 商业短视频制作工作台：数据拉取、口播定稿、素材需求、对齐、打板、渲染交付，全部围绕一份稿展开。
+> 视觉由 `shared/vi/themes.json` 的令牌决定「穿什么」，不决定「画什么」；素材、配音、数据一律期私有。
+
+`CODEBUDDY.md` 是本仓库的**唯一约束入口**，动手前先读它。本 README 只负责让人快速看懂结构、跑通流程。
+
+---
+
+## 一、仓库里有什么
+
+| 目录 | 层级 | 作用 |
+| --- | --- | --- |
+| `CODEBUDDY.md` | 约束层 | 唯一约束入口：分层、硬约束、内容判据、合规词表 |
+| `shared/` | ① 公用层 | 只放规则：`vi/` VI 令牌、`explainer/` 信息图版式契约、`schema/` 素材需求单契约与提示词模板 |
+| `engines/remotion/` | ① 公用引擎 | 两个项目共用。`templates/{recap,map}/`、`src/explainer/` 8 个版式、`src/components/`、`scripts/sync_assets.py` |
+| `projects/<项目>/` | ② 项目层 | `project.json` 项目身份 + `kit/` 项目级共用（简报、稿规则、跨期台账） |
+| `projects/<项目>/episodes/<期>/` | ③ 期层 | 期私有，绝不共用：`assets/` 素材、`data/` 快照与产物、`out/` 成片与验收、`props.json` 渲染入参 |
+| `pipeline/` | 工具层 | 拉取、截图、对齐、建 props、渲染、编排、质检等阶段脚本（路径统一在 `config/paths.py`） |
+| `output/` | 人看副本 | `voice_prompt_<日期>.md` 等可直接拿去配音的稿 |
+| `apps/` `docs/` `references/` `archive/` | 外围 | 独立工具、规范文档、参考素材、归档 |
+
+**当前项目**（`CODEBUDDY.md` 的项目表登记了前两个，其余为已落地的新项目）：
+
+| 项目 | 目录 | 分期方式 | 主题 / 模板 |
+| --- | --- | --- | --- |
+| 每日复盘 | `projects/daily-recap/` | 按日期 `<YYYYMMDD>_recap` | `amber` / `recap` |
+| 中国产业电子地图册（一城一产） | `projects/china-industry-map/` | 按地区，如 `yichang` | `paper` / `map` |
+| 商业评论 | `projects/general-commentary/` | 按日期 + slug，如 `20261223-zhuimi-yuhao` | `paper` / `commentary` |
+| 梨子的技术笔记 | `projects/pear-ta-notes/` | 按日期 + slug | `terminal` / `ta` |
+
+---
+
+## 二、流水线
+
+```
+取数 → 简报 → 定稿(口播稿) → 素材需求 → 对齐 → 打板 → 交付
+pull   brief   script/approve   material   align   broll/sample   full/pack/qc
+```
+
+编排器 `pipeline/run_episode.py` 把阶段串起来，状态写期私有 `state.json`：
+
+```bash
+# 跑全流程（--retry 从首个未完成段续跑）
+python pipeline/run_episode.py --date 20261224 --stage all
+
+# 单跑一个阶段
+python pipeline/run_episode.py --date 20261224 --stage material
+```
+
+**三条不可协商**：切点只取 SRT/`align.json` 的句帧号，不按秒硬分、不按字数配额；VI 令牌全项目共用、模板只读 `getTheme(props.theme)`；素材与配音跟着期走，`shared/` 不放任何素材文件。
+
+---
+
+## 三、素材需求单系统（定稿之后、打板之前）
+
+解决「这一句需要什么画面」：可追溯、可分级风险、可执行，而不是每次现搜。产物是**需求**，不是素材本身——不下载、不渲染、不写帧号。
+
+| 文件 | 作用 |
+| --- | --- |
+| `shared/schema/material-needs.schema.json` | 契约（JSON Schema 2020-12，注释写在 `description` / `$comment`） |
+| `shared/schema/extract_material_needs.prompt.md` | 可喂给 AI 的提示词模板，`RULE_TABLE` 与脚本一一对应 |
+| `pipeline/extract_material_needs.py` | 规则引擎：句卡 → `<期>/data/material_needs.json` |
+| `pipeline/fetch_material_assets.py` | 按来源登记抓素材、期私有落盘、回写需求单 evidence/status、出报告 |
+| `<期>/data/material_sources_<date>.json` | 来源登记：`publisher + url + asOf` 三要素、授权口径、受阻原因 |
+| `<期>/data/material_fetch_report_<date>.md` | 抓取报告（人看） |
+
+```bash
+# 1) 从已定稿的稿拆需求（自动找 assets/script_<date>.md，回退 output/voice_prompt_<date>.md）
+python pipeline/extract_material_needs.py projects/daily-recap/episodes/20261224_recap
+
+# 2) 按来源登记抓素材并回写状态
+python pipeline/fetch_material_assets.py projects/daily-recap/episodes/20261224_recap
+```
+
+**需求单长什么样**：一期一份，`needs[]` 每条带 `id`（`MN-<日期>-<句序>-<句内序号>`）、`cue`（句 ID / 序号 / 原文逐字复制）、`type`（事实证据 / 概念解释 / 情绪节奏空镜 / 人物品牌 / 自己拍）、`subtype`、按优先级的 `sources[]`、`risk`（低/中/高 + 为什么 + 规避）、`mustSelfProduce`、`allowPlaceholder`、`status`（待找 / 已找到 / 已生成 / 放弃）、`evidence`、`rule`（哪条规则、命中词）、`downstream`（brollInterface / remotionScene / 帧号留 null）。
+
+**规则表**（脚本与提示词模板同版 `material-rules/1.0`，每句最多 2 条需求）：
+
+| 规则 | 触发 | 输出 | 风险 |
+| --- | --- | --- | --- |
+| M4 | 具名公司 / 人物 / 产品 | 人物品牌 · 官方 press kit | 高 |
+| M1 | 指数 / 点位 / 涨跌 / 成交额 / 家数 / 均线 | 事实证据 · 盘面截图 | 低 |
+| M2 | 机制 / 结构 / 算账 | 概念解释 · 自研 MG | 低 |
+| M5 | 发布 / 标准 / 指南 / 定价 | 事实证据 · 官方文件 | 中 |
+| M6 | 板块 / 行业 / 资金 | 事实证据 · 盘面截图 | 中 |
+| M3 | 情绪共情 / 气口停顿 | 情绪节奏空镜 · 通用 B-roll | 中 |
+| M7 | 回执 / 下期钩子 | 概念解释 · 时间线 | 低 |
+| M8 | 兜底占位 | 通用 B-roll，交人工复核 | 中 |
+
+`sources[].channel` 优先复用仓库里**已跑通、已视觉核准、无个股名**的界面：`breadth / industry_rank / concept_rank / flow_rank`（`pipeline/broll_interfaces.py`）、`s01…s05_baidu_*`（`pipeline/capture_screenshots.py`）、`close_snapshot`（`pipeline/pull_close.py`）、`remotion_explainer`（`engines/remotion/src/explainer/spec.ts` 的 8 个 kind）。其余渠道为官方 press kit / 授权新闻源 / 官方文件 / 空镜授权库 / 自拍 / 自研重绘。
+
+---
+
+## 四、主编台看板
+
+**https://carrychonglee.github.io/vibecoding-live-board/**
+
+独立的静态站仓库 `CarryChongLee/vibecoding-live-board`：项目分组 → 按期查看 → 六个页签（写稿输入 / 口播稿 / **素材** / 分镜 / 视频 / 台账）+ 六段流水线状态灯。移动优先、零框架零构建、单 HTML 内嵌数据。
+
+「素材」页对应 `material` 阶段：按句分组查看需求、按类型筛选、标记状态（存本机浏览器）、一键复制「去哪里找」工单；已核来源与落盘件数直接显示在卡片上。看板是**只读呈现**，状态回写与素材上传需在本仓库脚本或人工流程里完成。
+
+---
+
+## 五、数据口径与合规
+
+财经口播的硬约束，写稿、拆需求、截图、渲染四道都要过：
+
+1. **不点具体 A 股个股名称 / 6 位代码**做投资指向；板块名与行业名允许，但只作事实叙述。
+2. 数字 / 事实带 `source + as_of`；15:00 连续竞价收盘优先，15:05–15:30 盘后固定价格交易单列；`amt_total` 若为「指数成交额之和」回退值**作废**；两套口径不混用、不互相印证。
+3. 新闻画面与官方文件必须能标 `publisher + url + asOf`；未取得就留空，**禁止编造 URL 或机构名**；央媒配图与媒体图表默认「需授权登记，不可商用」，落盘仅作参考件。
+4. 具名人物 / 公司 / 商标一律高风险，优先官方 press kit；拿不到就自研重绘并标「叙事示意，非统计口径」，不得裁切成误导性背书。
+5. 涨红跌绿只用于涨跌数字与方向；示意画面标 AIGC 与「叙事示意，非统计口径」，标识只在起始画面右下角一次。
+6. 合规词表沿用 `projects/daily-recap/kit/script_rules.json` 与 `CODEBUDDY.md`：不写「崩 / 完了 / 退潮 / 割肉 / 没救 / 快跑」，不唱衰、不劝退、不嘲讽散户。
+7. 占位一律标「占位·不可发布」，成片前替换或登记「放弃」并写原因；跨期时间线只画已发生事实，不画预测。
+
+**稿的审批闸**：`projects/daily-recap/kit/generate_script.py --approve` 校验 R1–R9 全过才置 `approved` 并原子提交 `ledger.json`。当数据源客观不可得（如情绪采集需 Windows + Edge CDP）时走**人工豁免**：
+
+```bash
+python projects/daily-recap/kit/generate_script.py 20261224 --approve \
+  --waive R3 --waive-note "采集需 win32api + Edge CDP 9222，不编股民原话"
+```
+
+豁免规则在 `rule_check` 里仍为 `false`，另记 `waivers`（理由、审批人、时间）写进 frontmatter——可追溯，不伪造数据。
+
+---
+
+## 六、环境依赖与已知边界
+
+- **Python 3.12+**；Remotion 渲染需 Node 与 `engines/remotion/node_modules`。
+- `pipeline/capture_screenshots.py`、`pull_sentiment.py` 依赖 `win32api` / Edge 调试端口 9222，需在**本机 Windows** 执行；Linux 沙盒跑不了，对应需求单会标「受阻」并保留快照或占位。
+- 东财 / 乐咕 / 百度财经等源在部分网络环境被出口策略 403 挡；此时不编盘面数字，用 `close_<date>.json` 快照与已核收评口径补录并逐条标源。
+- 成片 MP4 与配音 WAV **不在仓库里**（`.gitignore` 排除大媒体）；验收报告引用的是本机路径，需人工导入 `assets/voice.wav` + `voice.srt` 才能跑 `align_srt.py`。
+- voice-prompt 是**长句卡**，SRT / `align.json` 是**短 cue**：素材需求单的 `cue.index` 对齐长句卡序号，下游帧号回填要按 `cue.text` 前缀映射，别直接当 SRT 序号用。
+- `engines/hyperframes/` 旧线已退役，历史只读保留；`apps/douyin_dashboard/` 是独立工具。
+- 第三方素材（新闻配图、媒体图表、官方 press kit）授权另行登记，本仓库开源不等于这些素材可商用。

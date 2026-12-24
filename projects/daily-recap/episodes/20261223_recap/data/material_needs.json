@@ -1,0 +1,820 @@
+{
+ "schema": "video-workbench.material-needs/1",
+ "projectId": "daily-recap",
+ "episodeId": "20261223_recap",
+ "date": "20261223",
+ "scriptPath": "output/voice_prompt_20261223.md",
+ "generatedAt": "2026-12-24T17:08:59+08:00",
+ "generator": "rule-based",
+ "generatorVersion": "material-rules/1.0",
+ "sourceStatus": "unknown",
+ "note": "稿无 frontmatter 审批标记（历史人看稿格式），审批状态需人工确认。",
+ "counts": {
+  "total": 12,
+  "byType": {
+   "人物品牌": 1,
+   "概念解释": 3,
+   "事实证据": 6,
+   "情绪节奏空镜": 2
+  },
+  "byRisk": {
+   "高": 1,
+   "低": 7,
+   "中": 4
+  },
+  "byStatus": {
+   "待找": 12
+  }
+ },
+ "needs": [
+  {
+   "id": "MN-20261223-01-01",
+   "cue": {
+    "id": "s001",
+    "index": 1,
+    "text": "今天消息面真挺挤。国外星舰一塔双捕，助推器和飞船都收回来了，马斯克说下回还要再飞；国内京东出手给追觅注资，帮它把经营先稳住。一个往远处飞还能收回来，一个摊子铺大了先往回收。",
+    "breath": "随口，像刚把一屏热搜划完",
+    "emotion": "平静，带点感慨"
+   },
+   "shotHint": "取官方素材或重绘示意：只交代事实，不做背书、不出现个股",
+   "type": "人物品牌",
+   "subtype": "官方press kit",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "official_press_kit",
+     "where": "该公司/机构官网 Media / Press / 新闻中心栏目（官方发布素材）",
+     "expect": "官方产品图、发布会图、logo 使用规范",
+     "compliance": "按官方使用条款；不得裁切成误导性背书；登记 publisher + url + asOf",
+     "license": "官方发布可引用（以页面条款为准）"
+    },
+    {
+     "priority": 2,
+     "channel": "licensed_news_wire",
+     "where": "新华社 / 财联社 / 中证网 / 科创板日报 等原文页（已有 evidence 台账可复用：data/*sources*、docs_ledger.json）",
+     "expect": "带明确发布机构与时间的原图/原视频帧",
+     "compliance": "必须可标注 publisher + url + asOf；未在授权台账登记不得进成片",
+     "license": "需授权登记，默认不可商用"
+    },
+    {
+     "priority": 3,
+     "channel": "self_redraw",
+     "where": "自研重绘：Remotion 版式卡 / 几何示意 / 文字卡",
+     "expect": "不依赖外部版权的替代画面",
+     "compliance": "标注『叙事示意，非统计口径』；不得模仿官方文件造成误认",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "高",
+    "reasons": [
+     "具名人物肖像与公司商标，新闻图多数仅 editorial use，不可商用",
+     "财经口播里出现公司名容易被理解为投资指向或背书联想"
+    ],
+    "mitigation": "优先官方 press kit 并取得 publisher+url+asOf；拿不到就重绘为示意图并标『叙事示意，非统计口径』；画面不出现 A 股个股名称/代码"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "先用文字卡/几何示意占位（标『占位·不可发布』），取得授权或重绘后替换",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M4",
+    "why": "出现具名公司/人物/产品，肖像、商标与新闻图多数不可商用，且容易被读成背书或投资指向",
+    "matched": [
+     "马斯克",
+     "京东",
+     "追觅",
+     "星舰"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "photoCard",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-02-01",
+   "cue": {
+    "id": "s002",
+    "index": 2,
+    "text": "中间还夹着一排 AI 的事。新模型一个接一个发，价格没往上抬，连额度怎么算、要不要按量收费都上了热搜。你看，绕来绕去，大家都在算同一笔账：怎么把成本收回来。",
+    "breath": "轻轻带过，像翻到下一屏",
+    "emotion": ""
+   },
+   "shotHint": "自研信息图：把稿里的关系/算账画成节点图或量级阶梯",
+   "type": "概念解释",
+   "subtype": "自研MG",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    },
+    {
+     "priority": 2,
+     "channel": "self_redraw",
+     "where": "自研重绘：Remotion 版式卡 / 几何示意 / 文字卡",
+     "expect": "不依赖外部版权的替代画面",
+     "compliance": "标注『叙事示意，非统计口径』；不得模仿官方文件造成误认",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自制版式，无第三方版权风险",
+     "数字来自 close 快照，可标 source"
+    ],
+    "mitigation": "示意画面标『叙事示意，非统计口径』；节点/时间轴的每个数字都回到稿与快照核对"
+   },
+   "mustSelfProduce": true,
+   "allowPlaceholder": true,
+   "placeholderNote": "先用几何节点或时间轴占位（标『占位·不可发布』），风格随 10 秒样片确认后补动效",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M2",
+    "why": "句子在解释关系或算账，没有现成新闻画面能对上，必须由稿派生自研信息图",
+    "matched": [
+     "绕来绕去",
+     "算同一笔账",
+     "怎么把",
+     "成本收回来",
+     "怎么算"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "nodeDiagram",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-02-02",
+   "cue": {
+    "id": "s002",
+    "index": 2,
+    "text": "中间还夹着一排 AI 的事。新模型一个接一个发，价格没往上抬，连额度怎么算、要不要按量收费都上了热搜。你看，绕来绕去，大家都在算同一笔账：怎么把成本收回来。",
+    "breath": "轻轻带过，像翻到下一屏",
+    "emotion": ""
+   },
+   "shotHint": "官方文件抬头 + 关键段落截图，保留出处与日期",
+   "type": "事实证据",
+   "subtype": "官方文件",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "official_document",
+     "where": "发布机构官网原文（央行公告 / 发改委 / 工信部指南 / 交易所公告）",
+     "expect": "文件标题、发文号、发布日期、关键段落截图",
+     "compliance": "核对版本与发布时间；截图保留出处抬头；不得断章取义",
+     "license": "官方公开文件，引用需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "licensed_news_wire",
+     "where": "新华社 / 财联社 / 中证网 / 科创板日报 等原文页（已有 evidence 台账可复用：data/*sources*、docs_ledger.json）",
+     "expect": "带明确发布机构与时间的原图/原视频帧",
+     "compliance": "必须可标注 publisher + url + asOf；未在授权台账登记不得进成片",
+     "license": "需授权登记，默认不可商用"
+    },
+    {
+     "priority": 3,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "文件截图需核对版本、发文号与发布时间，转述容易失真",
+     "引用需登记 publisher + url + asOf，不能只写『据报道』"
+    ],
+    "mitigation": "截图保留出处抬头与日期；未核到原文前用 docHighlight 文字卡占位，不编 URL"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用 docHighlight 文字卡占位，标『待核原文·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M5",
+    "why": "句子提到可查证的发布物或政策文件，优先给文件截图并标出处，胜过二手转述图",
+    "matched": [
+     "新模型",
+     "按量收费",
+     "额度"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "docHighlight",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-03-01",
+   "cue": {
+    "id": "s003",
+    "index": 3,
+    "text": "再看咱们盘面。昨天那句『明天就看二十日线』，今天不用猜了。那条线挪到3622，上证收3578，差了四十来个点。没收回来，还往后退了一截。这个我认。",
+    "breath": "轻吸气",
+    "emotion": "认事实，别煽情"
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "上证",
+     "十日线",
+     "二十日线"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-03-02",
+   "cue": {
+    "id": "s003",
+    "index": 3,
+    "text": "再看咱们盘面。昨天那句『明天就看二十日线』，今天不用猜了。那条线挪到3622，上证收3578，差了四十来个点。没收回来，还往后退了一截。这个我认。",
+    "breath": "轻吸气",
+    "emotion": "认事实，别煽情"
+   },
+   "shotHint": "时间线：上期承诺 → 本期确认点，不画预测",
+   "type": "概念解释",
+   "subtype": "时间线",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自制版式，复用 ledger.json 的承诺/钩子文本，无外部版权",
+     "不下满结论，仅呈现已发生的确认点"
+    ],
+    "mitigation": "时间线只放已发生的事实，不画预测；与 ledger 的 dueDate / fulfilledBy 对齐"
+   },
+   "mustSelfProduce": true,
+   "allowPlaceholder": true,
+   "placeholderNote": "用两行文字卡占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M7",
+    "why": "句子在做跨期回执或埋钩子，适合用时间线/前后对比把『上次说→这次答』结构画出来",
+    "matched": [
+     "明天",
+     "我认",
+     "再看"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "timeline",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-04-01",
+   "cue": {
+    "id": "s004",
+    "index": 4,
+    "text": "两市成交1.31万亿，比昨天少了1200多亿。涨的717家，跌的4815家，上涨占比12%。创业板跌2.52%，科创50跌2.67%。五日线3608、十日线3620、二十日线3622、六十日线3667，一条都没站上。",
+    "breath": "一条条理账，语速别匀",
+    "emotion": ""
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "创业板",
+     "科创50",
+     "成交",
+     "万亿",
+     "上涨占比",
+     "五日线",
+     "十日线",
+     "二十日线",
+     "六十日线",
+     "\\d+\\.\\d+%",
+     "\\d+家"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-05-01",
+   "cue": {
+    "id": "s005",
+    "index": 5,
+    "text": "更有意思的是钱往哪去。涨幅排前头的是渔业、银行、保险，几个主要指数的主力资金都是净流出。你看，外头在讲怎么把成本收回来，盘面也在收，收的是风险。",
+    "breath": "放空停顿0.5秒",
+    "emotion": "压低，像在琢磨"
+   },
+   "shotHint": "自研信息图：把稿里的关系/算账画成节点图或量级阶梯",
+   "type": "概念解释",
+   "subtype": "自研MG",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "remotion_explainer",
+     "where": "engines/remotion/src/explainer/spec.ts 的 8 个 kind（photoCard/bigNumber/timeline/docHighlight/nodeDiagram/scaleLadder/bigNumberCompare/mapHighlight）",
+     "expect": "与稿的数字/结构对应的自研版式卡",
+     "compliance": "示意画面标注『叙事示意，非统计口径』；数字/事实带 source",
+     "license": "自制无版权风险"
+    },
+    {
+     "priority": 2,
+     "channel": "self_redraw",
+     "where": "自研重绘：Remotion 版式卡 / 几何示意 / 文字卡",
+     "expect": "不依赖外部版权的替代画面",
+     "compliance": "标注『叙事示意，非统计口径』；不得模仿官方文件造成误认",
+     "license": "自制无版权风险"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自制版式，无第三方版权风险",
+     "数字来自 close 快照，可标 source"
+    ],
+    "mitigation": "示意画面标『叙事示意，非统计口径』；节点/时间轴的每个数字都回到稿与快照核对"
+   },
+   "mustSelfProduce": true,
+   "allowPlaceholder": true,
+   "placeholderNote": "先用几何节点或时间轴占位（标『占位·不可发布』），风格随 10 秒样片确认后补动效",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M2",
+    "why": "句子在解释关系或算账，没有现成新闻画面能对上，必须由稿派生自研信息图",
+    "matched": [
+     "怎么把",
+     "成本收回来",
+     "收的是风险",
+     "更有意思的是"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": "nodeDiagram",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-05-02",
+   "cue": {
+    "id": "s005",
+    "index": 5,
+    "text": "更有意思的是钱往哪去。涨幅排前头的是渔业、银行、保险，几个主要指数的主力资金都是净流出。你看，外头在讲怎么把成本收回来，盘面也在收，收的是风险。",
+    "breath": "放空停顿0.5秒",
+    "emotion": "压低，像在琢磨"
+   },
+   "shotHint": "板块榜/资金榜整屏截图，只有板块名与金额",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "industry_rank",
+     "where": "broll_interfaces.py INTERFACES['industry_rank'] → wap.eastmoney.com/quote/bankuailist.html",
+     "expect": "行业板块涨幅榜：板块名 + 涨幅，整屏可用",
+     "compliance": "只有板块名，无个股名；板块名仅作事实叙述，不作投资指向",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "flow_rank",
+     "where": "broll_interfaces.py INTERFACES['flow_rank']（点击『主力净流入』）",
+     "expect": "行业板块按主力净流入排序：板块名 + 金额",
+     "compliance": "只有板块名和金额，无个股名，整屏可用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 3,
+     "channel": "concept_rank",
+     "where": "broll_interfaces.py INTERFACES['concept_rank']",
+     "expect": "概念板块涨幅榜",
+     "compliance": "只有板块名与代码（板块代码非个股代码），不露个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "截图含板块代码与金额，需核 asOf；板块名只作事实叙述，不作投资指向",
+     "接口偶发 403/502，源被挡时需降级并把缺口写进需求单"
+    ],
+    "mitigation": "只用 industry_rank / flow_rank 这类无个股名界面；不截首页涨幅榜；源被挡则标待找不编数字"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用 close 快照的板块字段 + 文字卡占位，标『源待补』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M6",
+    "why": "句子在讲板块强弱与资金方向，仓库已有只含板块名的核准界面可直接脚本化截图",
+    "matched": [
+     "资金",
+     "净流出",
+     "主力",
+     "涨幅排前"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "industry_rank",
+    "remotionScene": "scaleLadder",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-06-01",
+   "cue": {
+    "id": "s006",
+    "index": 6,
+    "text": "不过你再翻一下昨天涨停那批。36只里，今天还有将近六成是红的，跌停35家。盘面是窄，倒也不是一锅端。",
+    "breath": "平静",
+    "emotion": ""
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "涨停",
+     "跌停",
+     "\\d+家"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-07-01",
+   "cue": {
+    "id": "s007",
+    "index": 7,
+    "text": "这两天账户往回缩，谁心里都不好受。最磨人的其实不是跌多少，是没个准信。",
+    "breath": "淡淡气声轻笑，收住",
+    "emotion": "共情，不说教"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "最磨人",
+     "不好受",
+     "谁心里",
+     "没个准信",
+     "账户往回缩"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-08-01",
+   "cue": {
+    "id": "s008",
+    "index": 8,
+    "text": "明天我不多说，就看两样：二十日线3622能不能收上去，涨停那批的成色还在不在。别的，咱慢慢看。",
+    "breath": "呼气放松",
+    "emotion": "松弛，不下满结论"
+   },
+   "shotHint": "盘面证据卡或核准界面：数字带 source + as_of，涨红跌绿只用于数字与方向",
+   "type": "事实证据",
+   "subtype": "盘面截图",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "breadth",
+     "where": "python pipeline/capture_screenshots.py --date <date> --only s01_baidu_index（或读 broll_interfaces.py: breadth）",
+     "expect": "上证/深证/创业板大字、涨跌家数红绿条，无个股名",
+     "compliance": "取景到『沪深京市场』标题为止；下方涨幅榜有个股名，不用",
+     "license": "自用行情截图，需标 source + asOf"
+    },
+    {
+     "priority": 2,
+     "channel": "close_snapshot",
+     "where": "data/close_<date>.json（腾讯 qt.gtimg.cn / akshare 快照，pull_close.py 产出）",
+     "expect": "指数点位/涨跌/成交额/均线，逐项带 source + as_of",
+     "compliance": "数字优先引 15:00 收盘价；amt_total 若是『指数成交额之和』回退值必须作废",
+     "license": "自有数据，自制数字卡无版权风险"
+    },
+    {
+     "priority": 3,
+     "channel": "s02_baidu_breadth",
+     "where": "capture_screenshots.py SHOTS['s02_baidu_breadth'] → https://finance.baidu.com/ scroll 790",
+     "expect": "A股涨跌分布与成交额",
+     "compliance": "核对页面日期与 15:00 口径；不截涨幅榜个股",
+     "license": "自用行情截图，需标 source + asOf"
+    }
+   ],
+   "risk": {
+    "level": "低",
+    "reasons": [
+     "自有数据快照与已核准的行情界面，source 与 as_of 齐备",
+     "界面已视觉核准不露个股名，合规边界明确"
+    ],
+    "mitigation": "数字优先引 15:00 收盘价并标口径；盘后固定价格交易单列；回退值不进稿"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "可先用 close 快照 + Remotion bigNumber 数字卡占位，正式发布前换成带 asOf 的界面截图",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M1",
+    "why": "句子给了具体指数/点位/涨跌/成交额，必须用可追溯的盘面证据，不能用氛围图糊过去",
+    "matched": [
+     "涨停",
+     "十日线",
+     "二十日线"
+    ]
+   },
+   "downstream": {
+    "brollInterface": "breadth",
+    "remotionScene": "bigNumber",
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  },
+  {
+   "id": "MN-20261223-08-02",
+   "cue": {
+    "id": "s008",
+    "index": 8,
+    "text": "明天我不多说，就看两样：二十日线3622能不能收上去，涨停那批的成色还在不在。别的，咱慢慢看。",
+    "breath": "呼气放松",
+    "emotion": "松弛，不下满结论"
+   },
+   "shotHint": "无标识通用空镜，给共情句留气口",
+   "type": "情绪节奏空镜",
+   "subtype": "通用B-roll",
+   "sources": [
+    {
+     "priority": 1,
+     "channel": "stock_broll_library",
+     "where": "项目级通用空镜库（期私有 assets/ 之外的复用池，需新建授权台账）",
+     "expect": "城市空镜 / 手划手机 / 屏幕光 / 桌面咖啡等无标识通用镜头",
+     "compliance": "每条登记授权来源与有效期；不得出现品牌 logo、个股名、行情数字",
+     "license": "需授权登记"
+    },
+    {
+     "priority": 2,
+     "channel": "a_roll_capture",
+     "where": "本机补拍：固定机位 A-roll 口播 / 补拍空镜（不进流水线自动下载）",
+     "expect": "真人出镜或自拍空镜",
+     "compliance": "真人出镜需肖像授权自查；画面不出现后台账户与个股",
+     "license": "自有拍摄"
+    }
+   ],
+   "risk": {
+    "level": "中",
+    "reasons": [
+     "正版空镜需逐条登记授权来源与有效期",
+     "空镜里若带品牌 logo、行情数字或个股名会破坏合规与共情"
+    ],
+    "mitigation": "只用无标识通用镜头；授权台账未登记的一律占位；共情不嘲讽、不劝退"
+   },
+   "mustSelfProduce": false,
+   "allowPlaceholder": true,
+   "placeholderNote": "用纯色/渐变底 + 字幕的静止帧占位，标『占位·不可发布』",
+   "status": "待找",
+   "evidence": {},
+   "rule": {
+    "id": "M3",
+    "why": "句子承担共情与气口，画面应让位给语气，用无信息量的正版空镜或自拍空镜做节奏",
+    "matched": [
+     "慢慢看"
+    ]
+   },
+   "downstream": {
+    "brollInterface": null,
+    "remotionScene": null,
+    "propsSceneIndex": null,
+    "fromFrame": null,
+    "toFrame": null
+   }
+  }
+ ]
+}

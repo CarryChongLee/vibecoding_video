@@ -29,7 +29,8 @@ from generate_script import parse_frontmatter
 
 NODE = Path(r"C:/Users/HUAWEI/.workbuddy/binaries/node/versions/24.14.0/node.exe")
 CLI = paths.REMOTION / "node_modules" / "@remotion" / "cli" / "remotion-cli.js"
-ALL_STAGES = ["pull", "sentiment", "brief", "script", "approve", "broll",
+# material：定稿(approve) 之后、broll/打板 之前，由稿拆出素材需求单（稿是唯一源头）。
+ALL_STAGES = ["pull", "sentiment", "brief", "script", "approve", "material", "broll",
               "align", "props", "sample", "full", "pack", "qc"]
 
 
@@ -133,6 +134,10 @@ class Orchestrator:
                 return None
             self.mark(stage, "ok", "稿已 approved")
             return True
+        if stage == "material":
+            # 只产需求、不下载不渲染；产物 <期>/data/material_needs.json
+            return self.py_result(stage, paths.PIPELINE / "extract_material_needs.py", [
+                str(paths.episode_dir(self.date))])
         if stage == "broll":
             return self.py_result(stage, paths.PIPELINE / "capture_screenshots.py", [
                 "--date", self.date, "--out", paths.episode_screenshots(self.date),

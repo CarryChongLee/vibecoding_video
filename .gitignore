@@ -75,3 +75,6 @@ references/**/*.png
 .workbuddy/
 .pytest_cache/
 tmp/
+
+# ── 审批脚本生成的台账备份（临时文件，需时由脚本重建）──────────────
+projects/*/kit/*.bak.json
