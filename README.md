@@ -30,8 +30,14 @@
 | 商业评论 | `projects/general-commentary/` | 按日期 + slug，如 `20261223-zhuimi-yuhao` | `paper` / `commentary` |
 | 梨子的技术笔记 | `projects/pear-ta-notes/` | 按日期 + slug | `terminal` / `ta` |
 | Vibe Coding 知识大赏 | `projects/vibe-knowledge/` | 按日期 + slug，如 `20261224-xingfuzhe-tuirang` | `paper` / `explainer` |
+| Web Coding 知识大赏 | `projects/web-coding-awards/` | 按日期 + slug | `amber-noir` / `a6-amber-noir` |
 
-**知识大赏项目**：一个知识点 → 一条有旁白、每句有出处的知识短片。第 01 期《幸福者退让原则》用 **A6 场景卡**（火柴人 · 手帧，画给你看：手 + 笔）：`data/scenes.json` 定义视觉锚点与 6 张手帧/字幕/节奏，`kit/prepare_frames.py` 去水印统一尺寸，`kit/make_sample.py` 合成 10 秒无声样片。样片与帧缩略图发布在[看板样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/)；MP4 按 `.gitignore` 不入库。
+**知识大赏两个项目、同一选题，A6 有两版，别混用**：
+
+- **`web-coding-awards`（真 A6）**：`A6 · Amber Noir / 暖金暗影风`，风格契约来自 `doorlessai/stickman-video-director · references/amber-noir.md`（MIT）。16:9 / 30 秒 / 4 clip，逐镜首帧引导 + 独立中文旁白。第 01 期《让开半步》讲幸福者退让原则：`data/storyboard.json` 分镜表、`data/director_proposal.md` 导演提案与旁白逐字稿、`data/facts.md` 事实台账、`data/prompts/first_frame_and_motion.md` 可直接粘进生图/Flow 的逐镜提示词、`assets/first_frames/` 4 张去水印首帧、`kit/make_animatic.py` 合成 30 秒 animatic。发布在[A6 样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/a6/)。
+- **`vibe-knowledge`（自建场景卡）**：技能市场与公开 44 套风格库里都没有名为「火柴人 Skill」且编号为 A6 的既有定义，这一版把口述诉求落成自有 `id: A6` 场景卡，走「画给你看：手 + 笔」手法，9:16 竖版 6 张手帧 + 9.6 秒样片。`data/scenes.json` 定义视觉锚点与字幕/节奏，`kit/prepare_frames.py` 去水印统一 1080×1920，`kit/make_sample.py` 合成样片。发布在[手帧样片页](https://carrychonglee.github.io/vibecoding-live-board/sample/)。
+
+两版样片都**无配音、无 BGM**：真视频需 Veo/Flow 逐镜生视频 + Puck 中文 TTS + SFX 混音，成片 MP4 按 `.gitignore` 不入库。`CODEBUDDY.md` 的项目表暂只登记前两个财经/产业项目，这 4 个新项目尚未进约束层表格，后续统一时补。
 
 ---
 
