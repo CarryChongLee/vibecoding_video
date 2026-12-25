@@ -98,7 +98,40 @@
           "period": 2.4,
           "tiles": 1
         }
-      ]
+      ],
+      "replica": {
+        "source": "用户抽出的 10 张原帧 480x270 / 30fps / 0.000–0.300s",
+        "analysis": "references/gongkai-chengno/s01_frame_analysis.md",
+        "engine": "pipeline/make_s01_frame_replica.py",
+        "staticLayer": [
+          "人物剪影",
+          "沙发",
+          "台灯与光柱",
+          "柜子",
+          "窗帘",
+          "右上十月Archive",
+          "背景墙"
+        ],
+        "stateFrames": [
+          "日历 20 → 翻页中间态 → 21，含撕页飞出"
+        ],
+        "pathSprites": [
+          "多张带数字便签(19/18/15)沿轻弯曲线 stagger 下落并自转",
+          "左下纸片堆轻微翻动"
+        ],
+        "independentLayers": [
+          "字幕 alpha 淡入 0.000→0.100",
+          "手中白→蓝光点",
+          "星尘常驻微闪"
+        ],
+        "forbidden": [
+          "整帧推近/相机运镜",
+          "人物 sway",
+          "全局光晕呼吸",
+          "日历用压缩补间代替状态帧"
+        ],
+        "note": "objects 字段保留区域块近似版供 25 镜成片使用；本字段是逐帧复刻的正确语法，推广时替换"
+      }
     },
     {
       "id": "S02",
@@ -1130,5 +1163,11 @@
     "orbit",
     "reveal"
   ],
-  "objectLayer": "对象实例层：从当前舞台位图按 region 抠出软边实例 → 原区模糊修补背景 → 逐实例独立位移/旋转/缩放/明灭 → 贴回。tiles 等分成 n 个 stagger 实例（Flash 元件/实例语义）。"
+  "objectLayer": "对象实例层：从当前舞台位图按 region 抠出软边实例 → 原区模糊修补背景 → 逐实例独立位移/旋转/缩放/明灭 → 贴回。tiles 等分成 n 个 stagger 实例（Flash 元件/实例语义）。",
+  "replicaSyntax": {
+    "staticLayer": "背景建模锁死",
+    "stateFrames": "按帧号索引的内容变化",
+    "pathSprites": "独立 sprite + 路径表 + stagger",
+    "independentLayers": "字幕/光点/星尘各自独立"
+  }
 }

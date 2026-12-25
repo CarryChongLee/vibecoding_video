@@ -96,3 +96,8 @@ projects/*/kit/*.bak.json
 out/_frames_gongkai/
 out/_silent_gongkai.mp4
 out/_beat_gongkai.wav
+out/_frames_s01/
+out/_silent_s01.mp4
+out/_beat_s01.wav
+out/s01_replica_10/
+out/s01_replica_2s.mp4
