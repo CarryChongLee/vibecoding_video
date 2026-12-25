@@ -155,8 +155,10 @@ def pose_at(arm, root, f):
     for side, sg in (('L', 1), ('R', -1)):
         swing = s * sg
         set_world_rot(P['thigh.' + side], AX_X, .52 * swing * amp)
-        knee = max(0.0, -math.cos(ph + (0 if sg > 0 else math.pi))) * .62
-        set_world_rot(P['shin.' + side], AX_X, knee * amp)
+        # 屈膝只在摆动期（cos>0，大腿由后向前抬）；且小腿必须向 -Y 后折，
+        # 取负号才是人类膝，取正号会变成膝盖前弯的反关节。
+        knee = max(0.0, math.cos(ph + (0 if sg > 0 else math.pi))) * .62
+        set_world_rot(P['shin.' + side], AX_X, -knee * amp)
     # 手臂：与同侧腿反相
     for side, sg in (('L', 1), ('R', -1)):
         set_world_rot(P['upper_arm.' + side], AX_X, -.50 * s * sg * amp)

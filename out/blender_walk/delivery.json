@@ -35,8 +35,8 @@
     "walkCycles": 3,
     "cycleFrames": 24,
     "settleEnd": 84,
-    "renderSec": 472.1804563999176,
-    "totalSec": 475.9181673526764,
+    "renderSec": 452.50513982772827,
+    "totalSec": 455.0848550796509,
     "skinning": "rigid per-part vertex groups (one bone per primitive) + ARMATURE modifier",
     "motion": "world-X joint rotations (hip/knee/ankle/shoulder/elbow), no plane layers"
   },
