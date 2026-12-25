@@ -284,3 +284,32 @@ python3 pipeline/make_asset_delivery.py
 ```
 
 **纪律**：下载前打开资产页的 License / Legal 并在 `assets/3d/LICENSES.md` 登记；CC BY 逐条署名；Mixamo / Quaternius QAL / BlenderKit Royalty Free 允许成片商用但**不允许再分发原始 GLB/FBX**，开源主工程只放 CC0 或 CC BY 项。沙盒出口对 polyhaven / kenney / poly.pizza / quaternius / extensions.blender.org / blenderkit 等一律 403，只有 GitHub raw 与 API 可达，其余需本机下载后放进 `assets/3d/`。换资产后 `check_render_frames.py` 的阈值必须按新风格重新标定，不能用 `--no-fail` 蒙过去。
+
+### 每日复盘写稿工程 v2（技术面 / 人味 / 合规闸）
+
+针对「稿子没人味、合规性差一点、想多讲走势又要合规」的改造，规则表升级为 `daily-recap.script-rules/2`：原 R1–R9 之外新增 **C1–C6 合规硬闸、T1–T3 技术面覆盖、H1–H4 人味结构**，共 22 条。
+
+- `projects/daily-recap/kit/tech_analysis.py`：从 `westock_<date>.json` + `close_<date>.json` 派生 `tech_<date>.json`，12/25 实跑 17 条观测 / 16 维度，逐条带 `source / asOf / qualifier`。**技术面只等于已收盘结构的几何描述**，禁用 26 个信号术语，不产方向判断。
+- `generate_script.py`：候选池整池替换为观察式短句（旧池含「高开别追 / 我才动手 / 下周盯3632」等操作指向）；新增 `speak_tech()` 口语化与 `humanize_receipt()` 两句短回执；`validate()` 实施 C/T/H 系列；**C 系列不可豁免**，`approve()` 忽略任何 C 前缀 waiver；`quote_source` 缺测留空不伪造。
+- `test_compliance_gate.py`：10 个负例 + 2 个豁免阻断 + 1 个 R3 豁免路径测试，全部通过且不写稿、不改台账。
+- 提示词模板 `shared/schema/daily_recap_script.prompt.md`（以后喂 AI 用），工程说明 `references/daily-recap-script-v2.md`，对照页 https://carrychonglee.github.io/vibecoding-live-board/sample/script-v2/ 。
+
+量化（12/25 同一天数据）：平均句长 **48.11 → 17.13 字**，短句 2 → 7 句，单句最多数字 5 → 3，技术维度 0 → 5。v2 样稿 `output/voice_prompt_20261225_v2_preview.md` 仅预览，**不覆盖 12/25 已定稿正稿、不进 ledger**；v2 是下一期起的生成规则。
+
+```bash
+python3 projects/daily-recap/kit/tech_analysis.py 20261225
+python3 projects/daily-recap/kit/generate_script.py 20261225 --validate-only
+python3 projects/daily-recap/kit/test_compliance_gate.py 20261225
+```
+
+合规闸是词表 + 正则 + 溯源检查，**不替代人工合规审核**；新增术语须同步更新规则表并补负例。
+
+**v3 修正（撤掉指标化人味）**：v2 把平均句长/短句数/连接词计数当「人味」判据、T2 用句子相似度逼稿子复读台账，结果更像机器人。现 `humanTone` 降级为可读性下限，H2 改「有人在场」（第一人称/场景动作/对数字的反应/改口）、H5 防连续纯数据句，T2 改数值溯源；提示词模板整节重写并附 v2 反例。人味版样稿 `output/voice_prompt_20261225_v3_preview.md`，三稿量化 `out/script_v3_metrics.json`。**H 系列不是人味评分，最终判据是主编通读一遍。**
+
+**v4 声线版**：方向收敛到「东北式俏皮话，慢半拍、先拿自己开涮、损盘面是轻损、不咋呼不卖萌」。俏皮只改措辞节奏，不把中性几何描述换成带方向的隐喻；声线由分寸决定，不由方言词/emoji 密度决定。样稿 `output/voice_prompt_20261225_v4_preview.md`（13 句、C 系列全过、23 条过 22），五稿量化 `out/script_v4_metrics.json`；提示词模板已补声线说明与反例。另修了两处规则误报（点位正则单字「到/看/破」、克制声明口语变体），13/13 负例仍全阻断。
+
+**v5 标志锚点版**：一期一处「自问自答 + 歇后语收口」，句式期期固定、内容由当天台账数值自造，学喜剧结构不搬他人已成标志的原句。样稿 `output/voice_prompt_20261225_v5_preview.md`（14 句、23 条过 22、C 系列全过），六稿量化 `out/script_v5_metrics.json`。**刻意不做成第 24 条硬规则**——指标化会让标志句变成满篇填空；`script_rules.json` 的 `voiceSignature` 是声线契约，`pipeline/check_voice_signature.py` 只做诊断不阻断审批（v5 实跑 11/11）。
+
+**v6 音频听感复核**：`references/audio-review-1225.md`（113.41s wav 实测：66 处停顿、静音 35.2%、有效语速 6.17 字/s）。气口确实被 TTS 执行，但「慢半拍」被做成了「一行一停」的均匀朗读，属逐行合成链路而非文案问题。标志句改短脆版（去长小数、口语量词化），`voiceSignature.must` 改为「若出现数值必须可溯源」；样稿 `output/voice_prompt_20261225_v6_preview.md`。另修了对照页规则状态区读空 `rule_check` 渲染成空块的 bug。
+
+**口播成片**：`pipeline/make_recap_video.py` 把 12/25 期直接出成 `out/recap_1225.mp4`（1280×720 / 24fps / 113.41s），看板 `sample/recap-video/` 可播。音轨复用主编发回的 wav，画面是代码逐帧的 13 张数据卡（音频静音段吸附切点、39 处卡点、逐字字幕、暖光呼吸），无文生视频、无整帧推近。数值只取 tech/close 台账，均线未给的点位不补写。详见 `references/daily-recap-script-v2.md` 第十一节。

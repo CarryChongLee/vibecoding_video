@@ -1,0 +1,105 @@
+{
+  "date": "20261225",
+  "rulesVersion": "daily-recap.script-rules/2",
+  "old": {
+    "file": "/data/workspace/_old_script_1225.md",
+    "sentences": 9,
+    "avgChars": 48.11,
+    "shortSentences": 2,
+    "maxNumbersInSentence": 5,
+    "sentencesOverNumberCap": 2,
+    "selfCorrection": [
+      "我记着",
+      "不替明天"
+    ],
+    "oralConnectives": [
+      "可"
+    ],
+    "abstractNouns": [
+      "机制"
+    ],
+    "abstractDensity": 0.111,
+    "techRefs": 0,
+    "techDimensions": 0,
+    "C1_advice": [],
+    "C2_forecast": [],
+    "C3_absolute": [],
+    "C4_signalTerms": [],
+    "patterns": {
+      "futureDirectionPattern": false,
+      "pointActionPattern": false,
+      "pointAnchorPattern": false
+    },
+    "disclaimer": [
+      "不替谁",
+      "不劝",
+      "事实先摆"
+    ],
+    "techRoles": 0
+  },
+  "v2": {
+    "file": "output/voice_prompt_20261225_v2_preview.md",
+    "sentences": 15,
+    "avgChars": 17.13,
+    "shortSentences": 7,
+    "maxNumbersInSentence": 3,
+    "sentencesOverNumberCap": 0,
+    "selfCorrection": [
+      "先别急着",
+      "不下结论",
+      "我记着",
+      "先不下",
+      "别急着下结论"
+    ],
+    "oralConnectives": [
+      "可",
+      "说白了",
+      "再看"
+    ],
+    "abstractNouns": [],
+    "abstractDensity": 0.0,
+    "techRefs": 8,
+    "techDimensions": 5,
+    "C1_advice": [],
+    "C2_forecast": [],
+    "C3_absolute": [],
+    "C4_signalTerms": [],
+    "patterns": {
+      "futureDirectionPattern": false,
+      "pointActionPattern": false,
+      "pointAnchorPattern": false
+    },
+    "disclaimer": [
+      "不劝",
+      "不下结论",
+      "事实先摆"
+    ],
+    "techRoles": 5
+  },
+  "improvements": {
+    "平均句长": [
+      48.11,
+      17.13
+    ],
+    "短句数": [
+      2,
+      7
+    ],
+    "单句最多数字": [
+      5,
+      3
+    ],
+    "抽象名词密度": [
+      0.111,
+      0.0
+    ],
+    "技术维度覆盖": [
+      0,
+      5
+    ],
+    "合规词命中合计": [
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "script": "voice_prompt_20261225_v5_preview.md",
+  "anchors": 1,
+  "passed": 11,
+  "total": 11,
+  "checks": {
+    "exactly_one": true,
+    "placement": true,
+    "ask_and_answer": true,
+    "numbers_traceable": true,
+    "no_direction_pattern": true,
+    "no_signal_terms": true,
+    "no_advice_terms": true,
+    "no_emoji": true,
+    "no_hype": true,
+    "short_enough": true,
+    "no_borrowed_catchphrase": true
+  },
+  "anchorText": "这叫啥呢，这就叫，量这头多了 282.27 亿，涨的那头剩 735 家，两头愣是没照上面儿啊。",
+  "note": "诊断项，不阻断审批；标志句不是第 24 条硬规则"
+}

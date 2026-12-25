@@ -1,0 +1,57 @@
+{
+  "rulesVersion": "daily-recap.script-rules/2",
+  "versions": [
+    {
+      "file": "_old_script_1225.md",
+      "sentences": 9,
+      "avgChars": 48.11,
+      "shortSentences": 2,
+      "firstPerson": 5,
+      "sceneActions": 8,
+      "reactions": 0,
+      "hesitations": 0,
+      "passed": 16,
+      "total": 23,
+      "errors": [
+        "R3 无句与 sentiment.top_quotes 逐字一致; quote_source 为空",
+        "C5 techRefs 为空，技术描述不可溯源",
+        "T1 技术维度 0 <4; 缺必含维度（涨跌家数与占比 / 均线位置与间距）",
+        "T2 技术数值溯源 0 个 / 覆盖 0.00（需 >=8 且 >=0.60）",
+        "H1 平均句长 48.1 > 40; 短句 2 <3",
+        "H2 对数字的反应 0 <2; 改口/未完成 0 <1",
+        "H3 单句 5 个数字：量多出两百八十二亿，上涨的只剩七百多; 单句 5 个数字：昨天收尾说看一个数：1.2万亿这个地"
+      ]
+    },
+    {
+      "file": "voice_prompt_20261225_v2_preview.md",
+      "sentences": 15,
+      "avgChars": 17.13,
+      "shortSentences": 7,
+      "firstPerson": 5,
+      "sceneActions": 5,
+      "reactions": 1,
+      "hesitations": 2,
+      "passed": 21,
+      "total": 23,
+      "errors": [
+        "R3 无句与 sentiment.top_quotes 逐字一致; quote_source 为空",
+        "H2 对数字的反应 1 <2"
+      ]
+    },
+    {
+      "file": "voice_prompt_20261225_v3_preview.md",
+      "sentences": 13,
+      "avgChars": 32.08,
+      "shortSentences": 3,
+      "firstPerson": 11,
+      "sceneActions": 19,
+      "reactions": 8,
+      "hesitations": 4,
+      "passed": 22,
+      "total": 23,
+      "errors": [
+        "R3 无句与 sentiment.top_quotes 逐字一致; quote_source 为空"
+      ]
+    }
+  ]
+}

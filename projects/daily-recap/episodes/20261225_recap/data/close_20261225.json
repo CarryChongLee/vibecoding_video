@@ -1,0 +1,183 @@
+{
+ "date": "20261225",
+ "pull_time": "2026-12-25 15:38:23",
+ "price_scope": "full_day_with_after_hours_pricing",
+ "scope_note": "15:00 连续竞价收盘 + 15:05–15:30 盘后固定价格交易；稿件数字优先引 15:00 收盘价，成交额用全量并标口径",
+ "source": "腾讯 qt.gtimg.cn / akshare 乐咕·东财 / 东方财富行业板块与资金流",
+ "sources": {
+  "index": {
+   "name": "腾讯 qt.gtimg.cn",
+   "as_of": "2026-12-25 15:00:00"
+  },
+  "ma_sh": {
+   "name": "腾讯 ifzq.gtimg.cn",
+   "as_of": "2026-12-25 15:30:00"
+  },
+  "activity": {
+   "name": "akshare 乐咕·东财",
+   "as_of": "2026-12-25 15:00:00"
+  },
+  "sectors": {
+   "name": "东方财富行业板块（akshare）",
+   "as_of": "2026-12-25 15:30:00"
+  },
+  "capital_flow": {
+   "name": "东方财富资金流（akshare）",
+   "as_of": "2026-12-25 15:30:00"
+  }
+ },
+ "index": [
+  {
+   "code": "sh000001",
+   "name": "上证指数",
+   "price": 3557.74,
+   "pct": -0.72,
+   "amt": 5563.863,
+   "vr": 0.95,
+   "t": "20261225153727",
+   "as_of": "2026-12-25 15:37:27",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sz399001",
+   "name": "深证成指",
+   "price": 10310.05,
+   "pct": -1.6,
+   "amt": 6701.1091,
+   "vr": 0.99,
+   "t": "20261225153736",
+   "as_of": "2026-12-25 15:37:36",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sz399006",
+   "name": "创业板指",
+   "price": 2189.33,
+   "pct": -2.18,
+   "amt": 3046.6502,
+   "vr": 0.98,
+   "t": "20261225153751",
+   "as_of": "2026-12-25 15:37:51",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000688",
+   "name": "科创50",
+   "price": 1234.62,
+   "pct": -2.25,
+   "amt": 726.6533,
+   "vr": 0.91,
+   "t": "20261225153809",
+   "as_of": "2026-12-25 15:38:09",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000300",
+   "name": "沪深300",
+   "price": 3902.84,
+   "pct": -0.68,
+   "amt": 3054.8098,
+   "vr": 0.93,
+   "t": "20261225153809",
+   "as_of": "2026-12-25 15:38:09",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000905",
+   "name": "中证500",
+   "price": 6317.77,
+   "pct": -1.46,
+   "amt": 2025.9682,
+   "vr": 0.98,
+   "t": "20261225153809",
+   "as_of": "2026-12-25 15:38:09",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "sh000852",
+   "name": "中证1000",
+   "price": 5930.48,
+   "pct": -2.21,
+   "amt": 2619.7759,
+   "vr": 0.98,
+   "t": "20261225153727",
+   "as_of": "2026-12-25 15:37:27",
+   "source": "腾讯 qt.gtimg.cn"
+  },
+  {
+   "code": "hkHSI",
+   "name": "恒生指数",
+   "price": 22697.41,
+   "pct": 0.46,
+   "amt": 934.0267765000001,
+   "vr": 21714.37,
+   "t": "2026/12/24 18:30:49",
+   "as_of": "2026-12-25 15:38:23",
+   "source": "腾讯 qt.gtimg.cn"
+  }
+ ],
+ "ma_sh": {},
+ "ma_sh_err": "HTTP Error 501: Not Implemented",
+ "activity": [],
+ "activity_err": "No module named 'akshare'",
+ "zt_prev": {},
+ "zt_prev_err": "No module named 'akshare'",
+ "zt_today": {},
+ "zt_today_err": "No module named 'akshare'",
+ "sectors": [],
+ "sectors_err": "No module named 'akshare'",
+ "capital_flow": {
+  "main_net_inflow": null,
+  "top_inflow": [],
+  "top_outflow": [],
+  "source": "东方财富资金流（akshare）",
+  "as_of": "2026-12-25 15:38:23",
+  "error": "No module named 'akshare'"
+ },
+ "close_1500": {
+  "price_sh": 3557.74,
+  "amt_total": 23738.83,
+  "amt_note": "个股成交额源不可得，回退指数成交额之和（仅作参考）",
+  "as_of": "2026-12-25 15:00:00",
+  "source": "腾讯 qt.gtimg.cn"
+ },
+ "after_hours_pricing": {
+  "available": false,
+  "amt_total": 0.0,
+  "note": "盘后固定价格交易额公开源不可得；本快照取全量口径但该分项记为不可得，不用 0 冒充收盘价",
+  "as_of": "2026-12-25 15:30:00",
+  "source": "公开源不可得"
+ },
+ "ma_sh_external": {
+  "20": 3625.04,
+  "source": "腾讯自选股「基于20个交易日收盘价移动平均值」",
+  "as_of": "2026-12-25",
+  "note": "早期外部补录（腾讯自选股 MA20=3625.04），已被 ma_sh_westock 的完整实测覆盖；保留仅为溯源"
+ },
+ "caveats": [
+  "close_1500.amt_total 23738.83 为指数成交额之和回退值，作废；写稿用沪深两市 12264.97 亿",
+  "hkHSI 22697.41 +0.46% 为 12/24 值（港股 12/25 圣诞休市），非当日",
+  "上证涨跌% 取行情接口 -0.72 口径，中证指数官网/中国经济网四舍五入报 -0.73",
+  "akshare 模块缺失，activity/zt/sectors/capital_flow 不可得",
+  "涨跌家数/涨停跌停/板块榜/资金榜已由 westock market-overview / changedist / sector ranking 实测补齐，见 westock_20261225.json"
+ ],
+ "ma_sh_westock": {
+  "5": 3589.482,
+  "10": 3606.548,
+  "20": 3625.037,
+  "60": 3655.294,
+  "120": 3784.492,
+  "250": 3929.809,
+  "source": "westock technical sh000001",
+  "as_of": "2026-12-25",
+  "boll": {
+   "lower": 3566.097,
+   "mid": 3625.037,
+   "upper": 3683.978
+  },
+  "macd": -9.06,
+  "kdj_j": -4.65,
+  "rsi_6": 22.759,
+  "note": "westock-data（腾讯自选股接口）实测；替代下方 ma_sh_external 的单值外部补录，写稿以此为准"
+ }
+}

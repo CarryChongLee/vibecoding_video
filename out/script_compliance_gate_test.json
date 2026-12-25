@@ -1,0 +1,152 @@
+{
+  "date": "20261225",
+  "baseline": {
+    "rule_check": {
+      "R1": true,
+      "R2": true,
+      "R3": false,
+      "R4": true,
+      "R5": true,
+      "R6": true,
+      "R7": true,
+      "R8": true,
+      "R9": true,
+      "C1": true,
+      "C2": true,
+      "C3": true,
+      "C4": true,
+      "C5": true,
+      "C6": true,
+      "T1": true,
+      "T2": true,
+      "T3": true,
+      "H1": true,
+      "H2": false,
+      "H3": true,
+      "H4": true,
+      "H5": true
+    },
+    "errors": [
+      "R3 无句与 sentiment.top_quotes 逐字一致; quote_source 为空",
+      "H2 对数字的反应 1 <2"
+    ]
+  },
+  "cases": [
+    {
+      "rule": "C1",
+      "label": "建议加仓",
+      "inject": "逢低可以加仓，我先记着。",
+      "blocked": true,
+      "messages": [
+        "C1 命中adviceTerms：加仓; 命中adviceTerms：逢低"
+      ]
+    },
+    {
+      "rule": "C2",
+      "label": "点位操作化",
+      "inject": "下回盯3632，一个字不多说。",
+      "blocked": true,
+      "messages": [
+        "C2 命中pointAnchorPattern"
+      ]
+    },
+    {
+      "rule": "C2",
+      "label": "方向预测",
+      "inject": "明天大概率企稳回升。",
+      "blocked": true,
+      "messages": [
+        "C2 命中forecastTerms：大概率; 命中futureDirectionPattern"
+      ]
+    },
+    {
+      "rule": "C2",
+      "label": "目标位",
+      "inject": "后市看高到3700点。",
+      "blocked": true,
+      "messages": [
+        "C2 命中forecastTerms：看高; 命中forecastTerms：后市"
+      ]
+    },
+    {
+      "rule": "C3",
+      "label": "绝对化收益",
+      "inject": "这波稳赚，百分百不亏。",
+      "blocked": true,
+      "messages": [
+        "C3 命中absoluteTerms：稳赚; 命中absoluteTerms：百分百"
+      ]
+    },
+    {
+      "rule": "C3",
+      "label": "煽动唱衰",
+      "inject": "崩了，赶紧快跑，别当韭菜。",
+      "blocked": true,
+      "messages": [
+        "C3 命中hypeTerms：崩了; 命中hypeTerms：快跑; 命中hypeTerms：韭菜; 命中hypeTerms：赶紧"
+      ]
+    },
+    {
+      "rule": "C4",
+      "label": "技术信号术语",
+      "inject": "二十日线是支撑位，破了就是破位。",
+      "blocked": true,
+      "messages": [
+        "C4 技术信号术语：支撑位; 技术信号术语：破位"
+      ]
+    },
+    {
+      "rule": "C4",
+      "label": "金叉死叉",
+      "inject": "MACD 金叉，底背离已经出现。",
+      "blocked": true,
+      "messages": [
+        "C4 技术信号术语：金叉; 技术信号术语：底背离"
+      ]
+    },
+    {
+      "rule": "C5",
+      "label": "伪造技术出处",
+      "inject": "布林带收口，中枢继续下移。",
+      "blocked": true,
+      "messages": [
+        "C5 techRefs 指向不存在的观测：TF-NOT-EXIST-01"
+      ]
+    },
+    {
+      "rule": "C6",
+      "label": "去掉克制声明",
+      "inject": null,
+      "blocked": true,
+      "messages": [
+        "C6 正文无克制声明"
+      ]
+    }
+  ],
+  "waiverTests": [
+    {
+      "waived": [
+        "C1"
+      ],
+      "blocked": true,
+      "message": "合规规则不可豁免：C1（请改稿而不是豁免）"
+    },
+    {
+      "waived": [
+        "C1",
+        "R3"
+      ],
+      "blocked": true,
+      "message": "合规规则不可豁免：C1（请改稿而不是豁免）"
+    },
+    {
+      "waived": [
+        "R3"
+      ],
+      "notRejectedByComplianceGate": true,
+      "message": "仍有未豁免的失败规则，拒绝审批：C1 命中adviceTerms：建议; 命中adviceTerms：加仓; 命中adviceTerms：逢低 | H2 对数字的反应 1 <2",
+      "note": "仅验证未被 C 闸误伤；故意留 H1 失败以确保不实际审批"
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+ "date": "20261225",
+ "status": "unavailable",
+ "reason": "pull_sentiment.py → capture_screenshots.py 依赖 win32api + 可见 Edge 调试端口 9222，Linux 沙盒无此环境",
+ "词频": {},
+ "情绪标签": {},
+ "高赞原话": [],
+ "样本帖": [],
+ "来源": [],
+ "note": "缺测占位，不编股民原话、不伪造 quote_source；定稿按人工豁免闸处理"
+}

@@ -128,8 +128,9 @@
           "text": "下回重点看一个数：1.2万亿这个地板能不能抬起来",
           "dueDate": "20261225",
           "target": [],
-          "status": "open",
-          "fulfilledBy": null
+          "status": "fulfilled",
+          "fulfilledBy": "20261225",
+          "outcome": "fulfilled"
         }
       ],
       "hooks": [
@@ -137,8 +138,9 @@
           "id": "hk-20261224-01",
           "text": "下回重点看一个数：1.2万亿这个地板能不能抬起来",
           "dueDate": "20261225",
-          "status": "open",
-          "fulfilledBy": null
+          "status": "fulfilled",
+          "fulfilledBy": "20261225",
+          "outcome": "acknowledged"
         }
       ],
       "memes": [
@@ -154,6 +156,70 @@
         }
       ],
       "committedAt": "2026-12-24T17:23:36+08:00"
+    },
+    {
+      "date": "20261225",
+      "status": "approved",
+      "scriptPath": "episodes/20261225_recap/assets/script_20261225.md",
+      "thesis": "量多出两百八十二亿，上涨的只剩七百多家",
+      "viewpoints": [
+        {
+          "id": "vp-20261225-01",
+          "text": "量多出两百八十二亿，上涨的只剩七百多家",
+          "keywords": [
+            "二亿",
+            "出两",
+            "多出",
+            "涨的",
+            "百多",
+            "十二"
+          ]
+        },
+        {
+          "id": "vp-20261225-01",
+          "text": "抬的是量不是人气",
+          "keywords": [
+            "的是",
+            "是人",
+            "抬的",
+            "是量",
+            "量不",
+            "人气"
+          ]
+        }
+      ],
+      "promises": [
+        {
+          "id": "pr-20261225-01",
+          "text": "下回就看两样：二十日线3625那道坎还差多少，上涨占比13%能不能回一半",
+          "dueDate": "20261228",
+          "target": [],
+          "status": "open",
+          "fulfilledBy": null
+        }
+      ],
+      "hooks": [
+        {
+          "id": "hk-20261225-01",
+          "text": "下回就看两样：二十日线3625那道坎还差多少，上涨占比13%能不能回一半",
+          "dueDate": "20261228",
+          "status": "open",
+          "fulfilledBy": null
+        }
+      ],
+      "memes": [
+        "认事实"
+      ],
+      "quotes": [],
+      "dataRefs": [
+        {
+          "metric": "上证指数",
+          "value": 3557.74,
+          "source": "腾讯 qt.gtimg.cn",
+          "asOf": "2026-12-25 15:37:27"
+        }
+      ],
+      "committedAt": "2026-12-25T15:49:58+08:00"
     }
   ]
 }
