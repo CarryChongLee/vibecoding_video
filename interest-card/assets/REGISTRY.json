@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "name": "兴趣卡自有素材库",
+  "updated": "2026-12-25",
+  "rules": {
+    "id": "img.<语义名> / icon.* / cover.* / sfx.* / bgm.* / model.*，小写连字符，不用中文与空格",
+    "required_fields": [
+      "id",
+      "file",
+      "source",
+      "license",
+      "format",
+      "size",
+      "bytes",
+      "alpha",
+      "used_by",
+      "status"
+    ],
+    "image_format": [
+      "png",
+      "webp(无损)"
+    ],
+    "max_edge_px": 2048,
+    "max_file_mib": 10,
+    "max_textures": 100,
+    "max_audio": 15,
+    "audio_format": [
+      "mp3"
+    ],
+    "model_format": [
+      "glb(自包含，内嵌 PNG)"
+    ],
+    "forbidden_compression": [
+      "Draco 几何",
+      "KTX2 纹理"
+    ],
+    "discipline": "素材入库先登记清单；接入运行工程须按平台口径转存回填，且以最终地址核对 Alpha 边缘；归档件不等于已上线"
+  },
+  "assets": [
+    {
+      "id": "icon.book",
+      "file": "assets/images/icon-book.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1698970,
+      "alpha": false,
+      "used_by": "发布资料候选",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "icon.gift",
+      "file": "assets/images/icon-gift.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1395755,
+      "alpha": false,
+      "used_by": "发布资料候选",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "cover.classroom",
+      "file": "assets/images/cover-classroom.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1152,
+        2048
+      ],
+      "bytes": 3493328,
+      "alpha": false,
+      "used_by": "发布资料候选",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "cover.atlas",
+      "file": "assets/images/cover-atlas.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1152,
+        2048
+      ],
+      "bytes": 2377519,
+      "alpha": false,
+      "used_by": "发布资料候选",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.teacher-back",
+      "file": "assets/images/teacher-back-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1733640,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=teacherBack",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.teacher-turn",
+      "file": "assets/images/teacher-turn-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1917416,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=teacherTurn",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.book-spread",
+      "file": "assets/images/book-spread-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 2078995,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=bookSpread",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.snacks",
+      "file": "assets/images/snacks-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1599206,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=snacks",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.rival",
+      "file": "assets/images/rival-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1851392,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=rival",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.gift-pack",
+      "file": "assets/images/gift-pack-cut.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1791913,
+      "alpha": true,
+      "used_by": "card_7722748300713495336_ext · key=giftPack",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.scene-normal",
+      "file": "assets/images/scene-normal.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1152,
+        2048
+      ],
+      "bytes": 3790580,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=sceneNormal",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.scene-alert",
+      "file": "assets/images/scene-alert.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1152,
+        2048
+      ],
+      "bytes": 3866918,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=sceneAlert",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.atlas-blind",
+      "file": "assets/images/atlas-blind.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1439865,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=atlasBlind",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.r-milk",
+      "file": "assets/images/r-milk.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 869814,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=r",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.r-orange",
+      "file": "assets/images/r-orange.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1630906,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=rOrange",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.r-bear",
+      "file": "assets/images/r-bear.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1571683,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=rBear",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.sr-chips",
+      "file": "assets/images/sr-chips.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1066990,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=sr",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.sr-latia",
+      "file": "assets/images/sr-latia.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1447081,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=srLatia",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.sr-choco",
+      "file": "assets/images/sr-choco.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1981821,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=srChoco",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.ssr-king",
+      "file": "assets/images/ssr-king.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1327156,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=ssr",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.ssr-tower",
+      "file": "assets/images/ssr-tower.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1623713,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=ssrTower",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.ssr-jar",
+      "file": "assets/images/ssr-jar.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1646320,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=ssrJar",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.hidden",
+      "file": "assets/images/hidden.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 1598791,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=hidden",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    },
+    {
+      "id": "img.bg",
+      "file": "assets/images/bg.png",
+      "source": "本项目文生图生成 / 本地抠图处理",
+      "license": "自有",
+      "format": "PNG",
+      "size": [
+        1152,
+        2048
+      ],
+      "bytes": 2781541,
+      "alpha": false,
+      "used_by": "card_7722748300713495336_ext · key=bg",
+      "status": "archived",
+      "platform_note": "归档件；接入运行工程须按平台口径转存并回填清单，归档不等于已上线"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "beast.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "classroom-bg-9x16.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "firecracker.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "pigR.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "pigSR.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "pigSSR.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-bg.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-hidden.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-r.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-sr.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-ssr.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-teacherBack.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "raw-teacherTurn.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "scene-alert.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "scene-normal.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "teacherBack.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    },
+    {
+      "file": "teacherTurn.png",
+      "reason": "跨卡中间产物 / 已被最终版替换，仅留在本地 .tmp/ 不入库"
+    }
+  ],
+  "third_party": [
+    {
+      "name": "Kenney",
+      "license": "CC0",
+      "redistribute_as_assets": true,
+      "commercial": true,
+      "credit": false,
+      "url": "https://kenney.nl/assets",
+      "note": "2D/3D/UI/音效成套，风格统一；首选样本来源。CC0 不含 Kenney logo 单独使用"
+    },
+    {
+      "name": "ambientCG",
+      "license": "CC0 1.0",
+      "redistribute_as_assets": true,
+      "commercial": true,
+      "credit": false,
+      "url": "https://ambientcg.com",
+      "note": "PBR/HDRI，有公开 JSON API；原始文件可随作品发布"
+    },
+    {
+      "name": "Poly Haven",
+      "license": "CC0",
+      "redistribute_as_assets": true,
+      "commercial": true,
+      "credit": false,
+      "url": "https://polyhaven.com",
+      "note": "CC0 只覆盖资产，不含站点 logo/示例渲染/文字；站点条款禁抓取"
+    },
+    {
+      "name": "Freesound",
+      "license": "逐项（筛 CC0）",
+      "redistribute_as_assets": "逐项",
+      "commercial": "逐项",
+      "credit": "逐项",
+      "url": "https://freesound.org",
+      "note": "必须把许可过滤到 CC0；加工后再交付可降低 Content ID 误认领"
+    },
+    {
+      "name": "Quaternius",
+      "license": "QAL v1.0（与部分包页 CC0 冲突）",
+      "redistribute_as_assets": false,
+      "commercial": true,
+      "credit": false,
+      "url": "https://quaternius.com",
+      "note": "禁把素材作为素材再分发 —— public 仓库只登记链接，不放原文件"
+    },
+    {
+      "name": "Sonniss GDC Audio",
+      "license": "Bundle License v2.0",
+      "redistribute_as_assets": false,
+      "commercial": true,
+      "credit": false,
+      "url": "https://sonniss.com",
+      "note": "禁以音效形式再供应、禁 AI 训练；只登记链接"
+    },
+    {
+      "name": "Game-icons.net",
+      "license": "CC BY 3.0",
+      "redistribute_as_assets": true,
+      "commercial": true,
+      "credit": true,
+      "url": "https://game-icons.net",
+      "note": "需署名；入库时必须在 credits 登记作者与链接"
+    },
+    {
+      "name": "Game UI Database 2.0",
+      "license": "站点条款禁用于 AI 生成 / 机器学习",
+      "redistribute_as_assets": false,
+      "commercial": false,
+      "credit": false,
+      "url": "https://www.gameuidatabase.com",
+      "note": "禁当 AI 生成参考，只允许人工阅看；已转成 design/渲染与算法规范.md 的 UI 模式要点"
+    },
+    {
+      "name": "OpenGameArt / itch.io / Poly Pizza / Sketchfab",
+      "license": "逐项",
+      "redistribute_as_assets": "逐项",
+      "commercial": "逐项",
+      "credit": "逐项",
+      "url": null,
+      "note": "用户上传型，逐项核许可；避开 CC BY-NC / BY-SA / ND；Poly Pizza 与 Sketchfab 禁抓取提取"
+    }
+  ],
+  "credits": []
+}
