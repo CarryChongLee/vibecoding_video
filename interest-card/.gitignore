@@ -1,0 +1,13 @@
+# 凭证与本地环境（本仓库 public，绝不入库）
+*接入凭证*
+*凭证*
+*.token
+*.tokens
+.env
+.env.*
+.dycard/
+node_modules/
+dist/
+*.zip
+*.log
+.DS_Store
