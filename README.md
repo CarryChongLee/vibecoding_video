@@ -185,16 +185,18 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 
 抽样 75 对镜内相邻帧，74 对存在像素变化（平均差 1.262），1 对接近静止（相位节点）；S10 电表区帧差为区外 3.2 倍、S16 人物区 4.5 倍，证明动的是局部实例而非整帧。
 
-### S01 逐帧校正（10 帧实测）
+### S01 全镜逐帧校正（69 帧 · 修正版）
 
-用户提供《公开承诺》S01 的 0.000–0.300s 共 10 张原帧（480×270 / 30fps），做了逐像素中值背景建模与帧差 ROI 分析，结论写在 `references/gongkai-chengno/s01_frame_analysis.md`：
+> 上版只基于 0.000–0.300s 的 10 帧，把低频慢动误判为静止。用户补齐 69 帧后结论全部修正，旧诊断 `s01_frame_analysis.md` 已标注为误判样本，**勿再引用**。
 
-- **静止层**：人物剪影、台灯与光柱、柜子、右上「十月Archive」相邻差 0.06–0.49，一像素不动；**没有整帧推近、没有运镜**
-- **状态帧**：日历 20 → 翻页中间态 → 21，含撕页飞出；数字内容变化补间算不出来，走逐帧动画档
-- **路径精灵**：多张带数字的便签沿一条轻弯曲线 stagger 下落并自转，不是矩形等分 tiles
-- **独立层**：字幕 alpha 淡入（累计差 30.17 / 相邻差 4.26）、手中白→蓝光点、左下纸片堆轻翻、星尘微闪
+- **人物确实在动**：头部剪影质心 x 呈 0.4s 周期锯齿（峰峰 3.00px）、暗像素数同周期 2300→2650，头 y 慢漂移 +0.79px，背轮廓线均值 6.7→3.1 且含非刚体转头/肩线变化；幅度 1–3px，克制卡拍
+- **统一 0.4s 节拍**：日历 20→21→22→23→24→25 共 6 次翻页、人物周期微动、便签 stagger 飘落同拍
+- **字幕会换句**：0.1s 淡入「答应了却一直拖？」→ 1.4s 过渡 → 1.5s「让他不好意思反悔」
+- **光色非全静止**：台灯/光柱区 123.0→133.7 渐亮、人物区 38.1→30.6 渐暗（局部对比度渐变）；真正不动的只有墙、窗帘、柜子、沙发、右上「十月Archive」
 
-由此校正了对象层四处错配（人物 sway、整帧 pushIn、日历压缩补间、飘纸区域块）。`pipeline/make_s01_frame_replica.py` 用「静态层锁死 + 状态帧 + 路径精灵 + 独立字幕层」复刻，产物 `out/s01_replica_contact.png`（10 帧并排）与 `out/s01_replica_2s.mp4` 发布在[动态分镜页](https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/)：静止区累计差 0.678→0.234，累计差图相关 0.720。`shot_spec.json` 的 `S01.replica` 标注正确语法，`objects` 保留区域块近似版供 25 镜成片使用。
+完整诊断 `references/gongkai-chengno/s01_full_analysis.md`；23 点关键帧曲线 `s01_person_track.json`；引擎 `pipeline/make_s01_full_replica.py` 用曲线**线性插值驱动独立人物精灵**（Flash 关键帧档，非解析正弦，软边羽化按 2.4 倍标定补偿）。产物 `out/s01_full_contact.png`（23 点对照）与 `out/s01_full_replica_2s.mp4`（69 帧成片）发布在[动态分镜页](https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/)。
 
-**边界**：语法级复刻，非像素级还原（原片运动模糊/粒子更密，复刻动态幅度约 40%）；25 镜成片仍是区域块近似版，S01 是升级前的验证样本。
+验证：头 x 质心相关 **0.973**（峰峰 2.22 / 原 3.00）、暗像素数相关 **0.969**、头 y 漂移 +0.21 / 原 +0.80、累计差图相关 0.442。`shot_spec.json` 的 `S01.replica` 已升级为 v2，`replicaSyntax` 增 `keyframeTrack` 与 `beat`。
+
+**边界**：规律级复刻非像素级还原；25 镜成片 `gongkai_dynamic_60s.mp4` 仍是区域块近似版。
 

@@ -100,37 +100,53 @@
         }
       ],
       "replica": {
-        "source": "用户抽出的 10 张原帧 480x270 / 30fps / 0.000–0.300s",
-        "analysis": "references/gongkai-chengno/s01_frame_analysis.md",
-        "engine": "pipeline/make_s01_frame_replica.py",
+        "status": "v2 · 69 帧全镜修正版",
+        "source": "shot01_all_frames_01..04（69 帧）+ contact 10fps 23 格 + calendar 69 格 + 0.0–0.3s 10 帧",
+        "analysis": "references/gongkai-chengno/s01_full_analysis.md",
+        "track": "references/gongkai-chengno/s01_person_track.json（23 点关键帧曲线）",
+        "engine": "pipeline/make_s01_full_replica.py",
+        "beat": "0.4s 统一节拍：日历翻页 / 人物微动 / 便签节奏同拍",
+        "personLayer": {
+          "kind": "低频慢动层（非静止层）",
+          "headX": "0.4s 周期锯齿，峰峰 3.00px",
+          "headY": "全程 +0.79px 慢漂移",
+          "headPixels": "同周期 2300→2650",
+          "nonRigid": "还有转头/肩线变化，残差 cost 0.07–0.08",
+          "drive": "由 s01_person_track.json 线性插值，软边羽化按 2.4 倍标定补偿"
+        },
         "staticLayer": [
-          "人物剪影",
-          "沙发",
-          "台灯与光柱",
-          "柜子",
+          "墙",
           "窗帘",
-          "右上十月Archive",
-          "背景墙"
+          "柜子",
+          "沙发",
+          "右上十月Archive"
         ],
+        "lightGradient": "台灯/光柱区 123.0→133.7 渐亮、人物区 38.1→30.6 渐暗（局部对比度渐变，非全局压暗）",
         "stateFrames": [
-          "日历 20 → 翻页中间态 → 21，含撕页飞出"
+          "日历 20→21→22→23→24→25 共 6 次翻页，每次带撕页斜纸中间态"
         ],
         "pathSprites": [
-          "多张带数字便签(19/18/15)沿轻弯曲线 stagger 下落并自转",
-          "左下纸片堆轻微翻动"
+          "带数字便签沿轻弯曲线 stagger 下落自转",
+          "左下纸片堆轻翻"
         ],
         "independentLayers": [
-          "字幕 alpha 淡入 0.000→0.100",
+          "字幕 0.1s 淡入「答应了却一直拖？」→1.4s 过渡→1.5s「让他不好意思反悔」",
           "手中白→蓝光点",
           "星尘常驻微闪"
         ],
         "forbidden": [
-          "整帧推近/相机运镜",
-          "人物 sway",
-          "全局光晕呼吸",
-          "日历用压缩补间代替状态帧"
+          "把人物放进静态层锁死",
+          "给人物加大幅 sway",
+          "把静止层当成完全无光色变化"
         ],
-        "note": "objects 字段保留区域块近似版供 25 镜成片使用；本字段是逐帧复刻的正确语法，推广时替换"
+        "validation": {
+          "headXCorr": 0.973,
+          "headPixelsCorr": 0.969,
+          "headXPeakToPeak": "2.22 / 原 3.00",
+          "cumDiffMapCorr": 0.442
+        },
+        "supersedes": "s01_frame_analysis.md（仅 10 帧，结论已修正）",
+        "note": "objects 字段保留区域块近似版供 25 镜成片使用"
       }
     },
     {
@@ -1165,9 +1181,11 @@
   ],
   "objectLayer": "对象实例层：从当前舞台位图按 region 抠出软边实例 → 原区模糊修补背景 → 逐实例独立位移/旋转/缩放/明灭 → 贴回。tiles 等分成 n 个 stagger 实例（Flash 元件/实例语义）。",
   "replicaSyntax": {
-    "staticLayer": "背景建模锁死",
-    "stateFrames": "按帧号索引的内容变化",
+    "staticLayer": "中值背景建模锁死真正不动的部分",
+    "keyframeTrack": "逐帧实测动作曲线 → 运行时线性插值（人物慢动层）",
+    "stateFrames": "按帧号索引的内容变化（日历数字）",
     "pathSprites": "独立 sprite + 路径表 + stagger",
-    "independentLayers": "字幕/光点/星尘各自独立"
+    "independentLayers": "字幕 / 光点 / 星尘 / 局部光色渐变",
+    "beat": "统一节拍单元，各层同拍"
   }
 }
