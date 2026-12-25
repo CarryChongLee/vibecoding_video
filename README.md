@@ -214,3 +214,14 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 
 **边界**：需 `xvfb-run`（无 X 直连会 SIGABRT）；便携安装缺 OCIO 回退 `Standard` 导致偏亮；两版均为规律级复刻。
 
+### Blender 骨骼角色动画（走路 + 抬手挥手）
+
+针对「前几版是图层在动，不是角色在动」做的原理验证：`pipeline/make_blender_walk.py` 用 **11 根 edit_bone + 3554 顶点连续网格 + ARMATURE 蒙皮形变**，走路=髋/膝/踝关节旋转，抬手=肩/肘旋转；44 F-Curve / 5280 关键帧，EEVEE 16 samples，120 帧 4.0s。交付页见 [sample/blender-walk](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/)。
+
+- `xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/make_blender_walk.py`
+- `python3 pipeline/make_walk_delivery.py`（合成 mp4 + 20 帧拼版 + 骨架示意图）
+
+两个关键实现：骨骼父子链 + **共同父级 Root Empty 承载整体位移**（否则 ARMATURE modifier 把 `arm⁻¹·body` 里的位移当成人物相对骨架的偏移，关节旋转时把胳膊甩飞）；部件级刚性顶点组 + 关节球遮缝（距离反比软权重在大角度下会把圆柱撕成锥状）。详见 `references/gongkai-chengno/blender_rig_walk.md`。
+
+这是动作原理 demo，不是成片：简笔关节人、无表情无叙事、音轨为程序化节拍。
+

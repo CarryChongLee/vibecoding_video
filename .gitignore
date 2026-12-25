@@ -112,3 +112,10 @@ out/s01_blender/_silent.mp4
 out/s01_blender/_audio.wav
 out/s01_blender_replica_2s.mp4
 out/s01_blender/blender_run.log
+out/blender_walk/frames/
+out/blender_walk/_silent.mp4
+out/blender_walk/_beat.wav
+out/blender_walk/walk_raise_hand.mp4
+out/blender_walk/walk_contact.png
+pipeline/_chk*
+pipeline/_diag*
