@@ -147,6 +147,31 @@
         },
         "supersedes": "s01_frame_analysis.md（仅 10 帧，结论已修正）",
         "note": "objects 字段保留区域块近似版供 25 镜成片使用"
+      },
+      "engineCompare": {
+        "analysis": "references/gongkai-chengno/s01_blender_compare.md",
+        "spec": "out/s01_blender/scene_spec.json",
+        "sprites": "out/s01_blender/sprites/ (17 张，两引擎共用)",
+        "engines": {
+          "numpy": "pipeline/make_s01_full_replica.py（PIL 逐像素）",
+          "blender": "pipeline/make_s01_blender.py（20 Object / 11 Collection / 40 F-Curve / 757 关键帧，Xvfb+EEVEE 8 samples）"
+        },
+        "metrics": {
+          "headXCorr": {
+            "numpy": 0.973,
+            "blender": 0.944
+          },
+          "cumDiffMapCorr": {
+            "numpy": 0.442,
+            "blender": 0.484
+          },
+          "meanAbsDiff": {
+            "numpy": 7.65,
+            "blender": 10.18
+          }
+        },
+        "verdict": "像素贴合 numpy 略胜；动效空间分布与工程可编辑性 Blender 更优，差距均为可调参数",
+        "page": "https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/s01/compare.html"
       }
     },
     {
@@ -1187,5 +1212,13 @@
     "pathSprites": "独立 sprite + 路径表 + stagger",
     "independentLayers": "字幕 / 光点 / 星尘 / 局部光色渐变",
     "beat": "统一节拍单元，各层同拍"
+  },
+  "blenderPipeline": {
+    "version": "3.0.1 (jammy 便携解包)",
+    "python": "3.10.12",
+    "exporter": "io_scene_gltf2 1.7.33",
+    "assets": "gen_assets.py + params.json → out/*.glb",
+    "render": "需 xvfb-run；EEVEE/Workbench/Cycles(CPU) 实测可出图",
+    "vse": "sequence_editor_create() + FFMPEG 输出可用"
   }
 }

@@ -1,0 +1,102 @@
+{
+  "schema": "s01.engine-compare/v1",
+  "setup": "同一 sprite 集合 + 同一 23 点关键帧曲线 s01_person_track.json；差别仅合成器 PIL 逐像素 vs Blender 3.0.1 Object/F-Curve/EEVEE",
+  "samplePoints": [
+    "0.0s",
+    "0.3s",
+    "0.6s",
+    "0.9s",
+    "1.2s",
+    "1.5s",
+    "1.8s",
+    "2.1s"
+  ],
+  "headXCorr": {
+    "numpy": 0.9733063255704792,
+    "blender": 0.9441518821095666
+  },
+  "headXPeakToPeak": {
+    "orig": 2.996394373375331,
+    "numpy": 2.221443816698052,
+    "blender": 1.787266901528433
+  },
+  "headPixelsCorr": {
+    "numpy": 0.969325902198387,
+    "blender": 0.9635835919521765
+  },
+  "headYDrift": {
+    "orig": 0.7956385375045265,
+    "numpy": 0.21425467687869215,
+    "blender": 0.5152439989396527
+  },
+  "cumDiffMapCorr": {
+    "numpy": 0.44166403164561163,
+    "blender": 0.4838620493922152
+  },
+  "meanAbsDiffVsOrig": {
+    "numpy": 7.64561653137207,
+    "blender": 10.179128646850586
+  },
+  "roiCumDiff": {
+    "人物头": {
+      "orig": 14.213768005371094,
+      "numpy": 9.013406753540039,
+      "blender": 8.27573299407959
+    },
+    "台灯": {
+      "orig": 28.68807601928711,
+      "numpy": 4.648041248321533,
+      "blender": 1.265326738357544
+    },
+    "柜子": {
+      "orig": 4.015017986297607,
+      "numpy": 0.035091668367385864,
+      "blender": 0.3547837436199188
+    },
+    "右上档案": {
+      "orig": 12.930902481079102,
+      "numpy": 0.022709837183356285,
+      "blender": 0.2999093532562256
+    },
+    "日历": {
+      "orig": 30.32459259033203,
+      "numpy": 28.430540084838867,
+      "blender": 28.551481246948242
+    },
+    "字幕带": {
+      "orig": 34.33698272705078,
+      "numpy": 7.0841755867004395,
+      "blender": 12.005722045898438
+    },
+    "中央飘纸": {
+      "orig": 24.63396644592285,
+      "numpy": 12.780229568481445,
+      "blender": 13.352071762084961
+    }
+  },
+  "engine": {
+    "numpy": {
+      "name": "PIL 逐像素合成",
+      "script": "pipeline/make_s01_full_replica.py",
+      "layers": "手工 heal + 软边 alpha 贴回",
+      "keyframes": "Python 线性插值",
+      "scene": "无显式 Object 层级",
+      "render": "PIL → ffmpeg"
+    },
+    "blender": {
+      "name": "Blender 3.0.1 EEVEE",
+      "script": "pipeline/make_s01_blender.py",
+      "objects": 20,
+      "collections": 11,
+      "fcurves": 40,
+      "keyframes": 757,
+      "layers": "Collection = 图层",
+      "keyframes_type": "keyframe_insert F-Curve (LINEAR/CONSTANT)",
+      "render": "xvfb-run + EEVEE 8 samples → PNG 序列 → ffmpeg",
+      "buildSec": 11.5,
+      "renderSec": 37.14,
+      "secPerFrame": 0.531,
+      "totalSec": 48.7
+    }
+  }
+}

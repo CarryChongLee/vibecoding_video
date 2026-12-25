@@ -106,3 +106,9 @@ out/_silent_s01_full.mp4
 out/_beat_s01_full.wav
 out/s01_full_frames/
 out/s01_full_replica_2s.mp4
+out/s01_blender/frames/
+out/s01_blender/_seq/
+out/s01_blender/_silent.mp4
+out/s01_blender/_audio.wav
+out/s01_blender_replica_2s.mp4
+out/s01_blender/blender_run.log

@@ -200,3 +200,17 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 
 **边界**：规律级复刻非像素级还原；25 镜成片 `gongkai_dynamic_60s.mp4` 仍是区域块近似版。
 
+### S01 双引擎对比（numpy vs Blender 3.0.1）
+
+把同一套 S01 语法搬进 Blender 做了对照：两版共用 `out/s01_blender/sprites/` 17 张 sprite、`scene_spec.json` 场景规格、`s01_person_track.json` 23 点关键帧曲线与同一条音轨，唯一变量是合成器。
+
+- `pipeline/make_s01_blender_assets.py`：导出 sprite 与场景规格
+- `pipeline/make_s01_blender.py`：`xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P`，**20 Object / 11 Collection / 40 F-Curve / 757 关键帧**，Collection=图层、Object=元件、`keyframe_insert()`=补间；F-Curve 用 LINEAR 保 0.4s 锯齿、CONSTANT 管日历状态帧，字幕走材质 Value 节点 alpha 关键帧。EEVEE 8 samples，无灯光/Cycles/物理模拟，70 帧 48.7s（0.531s/帧）
+- `pipeline/s01_compare_engines.py`：8 时间点三行拼版 + 量化指标
+
+**结果**：头部质心 x 相关 numpy **0.973** / Blender 0.944；累计差图相关 numpy 0.442 / Blender **0.484**；平均绝对差 7.65 / 10.18。像素贴合 numpy 略胜（PIL 无二次采样），但"哪里在动"的分布 Blender 更准，且图层/曲线/相机都是可编辑原生对象，差距全在采样插值、色彩管理与位移标定这些可调参数上。此前为绕开位图无图层造的 `heal()`、软边羽化 + 2.4 倍位移补偿、tiles 消暗缝、手算 `f(t)`，在 Blender 里全是原生能力。
+
+详见 `references/gongkai-chengno/s01_blender_compare.md` 与[对比页](https://carrychonglee.github.io/vibecoding-live-board/sample/gongkai/s01/compare.html)。
+
+**边界**：需 `xvfb-run`（无 X 直连会 SIGABRT）；便携安装缺 OCIO 回退 `Standard` 导致偏亮；两版均为规律级复刻。
+
