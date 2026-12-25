@@ -1,0 +1,76 @@
+{
+  "asset": "assets/3d/CesiumMan.glb",
+  "blender": "3.0.1",
+  "objects": 3,
+  "armatures": [
+    "Armature"
+  ],
+  "bones": [
+    19
+  ],
+  "boneNames": [
+    "Skeleton_torso_joint_1",
+    "Skeleton_torso_joint_2",
+    "torso_joint_3",
+    "Skeleton_neck_joint_1",
+    "Skeleton_neck_joint_2",
+    "Skeleton_arm_joint_L__4_",
+    "Skeleton_arm_joint_L__3_",
+    "Skeleton_arm_joint_L__2_",
+    "Skeleton_arm_joint_R",
+    "Skeleton_arm_joint_R__2_",
+    "Skeleton_arm_joint_R__3_",
+    "leg_joint_L_1",
+    "leg_joint_L_2",
+    "leg_joint_L_3",
+    "leg_joint_L_5",
+    "leg_joint_R_1",
+    "leg_joint_R_2",
+    "leg_joint_R_3",
+    "leg_joint_R_5"
+  ],
+  "meshes": [
+    [
+      "Cesium_Man",
+      3273,
+      4672,
+      19,
+      [
+        "Cesium_Man-effect"
+      ]
+    ]
+  ],
+  "actions": [
+    [
+      "Anim_0_Armature",
+      0,
+      48,
+      190
+    ]
+  ],
+  "sceneFps": 24,
+  "frameStart": 1,
+  "frameEnd": 250,
+  "bbox": [
+    -0.3105,
+    -0.4499,
+    -0.0106
+  ],
+  "bboxHi": [
+    0.1947,
+    0.4466,
+    1.4472
+  ],
+  "images": [
+    [
+      "Image_0",
+      [
+        1024,
+        1024
+      ]
+    ]
+  ],
+  "materials": [
+    "Cesium_Man-effect"
+  ]
+}

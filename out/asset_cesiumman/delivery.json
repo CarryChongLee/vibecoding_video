@@ -1,0 +1,47 @@
+{
+  "asset_meta": {
+    "asset": "assets/3d/CesiumMan.glb",
+    "blender": "3.0.1",
+    "bones": 19,
+    "action": "Anim_0_Armature",
+    "actionRange": [
+      0,
+      48
+    ],
+    "meshes": [
+      "Cesium_Man"
+    ],
+    "materials": [
+      "Cesium_Man-effect",
+      "Floor"
+    ],
+    "bboxHeight": 1.4578,
+    "scale": 1.2004,
+    "yaw": 0.0,
+    "cam": [
+      1.35,
+      -4.6,
+      1.95
+    ],
+    "lens": 42.0,
+    "fps": 24,
+    "frames": 48,
+    "samples": 8,
+    "pct": 100,
+    "renderSec": 194.65,
+    "totalSec": 200.04,
+    "style": "主编台 a6 取景/照明（暗紫底 + 琥珀轮廓），角色几何与动作全部来自 GLB"
+  },
+  "movie": "asset_cesiumman_2s.mp4",
+  "contact": "asset_contact.png",
+  "compare": "handmade_vs_asset.png",
+  "duration": 2.0,
+  "audio": "v1/v2/v3 同源 75 BPM 程序化节拍，裁到 2s",
+  "license": "CC BY 4.0 © 2017 Cesium · 署名见 assets/3d/LICENSES.md",
+  "motion": {
+    "sampledPairs": 11,
+    "meanAbsDiff": 1.647,
+    "maxAbsDiff": 2.065,
+    "interpretation": "帧间有持续像素变化 → 骨架动画在播放（Action 来自 GLB，本工程未写任何 F-Curve）"
+  }
+}

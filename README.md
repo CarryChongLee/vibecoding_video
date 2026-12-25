@@ -270,3 +270,17 @@ xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/bench_blender_rend
 ### 视觉自检（强制一步）
 
 此前只做数值自检（帧数、帧差、Pages 状态），把「双档数值接近」误当成「画面能看」，导致 v3 侧脸取景 + 强暖光棕灰画面交付。`pipeline/check_render_frames.py` 补上像素级回归闸门：抽 8 帧断言眼点数量与水平度、眼点居中、暗调占比、暖棕区上边界，不通过返回 2。阈值由 v3 坏画面与 a6 修正画面两档标定，是回归闸门不是审美裁判。`--preset a6` 固化了 3/4 正面取景与 A6 照明参数；试片用 `--frames 1|8` 目视后再跑全片。详见 `references/gongkai-chengno/blender_render_tiers.md` 第九节与 [自检交付页](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/a6/)。
+
+### 现成资产库接入（不再自己捏角色）
+
+Blender 3.0+ 自带 **Asset Browser**，但它只是资产库的管理机制，本身不带角色库。可用来源分三层：官方内置 Essentials（CC0，笔刷/节点为主）、官方扩展平台与 Blender Studio 开源电影资产（Charge Open Movie Library，2026 年由 CC BY 调整为 CC0）、第三方 CC0 库（Kenney / Quaternius / KayKit / Poly Pizza / Gobkit / Poly Haven / ambientCG）与免费可商用平台（Mixamo、BlenderKit）。逐站授权、格式、沙盒可达性与适配度见 `references/gongkai-chengno/asset_libraries.md` 与机器可读清单 `assets/3d/asset_sources.json`。
+
+**已端到端跑通**：`assets/3d/CesiumMan.glb`（CC BY 4.0 © 2017 Cesium，438KB，19 骨骼 / 1 个自带 walk Action / PBR 贴图）→ `pipeline/probe_asset_import.py` → `pipeline/render_asset_demo.py`（导入 + bbox 归一化 + a6 取景照明）→ `pipeline/make_asset_delivery.py`。几何、蒙皮、动画全部来自 GLB，工程不写 F-Curve；48 帧渲染 194.6s，帧差验证 1.647。交付页 https://carrychonglee.github.io/vibecoding-live-board/sample/asset/ 。
+
+```bash
+xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/render_asset_demo.py -- \
+    --asset assets/3d/CesiumMan.glb --frames 48 --out out/asset_cesiumman
+python3 pipeline/make_asset_delivery.py
+```
+
+**纪律**：下载前打开资产页的 License / Legal 并在 `assets/3d/LICENSES.md` 登记；CC BY 逐条署名；Mixamo / Quaternius QAL / BlenderKit Royalty Free 允许成片商用但**不允许再分发原始 GLB/FBX**，开源主工程只放 CC0 或 CC BY 项。沙盒出口对 polyhaven / kenney / poly.pizza / quaternius / extensions.blender.org / blenderkit 等一律 403，只有 GitHub raw 与 API 可达，其余需本机下载后放进 `assets/3d/`。换资产后 `check_render_frames.py` 的阈值必须按新风格重新标定，不能用 `--no-fail` 蒙过去。

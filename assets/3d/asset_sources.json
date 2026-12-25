@@ -1,0 +1,130 @@
+{
+  "note": "资产库候选清单（机器可读）。sandboxReachable 由 2026-12-25 沙盒实测得出；false 表示出口策略 403，需在用户本机下载后放进 assets/3d/。授权以资产页面为准，本表仅为调研结论，不替代逐条核对。",
+  "checkedAt": "2026-12-25",
+  "installed": [
+    {
+      "name": "CesiumMan",
+      "source": "KhronosGroup/glTF-Sample-Assets",
+      "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/CesiumMan/glTF-Binary/CesiumMan.glb",
+      "license": "CC BY 4.0",
+      "attribution": "Cesium Man by Cesium, CC BY 4.0, via Khronos glTF Sample Assets",
+      "commercial": true,
+      "format": "GLB",
+      "content": "1 mesh / 19-joint skin / 1 walk animation (0-48 @24fps) / 1 PBR material / 1x1024 texture",
+      "extensions": [],
+      "sandboxReachable": true,
+      "file": "assets/3d/CesiumMan.glb"
+    }
+  ],
+  "candidates": [
+    {
+      "name": "Khronos glTF Sample Assets",
+      "url": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "license": "per-model (CC0 / CC BY 4.0 / Poser EULA mixed)",
+      "format": "GLB / glTF",
+      "sandboxReachable": true,
+      "via": "raw.githubusercontent.com",
+      "bestFor": "导入器回归测试、材质/动画特性验证",
+      "caution": "必须读每个模型 README 的 Legal 段；BrainStem 为 Poser EULA，不可用；Fox 模型 CC0 但 Rigging & Animation 为 CC BY"
+    },
+    {
+      "name": "Blender Essentials (blender-assets)",
+      "url": "https://projects.blender.org/blender/blender-assets",
+      "license": "CC0",
+      "format": "blend",
+      "sandboxReachable": "partial (git.blender.org 未测)",
+      "bestFor": "随发行版内置的笔刷/节点/几何节点，不是角色"
+    },
+    {
+      "name": "Blender Studio · Charge Open Movie Library",
+      "url": "https://extensions.blender.org/",
+      "license": "CC0 (2026 由 CC BY 调整)",
+      "format": "blend / 扩展包",
+      "sandboxReachable": false,
+      "bestFor": "工业场景、材质、几何节点、烟雾/爆炸特效",
+      "caution": "经 Blender 5.3+ 扩展平台分发，Blender 3.0.1 需手动下载资产文件"
+    },
+    {
+      "name": "Kenney",
+      "url": "https://kenney.nl/assets",
+      "license": "CC0",
+      "format": "GLB / GLTF / FBX / OBJ",
+      "sandboxReachable": false,
+      "bestFor": "统一色板的低模角色与道具套件；Mini Characters 标为 animated，单角色可带 32 clips",
+      "caution": "下载走签名链接，无稳定 URL 可脚本化；需人工下 zip"
+    },
+    {
+      "name": "Quaternius",
+      "url": "https://quaternius.com/",
+      "license": "CC0 on 82/84 packs, QAL on 2",
+      "format": "FBX / blend / OBJ / glTF(部分)",
+      "sandboxReachable": false,
+      "bestFor": "约 4000 个低模模型，含 animated characters",
+      "caution": "QAL 禁止把资产本身当资产包再分发；格式逐 pack 不同"
+    },
+    {
+      "name": "KayKit",
+      "url": "https://kaylousberg.com/game-assets/",
+      "license": "CC0",
+      "format": "FBX / glTF",
+      "sandboxReachable": false,
+      "bestFor": "17 个统一风格的低模角色/地牢包"
+    },
+    {
+      "name": "Poly Pizza",
+      "url": "https://poly.pizza/",
+      "license": "per-model CC0 or CC BY 3.0",
+      "format": "GLB / FBX",
+      "sandboxReachable": false,
+      "bestFor": "10700+ 低模单件，一键 GLB、无需登录，有 API",
+      "caution": "逐模型看许可；CC BY 项需署名"
+    },
+    {
+      "name": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "license": "CC0",
+      "format": "blend / glTF / FBX / USD",
+      "sandboxReachable": false,
+      "bestFor": "写实 PBR 道具、HDRI、材质；人物/数字人少"
+    },
+    {
+      "name": "ambientCG",
+      "url": "https://ambientcg.com/",
+      "license": "CC0",
+      "format": "jpg / png / hdr",
+      "sandboxReachable": false,
+      "bestFor": "PBR 材质贴图，不是模型库"
+    },
+    {
+      "name": "Gobkit Free Minions",
+      "url": "https://gobkit.com/api/free",
+      "license": "CC0",
+      "format": "GLB (无 Draco/Meshopt)",
+      "sandboxReachable": false,
+      "bestFor": "8 个 CC0 带骨骼动画低模角色，动作烘焙在一条 track 需切片"
+    },
+    {
+      "name": "BlenderKit / Blendkit",
+      "url": "https://www.blenderkit.com/",
+      "license": "Royalty Free 或 CC0，两者均可商用",
+      "format": "blend (插件内拖拽)",
+      "sandboxReachable": false,
+      "bestFor": "Blender 内直接搜/拖，插件支持 Blender 3.0+",
+      "caution": "Royalty Free 不允许把 3D 模型本身转售或作为资产包再分发；需登录"
+    },
+    {
+      "name": "Mixamo (Adobe)",
+      "url": "https://www.mixamo.com/",
+      "license": "免费可商用，无需署名；Adobe 保留内容权利",
+      "format": "FBX / DAE",
+      "sandboxReachable": false,
+      "bestFor": "自动绑定 + 大型动作库；成片可用",
+      "caution": "不得把原始文件分发给客户或非团队成员；禁止用于训练 ML 模型；需 Adobe 账号"
+    }
+  ],
+  "sandboxPolicy": {
+    "blocked": ["polyhaven.com", "poly.pizza", "kenney.nl", "quaternius.com", "gobkit.com", "3dvalley.com", "extensions.blender.org", "blenderkit.com"],
+    "allowed": ["raw.githubusercontent.com", "api.github.com"],
+    "detail": "第三方资产站在沙盒出口统一返回 403 (No policy rule matched / policy_default_denied)；GitHub raw 与 API 可用。用户本机网络不受此限制。"
+  }
+}
