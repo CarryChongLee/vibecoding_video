@@ -44,7 +44,32 @@ def args():
     ap.add_argument('--frames', type=int, default=120)
     ap.add_argument('--out', default='out/blender_walk_render')
     ap.add_argument('--engine', default='BLENDER_EEVEE')
-    return ap.parse_args(argv)
+    # 取景 / 照明旋钮：默认 = v3 原值（保证已交付产物可复现）；--preset a6 覆盖为修正档
+    ap.add_argument('--preset', default='v3', choices=['v3', 'a6'])
+    ap.add_argument('--cam-x', type=float, default=None)
+    ap.add_argument('--cam-y', type=float, default=None)
+    ap.add_argument('--cam-z', type=float, default=None)
+    ap.add_argument('--lens', type=float, default=None)
+    ap.add_argument('--light-scale', type=float, default=None)
+    ap.add_argument('--bg-strength', type=float, default=None)
+    ap.add_argument('--floor-size', type=float, default=None)
+    ap.add_argument('--floor-scale', type=float, default=None)
+    a = ap.parse_args(argv)
+    if a.preset == 'a6':
+        # 角色正面朝 -Y；v3 相机 x=4.30/y=-2.70 几乎是正侧面，只看到侧脸两个白点，
+        # 正面的门襟/胸袋被身体挡住，读成"背后贴金条"。改到 -Y 为主的 3/4 正面并拉近。
+        defaults = {'cam_x': 1.60, 'cam_y': -5.60, 'cam_z': 2.10, 'lens': 36.0,
+                    'light_scale': .34, 'bg_strength': .18,
+                    'floor_size': 10.0, 'floor_scale': .45}
+        for k, v in defaults.items():
+            if getattr(a, k) is None:
+                setattr(a, k, v)
+    for k, v in [('cam_x', 4.30), ('cam_y', -2.70), ('cam_z', 1.98), ('lens', 46.0),
+                 ('light_scale', 1.0), ('bg_strength', .50),
+                 ('floor_size', 14.0), ('floor_scale', 1.0)]:
+        if getattr(a, k) is None:
+            setattr(a, k, v)
+    return a
 
 
 def main():
@@ -75,7 +100,7 @@ def main():
     sc.world.use_nodes = True
     bg = sc.world.node_tree.nodes.get('Background')
     bg.inputs['Color'].default_value = (.034, .021, .054, 1)
-    bg.inputs['Strength'].default_value = .50
+    bg.inputs['Strength'].default_value = a.bg_strength
 
     ad = bpy.data.armatures.new('WalkRigRender')
     arm = bpy.data.objects.new('WalkRigRender', ad)
@@ -101,22 +126,23 @@ def main():
     body.matrix_parent_inverse.identity()
     v3.skin(body, arm)
 
-    bpy.ops.mesh.primitive_plane_add(size=14, location=(0, 0, 0))
+    bpy.ops.mesh.primitive_plane_add(size=a.floor_size, location=(0, 0, 0))
     g = bpy.context.active_object
     gm = bpy.data.materials.new('Floor')
     gm.use_nodes = True
-    gm.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value = (.052, .036, .072, 1)
+    gm.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value = (
+        .052 * a.floor_scale, .036 * a.floor_scale, .072 * a.floor_scale, 1)
     gm.node_tree.nodes.get('Principled BSDF').inputs['Roughness'].default_value = .92
     g.data.materials.append(gm)
-    v3.make_light('AmberKey', (2.6, -2.4, 3.8), (1.0, .68, .30), 540, 1.0)
-    v3.make_light('PlumFill', (-3.0, 2.2, 2.6), (.52, .24, .70), 580, 1.5)
-    v3.make_light('Rim', (0, 3.4, 2.4), (1.0, .86, .64), 720, .8)
-    v3.make_light('LowWarm', (1.6, -1.2, .55), (1.0, .55, .24), 95, 1.2)
+    v3.make_light('AmberKey', (2.6, -2.4, 3.8), (1.0, .68, .30), 540 * a.light_scale, 1.0)
+    v3.make_light('PlumFill', (-3.0, 2.2, 2.6), (.52, .24, .70), 580 * a.light_scale, 1.5)
+    v3.make_light('Rim', (0, 3.4, 2.4), (1.0, .86, .64), 720 * a.light_scale, .8)
+    v3.make_light('LowWarm', (1.6, -1.2, .55), (1.0, .55, .24), 95 * a.light_scale, 1.2)
     cd = bpy.data.cameras.new('Cam')
-    cd.lens = 46
+    cd.lens = a.lens
     cam = bpy.data.objects.new('Cam', cd)
     sc.collection.objects.link(cam)
-    cam.location = (4.30, -2.70, 1.98)
+    cam.location = (a.cam_x, a.cam_y, a.cam_z)
     cam.rotation_euler = (Vector((0, .05, 1.02)) - cam.location).to_track_quat('-Z', 'Y').to_euler()
     sc.camera = cam
 
@@ -158,6 +184,9 @@ def main():
                'resolution_pct': a.pct,
                'px': '%dx%d' % (v3.W * a.pct // 100, v3.H * a.pct // 100),
                'fps': v3.FPS, 'frames': NF, 'rendered': len(files),
+               'preset': a.preset, 'cam': [a.cam_x, a.cam_y, a.cam_z], 'lens': a.lens,
+               'lightScale': a.light_scale, 'bgStrength': a.bg_strength,
+               'floorSize': a.floor_size, 'floorScale': a.floor_scale,
                'buildSec': round(build_sec, 2), 'renderSec': round(dt, 2),
                'secPerFrame': round(dt / max(1, len(files)), 3),
                'totalSec': round(time.time() - t0, 2),

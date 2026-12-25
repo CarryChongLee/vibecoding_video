@@ -1,0 +1,29 @@
+{
+  "blender": "3.0.1",
+  "engine": "BLENDER_EEVEE",
+  "samples": 8,
+  "resolution_pct": 75,
+  "px": "720x405",
+  "fps": 30,
+  "frames": 120,
+  "rendered": 120,
+  "preset": "a6",
+  "cam": [
+    1.6,
+    -5.6,
+    2.1
+  ],
+  "lens": 36.0,
+  "lightScale": 0.34,
+  "bgStrength": 0.18,
+  "floorSize": 10.0,
+  "floorScale": 0.45,
+  "buildSec": 3.8,
+  "renderSec": 257.45,
+  "secPerFrame": 2.145,
+  "totalSec": 261.27,
+  "parts": 80,
+  "vertices": 15074,
+  "fcurves": 56,
+  "source": "pipeline/make_blender_walk_v3.py（造型/骨架/动作/材质复用）"
+}

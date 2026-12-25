@@ -1,0 +1,53 @@
+{
+  "render_meta": {
+    "blender": "3.0.1",
+    "engine": "BLENDER_EEVEE",
+    "samples": 8,
+    "resolution_pct": 75,
+    "px": "720x405",
+    "fps": 30,
+    "frames": 120,
+    "rendered": 120,
+    "preset": "a6",
+    "cam": [
+      1.6,
+      -5.6,
+      2.1
+    ],
+    "lens": 36.0,
+    "lightScale": 0.34,
+    "bgStrength": 0.18,
+    "floorSize": 10.0,
+    "floorScale": 0.45,
+    "buildSec": 3.8,
+    "renderSec": 257.45,
+    "secPerFrame": 2.145,
+    "totalSec": 261.27,
+    "parts": 80,
+    "vertices": 15074,
+    "fcurves": 56,
+    "source": "pipeline/make_blender_walk_v3.py（造型/骨架/动作/材质复用）"
+  },
+  "movie": "walk_a6_4s.mp4",
+  "before_after": "before_after_compare.png",
+  "contact": "a6_contact.png",
+  "visual_check": "visual_check/visual_check.json",
+  "visual_check_sheet": "visual_check/visual_check_sheet.png",
+  "visual_check_compare": "visual_check_compare.png",
+  "duration": 4.0,
+  "checks_old": {
+    "非眨眼帧只有 2 个白色高光块（两只眼点，无穿帮亮点）": false,
+    "两眼同一水平线（正脸，不是侧脸）": true,
+    "眼点居中 0.40~0.60": true,
+    "暗调占比 >=0.85（A6 哑光黑/深梅紫）": false,
+    "上方至少 15% 是暗紫天空（不是棕地面糊满全屏）": false
+  },
+  "checks_new": {
+    "非眨眼帧只有 2 个白色高光块（两只眼点，无穿帮亮点）": true,
+    "两眼同一水平线（正脸，不是侧脸）": true,
+    "眼点居中 0.40~0.60": true,
+    "暗调占比 >=0.85（A6 哑光黑/深梅紫）": true,
+    "上方至少 15% 是暗紫天空（不是棕地面糊满全屏）": true
+  },
+  "audio": "与 v1/v2/v3 逐字节相同的 75 BPM 程序化节拍"
+}

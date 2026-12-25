@@ -266,3 +266,7 @@ xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/bench_blender_rend
 ```
 
 无 X 直接 `blender -b` 会 SIGABRT 134，必须 `xvfb-run`；便携 wrapper 在沙盒会话间可能丢失，用 `cp /data/workspace/bin_blender /usr/local/bin/blender` 恢复。缺 OCIO 回退 `Standard`，暗部偏暖棕；帧序列 PNG 与 *.mp4 按仓库约定不进主工程；成片、对照图、拼版发布在看板仓库的 sample/ 页，主工程只放脚本、诊断与元数据 JSON。
+
+### 视觉自检（强制一步）
+
+此前只做数值自检（帧数、帧差、Pages 状态），把「双档数值接近」误当成「画面能看」，导致 v3 侧脸取景 + 强暖光棕灰画面交付。`pipeline/check_render_frames.py` 补上像素级回归闸门：抽 8 帧断言眼点数量与水平度、眼点居中、暗调占比、暖棕区上边界，不通过返回 2。阈值由 v3 坏画面与 a6 修正画面两档标定，是回归闸门不是审美裁判。`--preset a6` 固化了 3/4 正面取景与 A6 照明参数；试片用 `--frames 1|8` 目视后再跑全片。详见 `references/gongkai-chengno/blender_render_tiers.md` 第九节与 [自检交付页](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/a6/)。

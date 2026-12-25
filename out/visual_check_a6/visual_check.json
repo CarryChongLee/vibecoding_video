@@ -1,0 +1,119 @@
+{
+  "aggregate": {
+    "label": "a6 修正档",
+    "framesChecked": 8,
+    "eyeX": 0.491,
+    "whiteBlobsMedian": 2.0,
+    "darkRatio": 0.989,
+    "purpleBias": 1.01,
+    "warmTopY": 0.214,
+    "warmRatio": 0.339,
+    "eyePairDY": 0.0,
+    "checks": {
+      "非眨眼帧只有 2 个白色高光块（两只眼点，无穿帮亮点）": true,
+      "两眼同一水平线（正脸，不是侧脸）": true,
+      "眼点居中 0.40~0.60": true,
+      "暗调占比 >=0.85（A6 哑光黑/深梅紫）": true,
+      "上方至少 15% 是暗紫天空（不是棕地面糊满全屏）": true
+    },
+    "passed": true
+  },
+  "frames": [
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.418,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.986,
+      "purpleBias": 1.009,
+      "warmTopY": 0.227,
+      "warmRatio": 0.337,
+      "centerX": 0.418,
+      "frame": 1,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.432,
+      "eyePairDY": 0.001,
+      "darkRatio": 0.986,
+      "purpleBias": 1.007,
+      "warmTopY": 0.21,
+      "warmRatio": 0.338,
+      "centerX": 0.432,
+      "frame": 7,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.446,
+      "eyePairDY": 0.001,
+      "darkRatio": 0.987,
+      "purpleBias": 1.007,
+      "warmTopY": 0.222,
+      "warmRatio": 0.339,
+      "centerX": 0.446,
+      "frame": 13,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.469,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.988,
+      "purpleBias": 1.007,
+      "warmTopY": 0.22,
+      "warmRatio": 0.34,
+      "centerX": 0.469,
+      "frame": 25,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 4,
+      "eyeX": 0.534,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.99,
+      "purpleBias": 1.011,
+      "warmTopY": 0.202,
+      "warmRatio": 0.338,
+      "centerX": 0.534,
+      "frame": 55,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.538,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.991,
+      "purpleBias": 1.014,
+      "warmTopY": 0.21,
+      "warmRatio": 0.34,
+      "centerX": 0.538,
+      "frame": 73,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 2,
+      "eyeX": 0.538,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.991,
+      "purpleBias": 1.014,
+      "warmTopY": 0.21,
+      "warmRatio": 0.34,
+      "centerX": 0.538,
+      "frame": 91,
+      "isBlinkFrame": false
+    },
+    {
+      "whiteBlobs": 3,
+      "eyeX": 0.551,
+      "eyePairDY": 0.0,
+      "darkRatio": 0.99,
+      "purpleBias": 1.014,
+      "warmTopY": 0.21,
+      "warmRatio": 0.34,
+      "centerX": 0.551,
+      "frame": 109,
+      "isBlinkFrame": false
+    }
+  ]
+}

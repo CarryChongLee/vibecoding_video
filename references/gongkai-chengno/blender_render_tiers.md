@@ -81,3 +81,26 @@ xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/make_blender_walk_
 - 仍是造型与动作原理验证 demo：无口型同步、无布料物理、无手指动画；眨眼是材质发光明灭而非眼皮几何。
 - 离线烘焙 PNG 再 ffmpeg 混流，非实时播放器；音轨为与 v1/v2/v3 逐字节相同的 75 BPM 程序化节拍，不是成品 BGM。
 - 帧序列 PNG（120 张 / 各档）体量大，不进公开仓库；仓库只放成片、对照图、拼版、报告图与 JSON。
+
+## 九、补记：视觉自检缺失与取景照明修正（重要）
+
+**交付后由用户截图指出画面不可用，复盘确认：之前只做了数值自检，没做视觉自检。** 帧数 120、同帧差 0.47/255、JS 语法、Pages `built` 只能证明「双档数值接近」，不能证明画面能看；而交付页却写了「画面几乎没变」，属于把前者当后者用。
+
+逐帧目视（`out/blender_walk_v3/frames/f0001,f0025,f0109`）查出四个问题：
+
+1. **相机看的是侧后方**：角色正面朝 −Y（眼点 y=−.152），v3 相机 x=4.30 / y=−2.70 ≈ 正侧面，只见侧脸边缘两个白点，像「后脑勺长眼睛」；−Y 正面的门襟/胸袋被身体挡住，读成「背后贴金条」。
+2. **暖光把哑光黑烧成棕灰**：4 盏灯 1935 能量 + 世界 .50 + 14m 地面，A6 的哑光黑/深梅紫/琥珀照明变成棕糊糊一片，Fresnel 描边被淹没。诊断里把「暗部偏暖棕」当边界轻描淡写了。
+3. **构图偏小偏左**，大量空白地面与天空。
+4. 抬手段胳膊像棍子，手掌读不出来（**仍未解决**）。
+
+修正档 `--preset a6`（`pipeline/make_blender_walk_render.py`）：相机 (1.60, −5.60, 2.10) / 36mm → 3/4 正面全身入画；灯光 ×0.34、世界 .18、地面 10m 且基色 ×.45 → 暗紫底色 + 琥珀轮廓，Fresnel 描边显出来。全片 261.3s（2.145s/帧）。试片阶段先用 `--frames 1` / `8` 目视取景，再跑全片。
+
+**强制视觉自检**：`pipeline/check_render_frames.py`，抽 8 帧做像素级断言——非眨眼帧恰好 2 个白色高光块且同一水平线、眼点质心 x∈[.40,.60]、暗调占比 ≥.85、暖棕区上边界 ≥.15。阈值在「v3 坏画面 / a6 目视确认画面」两档上标定，是**回归闸门**而非通用审美裁判，不通过返回 2。实测 v3 挂 3 项（高光块 4 / 暗调 .517 / 暖棕顶 .080），a6 五项全过（2 / .990 / .210）。交付页 https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/a6/ ，产物与逐帧数据在 `out/blender_walk_a6/`。
+
+```bash
+python3 pipeline/check_render_frames.py --frames out/blender_walk_a6/frames --label 'a6 修正档'
+python3 pipeline/check_render_frames.py --frames out/blender_walk_v3/frames --no-fail   # 对照：应挂 3 项
+python3 pipeline/make_a6_delivery.py
+```
+
+**流程约定（写进流水线）**：改造型/取景/照明后 → 先 `--frames 1|8` 试片并目视 → 全片渲染 → `check_render_frames.py` → 出交付。自检不通过不得进交付页。
