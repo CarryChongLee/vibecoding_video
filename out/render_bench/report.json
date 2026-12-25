@@ -1,0 +1,55 @@
+{
+  "blender": "3.0.1",
+  "scene": "v3 角色 / 8 帧 / 同一进程切换配置",
+  "baseline_120f_sec": 698.12,
+  "configs": [
+    {
+      "name": "final_24",
+      "engine": "BLENDER_EEVEE",
+      "samples": 24,
+      "pct": 100,
+      "desc": "v3 精修档（基线）",
+      "sec": 102.54,
+      "frames": 8,
+      "secPerFrame": 12.817,
+      "est120fSec": 1538.1,
+      "px": "960x540"
+    },
+    {
+      "name": "draft_8",
+      "engine": "BLENDER_EEVEE",
+      "samples": 8,
+      "pct": 100,
+      "desc": "预览档：采样降到 8，分辨率不变",
+      "sec": 33.9,
+      "frames": 8,
+      "secPerFrame": 4.238,
+      "est120fSec": 508.5,
+      "px": "960x540"
+    },
+    {
+      "name": "draft_8_p75",
+      "engine": "BLENDER_EEVEE",
+      "samples": 8,
+      "pct": 75,
+      "desc": "预览档：采样 8 + 分辨率 75%",
+      "sec": 22.17,
+      "frames": 8,
+      "secPerFrame": 2.771,
+      "est120fSec": 332.6,
+      "px": "720x405"
+    },
+    {
+      "name": "workbench",
+      "engine": "BLENDER_WORKBENCH",
+      "samples": 0,
+      "pct": 100,
+      "desc": "对照：Workbench（丢节点材质/灯光/Fresnel，仅量速度）",
+      "sec": 11.82,
+      "frames": 8,
+      "secPerFrame": 1.478,
+      "est120fSec": 177.3,
+      "px": "960x540"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "blender": "3.0.1",
+  "engine": "BLENDER_EEVEE",
+  "samples": 8,
+  "resolution_pct": 75,
+  "px": "720x405",
+  "fps": 30,
+  "frames": 120,
+  "rendered": 120,
+  "buildSec": 4.3,
+  "renderSec": 301.59,
+  "secPerFrame": 2.513,
+  "totalSec": 305.93,
+  "parts": 80,
+  "vertices": 15074,
+  "fcurves": 56,
+  "source": "pipeline/make_blender_walk_v3.py（造型/骨架/动作/材质复用）"
+}

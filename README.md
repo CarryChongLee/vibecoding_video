@@ -225,3 +225,44 @@ python projects/daily-recap/kit/generate_script.py 20261224 --approve \
 
 这是动作原理 demo，不是成片：简笔关节人、无表情无叙事、音轨为程序化节拍。
 
+### v2 精细角色（造型精度升级）
+
+针对「人物能不能再精细一点」：`pipeline/make_blender_walk_v2.py` 把简笔关节人做成有设计感的角色，**14 骨骼 / 56 部件 / 13536 顶点 / 4 材质**，56 F-Curve / 6720 关键帧，EEVEE 24 samples。动作解析式、步周期、相机与音轨与 v1 完全一致，便于同帧对照。交付页见 [sample/blender-walk/v2](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/v2/)。
+
+- 自绘 `lathe()` 锥台胶囊肢体（5 段 profile / 24 分段）取代等半径圆柱；胸廓+腰段+肩三角分段躯干
+- 蛋形头带下颌收窄、脖子、耳、眉、鼻梁、A6 奶油白眼点；手掌+拇指+四指、带鞋头的鞋
+- 衣领 / 门襟 / 纽扣 / 袖口 / 袜口琥珀金属件；4 材质槽（眼点自发光、细节件微发光）、4 盏灯
+- 材质分配用「部件级 `MAT_<索引>` 临时顶点组 → join 后回填 material_index」避免槽位错位
+
+精修排掉两处穿帮：肩三角球改绑 `upper_arm.*`（否则抬手时肩缝裂开）；取消独立 `hand.*` 腕骨、手部部件刚性跟随 `forearm.*`（否则父链累积旋转把手掌甩出画面）。详见 `references/gongkai-chengno/blender_rig_walk_v2.md`。
+
+复跑：`xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/make_blender_walk_v2.py` + `python3 pipeline/make_walk_v2_delivery.py`。仍是造型/动作原理 demo，无表情、无布料物理、无手指动画。
+
+### v3 角色完成度（继续人物）
+
+针对「继续人物啊」：`pipeline/make_blender_walk_v3.py` 把 v2 的精细造型补成能看的角色，**80 部件 / 15074 顶点 / 14 骨骼 / 4 材质**，56 F-Curve + 1 条眨眼 F-Curve。动作、步周期、相机、音轨与 v1/v2 逐字节一致。交付页见 [sample/blender-walk/v3](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/v3/)。
+
+- **A6 棱角化发型块**：4 个自绘低面数 `wedge()` 截棱楔形（6–7 边形、上窄下宽），哑光黑圆头有了轮廓识别
+- **面部表情件**：弧眉、眼下结构线、鼻尖奶油白高光、微张嘴 + 内侧琥珀点
+- **外套分层**：两片斜翻领 `plate()`、琥珀肩章、胸袋、门襟双线、裤缝、鞋底、鞋带
+- **平滑关节**：关节球改**双骨 50/50 混合权重**、肢体主体仍刚性单骨；既消硬接缝，又不会像全肢体软权重那样被大角度撕成锥状
+- **Fresnel 描边**：`Layer Weight.Facing → ColorRamp → Emission Strength` 琥珀色，不额外加灯
+- **眨眼**：Cream 材质 `Emission Strength` 打 CONSTANT 关键帧（f40 / f96 各一次），**不新增任何对象**，保持单连续网格
+
+详见 `references/gongkai-chengno/blender_rig_walk_v3.md`。复跑：`xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/make_blender_walk_v3.py` + `python3 pipeline/make_walk_v3_delivery.py`。仍是造型/动作原理 demo，无口型同步、无布料物理、无表情肌；眨眼是发光明灭而非眼皮几何。
+
+### v3 角色完成度与双档渲染
+
+`pipeline/make_blender_walk_v3.py` 在 v2 造型上补齐四块：**14 骨骼 / 80 部件 / 15074 顶点**，A6 棱角化发型块、面部表情件、外套分层、关节球双骨 50/50 平滑权重、Fresnel 琥珀描边、眨眼 F-Curve（Cream 材质 Emission Strength，CONSTANT 插值）。动作、相机、音轨与 v2 一致，详见 `references/gongkai-chengno/blender_rig_walk_v3.md`。交付页 [sample/blender-walk/v3](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/v3/)。
+
+针对「渲染卡半天」，`pipeline/bench_blender_render.py` 量化 4 个档位，`pipeline/make_blender_walk_render.py` 把档位参数化（`--samples / --pct / --frames / --out / --engine`），`pipeline/make_render_delivery.py` 出成片与对照图。**精修档 709.7s（5.82s/帧）→ 预览档 306.0s（2.51s/帧），省 57%**，8 帧同帧对照平均绝对差仅 0.47/255。造型/骨架/动作/材质由 importlib 复用 v3，唯一变量是渲染参数；v3 原脚本未改。详见 `references/gongkai-chengno/blender_render_tiers.md` 与 [交付页](https://carrychonglee.github.io/vibecoding-live-board/sample/blender-walk/preview/)。
+
+```bash
+# 双档：先跑预览档看动作构图，确认后跑精修档
+xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/make_blender_walk_render.py -- \
+    --samples 8 --pct 75 --frames 120 --out out/blender_walk_preview
+python3 pipeline/make_render_delivery.py --out out/blender_walk_preview
+xvfb-run -a -s "-screen 0 1280x720x24" blender -b -P pipeline/bench_blender_render.py   # 档位量化
+```
+
+无 X 直接 `blender -b` 会 SIGABRT 134，必须 `xvfb-run`；便携 wrapper 在沙盒会话间可能丢失，用 `cp /data/workspace/bin_blender /usr/local/bin/blender` 恢复。缺 OCIO 回退 `Standard`，暗部偏暖棕；帧序列 PNG 与 *.mp4 按仓库约定不进主工程；成片、对照图、拼版发布在看板仓库的 sample/ 页，主工程只放脚本、诊断与元数据 JSON。

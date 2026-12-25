@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "blender": "3.0.1",
+    "bones": [
+      "pelvis",
+      "spine",
+      "neck",
+      "head",
+      "upper_arm.L",
+      "forearm.L",
+      "upper_arm.R",
+      "forearm.R",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R"
+    ],
+    "parents": {
+      "spine": "pelvis",
+      "neck": "spine",
+      "head": "neck",
+      "upper_arm.L": "spine",
+      "forearm.L": "upper_arm.L",
+      "upper_arm.R": "spine",
+      "forearm.R": "upper_arm.R",
+      "thigh.L": "pelvis",
+      "shin.L": "thigh.L",
+      "foot.L": "shin.L",
+      "thigh.R": "pelvis",
+      "shin.R": "thigh.R",
+      "foot.R": "shin.R"
+    },
+    "parts": 56,
+    "vertices": 13536,
+    "materials": [
+      "InkBody",
+      "InkBlack",
+      "Cream",
+      "Amber"
+    ],
+    "fcurves": 56,
+    "keyframes": 6720,
+    "fps": 30,
+    "frames": 120,
+    "walkCycles": 3,
+    "cycleFrames": 24,
+    "settleEnd": 84,
+    "renderSec": 685.8643720149994,
+    "totalSec": 692.1608090400696,
+    "skinning": "rigid per-part vertex groups + ARMATURE modifier",
+    "geometry": "self-drawn lathe limbs / jaw-tapered ellipsoid head / face / hands / shoes / amber trims",
+    "lighting": "AmberKey + PlumFill + Rim + LowWarm, EEVEE 24 samples"
+  },
+  "movie": "walk_v2_4s.mp4",
+  "contact": "walk_v2_contact.png",
+  "compare": "v1_v2_compare.png",
+  "rig": "v2_rig_diagram.png",
+  "duration": 4.0,
+  "audio": "与 v1 完全相同的 75 BPM 程序化节拍"
+}

@@ -1,0 +1,27 @@
+{
+  "render_meta": {
+    "blender": "3.0.1",
+    "engine": "BLENDER_EEVEE",
+    "samples": 8,
+    "resolution_pct": 75,
+    "px": "720x405",
+    "fps": 30,
+    "frames": 120,
+    "rendered": 120,
+    "buildSec": 4.3,
+    "renderSec": 301.59,
+    "secPerFrame": 2.513,
+    "totalSec": 305.93,
+    "parts": 80,
+    "vertices": 15074,
+    "fcurves": 56,
+    "source": "pipeline/make_blender_walk_v3.py（造型/骨架/动作/材质复用）"
+  },
+  "movie": "walk_preview_4s.mp4",
+  "contact": "preview_contact.png",
+  "compare": "final_preview_compare.png",
+  "bench": "bench_report.png",
+  "duration": 4.0,
+  "audio": "与 v1/v2/v3 逐字节相同的 75 BPM 程序化节拍",
+  "conclusion": "预览档 EEVEE 8 samples / 75% 分辨率，全片耗时见 render_meta.json；造型、骨架、动作、材质、Fresnel 描边、眨眼与 v3 完全一致，仅渲染参数不同。"
+}
