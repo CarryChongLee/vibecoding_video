@@ -312,4 +312,4 @@ python3 projects/daily-recap/kit/test_compliance_gate.py 20261225
 
 **v6 音频听感复核**：`references/audio-review-1225.md`（113.41s wav 实测：66 处停顿、静音 35.2%、有效语速 6.17 字/s）。气口确实被 TTS 执行，但「慢半拍」被做成了「一行一停」的均匀朗读，属逐行合成链路而非文案问题。标志句改短脆版（去长小数、口语量词化），`voiceSignature.must` 改为「若出现数值必须可溯源」；样稿 `output/voice_prompt_20261225_v6_preview.md`。另修了对照页规则状态区读空 `rule_check` 渲染成空块的 bug。
 
-**口播成片**：`pipeline/make_recap_video.py` 把 12/25 期直接出成 `out/recap_1225.mp4`（1280×720 / 24fps / 113.41s），看板 `sample/recap-video/` 可播。音轨复用主编发回的 wav，画面是代码逐帧的 13 张数据卡（音频静音段吸附切点、39 处卡点、逐字字幕、暖光呼吸），无文生视频、无整帧推近。数值只取 tech/close 台账，均线未给的点位不补写。详见 `references/daily-recap-script-v2.md` 第十一节。
+**口播成片**：`pipeline/make_recap_video.py` 把 12/25 期直接出成 `out/recap_1225.mp4`（1280×720 / 24fps / 113.41s），看板 `sample/recap-video/` 可播。音轨复用主编发回的 wav，画面是代码逐帧的 13 张数据卡（音频静音段吸附切点、39 处卡点、逐字字幕、光层呼吸），无文生视频、无整帧推近；**视觉层严格取 `shared/vi/themes.json` 的 `ink_gold` 墨金令牌**（1080×1920/30fps、思源宋体、墨绿黑/暖纸白/古金/鼠尾草灰、左上金框标签、圆环加一点 logo、底部墨绿底条+金色下划线）。数值只取 tech/close 台账，均线未给的点位不补写。详见 `references/daily-recap-script-v2.md` 第十一节。

@@ -1,11 +1,23 @@
 {
   "audio": "/data/inputs/1225v3收盘复盘口播.wav",
   "duration": 113.4077097505669,
-  "fps": 24,
+  "fps": 30,
   "size": [
-    1280,
-    720
+    1080,
+    1920
   ],
+  "theme": "ink_gold",
+  "themeSource": "shared/vi/themes.json",
+  "colors": {
+    "ground": "#0E1512",
+    "ink": "#E9E2D0",
+    "accent": "#C9A45C",
+    "muted": "#8FA095"
+  },
+  "semantic": {
+    "up": "#E24B4A",
+    "down": "#3D9B7A"
+  },
   "script": "output/voice_prompt_20261225_v4_preview.md",
   "shots": [
     {
@@ -102,5 +114,5 @@
   ],
   "pulses": 39,
   "silences": 66,
-  "note": "边界由音频静音段实测 + 稿句字数比例吸附；画面 = f(t) 代码逐帧，未用文生视频"
+  "note": "墨金 VI 竖版：令牌取 themes.json 的 ink_gold；边界由音频静音段实测 + 稿句字数比例吸附；画面 = f(t) 代码逐帧，未用文生视频"
 }
